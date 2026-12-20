@@ -39,11 +39,22 @@ can be overridden. The RISC-V compiler defaults to PlatformIO's
 
 ## Apps
 
-Apps follow the roadmap order. See `catalog.json` for the released list.
-Not yet ported from CrossRetro: Nim, Dots and Boxes, Sudoku, Solitaire,
+Apps follow the roadmap order, one port per commit, each with a host logic
+test and a desktop-runner screen trace. Ported so far:
+
+- **Tic Tac Toe** (`apps/tictactoe`): two players or the perfect-play device.
+- **2048** (`apps/game2048`): swipes and keys, win and lose banners.
+- **Minesweeper** (`apps/minesweeper`): 8 x 10, ten mines, first tap safe,
+  hold Confirm or long-press to flag.
+
+Still to port from CrossRetro: Nim, Dots and Boxes, Sudoku, Solitaire,
 FreeCell, Checkers, Mancala, Chess, Memory, Mazes, Colouring, Jigsaw,
-Calculator, Notes, Flashcards, PET and Reading Quest. The emulators (Game Boy,
-Apple II) and the Z-machine stay out of the runtime.
+Calculator, Pomodoro, Notes, Flashcards, PET and Reading Quest, plus the other
+CrossRetro shelf apps (Connect Four, Hangman, and so on). The emulators (Game
+Boy, Apple II) and the Z-machine stay out of the runtime. `catalog.json` lists
+only the apps that are built here; its release URLs point at GitHub releases
+that the owner creates (the local package zips are in `dist/` after
+`make packages`).
 
 Behaviour kept from CrossRetro: every action has a key path and a touch path,
 Back leaves the current screen and exits from the first screen, and the rules
