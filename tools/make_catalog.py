@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""Build release zips and refresh catalog.json entries with their real size and SHA-256."""
+
+import argparse
+import hashlib
+import json
+import zipfile
+from pathlib import Path
+
+REPO_URL = "https://github.com/hakarune/CrossDeck-apps"
+
+
+def build_entry(app_dir: Path, build: Path, dist: Path):
+    name = app_dir.name
+    manifest = json.loads((app_dir / "manifest.json").read_text(encoding="utf-8"))
+    binary = build / name / "app.bin"
+    if not binary.exists():
+        raise SystemExit(f"missing {binary}; run make first")
+    version = manifest["version"]
+    tag = f"{name}-{version}"
+    zip_path = dist / f"{name}.zip"
+    with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+        for path, arcname in ((app_dir / "manifest.json", "manifest.json"), (binary, "app.bin")):
+            info = zipfile.ZipInfo(arcname, date_time=(2026, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            zf.writestr(info, path.read_bytes())
+    data = zip_path.read_bytes()
+    entry = {
+        "id": manifest["id"],
+        "title": manifest["title"],
+        "description": manifest["description"],
+        "version": version,
+        "tags": manifest.get("tags", []),
+        "requires": manifest.get("requires", []),
+        "min_runtime": manifest.get("deck", {}).get("min_runtime", "1.0"),
+        "size": len(data),
+        "sha256": hashlib.sha256(data).hexdigest(),
+        "url": f"{REPO_URL}/releases/download/{tag}/{name}.zip",
+    }
+    for key in ("website", "authors", "changes"):
+        if key in manifest:
+            entry[key] = manifest[key]
+    return entry
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--build", default="build")
+    parser.add_argument("--out", default="dist")
+    args = parser.parse_args()
+    root = Path(__file__).resolve().parents[1]
+    build = root / args.build
+    dist = root / args.out
+    dist.mkdir(parents=True, exist_ok=True)
+    catalog_path = root / "catalog.json"
+    catalog = {"catalog": 1, "name": "CrossDeck Apps", "description": "Games and apps for CrossDeck, ported from CrossRetro.", "homepage": REPO_URL, "apps": []}
+    if catalog_path.exists():
+        existing = json.loads(catalog_path.read_text(encoding="utf-8"))
+        catalog.update({k: v for k, v in existing.items() if k != "apps"})
+    entries = {}
+    for app_dir in sorted(p for p in (root / "apps").iterdir() if p.is_dir()):
+        if not (build / app_dir.name / "app.bin").exists():
+            continue
+        entry = build_entry(app_dir, build, dist)
+        entries[app_dir.name] = entry
+    # Keep roadmap order as defined by the order in ROADMAP_ORDER, then any others.
+    order = ["tictactoe", "game2048", "minesweeper", "solitaire", "freecell", "checkers", "mancala", "chess",
+             "kids", "calculator", "pomodoro", "notes", "flashcards", "pet", "quest"]
+    names = [n for n in order if n in entries] + sorted(n for n in entries if n not in order)
+    catalog["apps"] = [entries[n] for n in names]
+    catalog_path.write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8")
+    print(f"catalog: {len(catalog['apps'])} apps")
+
+
+if __name__ == "__main__":
+    main()
