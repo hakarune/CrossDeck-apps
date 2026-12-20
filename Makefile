@@ -9,7 +9,7 @@ PYTHON ?= python3
 TOOLCHAIN_DIR ?= $(shell echo $$HOME)/.platformio/packages/toolchain-riscv32-esp/bin
 RISCV_GCC ?= $(shell command -v riscv32-esp-elf-gcc 2>/dev/null || echo $(TOOLCHAIN_DIR)/riscv32-esp-elf-gcc)
 RISCV_OBJCOPY ?= $(shell command -v riscv32-esp-elf-objcopy 2>/dev/null || echo $(TOOLCHAIN_DIR)/riscv32-esp-elf-objcopy)
-HOST_CC ?= cc
+HOST_CC ?= gcc
 
 CFLAGS = -march=rv32im -mabi=ilp32 -Os -ffreestanding -nostdlib -ffunction-sections -fdata-sections \
          -fno-builtin -Wall -Wextra -I$(SDK)
