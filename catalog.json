@@ -39,6 +39,23 @@
       "sha256": "27ae9e0f85c84e098daca2d71901942d7afc4026a405147b5cdcaf18b31de723",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/game2048-1.0.0/game2048.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/game2048"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.minesweeper",
+      "title": "Minesweeper",
+      "description": "Clear the field without hitting a mine.",
+      "version": "1.0.0",
+      "tags": [
+        "game"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 2485,
+      "sha256": "e7a4f977359cb05ec1459979208398c53a9e85d08c9b0592e2fbeb511cb2aca1",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/minesweeper-1.0.0/minesweeper.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/minesweeper"
     }
   ]
 }

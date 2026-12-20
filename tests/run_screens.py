@@ -16,6 +16,8 @@ def main():
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     runner = Path(args.runner)
+    if not runner.exists() and Path(str(runner) + ".exe").exists():
+        runner = Path(str(runner) + ".exe")
     if not runner.exists():
         print(f"screen tests: runner not found: {runner}")
         return 1

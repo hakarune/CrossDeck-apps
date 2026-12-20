@@ -1,0 +1,10 @@
+{
+  "title": "Minesweeper",
+  "description": "Clear the field without hitting a mine.",
+  "id": "io.github.hakarune.crossdeck.minesweeper",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/minesweeper",
+  "deck": { "min_runtime": "1.0" }
+}

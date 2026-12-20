@@ -1,0 +1,421 @@
+clear
+text_box 0,12 480x28 "Minesweeper" font=title align=centre lines=1 flags=0
+fill 14,82 53x53 light-grey
+stroke 12,80 57x57 dark-grey width=1 radius=0 corners=0
+fill 71,82 53x53 light-grey
+stroke 69,80 57x57 dark-grey width=1 radius=0 corners=0
+fill 128,82 53x53 light-grey
+stroke 126,80 57x57 dark-grey width=1 radius=0 corners=0
+fill 185,82 53x53 light-grey
+stroke 183,80 57x57 dark-grey width=1 radius=0 corners=0
+fill 242,82 53x53 light-grey
+stroke 240,80 57x57 dark-grey width=1 radius=0 corners=0
+fill 299,82 53x53 light-grey
+stroke 297,80 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,82 53x53 light-grey
+stroke 354,80 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,82 53x53 light-grey
+stroke 411,80 57x57 dark-grey width=1 radius=0 corners=0
+fill 14,139 53x53 light-grey
+stroke 12,137 57x57 dark-grey width=1 radius=0 corners=0
+fill 71,139 53x53 light-grey
+stroke 69,137 57x57 dark-grey width=1 radius=0 corners=0
+fill 128,139 53x53 light-grey
+stroke 126,137 57x57 dark-grey width=1 radius=0 corners=0
+fill 185,139 53x53 light-grey
+stroke 183,137 57x57 dark-grey width=1 radius=0 corners=0
+fill 242,139 53x53 light-grey
+stroke 240,137 57x57 dark-grey width=1 radius=0 corners=0
+fill 299,139 53x53 light-grey
+stroke 297,137 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,139 53x53 light-grey
+stroke 354,137 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,139 53x53 light-grey
+stroke 411,137 57x57 dark-grey width=1 radius=0 corners=0
+fill 14,196 53x53 light-grey
+stroke 12,194 57x57 dark-grey width=1 radius=0 corners=0
+fill 71,196 53x53 light-grey
+stroke 69,194 57x57 dark-grey width=1 radius=0 corners=0
+fill 128,196 53x53 light-grey
+stroke 126,194 57x57 dark-grey width=1 radius=0 corners=0
+fill 185,196 53x53 light-grey
+stroke 183,194 57x57 dark-grey width=1 radius=0 corners=0
+fill 242,196 53x53 light-grey
+stroke 240,194 57x57 dark-grey width=1 radius=0 corners=0
+fill 299,196 53x53 light-grey
+stroke 297,194 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,196 53x53 light-grey
+stroke 354,194 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,196 53x53 light-grey
+stroke 411,194 57x57 dark-grey width=1 radius=0 corners=0
+fill 14,253 53x53 light-grey
+stroke 12,251 57x57 dark-grey width=1 radius=0 corners=0
+fill 71,253 53x53 light-grey
+stroke 69,251 57x57 dark-grey width=1 radius=0 corners=0
+fill 128,253 53x53 light-grey
+stroke 126,251 57x57 dark-grey width=1 radius=0 corners=0
+fill 185,253 53x53 light-grey
+stroke 183,251 57x57 dark-grey width=1 radius=0 corners=0
+fill 242,253 53x53 light-grey
+stroke 240,251 57x57 dark-grey width=1 radius=0 corners=0
+fill 299,253 53x53 light-grey
+stroke 297,251 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,253 53x53 light-grey
+stroke 354,251 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,253 53x53 light-grey
+stroke 411,251 57x57 dark-grey width=1 radius=0 corners=0
+fill 14,310 53x53 light-grey
+stroke 12,308 57x57 dark-grey width=1 radius=0 corners=0
+fill 71,310 53x53 light-grey
+stroke 69,308 57x57 dark-grey width=1 radius=0 corners=0
+fill 128,310 53x53 light-grey
+stroke 126,308 57x57 dark-grey width=1 radius=0 corners=0
+fill 185,310 53x53 light-grey
+stroke 183,308 57x57 dark-grey width=1 radius=0 corners=0
+fill 242,310 53x53 light-grey
+stroke 240,308 57x57 dark-grey width=1 radius=0 corners=0
+fill 299,310 53x53 light-grey
+stroke 297,308 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,310 53x53 light-grey
+stroke 354,308 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,310 53x53 light-grey
+stroke 411,308 57x57 dark-grey width=1 radius=0 corners=0
+fill 14,367 53x53 light-grey
+stroke 12,365 57x57 dark-grey width=1 radius=0 corners=0
+fill 71,367 53x53 light-grey
+stroke 69,365 57x57 dark-grey width=1 radius=0 corners=0
+fill 128,367 53x53 light-grey
+stroke 126,365 57x57 dark-grey width=1 radius=0 corners=0
+fill 185,367 53x53 light-grey
+stroke 183,365 57x57 dark-grey width=1 radius=0 corners=0
+fill 242,367 53x53 light-grey
+stroke 240,365 57x57 dark-grey width=1 radius=0 corners=0
+fill 299,367 53x53 light-grey
+stroke 297,365 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,367 53x53 light-grey
+stroke 354,365 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,367 53x53 light-grey
+stroke 411,365 57x57 dark-grey width=1 radius=0 corners=0
+fill 14,424 53x53 light-grey
+stroke 12,422 57x57 dark-grey width=1 radius=0 corners=0
+fill 71,424 53x53 light-grey
+stroke 69,422 57x57 dark-grey width=1 radius=0 corners=0
+fill 128,424 53x53 light-grey
+stroke 126,422 57x57 dark-grey width=1 radius=0 corners=0
+fill 185,424 53x53 light-grey
+stroke 183,422 57x57 dark-grey width=1 radius=0 corners=0
+fill 242,424 53x53 light-grey
+stroke 240,422 57x57 dark-grey width=1 radius=0 corners=0
+fill 299,424 53x53 light-grey
+stroke 297,422 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,424 53x53 light-grey
+stroke 354,422 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,424 53x53 light-grey
+stroke 411,422 57x57 dark-grey width=1 radius=0 corners=0
+fill 14,481 53x53 light-grey
+stroke 12,479 57x57 dark-grey width=1 radius=0 corners=0
+fill 71,481 53x53 light-grey
+stroke 69,479 57x57 dark-grey width=1 radius=0 corners=0
+fill 128,481 53x53 light-grey
+stroke 126,479 57x57 dark-grey width=1 radius=0 corners=0
+fill 185,481 53x53 light-grey
+stroke 183,479 57x57 dark-grey width=1 radius=0 corners=0
+fill 242,481 53x53 light-grey
+stroke 240,479 57x57 dark-grey width=1 radius=0 corners=0
+fill 299,481 53x53 light-grey
+stroke 297,479 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,481 53x53 light-grey
+stroke 354,479 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,481 53x53 light-grey
+stroke 411,479 57x57 dark-grey width=1 radius=0 corners=0
+fill 14,538 53x53 light-grey
+stroke 12,536 57x57 dark-grey width=1 radius=0 corners=0
+fill 71,538 53x53 light-grey
+stroke 69,536 57x57 dark-grey width=1 radius=0 corners=0
+fill 128,538 53x53 light-grey
+stroke 126,536 57x57 dark-grey width=1 radius=0 corners=0
+fill 185,538 53x53 light-grey
+stroke 183,536 57x57 dark-grey width=1 radius=0 corners=0
+fill 242,538 53x53 light-grey
+stroke 240,536 57x57 dark-grey width=1 radius=0 corners=0
+fill 299,538 53x53 light-grey
+stroke 297,536 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,538 53x53 light-grey
+stroke 354,536 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,538 53x53 light-grey
+stroke 411,536 57x57 dark-grey width=1 radius=0 corners=0
+fill 14,595 53x53 light-grey
+stroke 12,593 57x57 dark-grey width=1 radius=0 corners=0
+fill 71,595 53x53 light-grey
+stroke 69,593 57x57 dark-grey width=1 radius=0 corners=0
+fill 128,595 53x53 light-grey
+stroke 126,593 57x57 dark-grey width=1 radius=0 corners=0
+fill 185,595 53x53 light-grey
+stroke 183,593 57x57 dark-grey width=1 radius=0 corners=0
+fill 242,595 53x53 light-grey
+stroke 240,593 57x57 dark-grey width=1 radius=0 corners=0
+fill 299,595 53x53 light-grey
+stroke 297,593 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,595 53x53 light-grey
+stroke 354,593 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,595 53x53 light-grey
+stroke 411,593 57x57 dark-grey width=1 radius=0 corners=0
+stroke 184,309 55x55 black width=2 radius=0 corners=0
+text_box 0,658 480x20 "Hold Confirm to flag" font=body align=centre lines=1 flags=0
+button_hints "Back\nDig\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "Minesweeper" font=title align=centre lines=1 flags=0
+stroke 12,80 57x57 light-grey width=1 radius=0 corners=0
+stroke 69,80 57x57 light-grey width=1 radius=0 corners=0
+stroke 126,80 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,80 57x57 light-grey width=1 radius=0 corners=0
+stroke 240,80 57x57 light-grey width=1 radius=0 corners=0
+stroke 297,80 57x57 light-grey width=1 radius=0 corners=0
+stroke 354,80 57x57 light-grey width=1 radius=0 corners=0
+stroke 411,80 57x57 light-grey width=1 radius=0 corners=0
+stroke 12,137 57x57 light-grey width=1 radius=0 corners=0
+stroke 69,137 57x57 light-grey width=1 radius=0 corners=0
+stroke 126,137 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,137 57x57 light-grey width=1 radius=0 corners=0
+stroke 240,137 57x57 light-grey width=1 radius=0 corners=0
+stroke 297,137 57x57 light-grey width=1 radius=0 corners=0
+text_box 354,155 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 354,137 57x57 light-grey width=1 radius=0 corners=0
+text_box 411,155 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 411,137 57x57 light-grey width=1 radius=0 corners=0
+stroke 12,194 57x57 light-grey width=1 radius=0 corners=0
+stroke 69,194 57x57 light-grey width=1 radius=0 corners=0
+stroke 126,194 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,194 57x57 light-grey width=1 radius=0 corners=0
+stroke 240,194 57x57 light-grey width=1 radius=0 corners=0
+stroke 297,194 57x57 light-grey width=1 radius=0 corners=0
+text_box 354,212 57x20 "2" font=body align=centre lines=1 flags=0
+stroke 354,194 57x57 light-grey width=1 radius=0 corners=0
+fill 413,196 53x53 light-grey
+stroke 411,194 57x57 dark-grey width=1 radius=0 corners=0
+stroke 12,251 57x57 light-grey width=1 radius=0 corners=0
+stroke 69,251 57x57 light-grey width=1 radius=0 corners=0
+stroke 126,251 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,251 57x57 light-grey width=1 radius=0 corners=0
+stroke 240,251 57x57 light-grey width=1 radius=0 corners=0
+stroke 297,251 57x57 light-grey width=1 radius=0 corners=0
+text_box 354,269 57x20 "2" font=body align=centre lines=1 flags=0
+stroke 354,251 57x57 light-grey width=1 radius=0 corners=0
+fill 413,253 53x53 light-grey
+stroke 411,251 57x57 dark-grey width=1 radius=0 corners=0
+text_box 12,326 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 12,308 57x57 light-grey width=1 radius=0 corners=0
+text_box 69,326 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 69,308 57x57 light-grey width=1 radius=0 corners=0
+stroke 126,308 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,308 57x57 light-grey width=1 radius=0 corners=0
+text_box 240,326 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 240,308 57x57 light-grey width=1 radius=0 corners=0
+text_box 297,326 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 297,308 57x57 light-grey width=1 radius=0 corners=0
+text_box 354,326 57x20 "3" font=body align=centre lines=1 flags=0
+stroke 354,308 57x57 light-grey width=1 radius=0 corners=0
+fill 413,310 53x53 light-grey
+stroke 411,308 57x57 dark-grey width=1 radius=0 corners=0
+fill 14,367 53x53 light-grey
+stroke 12,365 57x57 dark-grey width=1 radius=0 corners=0
+text_box 69,383 57x20 "2" font=body align=centre lines=1 flags=0
+stroke 69,365 57x57 light-grey width=1 radius=0 corners=0
+text_box 126,383 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 126,365 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,365 57x57 light-grey width=1 radius=0 corners=0
+text_box 240,383 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 240,365 57x57 light-grey width=1 radius=0 corners=0
+fill 299,367 53x53 light-grey
+stroke 297,365 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,367 53x53 light-grey
+stroke 354,365 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,367 53x53 light-grey
+stroke 411,365 57x57 dark-grey width=1 radius=0 corners=0
+fill 14,424 53x53 light-grey
+stroke 12,422 57x57 dark-grey width=1 radius=0 corners=0
+fill 71,424 53x53 light-grey
+stroke 69,422 57x57 dark-grey width=1 radius=0 corners=0
+text_box 126,440 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 126,422 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,422 57x57 light-grey width=1 radius=0 corners=0
+text_box 240,440 57x20 "2" font=body align=centre lines=1 flags=0
+stroke 240,422 57x57 light-grey width=1 radius=0 corners=0
+fill 299,424 53x53 light-grey
+stroke 297,422 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,424 53x53 light-grey
+stroke 354,422 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,424 53x53 light-grey
+stroke 411,422 57x57 dark-grey width=1 radius=0 corners=0
+text_box 12,497 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 12,479 57x57 light-grey width=1 radius=0 corners=0
+text_box 69,497 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 69,479 57x57 light-grey width=1 radius=0 corners=0
+text_box 126,497 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 126,479 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,479 57x57 light-grey width=1 radius=0 corners=0
+text_box 240,497 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 240,479 57x57 light-grey width=1 radius=0 corners=0
+fill 299,481 53x53 light-grey
+stroke 297,479 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,481 53x53 light-grey
+stroke 354,479 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,481 53x53 light-grey
+stroke 411,479 57x57 dark-grey width=1 radius=0 corners=0
+stroke 12,536 57x57 light-grey width=1 radius=0 corners=0
+stroke 69,536 57x57 light-grey width=1 radius=0 corners=0
+stroke 126,536 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,536 57x57 light-grey width=1 radius=0 corners=0
+text_box 240,554 57x20 "2" font=body align=centre lines=1 flags=0
+stroke 240,536 57x57 light-grey width=1 radius=0 corners=0
+fill 299,538 53x53 light-grey
+stroke 297,536 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,538 53x53 light-grey
+stroke 354,536 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,538 53x53 light-grey
+stroke 411,536 57x57 dark-grey width=1 radius=0 corners=0
+stroke 12,593 57x57 light-grey width=1 radius=0 corners=0
+stroke 69,593 57x57 light-grey width=1 radius=0 corners=0
+stroke 126,593 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,593 57x57 light-grey width=1 radius=0 corners=0
+text_box 240,611 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 240,593 57x57 light-grey width=1 radius=0 corners=0
+fill 299,595 53x53 light-grey
+stroke 297,593 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,595 53x53 light-grey
+stroke 354,593 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,595 53x53 light-grey
+stroke 411,593 57x57 dark-grey width=1 radius=0 corners=0
+stroke 13,81 55x55 black width=2 radius=0 corners=0
+text_box 0,658 480x20 "Hold Confirm to flag" font=body align=centre lines=1 flags=0
+button_hints "Back\nDig\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "Minesweeper" font=title align=centre lines=1 flags=0
+stroke 12,80 57x57 light-grey width=1 radius=0 corners=0
+stroke 69,80 57x57 light-grey width=1 radius=0 corners=0
+stroke 126,80 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,80 57x57 light-grey width=1 radius=0 corners=0
+stroke 240,80 57x57 light-grey width=1 radius=0 corners=0
+stroke 297,80 57x57 light-grey width=1 radius=0 corners=0
+stroke 354,80 57x57 light-grey width=1 radius=0 corners=0
+stroke 411,80 57x57 light-grey width=1 radius=0 corners=0
+stroke 12,137 57x57 light-grey width=1 radius=0 corners=0
+stroke 69,137 57x57 light-grey width=1 radius=0 corners=0
+stroke 126,137 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,137 57x57 light-grey width=1 radius=0 corners=0
+stroke 240,137 57x57 light-grey width=1 radius=0 corners=0
+stroke 297,137 57x57 light-grey width=1 radius=0 corners=0
+text_box 354,155 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 354,137 57x57 light-grey width=1 radius=0 corners=0
+text_box 411,155 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 411,137 57x57 light-grey width=1 radius=0 corners=0
+stroke 12,194 57x57 light-grey width=1 radius=0 corners=0
+stroke 69,194 57x57 light-grey width=1 radius=0 corners=0
+stroke 126,194 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,194 57x57 light-grey width=1 radius=0 corners=0
+stroke 240,194 57x57 light-grey width=1 radius=0 corners=0
+stroke 297,194 57x57 light-grey width=1 radius=0 corners=0
+text_box 354,212 57x20 "2" font=body align=centre lines=1 flags=0
+stroke 354,194 57x57 light-grey width=1 radius=0 corners=0
+fill 413,196 53x53 light-grey
+stroke 411,194 57x57 dark-grey width=1 radius=0 corners=0
+stroke 12,251 57x57 light-grey width=1 radius=0 corners=0
+stroke 69,251 57x57 light-grey width=1 radius=0 corners=0
+stroke 126,251 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,251 57x57 light-grey width=1 radius=0 corners=0
+stroke 240,251 57x57 light-grey width=1 radius=0 corners=0
+stroke 297,251 57x57 light-grey width=1 radius=0 corners=0
+text_box 354,269 57x20 "2" font=body align=centre lines=1 flags=0
+stroke 354,251 57x57 light-grey width=1 radius=0 corners=0
+fill 413,253 53x53 light-grey
+stroke 411,251 57x57 dark-grey width=1 radius=0 corners=0
+text_box 12,326 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 12,308 57x57 light-grey width=1 radius=0 corners=0
+text_box 69,326 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 69,308 57x57 light-grey width=1 radius=0 corners=0
+stroke 126,308 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,308 57x57 light-grey width=1 radius=0 corners=0
+text_box 240,326 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 240,308 57x57 light-grey width=1 radius=0 corners=0
+text_box 297,326 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 297,308 57x57 light-grey width=1 radius=0 corners=0
+text_box 354,326 57x20 "3" font=body align=centre lines=1 flags=0
+stroke 354,308 57x57 light-grey width=1 radius=0 corners=0
+fill 413,310 53x53 light-grey
+stroke 411,308 57x57 dark-grey width=1 radius=0 corners=0
+fill 14,367 53x53 light-grey
+stroke 12,365 57x57 dark-grey width=1 radius=0 corners=0
+text_box 69,383 57x20 "2" font=body align=centre lines=1 flags=0
+stroke 69,365 57x57 light-grey width=1 radius=0 corners=0
+text_box 126,383 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 126,365 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,365 57x57 light-grey width=1 radius=0 corners=0
+text_box 240,383 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 240,365 57x57 light-grey width=1 radius=0 corners=0
+fill 299,367 53x53 light-grey
+stroke 297,365 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,367 53x53 light-grey
+stroke 354,365 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,367 53x53 light-grey
+stroke 411,365 57x57 dark-grey width=1 radius=0 corners=0
+fill 14,424 53x53 light-grey
+stroke 12,422 57x57 dark-grey width=1 radius=0 corners=0
+fill 71,424 53x53 light-grey
+stroke 69,422 57x57 dark-grey width=1 radius=0 corners=0
+text_box 126,440 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 126,422 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,422 57x57 light-grey width=1 radius=0 corners=0
+text_box 240,440 57x20 "2" font=body align=centre lines=1 flags=0
+stroke 240,422 57x57 light-grey width=1 radius=0 corners=0
+fill 299,424 53x53 light-grey
+stroke 297,422 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,424 53x53 light-grey
+stroke 354,422 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,424 53x53 light-grey
+stroke 411,422 57x57 dark-grey width=1 radius=0 corners=0
+text_box 12,497 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 12,479 57x57 light-grey width=1 radius=0 corners=0
+text_box 69,497 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 69,479 57x57 light-grey width=1 radius=0 corners=0
+text_box 126,497 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 126,479 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,479 57x57 light-grey width=1 radius=0 corners=0
+text_box 240,497 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 240,479 57x57 light-grey width=1 radius=0 corners=0
+fill 299,481 53x53 light-grey
+stroke 297,479 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,481 53x53 light-grey
+stroke 354,479 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,481 53x53 light-grey
+stroke 411,479 57x57 dark-grey width=1 radius=0 corners=0
+stroke 12,536 57x57 light-grey width=1 radius=0 corners=0
+stroke 69,536 57x57 light-grey width=1 radius=0 corners=0
+stroke 126,536 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,536 57x57 light-grey width=1 radius=0 corners=0
+text_box 240,554 57x20 "2" font=body align=centre lines=1 flags=0
+stroke 240,536 57x57 light-grey width=1 radius=0 corners=0
+fill 299,538 53x53 light-grey
+stroke 297,536 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,538 53x53 light-grey
+stroke 354,536 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,538 53x53 light-grey
+stroke 411,536 57x57 dark-grey width=1 radius=0 corners=0
+stroke 12,593 57x57 light-grey width=1 radius=0 corners=0
+stroke 69,593 57x57 light-grey width=1 radius=0 corners=0
+stroke 126,593 57x57 light-grey width=1 radius=0 corners=0
+stroke 183,593 57x57 light-grey width=1 radius=0 corners=0
+text_box 240,611 57x20 "1" font=body align=centre lines=1 flags=0
+stroke 240,593 57x57 light-grey width=1 radius=0 corners=0
+fill 299,595 53x53 light-grey
+stroke 297,593 57x57 dark-grey width=1 radius=0 corners=0
+fill 356,595 53x53 light-grey
+stroke 354,593 57x57 dark-grey width=1 radius=0 corners=0
+fill 413,595 53x53 light-grey
+stroke 411,593 57x57 dark-grey width=1 radius=0 corners=0
+stroke 13,138 55x55 black width=2 radius=0 corners=0
+text_box 0,658 480x20 "Hold Confirm to flag" font=body align=centre lines=1 flags=0
+button_hints "Back\nDig\nUp\nDown"
+refresh
+exit 0
