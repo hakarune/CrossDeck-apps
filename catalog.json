@@ -21,6 +21,24 @@
       "sha256": "d1fbd29579689e67c1d43be616b620494c5d93544f87657f0871d9e4f7e4b672",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/tictactoe-1.0.0/tictactoe.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/tictactoe"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.game2048",
+      "title": "2048",
+      "description": "Slide and join the tiles to make 2048.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "kids"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 2278,
+      "sha256": "27ae9e0f85c84e098daca2d71901942d7afc4026a405147b5cdcaf18b31de723",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/game2048-1.0.0/game2048.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/game2048"
     }
   ]
 }

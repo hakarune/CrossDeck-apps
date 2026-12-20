@@ -1,0 +1,171 @@
+clear
+text_box 0,12 480x28 "2048" font=title align=centre lines=1 flags=0
+text_box 0,46 480x20 "Score 0" font=body align=centre lines=1 flags=0
+stroke 24,88 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,88 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,88 108x108 dark-grey width=1 radius=0 corners=0
+stroke 348,88 108x108 dark-grey width=1 radius=0 corners=0
+stroke 24,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,196 108x108 dark-grey width=1 radius=0 corners=0
+fill 243,199 102x102 light-grey
+stroke 240,196 108x108 dark-grey width=1 radius=0 corners=0
+text_box 240,236 108x28 "2" font=title align=centre lines=1 flags=0
+stroke 348,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 24,304 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,304 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,304 108x108 dark-grey width=1 radius=0 corners=0
+fill 351,307 102x102 light-grey
+stroke 348,304 108x108 dark-grey width=1 radius=0 corners=0
+text_box 348,344 108x28 "2" font=title align=centre lines=1 flags=0
+stroke 24,412 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,412 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,412 108x108 dark-grey width=1 radius=0 corners=0
+stroke 348,412 108x108 dark-grey width=1 radius=0 corners=0
+text_box 0,528 480x20 "Swipe or use the keys" font=body align=centre lines=1 flags=0
+button_hints "Back\nNew\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "2048" font=title align=centre lines=1 flags=0
+text_box 0,46 480x20 "Score 0" font=body align=centre lines=1 flags=0
+stroke 24,88 108x108 dark-grey width=1 radius=0 corners=0
+fill 135,91 102x102 light-grey
+stroke 132,88 108x108 dark-grey width=1 radius=0 corners=0
+text_box 132,128 108x28 "2" font=title align=centre lines=1 flags=0
+fill 243,91 102x102 light-grey
+stroke 240,88 108x108 dark-grey width=1 radius=0 corners=0
+text_box 240,128 108x28 "2" font=title align=centre lines=1 flags=0
+fill 351,91 102x102 light-grey
+stroke 348,88 108x108 dark-grey width=1 radius=0 corners=0
+text_box 348,128 108x28 "2" font=title align=centre lines=1 flags=0
+stroke 24,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 348,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 24,304 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,304 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,304 108x108 dark-grey width=1 radius=0 corners=0
+stroke 348,304 108x108 dark-grey width=1 radius=0 corners=0
+stroke 24,412 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,412 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,412 108x108 dark-grey width=1 radius=0 corners=0
+stroke 348,412 108x108 dark-grey width=1 radius=0 corners=0
+text_box 0,528 480x20 "Swipe or use the keys" font=body align=centre lines=1 flags=0
+button_hints "Back\nNew\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "2048" font=title align=centre lines=1 flags=0
+text_box 0,46 480x20 "Score 4" font=body align=centre lines=1 flags=0
+stroke 24,88 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,88 108x108 dark-grey width=1 radius=0 corners=0
+fill 243,91 102x102 light-grey
+stroke 240,88 108x108 dark-grey width=1 radius=0 corners=0
+text_box 240,128 108x28 "2" font=title align=centre lines=1 flags=0
+fill 351,91 102x102 light-grey
+stroke 348,88 108x108 dark-grey width=1 radius=0 corners=0
+text_box 348,128 108x28 "4" font=title align=centre lines=1 flags=0
+stroke 24,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 348,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 24,304 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,304 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,304 108x108 dark-grey width=1 radius=0 corners=0
+stroke 348,304 108x108 dark-grey width=1 radius=0 corners=0
+fill 27,415 102x102 light-grey
+stroke 24,412 108x108 dark-grey width=1 radius=0 corners=0
+text_box 24,452 108x28 "4" font=title align=centre lines=1 flags=0
+stroke 132,412 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,412 108x108 dark-grey width=1 radius=0 corners=0
+stroke 348,412 108x108 dark-grey width=1 radius=0 corners=0
+text_box 0,528 480x20 "Swipe or use the keys" font=body align=centre lines=1 flags=0
+button_hints "Back\nNew\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "2048" font=title align=centre lines=1 flags=0
+text_box 0,46 480x20 "Score 4" font=body align=centre lines=1 flags=0
+stroke 24,88 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,88 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,88 108x108 dark-grey width=1 radius=0 corners=0
+stroke 348,88 108x108 dark-grey width=1 radius=0 corners=0
+fill 27,199 102x102 light-grey
+stroke 24,196 108x108 dark-grey width=1 radius=0 corners=0
+text_box 24,236 108x28 "2" font=title align=centre lines=1 flags=0
+stroke 132,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 348,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 24,304 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,304 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,304 108x108 dark-grey width=1 radius=0 corners=0
+stroke 348,304 108x108 dark-grey width=1 radius=0 corners=0
+fill 27,415 102x102 light-grey
+stroke 24,412 108x108 dark-grey width=1 radius=0 corners=0
+text_box 24,452 108x28 "4" font=title align=centre lines=1 flags=0
+stroke 132,412 108x108 dark-grey width=1 radius=0 corners=0
+fill 243,415 102x102 light-grey
+stroke 240,412 108x108 dark-grey width=1 radius=0 corners=0
+text_box 240,452 108x28 "2" font=title align=centre lines=1 flags=0
+fill 351,415 102x102 light-grey
+stroke 348,412 108x108 dark-grey width=1 radius=0 corners=0
+text_box 348,452 108x28 "4" font=title align=centre lines=1 flags=0
+text_box 0,528 480x20 "Swipe or use the keys" font=body align=centre lines=1 flags=0
+button_hints "Back\nNew\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "2048" font=title align=centre lines=1 flags=0
+text_box 0,46 480x20 "Score 4" font=body align=centre lines=1 flags=0
+stroke 24,88 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,88 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,88 108x108 dark-grey width=1 radius=0 corners=0
+stroke 348,88 108x108 dark-grey width=1 radius=0 corners=0
+fill 27,199 102x102 light-grey
+stroke 24,196 108x108 dark-grey width=1 radius=0 corners=0
+text_box 24,236 108x28 "2" font=title align=centre lines=1 flags=0
+stroke 132,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 348,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 24,304 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,304 108x108 dark-grey width=1 radius=0 corners=0
+fill 243,307 102x102 light-grey
+stroke 240,304 108x108 dark-grey width=1 radius=0 corners=0
+text_box 240,344 108x28 "2" font=title align=centre lines=1 flags=0
+stroke 348,304 108x108 dark-grey width=1 radius=0 corners=0
+fill 27,415 102x102 light-grey
+stroke 24,412 108x108 dark-grey width=1 radius=0 corners=0
+text_box 24,452 108x28 "4" font=title align=centre lines=1 flags=0
+fill 135,415 102x102 light-grey
+stroke 132,412 108x108 dark-grey width=1 radius=0 corners=0
+text_box 132,452 108x28 "2" font=title align=centre lines=1 flags=0
+fill 243,415 102x102 light-grey
+stroke 240,412 108x108 dark-grey width=1 radius=0 corners=0
+text_box 240,452 108x28 "4" font=title align=centre lines=1 flags=0
+stroke 348,412 108x108 dark-grey width=1 radius=0 corners=0
+text_box 0,528 480x20 "Swipe or use the keys" font=body align=centre lines=1 flags=0
+button_hints "Back\nNew\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "2048" font=title align=centre lines=1 flags=0
+text_box 0,46 480x20 "Score 0" font=body align=centre lines=1 flags=0
+stroke 24,88 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,88 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,88 108x108 dark-grey width=1 radius=0 corners=0
+stroke 348,88 108x108 dark-grey width=1 radius=0 corners=0
+stroke 24,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 348,196 108x108 dark-grey width=1 radius=0 corners=0
+stroke 24,304 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,304 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,304 108x108 dark-grey width=1 radius=0 corners=0
+fill 351,307 102x102 light-grey
+stroke 348,304 108x108 dark-grey width=1 radius=0 corners=0
+text_box 348,344 108x28 "4" font=title align=centre lines=1 flags=0
+stroke 24,412 108x108 dark-grey width=1 radius=0 corners=0
+stroke 132,412 108x108 dark-grey width=1 radius=0 corners=0
+stroke 240,412 108x108 dark-grey width=1 radius=0 corners=0
+fill 351,415 102x102 light-grey
+stroke 348,412 108x108 dark-grey width=1 radius=0 corners=0
+text_box 348,452 108x28 "4" font=title align=centre lines=1 flags=0
+text_box 0,528 480x20 "Swipe or use the keys" font=body align=centre lines=1 flags=0
+button_hints "Back\nNew\nUp\nDown"
+refresh
+exit 0
