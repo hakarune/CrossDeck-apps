@@ -1,0 +1,26 @@
+{
+  "catalog": 1,
+  "name": "CrossDeck Apps",
+  "description": "Games and apps for CrossDeck, ported from CrossRetro.",
+  "homepage": "https://github.com/hakarune/CrossDeck-apps",
+  "apps": [
+    {
+      "id": "io.github.hakarune.crossdeck.tictactoe",
+      "title": "Tic Tac Toe",
+      "description": "Three in a row against the device or a friend.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "kids"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 2563,
+      "sha256": "d1fbd29579689e67c1d43be616b620494c5d93544f87657f0871d9e4f7e4b672",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/tictactoe-1.0.0/tictactoe.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/tictactoe"
+    }
+  ]
+}

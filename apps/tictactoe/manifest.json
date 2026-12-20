@@ -1,0 +1,10 @@
+{
+  "title": "Tic Tac Toe",
+  "description": "Three in a row against the device or a friend.",
+  "id": "io.github.hakarune.crossdeck.tictactoe",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "kids"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/tictactoe",
+  "deck": { "min_runtime": "1.0" }
+}
