@@ -74,9 +74,11 @@ test and a desktop-runner screen trace. Ported so far:
   and the last games' record. Portrait, with a button path as well as touch.
 - **FreeCell** (`apps/freecell`): Windows-numbered deals, undo, safe cards go
   up by themselves.
+- **Checkers** (`apps/checkers`): against the device at three strengths, or
+  pass and play.
 
 Still to port from CrossRetro:
-Checkers, Mancala, Chess, Memory, Mazes, Colouring, Jigsaw,
+Mancala, Chess, Memory, Mazes, Colouring, Jigsaw,
 Calculator, Pomodoro, Notes, Flashcards, PET and Reading Quest, plus the other
 CrossRetro shelf apps (Connect Four, Hangman, and so on). The emulators (Game
 Boy, Apple II) and the Z-machine stay out of the runtime. `catalog.json` lists

@@ -146,6 +146,24 @@
       "sha256": "964886b55e335beb6eff0a460892cbe367aa2c6063e6a8e168a9976d109c4d0f",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/freecell-1.0.0/freecell.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/freecell"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.checkers",
+      "title": "Checkers",
+      "description": "Draughts on the eight by eight board against the device at three strengths, or two players passing it between them.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "board"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 7057,
+      "sha256": "c1214c627999bec4f216d8c213bcdf8b34f7da5ada8b102051219d80d1aae34d",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/checkers-1.0.0/checkers.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/checkers"
     }
   ]
 }
