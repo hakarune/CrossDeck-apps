@@ -1,0 +1,1074 @@
+clear
+text_box 0,12 480x28 "JAIPUR" font=title align=centre lines=1 flags=0
+fill_round 24,305 432x48 light-grey radius=12 corners=15
+stroke 24,305 432x48 black width=3 radius=12 corners=15
+text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,367 432x48 black width=2 radius=12 corners=15
+text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,429 432x48 black width=2 radius=12 corners=15
+text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,491 432x48 black width=2 radius=12 corners=15
+text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "JAIPUR" font=title align=centre lines=1 flags=0
+stroke 24,305 432x48 black width=2 radius=12 corners=15
+text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,367 432x48 light-grey radius=12 corners=15
+stroke 24,367 432x48 black width=3 radius=12 corners=15
+text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,429 432x48 black width=2 radius=12 corners=15
+text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,491 432x48 black width=2 radius=12 corners=15
+text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "JAIPUR" font=title align=centre lines=1 flags=0
+fill_round 24,305 432x48 light-grey radius=12 corners=15
+stroke 24,305 432x48 black width=3 radius=12 corners=15
+text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,367 432x48 black width=2 radius=12 corners=15
+text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,429 432x48 black width=2 radius=12 corners=15
+text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,491 432x48 black width=2 radius=12 corners=15
+text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "JAIPUR" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "ROUND 1. YOU GOES FIRST." font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,183 432x20 "R1  SEALS 0-0  YOU 0  THEM 0  DECK 40" font=body align=centre lines=1 flags=1
+fill 24,223 81x112 white
+stroke 24,223 81x112 black width=2 radius=6 corners=15
+text_box 26,272 77x14 "CAMEL" font=small align=centre lines=1 flags=0
+stroke 21,220 87x118 dark-grey width=2 radius=8 corners=15
+fill 111,223 81x112 white
+stroke 111,223 81x112 black width=2 radius=6 corners=15
+text_box 113,272 77x14 "CAMEL" font=small align=centre lines=1 flags=0
+fill 198,223 81x112 white
+stroke 198,223 81x112 black width=2 radius=6 corners=15
+text_box 200,272 77x14 "CAMEL" font=small align=centre lines=1 flags=0
+fill 285,223 81x112 white
+stroke 285,223 81x112 black width=2 radius=6 corners=15
+text_box 287,272 77x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 372,223 81x112 white
+stroke 372,223 81x112 black width=2 radius=6 corners=15
+text_box 374,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 24,347 68x82 white
+stroke 24,347 68x82 black width=2 radius=6 corners=15
+text_box 24,350 68x20 "7" font=body align=centre lines=1 flags=1
+text_box 25,371 66x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 39,418 6x6 black
+fill 47,418 6x6 black
+fill 55,418 6x6 black
+fill 63,418 6x6 black
+fill 71,418 6x6 black
+fill 96,347 68x82 white
+stroke 96,347 68x82 black width=2 radius=6 corners=15
+text_box 96,350 68x20 "6" font=body align=centre lines=1 flags=1
+text_box 97,371 66x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 111,418 6x6 black
+fill 119,418 6x6 black
+fill 127,418 6x6 black
+fill 135,418 6x6 black
+fill 143,418 6x6 black
+fill 168,347 68x82 white
+stroke 168,347 68x82 black width=2 radius=6 corners=15
+text_box 168,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 169,371 66x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 183,418 6x6 black
+fill 191,418 6x6 black
+fill 199,418 6x6 black
+fill 207,418 6x6 black
+fill 215,418 6x6 black
+fill 240,347 68x82 white
+stroke 240,347 68x82 black width=2 radius=6 corners=15
+text_box 240,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 241,371 66x14 "CLOTH" font=small align=centre lines=1 flags=0
+fill 247,418 6x6 black
+fill 255,418 6x6 black
+fill 263,418 6x6 black
+fill 271,418 6x6 black
+fill 279,418 6x6 black
+fill 287,418 6x6 black
+fill 295,418 6x6 black
+fill 312,347 68x82 white
+stroke 312,347 68x82 black width=2 radius=6 corners=15
+text_box 312,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 313,371 66x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 319,418 6x6 black
+fill 327,418 6x6 black
+fill 335,418 6x6 black
+fill 343,418 6x6 black
+fill 351,418 6x6 black
+fill 359,418 6x6 black
+fill 367,418 6x6 black
+fill 384,347 68x82 white
+stroke 384,347 68x82 black width=2 radius=6 corners=15
+text_box 384,350 68x20 "4" font=body align=centre lines=1 flags=1
+text_box 385,371 66x14 "LEATHER" font=small align=centre lines=1 flags=0
+fill 392,420 4x4 black
+fill 398,420 4x4 black
+fill 404,420 4x4 black
+fill 410,420 4x4 black
+fill 416,420 4x4 black
+fill 422,420 4x4 black
+fill 428,420 4x4 black
+fill 434,420 4x4 black
+fill 440,420 4x4 black
+fill 24,441 82x34 white
+stroke 24,441 82x34 black width=2 radius=6 corners=15
+text_box 24,448 82x20 "3+ x7" font=body align=centre lines=1 flags=1
+fill 112,441 82x34 white
+stroke 112,441 82x34 black width=2 radius=6 corners=15
+text_box 112,448 82x20 "4+ x6" font=body align=centre lines=1 flags=1
+fill 200,441 82x34 white
+stroke 200,441 82x34 black width=2 radius=6 corners=15
+text_box 200,448 82x20 "5+ x5" font=body align=centre lines=1 flags=1
+fill 24,487 67x92 white
+stroke 24,487 67x92 black width=2 radius=6 corners=15
+text_box 24,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 25,538 65x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 96,487 67x92 light-grey
+stroke 96,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 96,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 97,538 65x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 168,487 67x92 light-grey
+stroke 168,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 168,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 169,538 65x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 240,487 67x92 white
+stroke 240,487 67x92 black width=2 radius=6 corners=15
+text_box 240,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 241,538 65x14 "CLOTH" font=small align=centre lines=1 flags=0
+fill 312,487 67x92 light-grey
+stroke 312,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 312,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 313,538 65x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 384,487 67x92 white
+stroke 384,487 67x92 black width=2 radius=6 corners=15
+text_box 384,514 67x20 "3" font=body align=centre lines=1 flags=1
+text_box 385,538 65x14 "LEATHER" font=small align=centre lines=1 flags=0
+fill 24,591 210x42 white
+stroke 24,591 210x42 dark-grey width=1 radius=6 corners=15
+text_box 28,602 202x20 "YOUR 0 CAMELS" font=body align=centre lines=1 flags=1
+fill 246,591 210x42 white
+stroke 246,591 210x42 dark-grey width=1 radius=6 corners=15
+text_box 250,605 202x14 "DEVICE 5 CARDS 0 CAMELS" font=small align=centre lines=1 flags=0
+fill_round 24,645 432x44 light-grey radius=10 corners=15
+stroke 24,645 432x44 black width=1 radius=10 corners=15
+text_box 24,657 432x20 "YOUR MOVE" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "JAIPUR" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "ROUND 1. YOU GOES FIRST." font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,183 432x20 "R1  SEALS 0-0  YOU 0  THEM 0  DECK 40" font=body align=centre lines=1 flags=1
+fill 24,223 81x112 light-grey
+stroke 24,223 81x112 black width=3 radius=6 corners=15
+text_box 26,272 77x14 "CAMEL" font=small align=centre lines=1 flags=1
+stroke 21,220 87x118 dark-grey width=2 radius=8 corners=15
+fill 111,223 81x112 light-grey
+stroke 111,223 81x112 black width=3 radius=6 corners=15
+text_box 113,272 77x14 "CAMEL" font=small align=centre lines=1 flags=1
+fill 198,223 81x112 light-grey
+stroke 198,223 81x112 black width=3 radius=6 corners=15
+text_box 200,272 77x14 "CAMEL" font=small align=centre lines=1 flags=1
+fill 285,223 81x112 white
+stroke 285,223 81x112 black width=2 radius=6 corners=15
+text_box 287,272 77x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 372,223 81x112 white
+stroke 372,223 81x112 black width=2 radius=6 corners=15
+text_box 374,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 24,347 68x82 white
+stroke 24,347 68x82 black width=2 radius=6 corners=15
+text_box 24,350 68x20 "7" font=body align=centre lines=1 flags=1
+text_box 25,371 66x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 39,418 6x6 black
+fill 47,418 6x6 black
+fill 55,418 6x6 black
+fill 63,418 6x6 black
+fill 71,418 6x6 black
+fill 96,347 68x82 white
+stroke 96,347 68x82 black width=2 radius=6 corners=15
+text_box 96,350 68x20 "6" font=body align=centre lines=1 flags=1
+text_box 97,371 66x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 111,418 6x6 black
+fill 119,418 6x6 black
+fill 127,418 6x6 black
+fill 135,418 6x6 black
+fill 143,418 6x6 black
+fill 168,347 68x82 white
+stroke 168,347 68x82 black width=2 radius=6 corners=15
+text_box 168,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 169,371 66x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 183,418 6x6 black
+fill 191,418 6x6 black
+fill 199,418 6x6 black
+fill 207,418 6x6 black
+fill 215,418 6x6 black
+fill 240,347 68x82 white
+stroke 240,347 68x82 black width=2 radius=6 corners=15
+text_box 240,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 241,371 66x14 "CLOTH" font=small align=centre lines=1 flags=0
+fill 247,418 6x6 black
+fill 255,418 6x6 black
+fill 263,418 6x6 black
+fill 271,418 6x6 black
+fill 279,418 6x6 black
+fill 287,418 6x6 black
+fill 295,418 6x6 black
+fill 312,347 68x82 white
+stroke 312,347 68x82 black width=2 radius=6 corners=15
+text_box 312,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 313,371 66x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 319,418 6x6 black
+fill 327,418 6x6 black
+fill 335,418 6x6 black
+fill 343,418 6x6 black
+fill 351,418 6x6 black
+fill 359,418 6x6 black
+fill 367,418 6x6 black
+fill 384,347 68x82 white
+stroke 384,347 68x82 black width=2 radius=6 corners=15
+text_box 384,350 68x20 "4" font=body align=centre lines=1 flags=1
+text_box 385,371 66x14 "LEATHER" font=small align=centre lines=1 flags=0
+fill 392,420 4x4 black
+fill 398,420 4x4 black
+fill 404,420 4x4 black
+fill 410,420 4x4 black
+fill 416,420 4x4 black
+fill 422,420 4x4 black
+fill 428,420 4x4 black
+fill 434,420 4x4 black
+fill 440,420 4x4 black
+fill 24,441 82x34 white
+stroke 24,441 82x34 black width=2 radius=6 corners=15
+text_box 24,448 82x20 "3+ x7" font=body align=centre lines=1 flags=1
+fill 112,441 82x34 white
+stroke 112,441 82x34 black width=2 radius=6 corners=15
+text_box 112,448 82x20 "4+ x6" font=body align=centre lines=1 flags=1
+fill 200,441 82x34 white
+stroke 200,441 82x34 black width=2 radius=6 corners=15
+text_box 200,448 82x20 "5+ x5" font=body align=centre lines=1 flags=1
+fill 24,487 67x92 white
+stroke 24,487 67x92 black width=2 radius=6 corners=15
+text_box 24,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 25,538 65x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 96,487 67x92 light-grey
+stroke 96,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 96,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 97,538 65x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 168,487 67x92 light-grey
+stroke 168,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 168,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 169,538 65x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 240,487 67x92 white
+stroke 240,487 67x92 black width=2 radius=6 corners=15
+text_box 240,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 241,538 65x14 "CLOTH" font=small align=centre lines=1 flags=0
+fill 312,487 67x92 light-grey
+stroke 312,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 312,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 313,538 65x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 384,487 67x92 white
+stroke 384,487 67x92 black width=2 radius=6 corners=15
+text_box 384,514 67x20 "3" font=body align=centre lines=1 flags=1
+text_box 385,538 65x14 "LEATHER" font=small align=centre lines=1 flags=0
+fill 24,591 210x42 white
+stroke 24,591 210x42 dark-grey width=1 radius=6 corners=15
+text_box 28,602 202x20 "YOUR 0 CAMELS" font=body align=centre lines=1 flags=1
+fill 246,591 210x42 white
+stroke 246,591 210x42 dark-grey width=1 radius=6 corners=15
+text_box 250,605 202x14 "DEVICE 5 CARDS 0 CAMELS" font=small align=centre lines=1 flags=0
+fill_round 24,645 432x44 black radius=10 corners=15
+text_box 24,657 432x20 "TAKE 3 CAMELS" font=body align=centre lines=1 flags=3
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "JAIPUR" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "THE DEVICE TOOK A GOLD. YOUR MOVE" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,183 432x20 "R1  SEALS 0-0  YOU 5  THEM 0  DECK 36" font=body align=centre lines=1 flags=1
+fill 24,223 81x112 white
+stroke 24,223 81x112 black width=2 radius=6 corners=15
+text_box 26,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+stroke 21,220 87x118 dark-grey width=2 radius=8 corners=15
+fill 111,223 81x112 white
+stroke 111,223 81x112 black width=2 radius=6 corners=15
+text_box 113,272 77x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 198,223 81x112 white
+stroke 198,223 81x112 black width=2 radius=6 corners=15
+text_box 200,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 285,223 81x112 white
+stroke 285,223 81x112 black width=2 radius=6 corners=15
+text_box 287,272 77x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 372,223 81x112 white
+stroke 372,223 81x112 black width=2 radius=6 corners=15
+text_box 374,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 24,347 68x82 white
+stroke 24,347 68x82 black width=2 radius=6 corners=15
+text_box 24,350 68x20 "7" font=body align=centre lines=1 flags=1
+text_box 25,371 66x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 39,418 6x6 black
+fill 47,418 6x6 black
+fill 55,418 6x6 black
+fill 63,418 6x6 black
+fill 71,418 6x6 black
+fill 96,347 68x82 white
+stroke 96,347 68x82 black width=2 radius=6 corners=15
+text_box 96,350 68x20 "6" font=body align=centre lines=1 flags=1
+text_box 97,371 66x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 111,418 6x6 black
+fill 119,418 6x6 black
+fill 127,418 6x6 black
+fill 135,418 6x6 black
+fill 143,418 6x6 black
+fill 168,347 68x82 white
+stroke 168,347 68x82 black width=2 radius=6 corners=15
+text_box 168,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 169,371 66x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 183,418 6x6 black
+fill 191,418 6x6 black
+fill 199,418 6x6 black
+fill 207,418 6x6 black
+fill 215,418 6x6 black
+fill 240,347 68x82 white
+stroke 240,347 68x82 black width=2 radius=6 corners=15
+text_box 240,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 241,371 66x14 "CLOTH" font=small align=centre lines=1 flags=0
+fill 247,418 6x6 black
+fill 255,418 6x6 black
+fill 263,418 6x6 black
+fill 271,418 6x6 black
+fill 279,418 6x6 black
+fill 287,418 6x6 black
+fill 295,418 6x6 black
+fill 312,347 68x82 white
+stroke 312,347 68x82 black width=2 radius=6 corners=15
+text_box 312,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 313,371 66x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 319,418 6x6 black
+fill 327,418 6x6 black
+fill 335,418 6x6 black
+fill 343,418 6x6 black
+fill 351,418 6x6 black
+fill 359,418 6x6 black
+fill 367,418 6x6 black
+fill 384,347 68x82 white
+stroke 384,347 68x82 black width=2 radius=6 corners=15
+text_box 384,350 68x20 "4" font=body align=centre lines=1 flags=1
+text_box 385,371 66x14 "LEATHER" font=small align=centre lines=1 flags=0
+fill 392,420 4x4 black
+fill 398,420 4x4 black
+fill 404,420 4x4 black
+fill 410,420 4x4 black
+fill 416,420 4x4 black
+fill 422,420 4x4 black
+fill 428,420 4x4 black
+fill 434,420 4x4 black
+fill 440,420 4x4 black
+fill 24,441 82x34 white
+stroke 24,441 82x34 black width=2 radius=6 corners=15
+text_box 24,448 82x20 "3+ x7" font=body align=centre lines=1 flags=1
+fill 112,441 82x34 white
+stroke 112,441 82x34 black width=2 radius=6 corners=15
+text_box 112,448 82x20 "4+ x6" font=body align=centre lines=1 flags=1
+fill 200,441 82x34 white
+stroke 200,441 82x34 black width=2 radius=6 corners=15
+text_box 200,448 82x20 "5+ x5" font=body align=centre lines=1 flags=1
+fill 24,487 67x92 white
+stroke 24,487 67x92 black width=2 radius=6 corners=15
+text_box 24,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 25,538 65x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 96,487 67x92 light-grey
+stroke 96,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 96,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 97,538 65x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 168,487 67x92 light-grey
+stroke 168,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 168,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 169,538 65x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 240,487 67x92 white
+stroke 240,487 67x92 black width=2 radius=6 corners=15
+text_box 240,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 241,538 65x14 "CLOTH" font=small align=centre lines=1 flags=0
+fill 312,487 67x92 light-grey
+stroke 312,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 312,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 313,538 65x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 384,487 67x92 white
+stroke 384,487 67x92 black width=2 radius=6 corners=15
+text_box 384,514 67x20 "3" font=body align=centre lines=1 flags=1
+text_box 385,538 65x14 "LEATHER" font=small align=centre lines=1 flags=0
+fill 24,591 210x42 white
+stroke 24,591 210x42 dark-grey width=1 radius=6 corners=15
+text_box 28,602 202x20 "YOUR 3 CAMELS" font=body align=centre lines=1 flags=1
+fill 246,591 210x42 white
+stroke 246,591 210x42 dark-grey width=1 radius=6 corners=15
+text_box 250,605 202x14 "DEVICE 6 CARDS 0 CAMELS" font=small align=centre lines=1 flags=0
+fill_round 24,645 432x44 light-grey radius=10 corners=15
+stroke 24,645 432x44 black width=1 radius=10 corners=15
+text_box 24,657 432x20 "YOUR MOVE" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "JAIPUR" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "THE DEVICE TOOK A GOLD. YOUR MOVE" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,183 432x20 "R1  SEALS 0-0  YOU 5  THEM 0  DECK 36" font=body align=centre lines=1 flags=1
+fill 24,223 81x112 white
+stroke 24,223 81x112 black width=2 radius=6 corners=15
+text_box 26,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 111,223 81x112 white
+stroke 111,223 81x112 black width=2 radius=6 corners=15
+text_box 113,272 77x14 "SPICE" font=small align=centre lines=1 flags=0
+stroke 108,220 87x118 dark-grey width=2 radius=8 corners=15
+fill 198,223 81x112 white
+stroke 198,223 81x112 black width=2 radius=6 corners=15
+text_box 200,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 285,223 81x112 white
+stroke 285,223 81x112 black width=2 radius=6 corners=15
+text_box 287,272 77x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 372,223 81x112 white
+stroke 372,223 81x112 black width=2 radius=6 corners=15
+text_box 374,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 24,347 68x82 white
+stroke 24,347 68x82 black width=2 radius=6 corners=15
+text_box 24,350 68x20 "7" font=body align=centre lines=1 flags=1
+text_box 25,371 66x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 39,418 6x6 black
+fill 47,418 6x6 black
+fill 55,418 6x6 black
+fill 63,418 6x6 black
+fill 71,418 6x6 black
+fill 96,347 68x82 white
+stroke 96,347 68x82 black width=2 radius=6 corners=15
+text_box 96,350 68x20 "6" font=body align=centre lines=1 flags=1
+text_box 97,371 66x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 111,418 6x6 black
+fill 119,418 6x6 black
+fill 127,418 6x6 black
+fill 135,418 6x6 black
+fill 143,418 6x6 black
+fill 168,347 68x82 white
+stroke 168,347 68x82 black width=2 radius=6 corners=15
+text_box 168,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 169,371 66x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 183,418 6x6 black
+fill 191,418 6x6 black
+fill 199,418 6x6 black
+fill 207,418 6x6 black
+fill 215,418 6x6 black
+fill 240,347 68x82 white
+stroke 240,347 68x82 black width=2 radius=6 corners=15
+text_box 240,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 241,371 66x14 "CLOTH" font=small align=centre lines=1 flags=0
+fill 247,418 6x6 black
+fill 255,418 6x6 black
+fill 263,418 6x6 black
+fill 271,418 6x6 black
+fill 279,418 6x6 black
+fill 287,418 6x6 black
+fill 295,418 6x6 black
+fill 312,347 68x82 white
+stroke 312,347 68x82 black width=2 radius=6 corners=15
+text_box 312,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 313,371 66x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 319,418 6x6 black
+fill 327,418 6x6 black
+fill 335,418 6x6 black
+fill 343,418 6x6 black
+fill 351,418 6x6 black
+fill 359,418 6x6 black
+fill 367,418 6x6 black
+fill 384,347 68x82 white
+stroke 384,347 68x82 black width=2 radius=6 corners=15
+text_box 384,350 68x20 "4" font=body align=centre lines=1 flags=1
+text_box 385,371 66x14 "LEATHER" font=small align=centre lines=1 flags=0
+fill 392,420 4x4 black
+fill 398,420 4x4 black
+fill 404,420 4x4 black
+fill 410,420 4x4 black
+fill 416,420 4x4 black
+fill 422,420 4x4 black
+fill 428,420 4x4 black
+fill 434,420 4x4 black
+fill 440,420 4x4 black
+fill 24,441 82x34 white
+stroke 24,441 82x34 black width=2 radius=6 corners=15
+text_box 24,448 82x20 "3+ x7" font=body align=centre lines=1 flags=1
+fill 112,441 82x34 white
+stroke 112,441 82x34 black width=2 radius=6 corners=15
+text_box 112,448 82x20 "4+ x6" font=body align=centre lines=1 flags=1
+fill 200,441 82x34 white
+stroke 200,441 82x34 black width=2 radius=6 corners=15
+text_box 200,448 82x20 "5+ x5" font=body align=centre lines=1 flags=1
+fill 24,487 67x92 white
+stroke 24,487 67x92 black width=2 radius=6 corners=15
+text_box 24,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 25,538 65x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 96,487 67x92 light-grey
+stroke 96,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 96,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 97,538 65x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 168,487 67x92 light-grey
+stroke 168,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 168,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 169,538 65x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 240,487 67x92 white
+stroke 240,487 67x92 black width=2 radius=6 corners=15
+text_box 240,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 241,538 65x14 "CLOTH" font=small align=centre lines=1 flags=0
+fill 312,487 67x92 light-grey
+stroke 312,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 312,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 313,538 65x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 384,487 67x92 white
+stroke 384,487 67x92 black width=2 radius=6 corners=15
+text_box 384,514 67x20 "3" font=body align=centre lines=1 flags=1
+text_box 385,538 65x14 "LEATHER" font=small align=centre lines=1 flags=0
+fill 24,591 210x42 white
+stroke 24,591 210x42 dark-grey width=1 radius=6 corners=15
+text_box 28,602 202x20 "YOUR 3 CAMELS" font=body align=centre lines=1 flags=1
+fill 246,591 210x42 white
+stroke 246,591 210x42 dark-grey width=1 radius=6 corners=15
+text_box 250,605 202x14 "DEVICE 6 CARDS 0 CAMELS" font=small align=centre lines=1 flags=0
+fill_round 24,645 432x44 light-grey radius=10 corners=15
+stroke 24,645 432x44 black width=1 radius=10 corners=15
+text_box 24,657 432x20 "YOUR MOVE" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "JAIPUR" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "THE DEVICE TOOK A GOLD. YOUR MOVE" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,183 432x20 "R1  SEALS 0-0  YOU 5  THEM 0  DECK 36" font=body align=centre lines=1 flags=1
+fill 24,223 81x112 white
+stroke 24,223 81x112 black width=2 radius=6 corners=15
+text_box 26,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+stroke 21,220 87x118 dark-grey width=2 radius=8 corners=15
+fill 111,223 81x112 white
+stroke 111,223 81x112 black width=2 radius=6 corners=15
+text_box 113,272 77x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 198,223 81x112 white
+stroke 198,223 81x112 black width=2 radius=6 corners=15
+text_box 200,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 285,223 81x112 white
+stroke 285,223 81x112 black width=2 radius=6 corners=15
+text_box 287,272 77x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 372,223 81x112 white
+stroke 372,223 81x112 black width=2 radius=6 corners=15
+text_box 374,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 24,347 68x82 white
+stroke 24,347 68x82 black width=2 radius=6 corners=15
+text_box 24,350 68x20 "7" font=body align=centre lines=1 flags=1
+text_box 25,371 66x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 39,418 6x6 black
+fill 47,418 6x6 black
+fill 55,418 6x6 black
+fill 63,418 6x6 black
+fill 71,418 6x6 black
+fill 96,347 68x82 white
+stroke 96,347 68x82 black width=2 radius=6 corners=15
+text_box 96,350 68x20 "6" font=body align=centre lines=1 flags=1
+text_box 97,371 66x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 111,418 6x6 black
+fill 119,418 6x6 black
+fill 127,418 6x6 black
+fill 135,418 6x6 black
+fill 143,418 6x6 black
+fill 168,347 68x82 white
+stroke 168,347 68x82 black width=2 radius=6 corners=15
+text_box 168,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 169,371 66x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 183,418 6x6 black
+fill 191,418 6x6 black
+fill 199,418 6x6 black
+fill 207,418 6x6 black
+fill 215,418 6x6 black
+fill 240,347 68x82 white
+stroke 240,347 68x82 black width=2 radius=6 corners=15
+text_box 240,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 241,371 66x14 "CLOTH" font=small align=centre lines=1 flags=0
+fill 247,418 6x6 black
+fill 255,418 6x6 black
+fill 263,418 6x6 black
+fill 271,418 6x6 black
+fill 279,418 6x6 black
+fill 287,418 6x6 black
+fill 295,418 6x6 black
+fill 312,347 68x82 white
+stroke 312,347 68x82 black width=2 radius=6 corners=15
+text_box 312,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 313,371 66x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 319,418 6x6 black
+fill 327,418 6x6 black
+fill 335,418 6x6 black
+fill 343,418 6x6 black
+fill 351,418 6x6 black
+fill 359,418 6x6 black
+fill 367,418 6x6 black
+fill 384,347 68x82 white
+stroke 384,347 68x82 black width=2 radius=6 corners=15
+text_box 384,350 68x20 "4" font=body align=centre lines=1 flags=1
+text_box 385,371 66x14 "LEATHER" font=small align=centre lines=1 flags=0
+fill 392,420 4x4 black
+fill 398,420 4x4 black
+fill 404,420 4x4 black
+fill 410,420 4x4 black
+fill 416,420 4x4 black
+fill 422,420 4x4 black
+fill 428,420 4x4 black
+fill 434,420 4x4 black
+fill 440,420 4x4 black
+fill 24,441 82x34 white
+stroke 24,441 82x34 black width=2 radius=6 corners=15
+text_box 24,448 82x20 "3+ x7" font=body align=centre lines=1 flags=1
+fill 112,441 82x34 white
+stroke 112,441 82x34 black width=2 radius=6 corners=15
+text_box 112,448 82x20 "4+ x6" font=body align=centre lines=1 flags=1
+fill 200,441 82x34 white
+stroke 200,441 82x34 black width=2 radius=6 corners=15
+text_box 200,448 82x20 "5+ x5" font=body align=centre lines=1 flags=1
+fill 24,487 67x92 white
+stroke 24,487 67x92 black width=2 radius=6 corners=15
+text_box 24,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 25,538 65x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 96,487 67x92 light-grey
+stroke 96,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 96,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 97,538 65x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 168,487 67x92 light-grey
+stroke 168,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 168,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 169,538 65x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 240,487 67x92 white
+stroke 240,487 67x92 black width=2 radius=6 corners=15
+text_box 240,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 241,538 65x14 "CLOTH" font=small align=centre lines=1 flags=0
+fill 312,487 67x92 light-grey
+stroke 312,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 312,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 313,538 65x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 384,487 67x92 white
+stroke 384,487 67x92 black width=2 radius=6 corners=15
+text_box 384,514 67x20 "3" font=body align=centre lines=1 flags=1
+text_box 385,538 65x14 "LEATHER" font=small align=centre lines=1 flags=0
+fill 24,591 210x42 white
+stroke 24,591 210x42 dark-grey width=1 radius=6 corners=15
+text_box 28,602 202x20 "YOUR 3 CAMELS" font=body align=centre lines=1 flags=1
+fill 246,591 210x42 white
+stroke 246,591 210x42 dark-grey width=1 radius=6 corners=15
+text_box 250,605 202x14 "DEVICE 6 CARDS 0 CAMELS" font=small align=centre lines=1 flags=0
+fill_round 24,645 432x44 light-grey radius=10 corners=15
+stroke 24,645 432x44 black width=1 radius=10 corners=15
+text_box 24,657 432x20 "YOUR MOVE" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "JAIPUR" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "THE DEVICE TOOK A GOLD. YOUR MOVE" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,183 432x20 "R1  SEALS 0-0  YOU 5  THEM 0  DECK 36" font=body align=centre lines=1 flags=1
+fill 24,223 81x112 light-grey
+stroke 24,223 81x112 black width=3 radius=6 corners=15
+text_box 26,272 77x14 "SILVER" font=small align=centre lines=1 flags=1
+stroke 21,220 87x118 dark-grey width=2 radius=8 corners=15
+fill 111,223 81x112 white
+stroke 111,223 81x112 black width=2 radius=6 corners=15
+text_box 113,272 77x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 198,223 81x112 white
+stroke 198,223 81x112 black width=2 radius=6 corners=15
+text_box 200,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 285,223 81x112 white
+stroke 285,223 81x112 black width=2 radius=6 corners=15
+text_box 287,272 77x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 372,223 81x112 white
+stroke 372,223 81x112 black width=2 radius=6 corners=15
+text_box 374,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 24,347 68x82 white
+stroke 24,347 68x82 black width=2 radius=6 corners=15
+text_box 24,350 68x20 "7" font=body align=centre lines=1 flags=1
+text_box 25,371 66x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 39,418 6x6 black
+fill 47,418 6x6 black
+fill 55,418 6x6 black
+fill 63,418 6x6 black
+fill 71,418 6x6 black
+fill 96,347 68x82 white
+stroke 96,347 68x82 black width=2 radius=6 corners=15
+text_box 96,350 68x20 "6" font=body align=centre lines=1 flags=1
+text_box 97,371 66x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 111,418 6x6 black
+fill 119,418 6x6 black
+fill 127,418 6x6 black
+fill 135,418 6x6 black
+fill 143,418 6x6 black
+fill 168,347 68x82 white
+stroke 168,347 68x82 black width=2 radius=6 corners=15
+text_box 168,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 169,371 66x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 183,418 6x6 black
+fill 191,418 6x6 black
+fill 199,418 6x6 black
+fill 207,418 6x6 black
+fill 215,418 6x6 black
+fill 240,347 68x82 white
+stroke 240,347 68x82 black width=2 radius=6 corners=15
+text_box 240,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 241,371 66x14 "CLOTH" font=small align=centre lines=1 flags=0
+fill 247,418 6x6 black
+fill 255,418 6x6 black
+fill 263,418 6x6 black
+fill 271,418 6x6 black
+fill 279,418 6x6 black
+fill 287,418 6x6 black
+fill 295,418 6x6 black
+fill 312,347 68x82 white
+stroke 312,347 68x82 black width=2 radius=6 corners=15
+text_box 312,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 313,371 66x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 319,418 6x6 black
+fill 327,418 6x6 black
+fill 335,418 6x6 black
+fill 343,418 6x6 black
+fill 351,418 6x6 black
+fill 359,418 6x6 black
+fill 367,418 6x6 black
+fill 384,347 68x82 white
+stroke 384,347 68x82 black width=2 radius=6 corners=15
+text_box 384,350 68x20 "4" font=body align=centre lines=1 flags=1
+text_box 385,371 66x14 "LEATHER" font=small align=centre lines=1 flags=0
+fill 392,420 4x4 black
+fill 398,420 4x4 black
+fill 404,420 4x4 black
+fill 410,420 4x4 black
+fill 416,420 4x4 black
+fill 422,420 4x4 black
+fill 428,420 4x4 black
+fill 434,420 4x4 black
+fill 440,420 4x4 black
+fill 24,441 82x34 white
+stroke 24,441 82x34 black width=2 radius=6 corners=15
+text_box 24,448 82x20 "3+ x7" font=body align=centre lines=1 flags=1
+fill 112,441 82x34 white
+stroke 112,441 82x34 black width=2 radius=6 corners=15
+text_box 112,448 82x20 "4+ x6" font=body align=centre lines=1 flags=1
+fill 200,441 82x34 white
+stroke 200,441 82x34 black width=2 radius=6 corners=15
+text_box 200,448 82x20 "5+ x5" font=body align=centre lines=1 flags=1
+fill 24,487 67x92 white
+stroke 24,487 67x92 black width=2 radius=6 corners=15
+text_box 24,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 25,538 65x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 96,487 67x92 light-grey
+stroke 96,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 96,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 97,538 65x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 168,487 67x92 light-grey
+stroke 168,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 168,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 169,538 65x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 240,487 67x92 white
+stroke 240,487 67x92 black width=2 radius=6 corners=15
+text_box 240,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 241,538 65x14 "CLOTH" font=small align=centre lines=1 flags=0
+fill 312,487 67x92 light-grey
+stroke 312,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 312,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 313,538 65x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 384,487 67x92 white
+stroke 384,487 67x92 black width=2 radius=6 corners=15
+text_box 384,514 67x20 "3" font=body align=centre lines=1 flags=1
+text_box 385,538 65x14 "LEATHER" font=small align=centre lines=1 flags=0
+fill 24,591 210x42 white
+stroke 24,591 210x42 black width=2 radius=6 corners=15
+text_box 28,602 202x20 "YOUR 3 CAMELS" font=body align=centre lines=1 flags=1
+fill 246,591 210x42 white
+stroke 246,591 210x42 dark-grey width=1 radius=6 corners=15
+text_box 250,605 202x14 "DEVICE 6 CARDS 0 CAMELS" font=small align=centre lines=1 flags=0
+fill_round 24,645 432x44 black radius=10 corners=15
+text_box 24,657 432x20 "TAKE SILVER" font=body align=centre lines=1 flags=3
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "JAIPUR" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "THE DEVICE TOOK A GOLD. YOUR MOVE" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,183 432x20 "R1  SEALS 0-0  YOU 5  THEM 0  DECK 36" font=body align=centre lines=1 flags=1
+fill 24,223 81x112 light-grey
+stroke 24,223 81x112 black width=3 radius=6 corners=15
+text_box 26,272 77x14 "SILVER" font=small align=centre lines=1 flags=1
+fill 111,223 81x112 white
+stroke 111,223 81x112 black width=2 radius=6 corners=15
+text_box 113,272 77x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 198,223 81x112 white
+stroke 198,223 81x112 black width=2 radius=6 corners=15
+text_box 200,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 285,223 81x112 white
+stroke 285,223 81x112 black width=2 radius=6 corners=15
+text_box 287,272 77x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 372,223 81x112 white
+stroke 372,223 81x112 black width=2 radius=6 corners=15
+text_box 374,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 24,347 68x82 white
+stroke 24,347 68x82 black width=2 radius=6 corners=15
+text_box 24,350 68x20 "7" font=body align=centre lines=1 flags=1
+text_box 25,371 66x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 39,418 6x6 black
+fill 47,418 6x6 black
+fill 55,418 6x6 black
+fill 63,418 6x6 black
+fill 71,418 6x6 black
+fill 96,347 68x82 white
+stroke 96,347 68x82 black width=2 radius=6 corners=15
+text_box 96,350 68x20 "6" font=body align=centre lines=1 flags=1
+text_box 97,371 66x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 111,418 6x6 black
+fill 119,418 6x6 black
+fill 127,418 6x6 black
+fill 135,418 6x6 black
+fill 143,418 6x6 black
+fill 168,347 68x82 white
+stroke 168,347 68x82 black width=2 radius=6 corners=15
+text_box 168,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 169,371 66x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 183,418 6x6 black
+fill 191,418 6x6 black
+fill 199,418 6x6 black
+fill 207,418 6x6 black
+fill 215,418 6x6 black
+fill 240,347 68x82 white
+stroke 240,347 68x82 black width=2 radius=6 corners=15
+text_box 240,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 241,371 66x14 "CLOTH" font=small align=centre lines=1 flags=0
+fill 247,418 6x6 black
+fill 255,418 6x6 black
+fill 263,418 6x6 black
+fill 271,418 6x6 black
+fill 279,418 6x6 black
+fill 287,418 6x6 black
+fill 295,418 6x6 black
+fill 312,347 68x82 white
+stroke 312,347 68x82 black width=2 radius=6 corners=15
+text_box 312,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 313,371 66x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 319,418 6x6 black
+fill 327,418 6x6 black
+fill 335,418 6x6 black
+fill 343,418 6x6 black
+fill 351,418 6x6 black
+fill 359,418 6x6 black
+fill 367,418 6x6 black
+fill 384,347 68x82 white
+stroke 384,347 68x82 black width=2 radius=6 corners=15
+text_box 384,350 68x20 "4" font=body align=centre lines=1 flags=1
+text_box 385,371 66x14 "LEATHER" font=small align=centre lines=1 flags=0
+fill 392,420 4x4 black
+fill 398,420 4x4 black
+fill 404,420 4x4 black
+fill 410,420 4x4 black
+fill 416,420 4x4 black
+fill 422,420 4x4 black
+fill 428,420 4x4 black
+fill 434,420 4x4 black
+fill 440,420 4x4 black
+fill 24,441 82x34 white
+stroke 24,441 82x34 black width=2 radius=6 corners=15
+text_box 24,448 82x20 "3+ x7" font=body align=centre lines=1 flags=1
+fill 112,441 82x34 white
+stroke 112,441 82x34 black width=2 radius=6 corners=15
+text_box 112,448 82x20 "4+ x6" font=body align=centre lines=1 flags=1
+fill 200,441 82x34 white
+stroke 200,441 82x34 black width=2 radius=6 corners=15
+text_box 200,448 82x20 "5+ x5" font=body align=centre lines=1 flags=1
+fill 24,487 67x92 white
+stroke 24,487 67x92 black width=2 radius=6 corners=15
+text_box 24,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 25,538 65x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 96,487 67x92 light-grey
+stroke 96,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 96,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 97,538 65x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 168,487 67x92 light-grey
+stroke 168,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 168,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 169,538 65x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 240,487 67x92 white
+stroke 240,487 67x92 black width=2 radius=6 corners=15
+text_box 240,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 241,538 65x14 "CLOTH" font=small align=centre lines=1 flags=0
+fill 312,487 67x92 light-grey
+stroke 312,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 312,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 313,538 65x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 384,487 67x92 white
+stroke 384,487 67x92 black width=2 radius=6 corners=15
+text_box 384,514 67x20 "3" font=body align=centre lines=1 flags=1
+text_box 385,538 65x14 "LEATHER" font=small align=centre lines=1 flags=0
+fill 24,591 210x42 white
+stroke 24,591 210x42 black width=2 radius=6 corners=15
+text_box 28,602 202x20 "YOUR 3 CAMELS" font=body align=centre lines=1 flags=1
+fill 246,591 210x42 white
+stroke 246,591 210x42 dark-grey width=1 radius=6 corners=15
+text_box 250,605 202x14 "DEVICE 6 CARDS 0 CAMELS" font=small align=centre lines=1 flags=0
+fill_round 24,645 432x44 black radius=10 corners=15
+text_box 24,657 432x20 "TAKE SILVER" font=body align=centre lines=1 flags=3
+stroke 21,642 438x50 dark-grey width=2 radius=12 corners=15
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "JAIPUR" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "THE DEVICE TOOK A DIAMOND. YOUR MOVE" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,183 432x20 "R1  SEALS 0-0  YOU 5  THEM 0  DECK 34" font=body align=centre lines=1 flags=1
+fill 24,223 81x112 white
+stroke 24,223 81x112 black width=2 radius=6 corners=15
+text_box 26,272 77x14 "CAMEL" font=small align=centre lines=1 flags=0
+stroke 21,220 87x118 dark-grey width=2 radius=8 corners=15
+fill 111,223 81x112 white
+stroke 111,223 81x112 black width=2 radius=6 corners=15
+text_box 113,272 77x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 198,223 81x112 white
+stroke 198,223 81x112 black width=2 radius=6 corners=15
+text_box 200,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 285,223 81x112 white
+stroke 285,223 81x112 black width=2 radius=6 corners=15
+text_box 287,272 77x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 372,223 81x112 white
+stroke 372,223 81x112 black width=2 radius=6 corners=15
+text_box 374,272 77x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 24,347 68x82 white
+stroke 24,347 68x82 black width=2 radius=6 corners=15
+text_box 24,350 68x20 "7" font=body align=centre lines=1 flags=1
+text_box 25,371 66x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 39,418 6x6 black
+fill 47,418 6x6 black
+fill 55,418 6x6 black
+fill 63,418 6x6 black
+fill 71,418 6x6 black
+fill 96,347 68x82 white
+stroke 96,347 68x82 black width=2 radius=6 corners=15
+text_box 96,350 68x20 "6" font=body align=centre lines=1 flags=1
+text_box 97,371 66x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 111,418 6x6 black
+fill 119,418 6x6 black
+fill 127,418 6x6 black
+fill 135,418 6x6 black
+fill 143,418 6x6 black
+fill 168,347 68x82 white
+stroke 168,347 68x82 black width=2 radius=6 corners=15
+text_box 168,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 169,371 66x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 183,418 6x6 black
+fill 191,418 6x6 black
+fill 199,418 6x6 black
+fill 207,418 6x6 black
+fill 215,418 6x6 black
+fill 240,347 68x82 white
+stroke 240,347 68x82 black width=2 radius=6 corners=15
+text_box 240,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 241,371 66x14 "CLOTH" font=small align=centre lines=1 flags=0
+fill 247,418 6x6 black
+fill 255,418 6x6 black
+fill 263,418 6x6 black
+fill 271,418 6x6 black
+fill 279,418 6x6 black
+fill 287,418 6x6 black
+fill 295,418 6x6 black
+fill 312,347 68x82 white
+stroke 312,347 68x82 black width=2 radius=6 corners=15
+text_box 312,350 68x20 "5" font=body align=centre lines=1 flags=1
+text_box 313,371 66x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 319,418 6x6 black
+fill 327,418 6x6 black
+fill 335,418 6x6 black
+fill 343,418 6x6 black
+fill 351,418 6x6 black
+fill 359,418 6x6 black
+fill 367,418 6x6 black
+fill 384,347 68x82 white
+stroke 384,347 68x82 black width=2 radius=6 corners=15
+text_box 384,350 68x20 "4" font=body align=centre lines=1 flags=1
+text_box 385,371 66x14 "LEATHER" font=small align=centre lines=1 flags=0
+fill 392,420 4x4 black
+fill 398,420 4x4 black
+fill 404,420 4x4 black
+fill 410,420 4x4 black
+fill 416,420 4x4 black
+fill 422,420 4x4 black
+fill 428,420 4x4 black
+fill 434,420 4x4 black
+fill 440,420 4x4 black
+fill 24,441 82x34 white
+stroke 24,441 82x34 black width=2 radius=6 corners=15
+text_box 24,448 82x20 "3+ x7" font=body align=centre lines=1 flags=1
+fill 112,441 82x34 white
+stroke 112,441 82x34 black width=2 radius=6 corners=15
+text_box 112,448 82x20 "4+ x6" font=body align=centre lines=1 flags=1
+fill 200,441 82x34 white
+stroke 200,441 82x34 black width=2 radius=6 corners=15
+text_box 200,448 82x20 "5+ x5" font=body align=centre lines=1 flags=1
+fill 24,487 67x92 white
+stroke 24,487 67x92 black width=2 radius=6 corners=15
+text_box 24,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 25,538 65x14 "DIAMOND" font=small align=centre lines=1 flags=0
+fill 96,487 67x92 light-grey
+stroke 96,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 96,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 97,538 65x14 "GOLD" font=small align=centre lines=1 flags=0
+fill 168,487 67x92 white
+stroke 168,487 67x92 black width=2 radius=6 corners=15
+text_box 168,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 169,538 65x14 "SILVER" font=small align=centre lines=1 flags=0
+fill 240,487 67x92 white
+stroke 240,487 67x92 black width=2 radius=6 corners=15
+text_box 240,514 67x20 "1" font=body align=centre lines=1 flags=1
+text_box 241,538 65x14 "CLOTH" font=small align=centre lines=1 flags=0
+fill 312,487 67x92 light-grey
+stroke 312,487 67x92 dark-grey width=1 radius=6 corners=15
+text_box 312,514 67x20 "0" font=body align=centre lines=1 flags=1
+text_box 313,538 65x14 "SPICE" font=small align=centre lines=1 flags=0
+fill 384,487 67x92 white
+stroke 384,487 67x92 black width=2 radius=6 corners=15
+text_box 384,514 67x20 "3" font=body align=centre lines=1 flags=1
+text_box 385,538 65x14 "LEATHER" font=small align=centre lines=1 flags=0
+fill 24,591 210x42 white
+stroke 24,591 210x42 dark-grey width=1 radius=6 corners=15
+text_box 28,602 202x20 "YOUR 3 CAMELS" font=body align=centre lines=1 flags=1
+fill 246,591 210x42 white
+stroke 246,591 210x42 dark-grey width=1 radius=6 corners=15
+text_box 250,605 202x14 "DEVICE 7 CARDS 0 CAMELS" font=small align=centre lines=1 flags=0
+fill_round 24,645 432x44 light-grey radius=10 corners=15
+stroke 24,645 432x44 black width=1 radius=10 corners=15
+text_box 24,657 432x20 "YOUR MOVE" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "JAIPUR" font=title align=centre lines=1 flags=0
+fill_round 24,305 432x48 light-grey radius=12 corners=15
+stroke 24,305 432x48 black width=3 radius=12 corners=15
+text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,367 432x48 black width=2 radius=12 corners=15
+text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,429 432x48 black width=2 radius=12 corners=15
+text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,491 432x48 black width=2 radius=12 corners=15
+text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+exit 0

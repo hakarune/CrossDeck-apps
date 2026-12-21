@@ -1,0 +1,10 @@
+{
+  "title": "Hearts",
+  "description": "Four-player Hearts. Pass three cards, follow suit, avoid the queen of spades, and shoot the moon against the device on two table strengths.",
+  "id": "io.github.hakarune.crossdeck.hearts",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "cards"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hearts",
+  "deck": {"min_runtime": "1.0"}
+}

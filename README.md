@@ -114,10 +114,21 @@ test and a desktop-runner screen trace. Ported so far:
   spectrum and gives a clue; the table guesses and scores.
 - **Wordle** (`apps/wordle`): six guesses for a daily five-letter word, with
   an archive, stats and optional word lists on the card.
+- **Yahtzee** (`apps/yahtzee`): roll five dice, hold and reroll, fill the
+  thirteen-box scorecard against the device.
+- **Battleship** (`apps/battleship`): place your fleet and hunt the device's
+  at three levels, or pass and play.
+- **Hearts** (`apps/hearts`): four-player Hearts with passing, tricks and
+  shooting the moon, against the device or around the table.
+- **Jaipur** (`apps/jaipur`): trade, take camels and sell goods for rupees
+  across three rounds against the device.
+- **Insider** (`apps/insider`): a party game of questions, a secret insider
+  and a hidden word for four to eight players on one device.
 
 Still to port from CrossRetro:
-Chess, Calculator, Pomodoro, Notes, Flashcards, PET and Reading Quest, plus
-the other CrossRetro shelf apps (Battleship, Hearts, Jaipur and so on). The
+Chess, Connections, D&D Diagrams, Murdle, Sea Salt, Trivia, Go, Intercept,
+Mahjong, Train Tracks, Artillery, Ballerburg, Shogi, Calculator, Pomodoro,
+Notes, Flashcards, PET and Reading Quest, plus the remaining shelf apps. The
 emulators (Game Boy, Apple II) and the Z-machine stay out of the runtime. `catalog.json` lists
 only the apps that are built here; its release URLs point at GitHub releases
 that the owner creates (the local package zips are in `dist/` after

@@ -524,6 +524,96 @@
       "sha256": "8edf4b01f931eab3f6b963056b445ad9314b72ca1cbb00abdaec0b64e5f389ae",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/wordle-1.0.0/wordle.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/wordle"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.yahtzee",
+      "title": "Yahtzee",
+      "description": "Roll five dice, keep what you want and fill thirteen scoring boxes. The device keeps its own card and plays the exact one-step opponent.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "dice"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 12169,
+      "sha256": "2073fcfd4ccd61c962871a12004e9d303eeffe2faa14cee67fb61465c457c80d",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/yahtzee-1.0.0/yahtzee.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/yahtzee"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.battleship",
+      "title": "Battleship",
+      "description": "Hunt and sink the other fleet on a ten by ten grid. Play the device at three strengths, or pass the reader between two players.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "board"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 11127,
+      "sha256": "0f051c1edaa0ceb37f57d40a3175c09da4e62bb99d78c34d9105f7bb959babb1",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/battleship-1.0.0/battleship.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/battleship"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.hearts",
+      "title": "Hearts",
+      "description": "Four-player Hearts. Pass three cards, follow suit, avoid the queen of spades, and shoot the moon against the device on two table strengths.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "cards"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 16178,
+      "sha256": "9221ab0cfec4ac592cdff1eb8a9852149716c8e1607ddbf5ed9c8b917be0236d",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/hearts-1.0.0/hearts.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hearts"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.jaipur",
+      "title": "Jaipur",
+      "description": "Trade spices, cloth, leather and jewels in an ancient market. Take cards, exchange goods, sell at the top of the pile and race the device to two seals of excellence.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "cards"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 15365,
+      "sha256": "0bb07420b34cfbfd48d5d2dcf93ba7c869a931ca72e3ded01f8ae12755c15a77",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/jaipur-1.0.0/jaipur.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/jaipur"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.insider",
+      "title": "Insider",
+      "description": "A party game for four to eight players on one reader. One Master and one Insider share a secret word; ask yes-or-no questions, then vote on who the Insider was.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "party"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 13904,
+      "sha256": "605546c90d4791fd25d28f775b19b45655cb2bc89ce98b95eddd55582eab1505",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/insider-1.0.0/insider.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/insider"
     }
   ]
 }

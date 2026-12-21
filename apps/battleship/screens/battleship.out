@@ -1,0 +1,371 @@
+clear
+text_box 0,12 480x28 "BATTLESHIP" font=title align=centre lines=1 flags=0
+text_box 24,48 432x14 "PLAYED 0   WON 0   STREAK 0" font=small align=left lines=1 flags=0
+fill 24,66 432x2 black
+fill_round 24,320 432x48 light-grey radius=12 corners=15
+stroke 24,320 432x48 black width=3 radius=12 corners=15
+text_box 24,320 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,380 432x48 black width=2 radius=12 corners=15
+text_box 24,380 432x48 "TWO PLAYERS - PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x48 black width=2 radius=12 corners=15
+text_box 24,440 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,500 432x48 black width=2 radius=12 corners=15
+text_box 24,500 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "BATTLESHIP" font=title align=centre lines=1 flags=0
+text_box 24,48 432x14 "PLAYED 0   WON 0   STREAK 0" font=small align=left lines=1 flags=0
+fill 24,66 432x2 black
+stroke 24,320 432x48 black width=2 radius=12 corners=15
+text_box 24,320 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+fill_round 24,380 432x48 light-grey radius=12 corners=15
+stroke 24,380 432x48 black width=3 radius=12 corners=15
+text_box 24,380 432x48 "TWO PLAYERS - PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x48 black width=2 radius=12 corners=15
+text_box 24,440 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,500 432x48 black width=2 radius=12 corners=15
+text_box 24,500 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "BATTLESHIP" font=title align=centre lines=1 flags=0
+text_box 24,48 432x14 "PLAYED 0   WON 0   STREAK 0" font=small align=left lines=1 flags=0
+fill 24,66 432x2 black
+fill_round 24,320 432x48 light-grey radius=12 corners=15
+stroke 24,320 432x48 black width=3 radius=12 corners=15
+text_box 24,320 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,380 432x48 black width=2 radius=12 corners=15
+text_box 24,380 432x48 "TWO PLAYERS - PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x48 black width=2 radius=12 corners=15
+text_box 24,440 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,500 432x48 black width=2 radius=12 corners=15
+text_box 24,500 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "YOUR FLEET" font=title align=centre lines=1 flags=0
+text_box 12,48 456x20 "TAP A SHIP TO MOVE IT" font=body align=centre lines=1 flags=0
+fill 64,74 1x440 black
+fill 20,118 440x1 black
+fill 108,74 1x440 black
+fill 20,162 440x1 black
+fill 152,74 1x440 black
+fill 20,206 440x1 black
+fill 196,74 1x440 black
+fill 20,250 440x1 black
+fill 240,74 1x440 black
+fill 20,294 440x1 black
+fill 284,74 1x440 black
+fill 20,338 440x1 black
+fill 328,74 1x440 black
+fill 20,382 440x1 black
+fill 372,74 1x440 black
+fill 20,426 440x1 black
+fill 416,74 1x440 black
+fill 20,470 440x1 black
+stroke 17,71 446x446 black width=3 radius=0 corners=0
+fill 110,76 40x216 light-grey
+stroke 110,76 40x216 black width=1 radius=2 corners=15
+fill 66,340 40x172 light-grey
+stroke 66,340 40x172 black width=1 radius=2 corners=15
+fill 330,296 40x128 light-grey
+stroke 330,296 40x128 black width=1 radius=2 corners=15
+fill 374,120 40x128 light-grey
+stroke 374,120 40x128 black width=1 radius=2 corners=15
+fill 154,252 40x84 light-grey
+stroke 154,252 40x84 black width=1 radius=2 corners=15
+text_box 24,522 224x41 "CARRIER" font=body align=left lines=1 flags=1
+fill 350,533 18x18 light-grey
+stroke 350,533 18x18 black width=1 radius=0 corners=0
+fill 372,533 18x18 light-grey
+stroke 372,533 18x18 black width=1 radius=0 corners=0
+fill 394,533 18x18 light-grey
+stroke 394,533 18x18 black width=1 radius=0 corners=0
+fill 416,533 18x18 light-grey
+stroke 416,533 18x18 black width=1 radius=0 corners=0
+fill 438,533 18x18 light-grey
+stroke 438,533 18x18 black width=1 radius=0 corners=0
+text_box 24,565 224x41 "BATTLESHIP" font=body align=left lines=1 flags=1
+fill 372,576 18x18 light-grey
+stroke 372,576 18x18 black width=1 radius=0 corners=0
+fill 394,576 18x18 light-grey
+stroke 394,576 18x18 black width=1 radius=0 corners=0
+fill 416,576 18x18 light-grey
+stroke 416,576 18x18 black width=1 radius=0 corners=0
+fill 438,576 18x18 light-grey
+stroke 438,576 18x18 black width=1 radius=0 corners=0
+text_box 24,608 224x41 "CRUISER" font=body align=left lines=1 flags=1
+fill 394,619 18x18 light-grey
+stroke 394,619 18x18 black width=1 radius=0 corners=0
+fill 416,619 18x18 light-grey
+stroke 416,619 18x18 black width=1 radius=0 corners=0
+fill 438,619 18x18 light-grey
+stroke 438,619 18x18 black width=1 radius=0 corners=0
+text_box 24,651 224x41 "SUBMARINE" font=body align=left lines=1 flags=1
+fill 394,662 18x18 light-grey
+stroke 394,662 18x18 black width=1 radius=0 corners=0
+fill 416,662 18x18 light-grey
+stroke 416,662 18x18 black width=1 radius=0 corners=0
+fill 438,662 18x18 light-grey
+stroke 438,662 18x18 black width=1 radius=0 corners=0
+text_box 24,694 224x41 "DESTROYER" font=body align=left lines=1 flags=1
+fill 416,705 18x18 light-grey
+stroke 416,705 18x18 black width=1 radius=0 corners=0
+fill 438,705 18x18 light-grey
+stroke 438,705 18x18 black width=1 radius=0 corners=0
+fill_round 16,748 218x44 white radius=10 corners=15
+stroke 16,748 218x44 black width=2 radius=10 corners=15
+text_box 16,748 218x44 "SHUFFLE" font=body align=centre lines=1 flags=1
+fill_round 246,748 218x44 white radius=10 corners=15
+stroke 246,748 218x44 black width=2 radius=10 corners=15
+text_box 246,748 218x44 "READY" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "YOUR FLEET" font=title align=centre lines=1 flags=0
+text_box 12,48 456x20 "TAP A SHIP TO MOVE IT" font=body align=centre lines=1 flags=0
+fill 64,74 1x440 black
+fill 20,118 440x1 black
+fill 108,74 1x440 black
+fill 20,162 440x1 black
+fill 152,74 1x440 black
+fill 20,206 440x1 black
+fill 196,74 1x440 black
+fill 20,250 440x1 black
+fill 240,74 1x440 black
+fill 20,294 440x1 black
+fill 284,74 1x440 black
+fill 20,338 440x1 black
+fill 328,74 1x440 black
+fill 20,382 440x1 black
+fill 372,74 1x440 black
+fill 20,426 440x1 black
+fill 416,74 1x440 black
+fill 20,470 440x1 black
+stroke 17,71 446x446 black width=3 radius=0 corners=0
+fill 110,76 40x216 light-grey
+stroke 110,76 40x216 black width=1 radius=2 corners=15
+fill 66,340 40x172 light-grey
+stroke 66,340 40x172 black width=1 radius=2 corners=15
+fill 330,296 40x128 light-grey
+stroke 330,296 40x128 black width=1 radius=2 corners=15
+fill 374,120 40x128 light-grey
+stroke 374,120 40x128 black width=1 radius=2 corners=15
+fill 154,252 40x84 light-grey
+stroke 154,252 40x84 black width=1 radius=2 corners=15
+text_box 24,522 224x41 "CARRIER" font=body align=left lines=1 flags=1
+fill 350,533 18x18 light-grey
+stroke 350,533 18x18 black width=1 radius=0 corners=0
+fill 372,533 18x18 light-grey
+stroke 372,533 18x18 black width=1 radius=0 corners=0
+fill 394,533 18x18 light-grey
+stroke 394,533 18x18 black width=1 radius=0 corners=0
+fill 416,533 18x18 light-grey
+stroke 416,533 18x18 black width=1 radius=0 corners=0
+fill 438,533 18x18 light-grey
+stroke 438,533 18x18 black width=1 radius=0 corners=0
+text_box 24,565 224x41 "BATTLESHIP" font=body align=left lines=1 flags=1
+fill 372,576 18x18 light-grey
+stroke 372,576 18x18 black width=1 radius=0 corners=0
+fill 394,576 18x18 light-grey
+stroke 394,576 18x18 black width=1 radius=0 corners=0
+fill 416,576 18x18 light-grey
+stroke 416,576 18x18 black width=1 radius=0 corners=0
+fill 438,576 18x18 light-grey
+stroke 438,576 18x18 black width=1 radius=0 corners=0
+text_box 24,608 224x41 "CRUISER" font=body align=left lines=1 flags=1
+fill 394,619 18x18 light-grey
+stroke 394,619 18x18 black width=1 radius=0 corners=0
+fill 416,619 18x18 light-grey
+stroke 416,619 18x18 black width=1 radius=0 corners=0
+fill 438,619 18x18 light-grey
+stroke 438,619 18x18 black width=1 radius=0 corners=0
+text_box 24,651 224x41 "SUBMARINE" font=body align=left lines=1 flags=1
+fill 394,662 18x18 light-grey
+stroke 394,662 18x18 black width=1 radius=0 corners=0
+fill 416,662 18x18 light-grey
+stroke 416,662 18x18 black width=1 radius=0 corners=0
+fill 438,662 18x18 light-grey
+stroke 438,662 18x18 black width=1 radius=0 corners=0
+text_box 24,694 224x41 "DESTROYER" font=body align=left lines=1 flags=1
+fill 416,705 18x18 light-grey
+stroke 416,705 18x18 black width=1 radius=0 corners=0
+fill 438,705 18x18 light-grey
+stroke 438,705 18x18 black width=1 radius=0 corners=0
+fill_round 16,748 218x44 white radius=10 corners=15
+stroke 16,748 218x44 black width=2 radius=10 corners=15
+text_box 16,748 218x44 "SHUFFLE" font=body align=centre lines=1 flags=1
+fill_round 246,748 218x44 light-grey radius=10 corners=15
+stroke 246,748 218x44 black width=3 radius=10 corners=15
+text_box 246,748 218x44 "READY" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "BATTLESHIP" font=title align=centre lines=1 flags=0
+text_box 12,48 456x14 "YOUR MOVE" font=small align=left lines=1 flags=0
+fill_round 16,66 448x34 white radius=10 corners=15
+stroke 16,66 448x34 black width=2 radius=10 corners=15
+text_box 16,66 448x34 "TAP A TARGET" font=body align=centre lines=1 flags=1
+fill 64,108 1x440 black
+fill 20,152 440x1 black
+fill 108,108 1x440 black
+fill 20,196 440x1 black
+fill 152,108 1x440 black
+fill 20,240 440x1 black
+fill 196,108 1x440 black
+fill 20,284 440x1 black
+fill 240,108 1x440 black
+fill 20,328 440x1 black
+fill 284,108 1x440 black
+fill 20,372 440x1 black
+fill 328,108 1x440 black
+fill 20,416 440x1 black
+fill 372,108 1x440 black
+fill 20,460 440x1 black
+fill 416,108 1x440 black
+fill 20,504 440x1 black
+stroke 17,105 446x446 black width=3 radius=0 corners=0
+fill 49,559 14x14 light-grey
+fill 49,575 14x14 light-grey
+fill 145,575 14x14 light-grey
+fill 49,591 14x14 light-grey
+fill 145,591 14x14 light-grey
+fill 49,607 14x14 light-grey
+fill 145,607 14x14 light-grey
+fill 49,623 14x14 light-grey
+fill 65,623 14x14 light-grey
+fill 65,639 14x14 light-grey
+fill 129,639 14x14 light-grey
+fill 33,655 14x14 light-grey
+fill 129,655 14x14 light-grey
+fill 33,671 14x14 light-grey
+fill 129,671 14x14 light-grey
+fill 33,687 14x14 light-grey
+fill 33,703 14x14 light-grey
+fill 32,558 1x160 black
+fill 16,574 160x1 black
+fill 48,558 1x160 black
+fill 16,590 160x1 black
+fill 64,558 1x160 black
+fill 16,606 160x1 black
+fill 80,558 1x160 black
+fill 16,622 160x1 black
+fill 96,558 1x160 black
+fill 16,638 160x1 black
+fill 112,558 1x160 black
+fill 16,654 160x1 black
+fill 128,558 1x160 black
+fill 16,670 160x1 black
+fill 144,558 1x160 black
+fill 16,686 160x1 black
+fill 160,558 1x160 black
+fill 16,702 160x1 black
+stroke 15,557 162x162 black width=1 radius=0 corners=0
+text_box 192,558 272x26 "THEIR FLEET" font=small align=left lines=1 flags=1
+text_box 192,584 272x25 "CARRIER" font=small align=left lines=1 flags=1
+text_box 192,610 272x25 "BATTLESHIP" font=small align=left lines=1 flags=1
+text_box 192,636 272x25 "CRUISER" font=small align=left lines=1 flags=1
+text_box 192,662 272x25 "SUBMARINE" font=small align=left lines=1 flags=1
+text_box 192,688 272x25 "DESTROYER" font=small align=left lines=1 flags=1
+button_hints "Menu\nFire\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "BATTLESHIP" font=title align=centre lines=1 flags=0
+text_box 12,48 456x14 "A1: MISS. DEVICE MISSED AT G1" font=small align=left lines=1 flags=0
+fill_round 16,66 448x34 white radius=10 corners=15
+stroke 16,66 448x34 black width=2 radius=10 corners=15
+text_box 16,66 448x34 "TAP A TARGET" font=body align=centre lines=1 flags=1
+fill_round 28,116 29x29 black radius=14 corners=15
+fill_round 32,120 21x21 white radius=10 corners=15
+fill 64,108 1x440 black
+fill 20,152 440x1 black
+fill 108,108 1x440 black
+fill 20,196 440x1 black
+fill 152,108 1x440 black
+fill 20,240 440x1 black
+fill 196,108 1x440 black
+fill 20,284 440x1 black
+fill 240,108 1x440 black
+fill 20,328 440x1 black
+fill 284,108 1x440 black
+fill 20,372 440x1 black
+fill 328,108 1x440 black
+fill 20,416 440x1 black
+fill 372,108 1x440 black
+fill 20,460 440x1 black
+fill 416,108 1x440 black
+fill 20,504 440x1 black
+stroke 17,105 446x446 black width=3 radius=0 corners=0
+fill 49,559 14x14 light-grey
+fill_round 115,561 10x10 black radius=5 corners=15
+fill_round 117,563 6x6 white radius=3 corners=15
+fill 49,575 14x14 light-grey
+fill 145,575 14x14 light-grey
+fill 49,591 14x14 light-grey
+fill 145,591 14x14 light-grey
+fill 49,607 14x14 light-grey
+fill 145,607 14x14 light-grey
+fill 49,623 14x14 light-grey
+fill 65,623 14x14 light-grey
+fill 65,639 14x14 light-grey
+fill 129,639 14x14 light-grey
+fill 33,655 14x14 light-grey
+fill 129,655 14x14 light-grey
+fill 33,671 14x14 light-grey
+fill 129,671 14x14 light-grey
+fill 33,687 14x14 light-grey
+fill 33,703 14x14 light-grey
+fill 32,558 1x160 black
+fill 16,574 160x1 black
+fill 48,558 1x160 black
+fill 16,590 160x1 black
+fill 64,558 1x160 black
+fill 16,606 160x1 black
+fill 80,558 1x160 black
+fill 16,622 160x1 black
+fill 96,558 1x160 black
+fill 16,638 160x1 black
+fill 112,558 1x160 black
+fill 16,654 160x1 black
+fill 128,558 1x160 black
+fill 16,670 160x1 black
+fill 144,558 1x160 black
+fill 16,686 160x1 black
+fill 160,558 1x160 black
+fill 16,702 160x1 black
+stroke 15,557 162x162 black width=1 radius=0 corners=0
+text_box 192,558 272x26 "THEIR FLEET" font=small align=left lines=1 flags=1
+text_box 192,584 272x25 "CARRIER" font=small align=left lines=1 flags=1
+text_box 192,610 272x25 "BATTLESHIP" font=small align=left lines=1 flags=1
+text_box 192,636 272x25 "CRUISER" font=small align=left lines=1 flags=1
+text_box 192,662 272x25 "SUBMARINE" font=small align=left lines=1 flags=1
+text_box 192,688 272x25 "DESTROYER" font=small align=left lines=1 flags=1
+line 22,110 -> 33,110 width=4 black
+line 22,110 -> 22,121 width=4 black
+line 62,110 -> 51,110 width=4 black
+line 62,110 -> 62,121 width=4 black
+line 22,150 -> 33,150 width=4 black
+line 22,150 -> 22,139 width=4 black
+line 62,150 -> 51,150 width=4 black
+line 62,150 -> 62,139 width=4 black
+button_hints "Menu\nFire\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "BATTLESHIP" font=title align=centre lines=1 flags=0
+text_box 24,48 432x14 "PLAYED 0   WON 0   STREAK 0" font=small align=left lines=1 flags=0
+fill 24,66 432x2 black
+fill_round 24,290 432x48 light-grey radius=12 corners=15
+stroke 24,290 432x48 black width=3 radius=12 corners=15
+text_box 24,290 432x48 "CONTINUE" font=body align=centre lines=1 flags=1
+stroke 24,350 432x48 black width=2 radius=12 corners=15
+text_box 24,350 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,410 432x48 black width=2 radius=12 corners=15
+text_box 24,410 432x48 "TWO PLAYERS - PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,470 432x48 black width=2 radius=12 corners=15
+text_box 24,470 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,530 432x48 black width=2 radius=12 corners=15
+text_box 24,530 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+exit 0
