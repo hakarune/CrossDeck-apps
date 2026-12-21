@@ -128,6 +128,24 @@
       "sha256": "ac89dc164464649644b6f99377dbf64f76815d0d19d6144a1b3bfbd2d108f1e2",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/solitaire-1.0.0/solitaire.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/solitaire"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.freecell",
+      "title": "FreeCell",
+      "description": "Every card dealt face up; four free cells to work with. A million deals numbered as in Windows FreeCell, with undo.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "cards"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 9144,
+      "sha256": "964886b55e335beb6eff0a460892cbe367aa2c6063e6a8e168a9976d109c4d0f",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/freecell-1.0.0/freecell.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/freecell"
     }
   ]
 }

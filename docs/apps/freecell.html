@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FreeCell · CrossDeck Apps</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../">CrossDeck Apps</a></header>
+<main>
+<h1>FreeCell</h1>
+<p>The solitaire where every card is dealt face up, so nearly every deal can be won by thinking. Deals are numbered as in Windows FreeCell, one to a million.</p>
+<h2>How to play</h2>
+<p>Build each suit up from ace to king on the four places at the top right. In the columns, a card goes on one a rank higher of the other colour. Any card may go to an empty free cell (top left) or an empty column.</p>
+<p>Tap a card, then tap where it goes. Tap a run's first card to move the run together: how long a run can move depends on the empty free cells and columns. Tap a picked card again to send it to the best place. Cards nothing needs any more go up to the foundations by themselves. <b>Undo</b> takes moves back.</p>
+<p>With the buttons: Left and Right move along a row, Up and Down between the cells, the columns and the tools. Select picks up a column's run and puts down as much of it as fits.</p>
+<h2>Files</h2>
+<p><code>game.bin</code>: the deal in progress with its undo history. <code>wins.bin</code>: how many games you have won.</p>
+
+<h2>Where it lives</h2>
+<p>The store installs it in <code>/plugins/io.github.hakarune.crossdeck.freecell/</code> on the SD card: <code>app.bin</code> and <code>manifest.json</code>, and any files listed above, which the app writes there itself. Updating the app keeps them; removing it deletes the folder.</p>
+<p class="note">Version 1.0.0. <a href="https://github.com/hakarune/CrossDeck-apps/tree/main/apps/freecell">Source</a>.</p>
+<footer>CrossDeck Apps, GPL-3.0-or-later. Ported from CrossRetro.
+<a href="https://github.com/hakarune/CrossDeck-apps">Source on GitHub</a>.</footer>
+</main>
+</body>
+</html>

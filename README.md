@@ -72,9 +72,11 @@ test and a desktop-runner screen trace. Ported so far:
   desktop.
 - **Solitaire** (`apps/solitaire`): Klondike, draw one or three, undo, finish,
   and the last games' record. Portrait, with a button path as well as touch.
+- **FreeCell** (`apps/freecell`): Windows-numbered deals, undo, safe cards go
+  up by themselves.
 
 Still to port from CrossRetro:
-FreeCell, Checkers, Mancala, Chess, Memory, Mazes, Colouring, Jigsaw,
+Checkers, Mancala, Chess, Memory, Mazes, Colouring, Jigsaw,
 Calculator, Pomodoro, Notes, Flashcards, PET and Reading Quest, plus the other
 CrossRetro shelf apps (Connect Four, Hangman, and so on). The emulators (Game
 Boy, Apple II) and the Z-machine stay out of the runtime. `catalog.json` lists
