@@ -1,0 +1,10 @@
+{
+  "title": "Dots and Boxes",
+  "description": "Take turns drawing lines between dots; close a box to keep it and draw again. Against the device or a friend, on three board sizes.",
+  "id": "io.github.hakarune.crossdeck.dotsandboxes",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "kids"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/dotsandboxes",
+  "deck": {"min_runtime": "1.0"}
+}

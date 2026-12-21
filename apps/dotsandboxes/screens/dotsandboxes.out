@@ -1,0 +1,839 @@
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+fill_round 24,305 432x48 light-grey radius=12 corners=15
+stroke 24,305 432x48 black width=3 radius=12 corners=15
+text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,367 432x48 black width=2 radius=12 corners=15
+text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,429 432x48 black width=2 radius=12 corners=15
+text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,491 432x48 black width=2 radius=12 corners=15
+text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 0   THE DEVICE (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 0   THE DEVICE (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 45,239 130x5 black
+fill 431,241 8x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 0   THE DEVICE (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 45,239 130x5 black
+fill 175,239 130x5 black
+fill 305,627 130x8 black
+fill 433,241 5x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 0   THE DEVICE (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 45,239 130x5 black
+fill 175,239 130x5 black
+fill 305,239 130x5 black
+fill 45,367 130x8 black
+fill 305,629 130x5 black
+fill 433,241 5x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 0   THE DEVICE (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 45,239 130x5 black
+fill 175,239 130x5 black
+fill 305,239 130x5 black
+fill 45,369 130x5 black
+fill 175,369 130x5 black
+fill 305,629 130x5 black
+fill 433,241 5x130 black
+fill 41,501 8x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "THE DEVICE TOOK 1 BOX. YOU (DARK): 0   THE DEVICE (LIGHT): 1" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 311,247 118x118 light-grey
+fill 45,239 130x5 black
+fill 175,239 130x5 black
+fill 305,239 130x5 black
+fill 45,369 130x5 black
+fill 175,369 130x5 black
+fill 305,369 130x5 black
+fill 45,497 130x8 black
+fill 305,629 130x5 black
+fill 303,241 5x130 black
+fill 433,241 5x130 black
+fill 43,501 5x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 0   THE DEVICE (LIGHT): 1" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 311,247 118x118 light-grey
+fill 45,239 130x5 black
+fill 175,239 130x5 black
+fill 305,239 130x5 black
+fill 45,369 130x5 black
+fill 175,369 130x5 black
+fill 305,369 130x5 black
+fill 45,499 130x5 black
+fill 175,499 130x5 black
+fill 305,629 130x5 black
+fill 41,241 8x130 black
+fill 303,241 5x130 black
+fill 433,241 5x130 black
+fill 43,501 5x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "THE DEVICE TOOK 2 BOXES. YOU (DARK): 0   THE DEVICE (LIGHT): 3" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 51,247 118x118 light-grey
+fill 181,247 118x118 light-grey
+fill 311,247 118x118 light-grey
+fill 45,239 130x5 black
+fill 175,239 130x5 black
+fill 305,239 130x5 black
+fill 45,369 130x5 black
+fill 175,369 130x5 black
+fill 305,369 130x5 black
+fill 45,499 130x5 black
+fill 175,499 130x5 black
+fill 305,499 130x5 black
+fill 305,629 130x5 black
+fill 43,241 5x130 black
+fill 173,241 5x130 black
+fill 303,241 5x130 black
+fill 433,241 5x130 black
+fill 171,371 8x130 black
+fill 43,501 5x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "THE DEVICE TOOK 4 BOXES. YOU (DARK): 0   THE DEVICE (LIGHT): 7" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 51,247 118x118 light-grey
+fill 181,247 118x118 light-grey
+fill 311,247 118x118 light-grey
+fill 51,377 118x118 light-grey
+fill 181,377 118x118 light-grey
+fill 311,377 118x118 light-grey
+fill 51,507 118x118 light-grey
+fill 45,239 130x5 black
+fill 175,239 130x5 black
+fill 305,239 130x5 black
+fill 45,369 130x5 black
+fill 175,369 130x5 black
+fill 305,369 130x5 black
+fill 45,499 130x5 black
+fill 175,499 130x5 black
+fill 305,499 130x5 black
+fill 45,629 130x5 black
+fill 305,629 130x5 black
+fill 43,241 5x130 black
+fill 173,241 5x130 black
+fill 303,241 5x130 black
+fill 433,241 5x130 black
+fill 43,371 5x130 black
+fill 173,371 5x130 black
+fill 303,371 5x130 black
+fill 433,371 5x130 black
+fill 43,501 5x130 black
+fill 173,501 5x130 black
+fill 431,501 8x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,366 432x56 "THE DEVICE WINS" font=title align=centre lines=2 flags=0
+text_box 24,430 432x60 "9 BOXES TO 0" font=body align=centre lines=3 flags=0
+button_hints "Menu\nAgain\n\n"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 0   THE DEVICE (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 0   THE DEVICE (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 45,497 130x8 black
+fill 43,241 5x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 0   THE DEVICE (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 45,499 130x5 black
+fill 43,241 5x130 black
+fill 173,241 5x130 black
+fill 301,241 8x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 0   THE DEVICE (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 45,499 130x5 black
+fill 175,497 130x8 black
+fill 43,241 5x130 black
+fill 173,241 5x130 black
+fill 303,241 5x130 black
+fill 433,241 5x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 0   THE DEVICE (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 45,499 130x5 black
+fill 175,499 130x5 black
+fill 175,627 130x8 black
+fill 43,241 5x130 black
+fill 173,241 5x130 black
+fill 303,241 5x130 black
+fill 433,241 5x130 black
+fill 43,371 5x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 0   THE DEVICE (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 45,499 130x5 black
+fill 175,499 130x5 black
+fill 175,629 130x5 black
+fill 43,241 5x130 black
+fill 173,241 5x130 black
+fill 303,241 5x130 black
+fill 433,241 5x130 black
+fill 43,371 5x130 black
+fill 173,371 5x130 black
+fill 301,501 8x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 0   THE DEVICE (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 45,499 130x5 black
+fill 175,499 130x5 black
+fill 175,629 130x5 black
+fill 43,241 5x130 black
+fill 173,241 5x130 black
+fill 303,241 5x130 black
+fill 433,241 5x130 black
+fill 43,371 5x130 black
+fill 173,371 5x130 black
+fill 303,371 5x130 black
+fill 431,371 8x130 black
+fill 303,501 5x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 0   THE DEVICE (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 305,237 130x8 black
+fill 45,499 130x5 black
+fill 175,499 130x5 black
+fill 175,629 130x5 black
+fill 43,241 5x130 black
+fill 173,241 5x130 black
+fill 303,241 5x130 black
+fill 433,241 5x130 black
+fill 43,371 5x130 black
+fill 173,371 5x130 black
+fill 303,371 5x130 black
+fill 433,371 5x130 black
+fill 43,501 5x130 black
+fill 303,501 5x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 1   THE DEVICE (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 181,507 118x118 dark-grey
+fill 305,239 130x5 black
+fill 45,499 130x5 black
+fill 175,499 130x5 black
+fill 175,629 130x5 black
+fill 43,241 5x130 black
+fill 173,241 5x130 black
+fill 303,241 5x130 black
+fill 433,241 5x130 black
+fill 43,371 5x130 black
+fill 173,371 5x130 black
+fill 303,371 5x130 black
+fill 433,371 5x130 black
+fill 43,501 5x130 black
+fill 171,501 8x130 black
+fill 303,501 5x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "THE DEVICE TOOK 1 BOX. YOU (DARK): 1   THE DEVICE (LIGHT): 1" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 51,377 118x118 light-grey
+fill 181,507 118x118 dark-grey
+fill 305,239 130x5 black
+fill 45,369 130x5 black
+fill 45,499 130x5 black
+fill 175,499 130x5 black
+fill 305,497 130x8 black
+fill 175,629 130x5 black
+fill 43,241 5x130 black
+fill 173,241 5x130 black
+fill 303,241 5x130 black
+fill 433,241 5x130 black
+fill 43,371 5x130 black
+fill 173,371 5x130 black
+fill 303,371 5x130 black
+fill 433,371 5x130 black
+fill 43,501 5x130 black
+fill 173,501 5x130 black
+fill 303,501 5x130 black
+fill 433,501 5x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 2   THE DEVICE (LIGHT): 1" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 51,247 118x118 dark-grey
+fill 51,377 118x118 light-grey
+fill 181,507 118x118 dark-grey
+fill 45,237 130x8 black
+fill 305,239 130x5 black
+fill 45,369 130x5 black
+fill 45,499 130x5 black
+fill 175,499 130x5 black
+fill 305,499 130x5 black
+fill 175,629 130x5 black
+fill 43,241 5x130 black
+fill 173,241 5x130 black
+fill 303,241 5x130 black
+fill 433,241 5x130 black
+fill 43,371 5x130 black
+fill 173,371 5x130 black
+fill 303,371 5x130 black
+fill 433,371 5x130 black
+fill 43,501 5x130 black
+fill 173,501 5x130 black
+fill 303,501 5x130 black
+fill 433,501 5x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 2   THE DEVICE (LIGHT): 1" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 51,247 118x118 dark-grey
+fill 51,377 118x118 light-grey
+fill 181,507 118x118 dark-grey
+fill 45,237 130x8 black
+fill 305,239 130x5 black
+fill 45,369 130x5 black
+fill 45,499 130x5 black
+fill 175,499 130x5 black
+fill 305,499 130x5 black
+fill 175,629 130x5 black
+fill 43,241 5x130 black
+fill 173,241 5x130 black
+fill 303,241 5x130 black
+fill 433,241 5x130 black
+fill 43,371 5x130 black
+fill 173,371 5x130 black
+fill 303,371 5x130 black
+fill 433,371 5x130 black
+fill 43,501 5x130 black
+fill 173,501 5x130 black
+fill 303,501 5x130 black
+fill 433,501 5x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 2   THE DEVICE (LIGHT): 1" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 51,247 118x118 dark-grey
+fill 51,377 118x118 light-grey
+fill 181,507 118x118 dark-grey
+fill 45,237 130x8 black
+fill 305,239 130x5 black
+fill 45,369 130x5 black
+fill 45,499 130x5 black
+fill 175,499 130x5 black
+fill 305,499 130x5 black
+fill 175,629 130x5 black
+fill 43,241 5x130 black
+fill 173,241 5x130 black
+fill 303,241 5x130 black
+fill 433,241 5x130 black
+fill 43,371 5x130 black
+fill 173,371 5x130 black
+fill 303,371 5x130 black
+fill 433,371 5x130 black
+fill 43,501 5x130 black
+fill 173,501 5x130 black
+fill 303,501 5x130 black
+fill 433,501 5x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU (DARK): 4   THE DEVICE (LIGHT): 1" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 51,247 118x118 dark-grey
+fill 311,247 118x118 dark-grey
+fill 51,377 118x118 light-grey
+fill 311,377 118x118 dark-grey
+fill 181,507 118x118 dark-grey
+fill 45,239 130x5 black
+fill 305,239 130x5 black
+fill 45,369 130x5 black
+fill 305,367 130x8 black
+fill 45,499 130x5 black
+fill 175,499 130x5 black
+fill 305,499 130x5 black
+fill 175,629 130x5 black
+fill 43,241 5x130 black
+fill 173,241 5x130 black
+fill 303,241 5x130 black
+fill 433,241 5x130 black
+fill 43,371 5x130 black
+fill 173,371 5x130 black
+fill 303,371 5x130 black
+fill 433,371 5x130 black
+fill 43,501 5x130 black
+fill 173,501 5x130 black
+fill 303,501 5x130 black
+fill 433,501 5x130 black
+fill_round 37,233 16x16 black radius=8 corners=15
+fill_round 167,233 16x16 black radius=8 corners=15
+fill_round 297,233 16x16 black radius=8 corners=15
+fill_round 427,233 16x16 black radius=8 corners=15
+fill_round 37,363 16x16 black radius=8 corners=15
+fill_round 167,363 16x16 black radius=8 corners=15
+fill_round 297,363 16x16 black radius=8 corners=15
+fill_round 427,363 16x16 black radius=8 corners=15
+fill_round 37,493 16x16 black radius=8 corners=15
+fill_round 167,493 16x16 black radius=8 corners=15
+fill_round 297,493 16x16 black radius=8 corners=15
+fill_round 427,493 16x16 black radius=8 corners=15
+fill_round 37,623 16x16 black radius=8 corners=15
+fill_round 167,623 16x16 black radius=8 corners=15
+fill_round 297,623 16x16 black radius=8 corners=15
+fill_round 427,623 16x16 black radius=8 corners=15
+button_hints "Menu\nDraw\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+fill_round 24,305 432x48 light-grey radius=12 corners=15
+stroke 24,305 432x48 black width=3 radius=12 corners=15
+text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,367 432x48 black width=2 radius=12 corners=15
+text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,429 432x48 black width=2 radius=12 corners=15
+text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,491 432x48 black width=2 radius=12 corners=15
+text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+exit 0
