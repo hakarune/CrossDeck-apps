@@ -110,4 +110,10 @@ inline bool save(const char* name, const void* data, const unsigned size) {
   return dsn_fs_write(p, ui::len(p), data, size) == static_cast<int>(size);
 }
 
+inline bool remove(const char* name) {
+  char p[160];
+  if (!path(p, sizeof p, name)) return false;
+  return dsn_fs_delete(p, ui::len(p)) == 0;
+}
+
 }  // namespace store
