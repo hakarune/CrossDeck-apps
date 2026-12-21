@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="CrossDeck Apps">
+  <title>CrossDeck Apps</title>
+  <!--
+    The small mark (monitor and prompt): the GitHub Pages site's tab icon.
+    From CrossRetro's pages (scripts/generate_logo.py there).
+  -->
+  <style>
+    :root { color: #111110 }
+    @media (prefers-color-scheme: dark) { :root { color: #faf9f6 } }
+  </style>
+  <mask id="m" maskUnits="userSpaceOnUse">
+    <rect x="2" y="3" width="28" height="21" rx="3" fill="white" />
+    <rect x="4.5" y="5.5" width="23.0" height="16.0" rx="4" fill="black" />
+    <polygon points="7.5,8.6 13.2,13.5 7.5,18.4 7.5,16.0 10.4,13.5 7.5,11.0" fill="white" />
+    <rect x="14" y="16.2" width="7" height="2.1999999999999993" rx="0" fill="white" />
+    <polygon points="13,24 19,24 20.5,27.2 11.5,27.2" fill="white" />
+    <rect x="8" y="27" width="16" height="2.6000000000000014" rx="1" fill="white" />
+  </mask>
+  <rect width="32" height="32" fill="currentColor" mask="url(#m)" />
+</svg>

@@ -13,7 +13,8 @@ Copyright the CrossRetro authors, also GPL-3.0-or-later.
 ## Layout
 
 - `apps/<name>/`: `app.c` or `app.cpp` (screen and input), `logic.h` (rules,
-  no SDK calls), `manifest.json`, `test_logic.c` or `.cpp` (host test of the
+  no SDK calls), `manifest.json`, `about.html` (the app's web page: how to play
+  and the files it keeps), `test_logic.c` or `.cpp` (host test of the
   rules), and
   `screens/<name>.in` / `.out` (desktop-runner screen test trace and expected
   output).
@@ -23,6 +24,9 @@ Copyright the CrossRetro authors, also GPL-3.0-or-later.
   kids rules base and picture data (`KidsCommon.h`, `KidsArtData.h`).
 - `catalog.json`: an app store catalog in the format of
   `docs/crossdeck/app-store.md` in CrossDeck.
+- `docs/`: the GitHub Pages site (serve it from `main`, folder `/docs`): a
+  page per app and an index, written by `tools/make_pages.py` (`make pages`,
+  also run by `make packages`). Style and icon from CrossRetro's pages.
 - `tools/sudoku/make_bank.cpp`: makes Sudoku's puzzle bank.
 - `tools/make_catalog.py`: builds release zips in `dist/` and refreshes the
   catalog entries with the real size and SHA-256.

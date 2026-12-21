@@ -71,8 +71,13 @@ sudoku-bank:
 
 packages: all
 	$(PYTHON) tools/make_catalog.py --build build --out dist
+	$(PYTHON) tools/make_pages.py
+
+# The GitHub Pages site in docs/, from each app's manifest.json and about.html.
+pages:
+	$(PYTHON) tools/make_pages.py
 
 clean:
 	rm -rf build dist
 
-.PHONY: all test test-logic test-screens packages sudoku-bank clean
+.PHONY: all test test-logic test-screens packages pages sudoku-bank clean

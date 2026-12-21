@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrossDeck Apps</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a href="">CrossDeck Apps</a></header>
+<main>
+<h1>CrossDeck Apps</h1>
+<p>Games and small apps for <a href="https://github.com/hakarune/CrossDeck">CrossDeck</a>, the e-reader firmware
+for the Xteink X4 and X4 Pro. They run in CrossDeck's app runtime, a sandbox that lets each app touch only its own
+folder and what the reader allows. Most are ported from CrossRetro.</p>
+<h2>Installing</h2>
+<p>On the reader, open the <b>Store</b>. Its catalog list starts with this one, CrossDeck Apps, read from
+<code>catalog.json</code> in this repository only when you open it. Pick an app and install it. Every download is
+checked against the size and SHA-256 in the catalog, and the catalog, the packages and every line of source are in
+the repository for anyone to audit.</p>
+<p>The store keeps its own files in <code>/.crossdeck/store/</code> on the card: the catalog links, a cache of what
+it last read, and downloads in progress. Apps cannot read that folder.</p>
+<h2>The apps</h2>
+<div class="app"><h3><a href="apps/tictactoe.html">Tic Tac Toe</a></h3>
+<p>Three in a row against the device or a friend.</p>
+<p class="meta">game, kids · <code>/plugins/io.github.hakarune.crossdeck.tictactoe/</code></p></div>
+<div class="app"><h3><a href="apps/nim.html">Nim</a></h3>
+<p>Who takes the last apple? Take as many as you like from one row. Three levels; on Hard the device knows the secret.</p>
+<p class="meta">game, kids · <code>/plugins/io.github.hakarune.crossdeck.nim/</code></p></div>
+<div class="app"><h3><a href="apps/dotsandboxes.html">Dots and Boxes</a></h3>
+<p>Take turns drawing lines between dots; close a box to keep it and draw again. Against the device or a friend, on three board sizes.</p>
+<p class="meta">game, kids · <code>/plugins/io.github.hakarune.crossdeck.dotsandboxes/</code></p></div>
+<div class="app"><h3><a href="apps/game2048.html">2048</a></h3>
+<p>Slide and join the tiles to make 2048.</p>
+<p class="meta">game, kids · <code>/plugins/io.github.hakarune.crossdeck.game2048/</code></p></div>
+<div class="app"><h3><a href="apps/minesweeper.html">Minesweeper</a></h3>
+<p>Clear the field without hitting a mine.</p>
+<p class="meta">game · <code>/plugins/io.github.hakarune.crossdeck.minesweeper/</code></p></div>
+<div class="app"><h3><a href="apps/sudoku.html">Sudoku</a></h3>
+<p>Classic 9x9 at four levels, each puzzle graded by the hardest technique it needs. Pencil marks, undo, and hints that name the rule, not the digit.</p>
+<p class="meta">game, puzzle · <code>/plugins/io.github.hakarune.crossdeck.sudoku/</code></p></div>
+<footer>CrossDeck Apps, GPL-3.0-or-later. Ported from CrossRetro.
+<a href="https://github.com/hakarune/CrossDeck-apps">Source on GitHub</a>.</footer>
+</main>
+</body>
+</html>

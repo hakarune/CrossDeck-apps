@@ -1,0 +1,27 @@
+/* CrossDeck Apps pages, after CrossRetro's: one small sheet, no web fonts, no trackers. */
+:root { color-scheme: light dark; --ink: #111110; --paper: #fbfaf7; --rule: #d8d5cc; --muted: #5d5a52; --accent: #1d4ed8; }
+@media (prefers-color-scheme: dark) { :root { --ink: #ecebe6; --paper: #151513; --rule: #34332f; --muted: #a6a398; --accent: #8ab4ff; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 Georgia, "Times New Roman", serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+header.top { border-bottom: 1px solid var(--rule); padding: .75rem 1.25rem; font: 600 15px/1 system-ui, sans-serif; }
+header.top a { color: var(--ink); text-decoration: none; }
+h1 { font-size: 2rem; line-height: 1.15; margin: .5rem 0 1rem; }
+h2 { font: 700 1.05rem/1.3 system-ui, sans-serif; margin: 2.25rem 0 .5rem; }
+p, li { margin: .5rem 0; }
+a { color: var(--accent); }
+code, pre { font: 14px/1.45 ui-monospace, Consolas, monospace; }
+pre { background: color-mix(in srgb, var(--ink) 6%, transparent); padding: .75rem 1rem; overflow-x: auto; border-radius: 6px; }
+.note { border-left: 3px solid var(--rule); padding-left: 1rem; color: var(--muted); }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+td, th { border-bottom: 1px solid var(--rule); padding: .45rem .4rem; text-align: left; vertical-align: top; }
+button, input { font: inherit; }
+button { padding: .6rem 1.1rem; border: 2px solid var(--ink); background: var(--ink); color: var(--paper); border-radius: 6px; cursor: pointer; }
+button.secondary { background: transparent; color: var(--ink); }
+button:disabled { opacity: .45; cursor: default; }
+input[type=url], input[type=text] { width: 100%; padding: .6rem .7rem; border: 2px solid var(--rule); border-radius: 6px; background: transparent; color: var(--ink); }
+.status { font: 15px/1.4 system-ui, sans-serif; color: var(--muted); min-height: 1.4em; }
+footer { margin-top: 3rem; color: var(--muted); font-size: 14px; }
+.app { border-bottom: 1px solid var(--rule); padding: .75rem 0; }
+.app h3 { font: 700 1.05rem/1.3 system-ui, sans-serif; margin: 0 0 .25rem; }
+.app .meta { font: 14px/1.4 system-ui, sans-serif; color: var(--muted); }
