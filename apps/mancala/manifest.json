@@ -1,0 +1,10 @@
+{
+  "title": "Mancala",
+  "description": "The seed-sowing game of Kalah against the device at three levels, or two players passing it between them.",
+  "id": "io.github.hakarune.crossdeck.mancala",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "board"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mancala",
+  "deck": {"min_runtime": "1.0"}
+}

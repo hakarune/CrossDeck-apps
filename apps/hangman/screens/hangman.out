@@ -1,0 +1,389 @@
+clear
+text_box 0,12 480x28 "HANGMAN" font=title align=centre lines=1 flags=0
+text_box 24,44 432x16 "NO WORD LISTS ON THE CARD" font=small align=centre lines=1 flags=0
+fill_round 24,343 432x48 light-grey radius=12 corners=15
+stroke 24,343 432x48 black width=3 radius=12 corners=15
+text_box 24,343 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,405 432x48 black width=2 radius=12 corners=15
+text_box 24,405 432x48 "WORD LIST: EVERYDAY" font=body align=centre lines=1 flags=1
+stroke 24,467 432x48 black width=2 radius=12 corners=15
+text_box 24,467 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 24,12 292x28 "EVERYDAY" font=title align=left lines=1 flags=0
+text_box 316,16 140x20 "12 LEFT" font=body align=right lines=1 flags=0
+fill 24,42 432x2 black
+fill 120,366 160x6 black
+fill 160,132 6x234 black
+fill 160,132 166x6 black
+fill 320,132 6x30 black
+fill 105,497 40x3 black
+fill 151,497 40x3 black
+fill 197,497 40x3 black
+fill 243,497 40x3 black
+fill 289,497 40x3 black
+fill 335,497 40x3 black
+text_box 24,508 432x22 "TAP A LETTER OR USE THE BUTTONS" font=small align=centre lines=1 flags=0
+stroke 25,538 58x58 black width=3 radius=4 corners=15
+text_box 25,538 58x58 "A" font=body align=centre lines=1 flags=1
+stroke 87,538 58x58 black width=2 radius=4 corners=15
+text_box 87,538 58x58 "B" font=body align=centre lines=1 flags=1
+stroke 149,538 58x58 black width=2 radius=4 corners=15
+text_box 149,538 58x58 "C" font=body align=centre lines=1 flags=1
+stroke 211,538 58x58 black width=2 radius=4 corners=15
+text_box 211,538 58x58 "D" font=body align=centre lines=1 flags=1
+stroke 273,538 58x58 black width=2 radius=4 corners=15
+text_box 273,538 58x58 "E" font=body align=centre lines=1 flags=1
+stroke 335,538 58x58 black width=2 radius=4 corners=15
+text_box 335,538 58x58 "F" font=body align=centre lines=1 flags=1
+stroke 397,538 58x58 black width=2 radius=4 corners=15
+text_box 397,538 58x58 "G" font=body align=centre lines=1 flags=1
+stroke 25,602 58x58 black width=2 radius=4 corners=15
+text_box 25,602 58x58 "H" font=body align=centre lines=1 flags=1
+stroke 87,602 58x58 black width=2 radius=4 corners=15
+text_box 87,602 58x58 "I" font=body align=centre lines=1 flags=1
+stroke 149,602 58x58 black width=2 radius=4 corners=15
+text_box 149,602 58x58 "J" font=body align=centre lines=1 flags=1
+stroke 211,602 58x58 black width=2 radius=4 corners=15
+text_box 211,602 58x58 "K" font=body align=centre lines=1 flags=1
+stroke 273,602 58x58 black width=2 radius=4 corners=15
+text_box 273,602 58x58 "L" font=body align=centre lines=1 flags=1
+stroke 335,602 58x58 black width=2 radius=4 corners=15
+text_box 335,602 58x58 "M" font=body align=centre lines=1 flags=1
+stroke 397,602 58x58 black width=2 radius=4 corners=15
+text_box 397,602 58x58 "N" font=body align=centre lines=1 flags=1
+stroke 25,666 58x58 black width=2 radius=4 corners=15
+text_box 25,666 58x58 "O" font=body align=centre lines=1 flags=1
+stroke 87,666 58x58 black width=2 radius=4 corners=15
+text_box 87,666 58x58 "P" font=body align=centre lines=1 flags=1
+stroke 149,666 58x58 black width=2 radius=4 corners=15
+text_box 149,666 58x58 "Q" font=body align=centre lines=1 flags=1
+stroke 211,666 58x58 black width=2 radius=4 corners=15
+text_box 211,666 58x58 "R" font=body align=centre lines=1 flags=1
+stroke 273,666 58x58 black width=2 radius=4 corners=15
+text_box 273,666 58x58 "S" font=body align=centre lines=1 flags=1
+stroke 335,666 58x58 black width=2 radius=4 corners=15
+text_box 335,666 58x58 "T" font=body align=centre lines=1 flags=1
+stroke 397,666 58x58 black width=2 radius=4 corners=15
+text_box 397,666 58x58 "U" font=body align=centre lines=1 flags=1
+stroke 87,730 58x58 black width=2 radius=4 corners=15
+text_box 87,730 58x58 "V" font=body align=centre lines=1 flags=1
+stroke 149,730 58x58 black width=2 radius=4 corners=15
+text_box 149,730 58x58 "W" font=body align=centre lines=1 flags=1
+stroke 211,730 58x58 black width=2 radius=4 corners=15
+text_box 211,730 58x58 "X" font=body align=centre lines=1 flags=1
+stroke 273,730 58x58 black width=2 radius=4 corners=15
+text_box 273,730 58x58 "Y" font=body align=centre lines=1 flags=1
+stroke 335,730 58x58 black width=2 radius=4 corners=15
+text_box 335,730 58x58 "Z" font=body align=centre lines=1 flags=1
+button_hints "Menu\nGuess\nPrev\nNext"
+refresh
+clear
+text_box 24,12 292x28 "EVERYDAY" font=title align=left lines=1 flags=0
+text_box 316,16 140x20 "11 LEFT" font=body align=right lines=1 flags=0
+fill 24,42 432x2 black
+fill 120,366 160x6 black
+fill 160,132 6x234 black
+fill 160,132 166x6 black
+fill 320,132 6x30 black
+fill_round 299,162 48x48 white radius=24 corners=15
+stroke 299,162 48x48 black width=6 radius=24 corners=15
+fill 105,497 40x3 black
+fill 151,497 40x3 black
+fill 197,497 40x3 black
+fill 243,497 40x3 black
+fill 289,497 40x3 black
+fill 335,497 40x3 black
+text_box 24,508 432x22 "MISSES: A" font=small align=centre lines=1 flags=0
+fill 25,538 58x58 light-grey
+stroke 25,538 58x58 black width=3 radius=4 corners=15
+text_box 25,538 58x58 "A" font=body align=centre lines=1 flags=0
+stroke 87,538 58x58 black width=2 radius=4 corners=15
+text_box 87,538 58x58 "B" font=body align=centre lines=1 flags=1
+stroke 149,538 58x58 black width=2 radius=4 corners=15
+text_box 149,538 58x58 "C" font=body align=centre lines=1 flags=1
+stroke 211,538 58x58 black width=2 radius=4 corners=15
+text_box 211,538 58x58 "D" font=body align=centre lines=1 flags=1
+stroke 273,538 58x58 black width=2 radius=4 corners=15
+text_box 273,538 58x58 "E" font=body align=centre lines=1 flags=1
+stroke 335,538 58x58 black width=2 radius=4 corners=15
+text_box 335,538 58x58 "F" font=body align=centre lines=1 flags=1
+stroke 397,538 58x58 black width=2 radius=4 corners=15
+text_box 397,538 58x58 "G" font=body align=centre lines=1 flags=1
+stroke 25,602 58x58 black width=2 radius=4 corners=15
+text_box 25,602 58x58 "H" font=body align=centre lines=1 flags=1
+stroke 87,602 58x58 black width=2 radius=4 corners=15
+text_box 87,602 58x58 "I" font=body align=centre lines=1 flags=1
+stroke 149,602 58x58 black width=2 radius=4 corners=15
+text_box 149,602 58x58 "J" font=body align=centre lines=1 flags=1
+stroke 211,602 58x58 black width=2 radius=4 corners=15
+text_box 211,602 58x58 "K" font=body align=centre lines=1 flags=1
+stroke 273,602 58x58 black width=2 radius=4 corners=15
+text_box 273,602 58x58 "L" font=body align=centre lines=1 flags=1
+stroke 335,602 58x58 black width=2 radius=4 corners=15
+text_box 335,602 58x58 "M" font=body align=centre lines=1 flags=1
+stroke 397,602 58x58 black width=2 radius=4 corners=15
+text_box 397,602 58x58 "N" font=body align=centre lines=1 flags=1
+stroke 25,666 58x58 black width=2 radius=4 corners=15
+text_box 25,666 58x58 "O" font=body align=centre lines=1 flags=1
+stroke 87,666 58x58 black width=2 radius=4 corners=15
+text_box 87,666 58x58 "P" font=body align=centre lines=1 flags=1
+stroke 149,666 58x58 black width=2 radius=4 corners=15
+text_box 149,666 58x58 "Q" font=body align=centre lines=1 flags=1
+stroke 211,666 58x58 black width=2 radius=4 corners=15
+text_box 211,666 58x58 "R" font=body align=centre lines=1 flags=1
+stroke 273,666 58x58 black width=2 radius=4 corners=15
+text_box 273,666 58x58 "S" font=body align=centre lines=1 flags=1
+stroke 335,666 58x58 black width=2 radius=4 corners=15
+text_box 335,666 58x58 "T" font=body align=centre lines=1 flags=1
+stroke 397,666 58x58 black width=2 radius=4 corners=15
+text_box 397,666 58x58 "U" font=body align=centre lines=1 flags=1
+stroke 87,730 58x58 black width=2 radius=4 corners=15
+text_box 87,730 58x58 "V" font=body align=centre lines=1 flags=1
+stroke 149,730 58x58 black width=2 radius=4 corners=15
+text_box 149,730 58x58 "W" font=body align=centre lines=1 flags=1
+stroke 211,730 58x58 black width=2 radius=4 corners=15
+text_box 211,730 58x58 "X" font=body align=centre lines=1 flags=1
+stroke 273,730 58x58 black width=2 radius=4 corners=15
+text_box 273,730 58x58 "Y" font=body align=centre lines=1 flags=1
+stroke 335,730 58x58 black width=2 radius=4 corners=15
+text_box 335,730 58x58 "Z" font=body align=centre lines=1 flags=1
+button_hints "Menu\nGuess\nPrev\nNext"
+refresh
+clear
+text_box 24,12 292x28 "EVERYDAY" font=title align=left lines=1 flags=0
+text_box 316,16 140x20 "11 LEFT" font=body align=right lines=1 flags=0
+fill 24,42 432x2 black
+fill 120,366 160x6 black
+fill 160,132 6x234 black
+fill 160,132 166x6 black
+fill 320,132 6x30 black
+fill_round 299,162 48x48 white radius=24 corners=15
+stroke 299,162 48x48 black width=6 radius=24 corners=15
+fill 105,497 40x3 black
+fill 151,497 40x3 black
+fill 197,497 40x3 black
+fill 243,497 40x3 black
+fill 289,497 40x3 black
+fill 335,497 40x3 black
+text_box 24,508 432x22 "MISSES: A" font=small align=centre lines=1 flags=0
+fill 25,538 58x58 light-grey
+stroke 25,538 58x58 black width=1 radius=4 corners=15
+text_box 25,538 58x58 "A" font=body align=centre lines=1 flags=0
+stroke 87,538 58x58 black width=3 radius=4 corners=15
+text_box 87,538 58x58 "B" font=body align=centre lines=1 flags=1
+stroke 149,538 58x58 black width=2 radius=4 corners=15
+text_box 149,538 58x58 "C" font=body align=centre lines=1 flags=1
+stroke 211,538 58x58 black width=2 radius=4 corners=15
+text_box 211,538 58x58 "D" font=body align=centre lines=1 flags=1
+stroke 273,538 58x58 black width=2 radius=4 corners=15
+text_box 273,538 58x58 "E" font=body align=centre lines=1 flags=1
+stroke 335,538 58x58 black width=2 radius=4 corners=15
+text_box 335,538 58x58 "F" font=body align=centre lines=1 flags=1
+stroke 397,538 58x58 black width=2 radius=4 corners=15
+text_box 397,538 58x58 "G" font=body align=centre lines=1 flags=1
+stroke 25,602 58x58 black width=2 radius=4 corners=15
+text_box 25,602 58x58 "H" font=body align=centre lines=1 flags=1
+stroke 87,602 58x58 black width=2 radius=4 corners=15
+text_box 87,602 58x58 "I" font=body align=centre lines=1 flags=1
+stroke 149,602 58x58 black width=2 radius=4 corners=15
+text_box 149,602 58x58 "J" font=body align=centre lines=1 flags=1
+stroke 211,602 58x58 black width=2 radius=4 corners=15
+text_box 211,602 58x58 "K" font=body align=centre lines=1 flags=1
+stroke 273,602 58x58 black width=2 radius=4 corners=15
+text_box 273,602 58x58 "L" font=body align=centre lines=1 flags=1
+stroke 335,602 58x58 black width=2 radius=4 corners=15
+text_box 335,602 58x58 "M" font=body align=centre lines=1 flags=1
+stroke 397,602 58x58 black width=2 radius=4 corners=15
+text_box 397,602 58x58 "N" font=body align=centre lines=1 flags=1
+stroke 25,666 58x58 black width=2 radius=4 corners=15
+text_box 25,666 58x58 "O" font=body align=centre lines=1 flags=1
+stroke 87,666 58x58 black width=2 radius=4 corners=15
+text_box 87,666 58x58 "P" font=body align=centre lines=1 flags=1
+stroke 149,666 58x58 black width=2 radius=4 corners=15
+text_box 149,666 58x58 "Q" font=body align=centre lines=1 flags=1
+stroke 211,666 58x58 black width=2 radius=4 corners=15
+text_box 211,666 58x58 "R" font=body align=centre lines=1 flags=1
+stroke 273,666 58x58 black width=2 radius=4 corners=15
+text_box 273,666 58x58 "S" font=body align=centre lines=1 flags=1
+stroke 335,666 58x58 black width=2 radius=4 corners=15
+text_box 335,666 58x58 "T" font=body align=centre lines=1 flags=1
+stroke 397,666 58x58 black width=2 radius=4 corners=15
+text_box 397,666 58x58 "U" font=body align=centre lines=1 flags=1
+stroke 87,730 58x58 black width=2 radius=4 corners=15
+text_box 87,730 58x58 "V" font=body align=centre lines=1 flags=1
+stroke 149,730 58x58 black width=2 radius=4 corners=15
+text_box 149,730 58x58 "W" font=body align=centre lines=1 flags=1
+stroke 211,730 58x58 black width=2 radius=4 corners=15
+text_box 211,730 58x58 "X" font=body align=centre lines=1 flags=1
+stroke 273,730 58x58 black width=2 radius=4 corners=15
+text_box 273,730 58x58 "Y" font=body align=centre lines=1 flags=1
+stroke 335,730 58x58 black width=2 radius=4 corners=15
+text_box 335,730 58x58 "Z" font=body align=centre lines=1 flags=1
+button_hints "Menu\nGuess\nPrev\nNext"
+refresh
+clear
+text_box 24,12 292x28 "EVERYDAY" font=title align=left lines=1 flags=0
+text_box 316,16 140x20 "10 LEFT" font=body align=right lines=1 flags=0
+fill 24,42 432x2 black
+fill 120,366 160x6 black
+fill 160,132 6x234 black
+fill 160,132 166x6 black
+fill 320,132 6x30 black
+fill_round 299,162 48x48 white radius=24 corners=15
+stroke 299,162 48x48 black width=6 radius=24 corners=15
+fill 320,210 6x60 black
+fill 105,497 40x3 black
+fill 151,497 40x3 black
+fill 197,497 40x3 black
+fill 243,497 40x3 black
+fill 289,497 40x3 black
+fill 335,497 40x3 black
+text_box 24,508 432x22 "MISSES: AB" font=small align=centre lines=1 flags=0
+fill 25,538 58x58 light-grey
+stroke 25,538 58x58 black width=1 radius=4 corners=15
+text_box 25,538 58x58 "A" font=body align=centre lines=1 flags=0
+fill 87,538 58x58 light-grey
+stroke 87,538 58x58 black width=3 radius=4 corners=15
+text_box 87,538 58x58 "B" font=body align=centre lines=1 flags=0
+stroke 149,538 58x58 black width=2 radius=4 corners=15
+text_box 149,538 58x58 "C" font=body align=centre lines=1 flags=1
+stroke 211,538 58x58 black width=2 radius=4 corners=15
+text_box 211,538 58x58 "D" font=body align=centre lines=1 flags=1
+stroke 273,538 58x58 black width=2 radius=4 corners=15
+text_box 273,538 58x58 "E" font=body align=centre lines=1 flags=1
+stroke 335,538 58x58 black width=2 radius=4 corners=15
+text_box 335,538 58x58 "F" font=body align=centre lines=1 flags=1
+stroke 397,538 58x58 black width=2 radius=4 corners=15
+text_box 397,538 58x58 "G" font=body align=centre lines=1 flags=1
+stroke 25,602 58x58 black width=2 radius=4 corners=15
+text_box 25,602 58x58 "H" font=body align=centre lines=1 flags=1
+stroke 87,602 58x58 black width=2 radius=4 corners=15
+text_box 87,602 58x58 "I" font=body align=centre lines=1 flags=1
+stroke 149,602 58x58 black width=2 radius=4 corners=15
+text_box 149,602 58x58 "J" font=body align=centre lines=1 flags=1
+stroke 211,602 58x58 black width=2 radius=4 corners=15
+text_box 211,602 58x58 "K" font=body align=centre lines=1 flags=1
+stroke 273,602 58x58 black width=2 radius=4 corners=15
+text_box 273,602 58x58 "L" font=body align=centre lines=1 flags=1
+stroke 335,602 58x58 black width=2 radius=4 corners=15
+text_box 335,602 58x58 "M" font=body align=centre lines=1 flags=1
+stroke 397,602 58x58 black width=2 radius=4 corners=15
+text_box 397,602 58x58 "N" font=body align=centre lines=1 flags=1
+stroke 25,666 58x58 black width=2 radius=4 corners=15
+text_box 25,666 58x58 "O" font=body align=centre lines=1 flags=1
+stroke 87,666 58x58 black width=2 radius=4 corners=15
+text_box 87,666 58x58 "P" font=body align=centre lines=1 flags=1
+stroke 149,666 58x58 black width=2 radius=4 corners=15
+text_box 149,666 58x58 "Q" font=body align=centre lines=1 flags=1
+stroke 211,666 58x58 black width=2 radius=4 corners=15
+text_box 211,666 58x58 "R" font=body align=centre lines=1 flags=1
+stroke 273,666 58x58 black width=2 radius=4 corners=15
+text_box 273,666 58x58 "S" font=body align=centre lines=1 flags=1
+stroke 335,666 58x58 black width=2 radius=4 corners=15
+text_box 335,666 58x58 "T" font=body align=centre lines=1 flags=1
+stroke 397,666 58x58 black width=2 radius=4 corners=15
+text_box 397,666 58x58 "U" font=body align=centre lines=1 flags=1
+stroke 87,730 58x58 black width=2 radius=4 corners=15
+text_box 87,730 58x58 "V" font=body align=centre lines=1 flags=1
+stroke 149,730 58x58 black width=2 radius=4 corners=15
+text_box 149,730 58x58 "W" font=body align=centre lines=1 flags=1
+stroke 211,730 58x58 black width=2 radius=4 corners=15
+text_box 211,730 58x58 "X" font=body align=centre lines=1 flags=1
+stroke 273,730 58x58 black width=2 radius=4 corners=15
+text_box 273,730 58x58 "Y" font=body align=centre lines=1 flags=1
+stroke 335,730 58x58 black width=2 radius=4 corners=15
+text_box 335,730 58x58 "Z" font=body align=centre lines=1 flags=1
+button_hints "Menu\nGuess\nPrev\nNext"
+refresh
+clear
+text_box 24,12 292x28 "EVERYDAY" font=title align=left lines=1 flags=0
+text_box 316,16 140x20 "10 LEFT" font=body align=right lines=1 flags=0
+fill 24,42 432x2 black
+fill 120,366 160x6 black
+fill 160,132 6x234 black
+fill 160,132 166x6 black
+fill 320,132 6x30 black
+fill_round 299,162 48x48 white radius=24 corners=15
+stroke 299,162 48x48 black width=6 radius=24 corners=15
+fill 320,210 6x60 black
+fill 105,497 40x3 black
+fill 151,497 40x3 black
+fill 197,497 40x3 black
+text_box 197,464 40x30 "D" font=body align=centre lines=1 flags=1
+fill 243,497 40x3 black
+text_box 243,464 40x30 "D" font=body align=centre lines=1 flags=1
+fill 289,497 40x3 black
+fill 335,497 40x3 black
+text_box 24,508 432x22 "MISSES: AB" font=small align=centre lines=1 flags=0
+fill 25,538 58x58 light-grey
+stroke 25,538 58x58 black width=1 radius=4 corners=15
+text_box 25,538 58x58 "A" font=body align=centre lines=1 flags=0
+fill 87,538 58x58 light-grey
+stroke 87,538 58x58 black width=1 radius=4 corners=15
+text_box 87,538 58x58 "B" font=body align=centre lines=1 flags=0
+stroke 149,538 58x58 black width=2 radius=4 corners=15
+text_box 149,538 58x58 "C" font=body align=centre lines=1 flags=1
+fill 211,538 58x58 light-grey
+stroke 211,538 58x58 black width=3 radius=4 corners=15
+text_box 211,538 58x58 "D" font=body align=centre lines=1 flags=0
+stroke 273,538 58x58 black width=2 radius=4 corners=15
+text_box 273,538 58x58 "E" font=body align=centre lines=1 flags=1
+stroke 335,538 58x58 black width=2 radius=4 corners=15
+text_box 335,538 58x58 "F" font=body align=centre lines=1 flags=1
+stroke 397,538 58x58 black width=2 radius=4 corners=15
+text_box 397,538 58x58 "G" font=body align=centre lines=1 flags=1
+stroke 25,602 58x58 black width=2 radius=4 corners=15
+text_box 25,602 58x58 "H" font=body align=centre lines=1 flags=1
+stroke 87,602 58x58 black width=2 radius=4 corners=15
+text_box 87,602 58x58 "I" font=body align=centre lines=1 flags=1
+stroke 149,602 58x58 black width=2 radius=4 corners=15
+text_box 149,602 58x58 "J" font=body align=centre lines=1 flags=1
+stroke 211,602 58x58 black width=2 radius=4 corners=15
+text_box 211,602 58x58 "K" font=body align=centre lines=1 flags=1
+stroke 273,602 58x58 black width=2 radius=4 corners=15
+text_box 273,602 58x58 "L" font=body align=centre lines=1 flags=1
+stroke 335,602 58x58 black width=2 radius=4 corners=15
+text_box 335,602 58x58 "M" font=body align=centre lines=1 flags=1
+stroke 397,602 58x58 black width=2 radius=4 corners=15
+text_box 397,602 58x58 "N" font=body align=centre lines=1 flags=1
+stroke 25,666 58x58 black width=2 radius=4 corners=15
+text_box 25,666 58x58 "O" font=body align=centre lines=1 flags=1
+stroke 87,666 58x58 black width=2 radius=4 corners=15
+text_box 87,666 58x58 "P" font=body align=centre lines=1 flags=1
+stroke 149,666 58x58 black width=2 radius=4 corners=15
+text_box 149,666 58x58 "Q" font=body align=centre lines=1 flags=1
+stroke 211,666 58x58 black width=2 radius=4 corners=15
+text_box 211,666 58x58 "R" font=body align=centre lines=1 flags=1
+stroke 273,666 58x58 black width=2 radius=4 corners=15
+text_box 273,666 58x58 "S" font=body align=centre lines=1 flags=1
+stroke 335,666 58x58 black width=2 radius=4 corners=15
+text_box 335,666 58x58 "T" font=body align=centre lines=1 flags=1
+stroke 397,666 58x58 black width=2 radius=4 corners=15
+text_box 397,666 58x58 "U" font=body align=centre lines=1 flags=1
+stroke 87,730 58x58 black width=2 radius=4 corners=15
+text_box 87,730 58x58 "V" font=body align=centre lines=1 flags=1
+stroke 149,730 58x58 black width=2 radius=4 corners=15
+text_box 149,730 58x58 "W" font=body align=centre lines=1 flags=1
+stroke 211,730 58x58 black width=2 radius=4 corners=15
+text_box 211,730 58x58 "X" font=body align=centre lines=1 flags=1
+stroke 273,730 58x58 black width=2 radius=4 corners=15
+text_box 273,730 58x58 "Y" font=body align=centre lines=1 flags=1
+stroke 335,730 58x58 black width=2 radius=4 corners=15
+text_box 335,730 58x58 "Z" font=body align=centre lines=1 flags=1
+button_hints "Menu\nGuess\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "HANGMAN" font=title align=centre lines=1 flags=0
+text_box 24,44 432x16 "NO WORD LISTS ON THE CARD" font=small align=centre lines=1 flags=0
+fill_round 24,343 432x48 light-grey radius=12 corners=15
+stroke 24,343 432x48 black width=3 radius=12 corners=15
+text_box 24,343 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,405 432x48 black width=2 radius=12 corners=15
+text_box 24,405 432x48 "WORD LIST: EVERYDAY" font=body align=centre lines=1 flags=1
+stroke 24,467 432x48 black width=2 radius=12 corners=15
+text_box 24,467 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+exit 0

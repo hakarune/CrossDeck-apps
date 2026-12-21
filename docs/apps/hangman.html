@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hangman · CrossDeck Apps</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../">CrossDeck Apps</a></header>
+<main>
+<h1>Hangman</h1>
+<p>Guess the hidden word one letter at a time before the figure is complete. Every wrong letter adds a stage to the gallows drawing, and twelve wrong guesses end the game.</p>
+<h2>How to play</h2>
+<p>Tap a letter on the keyboard. If it is in the word it fills in every place it appears. A letter that is not in the word costs a life. With the buttons, Prev and Next move a linear cursor over the alphabet and Select guesses the highlighted letter. Back returns to the menu. On the result screen, Select plays another word from the same list and Back returns to the menu.</p>
+<h2>Word lists</h2>
+<p>The built-in <b>Everyday</b> list is always available. You can also put your own lists on the card in <code>/Games/hangman/</code> as <code>.txt</code> files, one word per line. Each file becomes a word list named after the filename; use <b>Word list</b> on the menu to switch between them. Words must be 3 to 18 letters; anything else is skipped, and a missing or empty folder falls back to the built-in list.</p>
+
+<h2>Where it lives</h2>
+<p>The store installs it in <code>/plugins/io.github.hakarune.crossdeck.hangman/</code> on the SD card: <code>app.bin</code> and <code>manifest.json</code>, and any files listed above, which the app writes there itself. Updating the app keeps them; removing it deletes the folder.</p>
+<p class="note">Version 1.0.0. <a href="https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hangman">Source</a>.</p>
+<footer>CrossDeck Apps, GPL-3.0-or-later. Ported from CrossRetro.
+<a href="https://github.com/hakarune/CrossDeck-apps">Source on GitHub</a>.</footer>
+</main>
+</body>
+</html>

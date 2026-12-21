@@ -1,0 +1,153 @@
+clear
+text_box 0,12 480x28 "OTHELLO" font=title align=centre lines=1 flags=0
+fill_round 24,241 432x48 light-grey radius=12 corners=15
+stroke 24,241 432x48 black width=3 radius=12 corners=15
+text_box 24,241 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,303 432x48 black width=2 radius=12 corners=15
+text_box 24,303 432x48 "NEW GAME - YOU PLAY BLACK" font=body align=centre lines=1 flags=1
+stroke 24,365 432x48 black width=2 radius=12 corners=15
+text_box 24,365 432x48 "2 PLAYERS - PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,427 432x48 black width=2 radius=12 corners=15
+text_box 24,427 432x48 "YOUR COLOUR: BLACK" font=body align=centre lines=1 flags=1
+stroke 24,489 432x48 black width=2 radius=12 corners=15
+text_box 24,489 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,551 432x48 black width=2 radius=12 corners=15
+text_box 24,551 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "OTHELLO" font=title align=centre lines=1 flags=0
+text_box 0,48 480x20 "BLACK 2    WHITE 2" font=body align=centre lines=1 flags=0
+text_box 0,72 480x20 "YOUR TURN" font=body align=centre lines=1 flags=1
+fill 12,102 456x456 white
+fill 69,102 1x456 black
+fill 12,159 456x1 black
+fill 126,102 1x456 black
+fill 12,216 456x1 black
+fill 183,102 1x456 black
+fill 12,273 456x1 black
+fill 240,102 1x456 black
+fill 12,330 456x1 black
+fill 297,102 1x456 black
+fill 12,387 456x1 black
+fill 354,102 1x456 black
+fill 12,444 456x1 black
+fill 411,102 1x456 black
+fill 12,501 456x1 black
+fill_round 206,239 10x10 black radius=5 corners=15
+fill_round 149,296 10x10 black radius=5 corners=15
+fill_round 189,279 44x44 white radius=22 corners=15
+stroke 189,279 44x44 black width=4 radius=22 corners=15
+fill_round 246,279 44x44 black radius=22 corners=15
+fill_round 189,336 44x44 black radius=22 corners=15
+fill_round 246,336 44x44 white radius=22 corners=15
+stroke 246,336 44x44 black width=4 radius=22 corners=15
+fill_round 320,353 10x10 black radius=5 corners=15
+fill_round 263,410 10x10 black radius=5 corners=15
+stroke 10,100 460x460 black width=2 radius=0 corners=0
+text_box 0,568 480x20 "LEVEL: NORMAL" font=small align=centre lines=1 flags=0
+button_hints "Menu\nPlace\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "OTHELLO" font=title align=centre lines=1 flags=0
+text_box 0,48 480x20 "BLACK 3    WHITE 3" font=body align=centre lines=1 flags=0
+text_box 0,72 480x20 "YOUR TURN" font=body align=centre lines=1 flags=1
+fill 12,102 456x456 white
+fill 69,102 1x456 black
+fill 12,159 456x1 black
+fill 126,102 1x456 black
+fill 12,216 456x1 black
+fill 183,102 1x456 black
+fill 12,273 456x1 black
+fill 240,102 1x456 black
+fill 12,330 456x1 black
+fill 297,102 1x456 black
+fill 12,387 456x1 black
+fill 354,102 1x456 black
+fill 12,444 456x1 black
+fill 411,102 1x456 black
+fill 12,501 456x1 black
+fill_round 92,239 10x10 black radius=5 corners=15
+fill_round 132,222 44x44 white radius=22 corners=15
+stroke 132,222 44x44 black width=4 radius=22 corners=15
+fill 129,219 11x5 black
+fill 129,219 5x11 black
+fill_round 189,222 44x44 black radius=22 corners=15
+fill_round 149,296 10x10 black radius=5 corners=15
+fill_round 189,279 44x44 white radius=22 corners=15
+stroke 189,279 44x44 black width=4 radius=22 corners=15
+fill_round 246,279 44x44 black radius=22 corners=15
+fill_round 189,336 44x44 black radius=22 corners=15
+fill_round 246,336 44x44 white radius=22 corners=15
+stroke 246,336 44x44 black width=4 radius=22 corners=15
+fill_round 320,353 10x10 black radius=5 corners=15
+fill_round 263,410 10x10 black radius=5 corners=15
+stroke 10,100 460x460 black width=2 radius=0 corners=0
+text_box 0,568 480x20 "LEVEL: NORMAL" font=small align=centre lines=1 flags=0
+button_hints "Menu\nPlace\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "OTHELLO" font=title align=centre lines=1 flags=0
+text_box 0,48 480x20 "BLACK 3    WHITE 5" font=body align=centre lines=1 flags=0
+text_box 0,72 480x20 "YOUR TURN" font=body align=centre lines=1 flags=1
+fill 12,102 456x456 white
+fill 69,102 1x456 black
+fill 12,159 456x1 black
+fill 126,102 1x456 black
+fill 12,216 456x1 black
+fill 183,102 1x456 black
+fill 12,273 456x1 black
+fill 240,102 1x456 black
+fill 12,330 456x1 black
+fill 297,102 1x456 black
+fill 12,387 456x1 black
+fill 354,102 1x456 black
+fill 12,444 456x1 black
+fill 411,102 1x456 black
+fill 12,501 456x1 black
+fill_round 92,182 10x10 black radius=5 corners=15
+fill_round 149,182 10x10 black radius=5 corners=15
+fill_round 206,182 10x10 black radius=5 corners=15
+fill_round 263,182 10x10 black radius=5 corners=15
+fill_round 320,182 10x10 black radius=5 corners=15
+fill_round 132,222 44x44 white radius=22 corners=15
+stroke 132,222 44x44 black width=4 radius=22 corners=15
+fill_round 189,222 44x44 white radius=22 corners=15
+stroke 189,222 44x44 black width=4 radius=22 corners=15
+fill_round 246,222 44x44 white radius=22 corners=15
+stroke 246,222 44x44 black width=4 radius=22 corners=15
+fill 243,219 11x5 black
+fill 243,219 5x11 black
+fill_round 320,239 10x10 black radius=5 corners=15
+fill_round 132,279 44x44 black radius=22 corners=15
+fill_round 189,279 44x44 black radius=22 corners=15
+fill_round 246,279 44x44 white radius=22 corners=15
+stroke 246,279 44x44 black width=4 radius=22 corners=15
+fill_round 320,296 10x10 black radius=5 corners=15
+fill_round 189,336 44x44 black radius=22 corners=15
+fill_round 246,336 44x44 white radius=22 corners=15
+stroke 246,336 44x44 black width=4 radius=22 corners=15
+fill_round 320,353 10x10 black radius=5 corners=15
+fill_round 320,410 10x10 black radius=5 corners=15
+stroke 10,100 460x460 black width=2 radius=0 corners=0
+text_box 0,568 480x20 "LEVEL: NORMAL" font=small align=centre lines=1 flags=0
+button_hints "Menu\nPlace\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "OTHELLO" font=title align=centre lines=1 flags=0
+fill_round 24,241 432x48 light-grey radius=12 corners=15
+stroke 24,241 432x48 black width=3 radius=12 corners=15
+text_box 24,241 432x48 "CONTINUE" font=body align=centre lines=1 flags=1
+stroke 24,303 432x48 black width=2 radius=12 corners=15
+text_box 24,303 432x48 "NEW GAME - YOU PLAY BLACK" font=body align=centre lines=1 flags=1
+stroke 24,365 432x48 black width=2 radius=12 corners=15
+text_box 24,365 432x48 "2 PLAYERS - PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,427 432x48 black width=2 radius=12 corners=15
+text_box 24,427 432x48 "YOUR COLOUR: BLACK" font=body align=centre lines=1 flags=1
+stroke 24,489 432x48 black width=2 radius=12 corners=15
+text_box 24,489 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,551 432x48 black width=2 radius=12 corners=15
+text_box 24,551 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+exit 0

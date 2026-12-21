@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mancala · CrossDeck Apps</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../">CrossDeck Apps</a></header>
+<main>
+<h1>Mancala</h1>
+<p>Mancala, in the Kalah form: six pits and a store for each side, four seeds in every pit. Play against the device at three strengths or pass the reader between two players.</p>
+<h2>How to play</h2>
+<p>Tap one of your pits that has seeds. They are sown one at a time into the next pits, going round the board, into your own store but never into the other player's store. Every pit shows its count as a number, and as dots when it has fifteen or fewer seeds. The last pit of the last move is marked with corner brackets.</p>
+<p>If your last seed lands in your store, you go again. If it lands in an empty pit of yours, you take that seed and every seed in the pit across into your store. When either side's six pits are empty, the other side's remaining seeds go to its own store and the most seeds wins.</p>
+<p>With the buttons, Prev and Next move a frame linearly through your pits and Select sows the chosen pit. The frame is drawn around the current pit.</p>
+<h2>The device</h2>
+<p><b>Easy</b> mostly picks a pit at random and sometimes one that ends in its store. <b>Normal</b> looks at its move and your reply. <b>Hard</b> searches deeper with alpha-beta, deepening until a node budget runs out. Change the strength with <b>Level</b> on the menu; it is kept for the next game. <b>First</b> chooses whether you or the device starts the next game.</p>
+<h2>Files</h2>
+<p><code>mancala.sav</code>: the game in progress, two-player or device play, who goes first, and the level.</p>
+
+<h2>Where it lives</h2>
+<p>The store installs it in <code>/plugins/io.github.hakarune.crossdeck.mancala/</code> on the SD card: <code>app.bin</code> and <code>manifest.json</code>, and any files listed above, which the app writes there itself. Updating the app keeps them; removing it deletes the folder.</p>
+<p class="note">Version 1.0.0. <a href="https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mancala">Source</a>.</p>
+<footer>CrossDeck Apps, GPL-3.0-or-later. Ported from CrossRetro.
+<a href="https://github.com/hakarune/CrossDeck-apps">Source on GitHub</a>.</footer>
+</main>
+</body>
+</html>

@@ -94,10 +94,20 @@ test and a desktop-runner screen trace. Ported so far:
 - **War** (`apps/war`): turn a card, the bigger number wins both.
 - **Snakes and Ladders** (`apps/snakes`): roll and race to the top on three
   boards.
+- **Connect Four** (`apps/connectfour`): drop a disc, get four in a line;
+  against the device at three levels or two players.
+- **Mancala** (`apps/mancala`): sow the seeds round the board into your store;
+  three levels or two players.
+- **Othello** (`apps/othello`): flip the line you outflank, against the device
+  at three levels or pass and play.
+- **Knucklebones** (`apps/knucklebones`): roll dice and place them in three
+  columns, matching values multiply, against the device or two players.
+- **Hangman** (`apps/hangman`): twelve lives and a word from your own lists on
+  the card or the built-in list.
 
 Still to port from CrossRetro:
-Mancala, Chess, Calculator, Pomodoro, Notes, Flashcards, PET and Reading Quest,
-plus the other CrossRetro shelf apps (Connect Four, Hangman, and so on). The
+Chess, Calculator, Pomodoro, Notes, Flashcards, PET and Reading Quest, plus
+the other CrossRetro shelf apps (Battleship, Hearts, Jaipur and so on). The
 emulators (Game Boy, Apple II) and the Z-machine stay out of the runtime. `catalog.json` lists
 only the apps that are built here; its release URLs point at GitHub releases
 that the owner creates (the local package zips are in `dist/` after

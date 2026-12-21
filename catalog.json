@@ -344,6 +344,96 @@
       "sha256": "676c3a7d699953e2f7756749daa6db73f73c9edb57ab4fbe5d98da3814d77250",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/snakes-1.0.0/snakes.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/snakes"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.connectfour",
+      "title": "Connect Four",
+      "description": "Drop discs into a seven by six grid and line up four. Play the device at three strengths, or pass the reader between two players.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "board"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 6477,
+      "sha256": "5b43989921208ea5e761c183c46a5d5155710a60339ace43b800925e69d4cce9",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/connectfour-1.0.0/connectfour.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/connectfour"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.mancala",
+      "title": "Mancala",
+      "description": "The seed-sowing game of Kalah against the device at three levels, or two players passing it between them.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "board"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 7839,
+      "sha256": "9223ac4a32244bf5d945b525ec5d2b4bcfd910b0e0d734e655c50a048bb26811",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/mancala-1.0.0/mancala.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mancala"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.othello",
+      "title": "Othello",
+      "description": "Reversi on the eight by eight board against the device at three strengths, or two players passing it between them.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "board"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 6911,
+      "sha256": "f5b9db10d95180e0a4bf359e408b6468f824a53632d0ed6f4381512e1801c90c",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/othello-1.0.0/othello.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/othello"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.knucklebones",
+      "title": "Knucklebones",
+      "description": "Roll a die and drop it into one of your three columns. Matching dice multiply and wreck the other side's facing column. Against the device or a friend.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "board"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 7748,
+      "sha256": "a718df9bc7e2259116db603bb34240a5eb48fb15fd87db30d311da73580af74e",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/knucklebones-1.0.0/knucklebones.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/knucklebones"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.hangman",
+      "title": "Hangman",
+      "description": "Guess the hidden word one letter at a time. Each wrong letter adds a part to the figure. Twelve wrong guesses and the game is over.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "word"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 7735,
+      "sha256": "99e9f7b67ca23a2880d22b0acc160bf86a6dcc67a73cacbd4208e5e17e322c2b",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/hangman-1.0.0/hangman.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hangman"
     }
   ]
 }
