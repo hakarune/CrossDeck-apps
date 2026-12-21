@@ -21,12 +21,16 @@ Copyright the CrossRetro authors, also GPL-3.0-or-later.
 - `common/`: headers shared by the C++ apps. `deckpp.h` has text, layout and
   save-file helpers; `common/kids/` has the menu, levels, how-to pages,
   pass-and-play and result screens every kids game shares, plus CrossRetro's
-  kids rules base and picture data (`KidsCommon.h`, `KidsArtData.h`).
+  kids rules base and picture data (`KidsCommon.h`, `KidsArtData.h`);
+  `common/cards/` the deck encoding and suit art the card games share (the
+  suit glyphs are Noto Sans Symbols 2, SIL Open Font License, `OFL.txt`).
 - `catalog.json`: an app store catalog in the format of
   `docs/crossdeck/app-store.md` in CrossDeck.
 - `docs/`: the GitHub Pages site (serve it from `main`, folder `/docs`): a
   page per app and an index, written by `tools/make_pages.py` (`make pages`,
   also run by `make packages`). Style and icon from CrossRetro's pages.
+- `tools/render_trace.py`: draws a screen of desktop-runner output as a PNG,
+  to check a layout by eye (needs Pillow).
 - `tools/sudoku/make_bank.cpp`: makes Sudoku's puzzle bank.
 - `tools/make_catalog.py`: builds release zips in `dist/` and refreshes the
   catalog entries with the real size and SHA-256.
@@ -66,8 +70,10 @@ test and a desktop-runner screen trace. Ported so far:
   relabelled and the grid perhaps transposed, which never changes a puzzle's
   grade. Generating a Hard puzzle in the app runtime takes seconds even on a
   desktop.
+- **Solitaire** (`apps/solitaire`): Klondike, draw one or three, undo, finish,
+  and the last games' record. Portrait, with a button path as well as touch.
 
-Still to port from CrossRetro: Solitaire,
+Still to port from CrossRetro:
 FreeCell, Checkers, Mancala, Chess, Memory, Mazes, Colouring, Jigsaw,
 Calculator, Pomodoro, Notes, Flashcards, PET and Reading Quest, plus the other
 CrossRetro shelf apps (Connect Four, Hangman, and so on). The emulators (Game

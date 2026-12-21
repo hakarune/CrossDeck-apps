@@ -110,6 +110,24 @@
       "sha256": "406a83cc4ab68374e6decc439ca42bbc52f4c0685d95f3b2bf253e275b116b7e",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/sudoku-1.0.0/sudoku.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/sudoku"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.solitaire",
+      "title": "Solitaire",
+      "description": "Klondike, draw one or draw three. Undo, finish when every card is face up, and a record of your last games.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "cards"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 9484,
+      "sha256": "ac89dc164464649644b6f99377dbf64f76815d0d19d6144a1b3bfbd2d108f1e2",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/solitaire-1.0.0/solitaire.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/solitaire"
     }
   ]
 }
