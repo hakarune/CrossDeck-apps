@@ -85,12 +85,20 @@ test and a desktop-runner screen trace. Ported so far:
   picture's name.
 - **Night Lights** (`apps/lights`): switch windows and their neighbours off,
   on 3 by 3 to 5 by 5 grids.
+- **Jigsaw** (`apps/jigsaw`): real jigsaw pieces cut from twelve pictures,
+  6, 12 or 24 pieces.
+- **Go Fish** (`apps/gofish`): ask for a picture you hold; the device or pass
+  and play.
+- **Old Maid** (`apps/oldmaid`): take a card from the other hand and pair it
+  off; do not be left with the Old Maid.
+- **War** (`apps/war`): turn a card, the bigger number wins both.
+- **Snakes and Ladders** (`apps/snakes`): roll and race to the top on three
+  boards.
 
 Still to port from CrossRetro:
-Mancala, Chess, Jigsaw, Calculator, Pomodoro, Notes, Flashcards, PET and
-Reading Quest, plus the other CrossRetro shelf apps (Connect Four, Hangman,
-and so on). The emulators (Game Boy, Apple II) and the Z-machine stay out of
-the runtime. `catalog.json` lists
+Mancala, Chess, Calculator, Pomodoro, Notes, Flashcards, PET and Reading Quest,
+plus the other CrossRetro shelf apps (Connect Four, Hangman, and so on). The
+emulators (Game Boy, Apple II) and the Z-machine stay out of the runtime. `catalog.json` lists
 only the apps that are built here; its release URLs point at GitHub releases
 that the owner creates (the local package zips are in `dist/` after
 `make packages`).

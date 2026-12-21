@@ -1,0 +1,281 @@
+clear
+text_box 0,12 480x28 "GO FISH" font=title align=centre lines=1 flags=0
+fill_round 24,305 432x48 light-grey radius=12 corners=15
+stroke 24,305 432x48 black width=3 radius=12 corners=15
+text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,367 432x48 black width=2 radius=12 corners=15
+text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,429 432x48 black width=2 radius=12 corners=15
+text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,491 432x48 black width=2 radius=12 corners=15
+text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "GO FISH" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU GOES FIRST." font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 60x84 white
+bitmap 27,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,128 60x84 black width=2 radius=0 corners=0
+fill 50,128 60x84 white
+bitmap 53,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 50,128 60x84 black width=2 radius=0 corners=0
+fill 76,128 60x84 white
+bitmap 79,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 76,128 60x84 black width=2 radius=0 corners=0
+text_box 324,128 132x84 "THE DEVICE: 2 PAIRS" font=small align=right lines=3 flags=0
+fill 56,224 367x489 white
+stroke 56,224 367x489 black width=3 radius=0 corners=0
+bitmap 62,281 355x355 80x80 format=1 mode=1 color=black rotation=0
+text_box 56,687 367x20 "HEDGEHOG" font=small align=centre lines=1 flags=0
+text_box 24,718 216x22 "YOU: 3 PAIRS" font=small align=left lines=1 flags=0
+text_box 240,718 216x22 "POND 26" font=small align=right lines=1 flags=0
+button_hints "Menu\nAsk\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "GO FISH" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "THE DEVICE ASKED FOR A COW. GO FISH!" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 60x84 white
+bitmap 27,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,128 60x84 black width=2 radius=0 corners=0
+fill 50,128 60x84 white
+bitmap 53,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 50,128 60x84 black width=2 radius=0 corners=0
+fill 76,128 60x84 white
+bitmap 79,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 76,128 60x84 black width=2 radius=0 corners=0
+text_box 324,128 132x84 "THE DEVICE: 3 PAIRS" font=small align=right lines=3 flags=0
+fill 24,328 211x281 white
+stroke 24,328 211x281 black width=3 radius=0 corners=0
+bitmap 30,359 199x199 80x80 format=1 mode=1 color=black rotation=0
+text_box 24,583 211x20 "ZEBRA" font=small align=centre lines=1 flags=0
+fill 245,328 211x281 white
+stroke 245,328 211x281 black width=3 radius=0 corners=0
+bitmap 251,359 199x199 80x80 format=1 mode=1 color=black rotation=0
+text_box 245,583 211x20 "HEDGEHOG" font=small align=centre lines=1 flags=0
+text_box 24,718 216x22 "YOU: 3 PAIRS" font=small align=left lines=1 flags=0
+text_box 240,718 216x22 "POND 23" font=small align=right lines=1 flags=0
+button_hints "Menu\nAsk\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "GO FISH" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "THE DEVICE ASKED FOR A COW. GO FISH!" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 60x84 white
+bitmap 27,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,128 60x84 black width=2 radius=0 corners=0
+fill 50,128 60x84 white
+bitmap 53,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 50,128 60x84 black width=2 radius=0 corners=0
+text_box 324,128 132x84 "THE DEVICE: 4 PAIRS" font=small align=right lines=3 flags=0
+fill 56,224 367x489 white
+stroke 56,224 367x489 black width=3 radius=0 corners=0
+bitmap 62,281 355x355 80x80 format=1 mode=1 color=black rotation=0
+text_box 56,687 367x20 "ZEBRA" font=small align=centre lines=1 flags=0
+text_box 24,718 216x22 "YOU: 4 PAIRS" font=small align=left lines=1 flags=0
+text_box 240,718 216x22 "POND 21" font=small align=right lines=1 flags=0
+button_hints "Menu\nAsk\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "GO FISH" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "THE DEVICE ASKED FOR A COW. GO FISH!" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 60x84 white
+bitmap 27,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,128 60x84 black width=2 radius=0 corners=0
+fill 50,128 60x84 white
+bitmap 53,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 50,128 60x84 black width=2 radius=0 corners=0
+text_box 324,128 132x84 "THE DEVICE: 4 PAIRS" font=small align=right lines=3 flags=0
+fill 56,224 367x489 white
+stroke 56,224 367x489 black width=3 radius=0 corners=0
+bitmap 62,281 355x355 80x80 format=1 mode=1 color=black rotation=0
+text_box 56,687 367x20 "ZEBRA" font=small align=centre lines=1 flags=0
+text_box 24,718 216x22 "YOU: 4 PAIRS" font=small align=left lines=1 flags=0
+text_box 240,718 216x22 "POND 21" font=small align=right lines=1 flags=0
+button_hints "Menu\nAsk\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "GO FISH" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "THE DEVICE ASKED FOR A SNAKE. GO FISH!" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 60x84 white
+bitmap 27,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,128 60x84 black width=2 radius=0 corners=0
+fill 50,128 60x84 white
+bitmap 53,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 50,128 60x84 black width=2 radius=0 corners=0
+fill 76,128 60x84 white
+bitmap 79,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 76,128 60x84 black width=2 radius=0 corners=0
+text_box 324,128 132x84 "THE DEVICE: 4 PAIRS" font=small align=right lines=3 flags=0
+fill 24,328 211x281 white
+stroke 24,328 211x281 black width=3 radius=0 corners=0
+bitmap 30,359 199x199 80x80 format=1 mode=1 color=black rotation=0
+text_box 24,583 211x20 "STAR" font=small align=centre lines=1 flags=0
+fill 245,328 211x281 white
+stroke 245,328 211x281 black width=3 radius=0 corners=0
+bitmap 251,359 199x199 80x80 format=1 mode=1 color=black rotation=0
+text_box 245,583 211x20 "ZEBRA" font=small align=centre lines=1 flags=0
+text_box 24,718 216x22 "YOU: 4 PAIRS" font=small align=left lines=1 flags=0
+text_box 240,718 216x22 "POND 19" font=small align=right lines=1 flags=0
+button_hints "Menu\nAsk\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "GO FISH" font=title align=centre lines=1 flags=0
+fill_round 24,305 432x48 light-grey radius=12 corners=15
+stroke 24,305 432x48 black width=3 radius=12 corners=15
+text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,367 432x48 black width=2 radius=12 corners=15
+text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,429 432x48 black width=2 radius=12 corners=15
+text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,491 432x48 black width=2 radius=12 corners=15
+text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "GO FISH" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU GOES FIRST." font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 60x84 white
+bitmap 27,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,128 60x84 black width=2 radius=0 corners=0
+fill 50,128 60x84 white
+bitmap 53,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 50,128 60x84 black width=2 radius=0 corners=0
+fill 76,128 60x84 white
+bitmap 79,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 76,128 60x84 black width=2 radius=0 corners=0
+text_box 324,128 132x84 "THE DEVICE: 2 PAIRS" font=small align=right lines=3 flags=0
+fill 55,224 180x240 white
+stroke 55,224 180x240 black width=3 radius=0 corners=0
+bitmap 61,250 168x168 80x80 format=1 mode=1 color=black rotation=0
+text_box 55,438 180x20 "MOON" font=small align=centre lines=1 flags=0
+fill 245,224 180x240 white
+stroke 245,224 180x240 black width=3 radius=0 corners=0
+bitmap 251,250 168x168 80x80 format=1 mode=1 color=black rotation=0
+text_box 245,438 180x20 "GIRAFFE" font=small align=centre lines=1 flags=0
+fill 150,474 180x240 white
+stroke 150,474 180x240 black width=3 radius=0 corners=0
+bitmap 156,500 168x168 80x80 format=1 mode=1 color=black rotation=0
+text_box 150,688 180x20 "SUN" font=small align=centre lines=1 flags=0
+text_box 24,718 216x22 "YOU: 2 PAIRS" font=small align=left lines=1 flags=0
+text_box 240,718 216x22 "POND 26" font=small align=right lines=1 flags=0
+button_hints "Menu\nAsk\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "GO FISH" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU GOES FIRST." font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 60x84 white
+bitmap 27,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,128 60x84 black width=2 radius=0 corners=0
+fill 50,128 60x84 white
+bitmap 53,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 50,128 60x84 black width=2 radius=0 corners=0
+fill 76,128 60x84 white
+bitmap 79,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 76,128 60x84 black width=2 radius=0 corners=0
+text_box 324,128 132x84 "THE DEVICE: 2 PAIRS" font=small align=right lines=3 flags=0
+fill 55,224 180x240 white
+stroke 55,224 180x240 black width=3 radius=0 corners=0
+bitmap 61,250 168x168 80x80 format=1 mode=1 color=black rotation=0
+text_box 55,438 180x20 "MOON" font=small align=centre lines=1 flags=0
+fill 245,224 180x240 white
+stroke 245,224 180x240 black width=3 radius=0 corners=0
+bitmap 251,250 168x168 80x80 format=1 mode=1 color=black rotation=0
+text_box 245,438 180x20 "GIRAFFE" font=small align=centre lines=1 flags=0
+fill 150,474 180x240 white
+stroke 150,474 180x240 black width=3 radius=0 corners=0
+bitmap 156,500 168x168 80x80 format=1 mode=1 color=black rotation=0
+text_box 150,688 180x20 "SUN" font=small align=centre lines=1 flags=0
+text_box 24,718 216x22 "YOU: 2 PAIRS" font=small align=left lines=1 flags=0
+text_box 240,718 216x22 "POND 26" font=small align=right lines=1 flags=0
+button_hints "Menu\nAsk\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "GO FISH" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU GOES FIRST." font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 60x84 white
+bitmap 27,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,128 60x84 black width=2 radius=0 corners=0
+fill 50,128 60x84 white
+bitmap 53,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 50,128 60x84 black width=2 radius=0 corners=0
+fill 76,128 60x84 white
+bitmap 79,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 76,128 60x84 black width=2 radius=0 corners=0
+text_box 324,128 132x84 "THE DEVICE: 2 PAIRS" font=small align=right lines=3 flags=0
+fill 55,224 180x240 white
+stroke 55,224 180x240 black width=3 radius=0 corners=0
+bitmap 61,250 168x168 80x80 format=1 mode=1 color=black rotation=0
+text_box 55,438 180x20 "MOON" font=small align=centre lines=1 flags=0
+fill 245,224 180x240 white
+stroke 245,224 180x240 black width=3 radius=0 corners=0
+bitmap 251,250 168x168 80x80 format=1 mode=1 color=black rotation=0
+text_box 245,438 180x20 "GIRAFFE" font=small align=centre lines=1 flags=0
+fill 150,474 180x240 white
+stroke 150,474 180x240 black width=3 radius=0 corners=0
+bitmap 156,500 168x168 80x80 format=1 mode=1 color=black rotation=0
+text_box 150,688 180x20 "SUN" font=small align=centre lines=1 flags=0
+text_box 24,718 216x22 "YOU: 2 PAIRS" font=small align=left lines=1 flags=0
+text_box 240,718 216x22 "POND 26" font=small align=right lines=1 flags=0
+button_hints "Menu\nAsk\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "GO FISH" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "THE DEVICE ASKED FOR A DINOSAUR. GO FISH!" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 60x84 white
+bitmap 27,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,128 60x84 black width=2 radius=0 corners=0
+fill 50,128 60x84 white
+bitmap 53,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 50,128 60x84 black width=2 radius=0 corners=0
+fill 76,128 60x84 white
+bitmap 79,131 54x77 64x92 format=1 mode=1 color=black rotation=0
+stroke 76,128 60x84 black width=2 radius=0 corners=0
+text_box 324,128 132x84 "THE DEVICE: 3 PAIRS" font=small align=right lines=3 flags=0
+fill 55,224 180x240 white
+stroke 55,224 180x240 black width=3 radius=0 corners=0
+bitmap 61,250 168x168 80x80 format=1 mode=1 color=black rotation=0
+text_box 55,438 180x20 "GIRAFFE" font=small align=centre lines=1 flags=0
+fill 245,224 180x240 white
+stroke 245,224 180x240 black width=3 radius=0 corners=0
+bitmap 251,250 168x168 80x80 format=1 mode=1 color=black rotation=0
+text_box 245,438 180x20 "HEDGEHOG" font=small align=centre lines=1 flags=0
+fill 150,474 180x240 white
+stroke 150,474 180x240 black width=3 radius=0 corners=0
+bitmap 156,500 168x168 80x80 format=1 mode=1 color=black rotation=0
+text_box 150,688 180x20 "SUN" font=small align=centre lines=1 flags=0
+text_box 24,718 216x22 "YOU: 2 PAIRS" font=small align=left lines=1 flags=0
+text_box 240,718 216x22 "POND 24" font=small align=right lines=1 flags=0
+button_hints "Menu\nAsk\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "GO FISH" font=title align=centre lines=1 flags=0
+fill_round 24,305 432x48 light-grey radius=12 corners=15
+stroke 24,305 432x48 black width=3 radius=12 corners=15
+text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,367 432x48 black width=2 radius=12 corners=15
+text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,429 432x48 black width=2 radius=12 corners=15
+text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,491 432x48 black width=2 radius=12 corners=15
+text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+exit 0

@@ -42,11 +42,11 @@ build/%/app.bin: $$(wildcard apps/%/*.c apps/%/*.cpp apps/%/*.h) $(SDK_DEPS) $(C
 	@mkdir -p build/$*
 	@if [ -f apps/$*/app.cpp ]; then \
 	  echo "$(RISCV_GXX) apps/$*/app.cpp"; \
-	  $(RISCV_GXX) $(CXXFLAGS) $(LDFLAGS) $(SDK)/start.S common/libc.cpp \
+	  $(RISCV_GXX) $(CXXFLAGS) $(LDFLAGS) $(if $(wildcard apps/$*/app_mem),-Xlinker --defsym=APP_MEM=$(shell cat apps/$*/app_mem)) $(SDK)/start.S common/libc.cpp \
 	    $(filter-out apps/$*/test_logic.cpp,$(wildcard apps/$*/*.cpp)) $(LDLIBS) -o build/$*/app.elf || exit 1; \
 	else \
 	  echo "$(RISCV_GCC) apps/$*/app.c"; \
-	  $(RISCV_GCC) $(CFLAGS) $(LDFLAGS) $(SDK)/start.S apps/$*/app.c $(LDLIBS) -o build/$*/app.elf || exit 1; \
+	  $(RISCV_GCC) $(CFLAGS) $(LDFLAGS) $(if $(wildcard apps/$*/app_mem),-Xlinker --defsym=APP_MEM=$(shell cat apps/$*/app_mem)) $(SDK)/start.S apps/$*/app.c $(LDLIBS) -o build/$*/app.elf || exit 1; \
 	fi
 	$(RISCV_OBJCOPY) -O binary build/$*/app.elf build/$*/app.bin
 

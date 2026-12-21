@@ -69,6 +69,7 @@ def main():
     order = ["tictactoe", "nim", "dotsandboxes", "game2048", "minesweeper", "sudoku",
              "solitaire", "freecell", "checkers", "mancala", "chess",
              "memory", "mazes", "colouring", "dottodot", "lights", "jigsaw",
+             "gofish", "oldmaid", "war", "snakes",
              "calculator", "pomodoro", "notes", "flashcards", "pet", "quest"]
     names = [n for n in order if n in entries] + sorted(n for n in entries if n not in order)
     catalog["apps"] = [entries[n] for n in names]

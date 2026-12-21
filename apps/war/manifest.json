@@ -1,0 +1,10 @@
+{
+  "title": "War",
+  "description": "Turn over your top card; the bigger number takes both. A tie starts a war. Play against the device or pass the reader between two players, on three game lengths.",
+  "id": "io.github.hakarune.crossdeck.war",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "kids"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/war",
+  "deck": {"min_runtime": "1.0"}
+}

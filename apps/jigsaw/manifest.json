@@ -1,0 +1,10 @@
+{
+  "title": "Jigsaw",
+  "description": "Pick a picture and put its jigsaw pieces back in place. Three levels cut the picture into 6, 12 or 24 pieces.",
+  "id": "io.github.hakarune.crossdeck.jigsaw",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "kids"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/jigsaw",
+  "deck": {"min_runtime": "1.0"}
+}

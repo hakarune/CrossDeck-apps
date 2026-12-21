@@ -1,0 +1,10 @@
+{
+  "title": "Snakes and Ladders",
+  "description": "Roll the die, climb the ladders and slide down the snakes. Race the device or a friend to the top square on three board sizes.",
+  "id": "io.github.hakarune.crossdeck.snakes",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "kids"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/snakes",
+  "deck": {"min_runtime": "1.0"}
+}

@@ -254,6 +254,96 @@
       "sha256": "a75e3f1b5a362e7817e584af6800e7aa4007d383293a8993477a0a25d2d83f2a",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/lights-1.0.0/lights.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/lights"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.jigsaw",
+      "title": "Jigsaw",
+      "description": "Pick a picture and put its jigsaw pieces back in place. Three levels cut the picture into 6, 12 or 24 pieces.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "kids"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 24395,
+      "sha256": "7bfb740b781c19ec3805675631d2203f98e3de6447e0bee53ebd83de95dd43df",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/jigsaw-1.0.0/jigsaw.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/jigsaw"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.gofish",
+      "title": "Go Fish",
+      "description": "Ask for a picture you hold and go again when you get it. Go Fish from the pond, lay down pairs, and face the device on three memory levels.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "kids"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 21149,
+      "sha256": "9a533ca0aa3c419e7de76246de526e1bae4b409868196f7aa212c21926bf073a",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/gofish-1.0.0/gofish.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/gofish"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.oldmaid",
+      "title": "Old Maid",
+      "description": "Two of every picture and one Old Maid. Take a card from the other hand unseen; if it pairs, put the pair down. Whoever is left holding the Old Maid loses. Play the device or pass the reader between two players.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "kids"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 20515,
+      "sha256": "905ed18cab9e76eedee914261e2f6d960f04967e5d1cac215ebdb6432db091a7",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/oldmaid-1.0.0/oldmaid.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/oldmaid"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.war",
+      "title": "War",
+      "description": "Turn over your top card; the bigger number takes both. A tie starts a war. Play against the device or pass the reader between two players, on three game lengths.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "kids"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 6691,
+      "sha256": "0502df8e4bc2043236f50b3fe4b41bc02e08e257169387a8f31f2b9371584424",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/war-1.0.0/war.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/war"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.snakes",
+      "title": "Snakes and Ladders",
+      "description": "Roll the die, climb the ladders and slide down the snakes. Race the device or a friend to the top square on three board sizes.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "kids"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 6697,
+      "sha256": "676c3a7d699953e2f7756749daa6db73f73c9edb57ab4fbe5d98da3814d77250",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/snakes-1.0.0/snakes.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/snakes"
     }
   ]
 }
