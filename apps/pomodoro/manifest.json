@@ -1,0 +1,10 @@
+{
+  "title": "Pomodoro",
+  "description": "A focus timer: 15, 25 or 60 minutes or any length you type, counted down in large figures inside a ring that empties.",
+  "id": "io.github.hakarune.crossdeck.pomodoro",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["app", "tools"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/pomodoro",
+  "deck": {"min_runtime": "1.0"}
+}

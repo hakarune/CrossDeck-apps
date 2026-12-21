@@ -1,0 +1,295 @@
+clear
+text_box 0,10 480x52 "READING STATS" font=title align=centre lines=1 flags=0
+text_box 16,72 448x52 "1 HR 12 MIN" font=title align=left lines=1 flags=1
+text_box 16,126 448x26 "THIS WEEK" font=small align=left lines=1 flags=0
+text_box 16,126 448x26 "5 DAY STREAK" font=small align=right lines=1 flags=1
+fill 16,158 448x3 black
+fill 19,310 26x30 light-grey
+stroke 19,310 26x30 black width=1 radius=0 corners=0
+text_box 16,284 32x25 "15" font=small align=centre lines=1 flags=0
+text_box 19,344 26x26 "T" font=small align=centre lines=1 flags=0
+fill 51,249 26x91 light-grey
+stroke 51,249 26x91 black width=1 radius=0 corners=0
+text_box 48,223 32x25 "45" font=small align=centre lines=1 flags=0
+text_box 51,344 26x26 "F" font=small align=centre lines=1 flags=0
+fill 83,249 26x91 light-grey
+stroke 83,249 26x91 black width=1 radius=0 corners=0
+text_box 80,223 32x25 "45" font=small align=centre lines=1 flags=0
+text_box 83,344 26x26 "S" font=small align=centre lines=1 flags=0
+fill 115,197 26x143 light-grey
+stroke 115,197 26x143 black width=1 radius=0 corners=0
+text_box 112,171 32x25 "70" font=small align=centre lines=1 flags=0
+text_box 115,344 26x26 "S" font=small align=centre lines=1 flags=0
+text_box 147,344 26x26 "M" font=small align=centre lines=1 flags=0
+fill 179,289 26x51 light-grey
+stroke 179,289 26x51 black width=1 radius=0 corners=0
+text_box 176,263 32x25 "25" font=small align=centre lines=1 flags=0
+text_box 179,344 26x26 "T" font=small align=centre lines=1 flags=0
+fill 211,249 26x91 light-grey
+stroke 211,249 26x91 black width=1 radius=0 corners=0
+text_box 208,223 32x25 "45" font=small align=centre lines=1 flags=0
+text_box 211,344 26x26 "W" font=small align=centre lines=1 flags=0
+fill 243,249 26x91 light-grey
+stroke 243,249 26x91 black width=1 radius=0 corners=0
+text_box 240,223 32x25 "45" font=small align=centre lines=1 flags=0
+text_box 243,344 26x26 "T" font=small align=centre lines=1 flags=0
+text_box 275,344 26x26 "F" font=small align=centre lines=1 flags=0
+fill 307,310 26x30 light-grey
+stroke 307,310 26x30 black width=1 radius=0 corners=0
+text_box 304,284 32x25 "15" font=small align=centre lines=1 flags=0
+text_box 307,344 26x26 "S" font=small align=centre lines=1 flags=0
+fill 339,310 26x30 black
+text_box 336,284 32x25 "15" font=small align=centre lines=1 flags=0
+text_box 339,344 26x26 "S" font=small align=centre lines=1 flags=0
+fill 371,289 26x51 black
+text_box 368,263 32x25 "25" font=small align=centre lines=1 flags=0
+text_box 371,344 26x26 "M" font=small align=centre lines=1 flags=0
+fill 403,289 26x51 black
+text_box 400,263 32x25 "25" font=small align=centre lines=1 flags=0
+text_box 403,344 26x26 "T" font=small align=centre lines=1 flags=0
+fill 435,326 26x14 black
+text_box 432,300 32x25 "7" font=small align=centre lines=1 flags=0
+fill 435,344 26x26 black
+text_box 435,344 26x26 "W" font=small align=centre lines=1 flags=2
+fill 19,340 442x1 black
+text_box 16,376 448x26 "ALL TIME: 41 HR 47 MIN IN 66 SESSIONS" font=small align=left lines=1 flags=0
+text_box 16,410 448x28 "FINISHED IN 2026" font=small align=left lines=1 flags=1
+text_box 16,410 448x28 "10 BOOKS" font=small align=right lines=1 flags=0
+fill 16,440 448x1 black
+text_box 16,442 78x64 "8 MAR" font=small align=left lines=1 flags=0
+text_box 94,446 370x56 "Dracula" font=body align=left lines=2 flags=0
+fill 16,505 448x1 black
+text_box 16,506 78x64 "1 MAR" font=small align=left lines=1 flags=0
+text_box 94,510 370x56 "Persuasion" font=body align=left lines=2 flags=0
+fill 16,569 448x1 black
+text_box 16,570 78x64 "22 FEB" font=small align=left lines=1 flags=0
+text_box 94,574 370x56 "Kim" font=body align=left lines=2 flags=0
+fill 16,633 448x1 black
+text_box 16,634 78x64 "15 FEB" font=small align=left lines=1 flags=0
+text_box 94,638 370x56 "Emma" font=body align=left lines=2 flags=0
+fill 16,697 448x1 black
+stroke 16,736 448x56 black width=2 radius=8 corners=15
+text_box 16,736 448x56 "ALL 10 BOOKS" font=body align=centre lines=1 flags=1
+button_hints "Exit\nBooks\n\n"
+refresh
+clear
+text_box 0,10 480x52 "READING STATS" font=title align=centre lines=1 flags=0
+text_box 16,72 448x28 "FINISHED IN 2026" font=small align=left lines=1 flags=1
+text_box 16,72 448x28 "10 BOOKS" font=small align=right lines=1 flags=0
+fill 16,102 448x1 black
+text_box 16,106 78x64 "8 MAR" font=small align=left lines=1 flags=0
+text_box 94,110 370x56 "Dracula" font=body align=left lines=2 flags=0
+fill 16,169 448x1 black
+text_box 16,170 78x64 "1 MAR" font=small align=left lines=1 flags=0
+text_box 94,174 370x56 "Persuasion" font=body align=left lines=2 flags=0
+fill 16,233 448x1 black
+text_box 16,234 78x64 "22 FEB" font=small align=left lines=1 flags=0
+text_box 94,238 370x56 "Kim" font=body align=left lines=2 flags=0
+fill 16,297 448x1 black
+text_box 16,298 78x64 "15 FEB" font=small align=left lines=1 flags=0
+text_box 94,302 370x56 "Emma" font=body align=left lines=2 flags=0
+fill 16,361 448x1 black
+text_box 16,362 78x64 "8 FEB" font=small align=left lines=1 flags=0
+text_box 94,366 370x56 "Walden" font=body align=left lines=2 flags=0
+fill 16,425 448x1 black
+text_box 16,426 78x64 "1 FEB" font=small align=left lines=1 flags=0
+text_box 94,430 370x56 "The Count of Monte Cristo" font=body align=left lines=2 flags=0
+fill 16,489 448x1 black
+text_box 16,490 78x64 "25 JAN" font=small align=left lines=1 flags=0
+text_box 94,494 370x56 "Jane Eyre" font=body align=left lines=2 flags=0
+fill 16,553 448x1 black
+text_box 16,554 78x64 "18 JAN" font=small align=left lines=1 flags=0
+text_box 94,558 370x56 "Don Quixote" font=body align=left lines=2 flags=0
+fill 16,617 448x1 black
+text_box 16,618 78x64 "11 JAN" font=small align=left lines=1 flags=0
+text_box 94,622 370x56 "Middlemarch" font=body align=left lines=2 flags=0
+fill 16,681 448x1 black
+text_box 16,682 78x64 "4 JAN" font=small align=left lines=1 flags=0
+text_box 94,686 370x56 "The Left Hand of Darkness" font=body align=left lines=2 flags=0
+button_hints "Back\n\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "READING STATS" font=title align=centre lines=1 flags=0
+text_box 16,72 448x52 "1 HR 12 MIN" font=title align=left lines=1 flags=1
+text_box 16,126 448x26 "THIS WEEK" font=small align=left lines=1 flags=0
+text_box 16,126 448x26 "5 DAY STREAK" font=small align=right lines=1 flags=1
+fill 16,158 448x3 black
+fill 19,310 26x30 light-grey
+stroke 19,310 26x30 black width=1 radius=0 corners=0
+text_box 16,284 32x25 "15" font=small align=centre lines=1 flags=0
+text_box 19,344 26x26 "T" font=small align=centre lines=1 flags=0
+fill 51,249 26x91 light-grey
+stroke 51,249 26x91 black width=1 radius=0 corners=0
+text_box 48,223 32x25 "45" font=small align=centre lines=1 flags=0
+text_box 51,344 26x26 "F" font=small align=centre lines=1 flags=0
+fill 83,249 26x91 light-grey
+stroke 83,249 26x91 black width=1 radius=0 corners=0
+text_box 80,223 32x25 "45" font=small align=centre lines=1 flags=0
+text_box 83,344 26x26 "S" font=small align=centre lines=1 flags=0
+fill 115,197 26x143 light-grey
+stroke 115,197 26x143 black width=1 radius=0 corners=0
+text_box 112,171 32x25 "70" font=small align=centre lines=1 flags=0
+text_box 115,344 26x26 "S" font=small align=centre lines=1 flags=0
+text_box 147,344 26x26 "M" font=small align=centre lines=1 flags=0
+fill 179,289 26x51 light-grey
+stroke 179,289 26x51 black width=1 radius=0 corners=0
+text_box 176,263 32x25 "25" font=small align=centre lines=1 flags=0
+text_box 179,344 26x26 "T" font=small align=centre lines=1 flags=0
+fill 211,249 26x91 light-grey
+stroke 211,249 26x91 black width=1 radius=0 corners=0
+text_box 208,223 32x25 "45" font=small align=centre lines=1 flags=0
+text_box 211,344 26x26 "W" font=small align=centre lines=1 flags=0
+fill 243,249 26x91 light-grey
+stroke 243,249 26x91 black width=1 radius=0 corners=0
+text_box 240,223 32x25 "45" font=small align=centre lines=1 flags=0
+text_box 243,344 26x26 "T" font=small align=centre lines=1 flags=0
+text_box 275,344 26x26 "F" font=small align=centre lines=1 flags=0
+fill 307,310 26x30 light-grey
+stroke 307,310 26x30 black width=1 radius=0 corners=0
+text_box 304,284 32x25 "15" font=small align=centre lines=1 flags=0
+text_box 307,344 26x26 "S" font=small align=centre lines=1 flags=0
+fill 339,310 26x30 black
+text_box 336,284 32x25 "15" font=small align=centre lines=1 flags=0
+text_box 339,344 26x26 "S" font=small align=centre lines=1 flags=0
+fill 371,289 26x51 black
+text_box 368,263 32x25 "25" font=small align=centre lines=1 flags=0
+text_box 371,344 26x26 "M" font=small align=centre lines=1 flags=0
+fill 403,289 26x51 black
+text_box 400,263 32x25 "25" font=small align=centre lines=1 flags=0
+text_box 403,344 26x26 "T" font=small align=centre lines=1 flags=0
+fill 435,326 26x14 black
+text_box 432,300 32x25 "7" font=small align=centre lines=1 flags=0
+fill 435,344 26x26 black
+text_box 435,344 26x26 "W" font=small align=centre lines=1 flags=2
+fill 19,340 442x1 black
+text_box 16,376 448x26 "ALL TIME: 41 HR 47 MIN IN 66 SESSIONS" font=small align=left lines=1 flags=0
+text_box 16,410 448x28 "FINISHED IN 2026" font=small align=left lines=1 flags=1
+text_box 16,410 448x28 "10 BOOKS" font=small align=right lines=1 flags=0
+fill 16,440 448x1 black
+text_box 16,442 78x64 "8 MAR" font=small align=left lines=1 flags=0
+text_box 94,446 370x56 "Dracula" font=body align=left lines=2 flags=0
+fill 16,505 448x1 black
+text_box 16,506 78x64 "1 MAR" font=small align=left lines=1 flags=0
+text_box 94,510 370x56 "Persuasion" font=body align=left lines=2 flags=0
+fill 16,569 448x1 black
+text_box 16,570 78x64 "22 FEB" font=small align=left lines=1 flags=0
+text_box 94,574 370x56 "Kim" font=body align=left lines=2 flags=0
+fill 16,633 448x1 black
+text_box 16,634 78x64 "15 FEB" font=small align=left lines=1 flags=0
+text_box 94,638 370x56 "Emma" font=body align=left lines=2 flags=0
+fill 16,697 448x1 black
+stroke 16,736 448x56 black width=2 radius=8 corners=15
+text_box 16,736 448x56 "ALL 10 BOOKS" font=body align=centre lines=1 flags=1
+button_hints "Exit\nBooks\n\n"
+refresh
+clear
+text_box 0,10 480x52 "READING STATS" font=title align=centre lines=1 flags=0
+text_box 16,72 448x28 "FINISHED IN 2026" font=small align=left lines=1 flags=1
+text_box 16,72 448x28 "10 BOOKS" font=small align=right lines=1 flags=0
+fill 16,102 448x1 black
+text_box 16,106 78x64 "8 MAR" font=small align=left lines=1 flags=0
+text_box 94,110 370x56 "Dracula" font=body align=left lines=2 flags=0
+fill 16,169 448x1 black
+text_box 16,170 78x64 "1 MAR" font=small align=left lines=1 flags=0
+text_box 94,174 370x56 "Persuasion" font=body align=left lines=2 flags=0
+fill 16,233 448x1 black
+text_box 16,234 78x64 "22 FEB" font=small align=left lines=1 flags=0
+text_box 94,238 370x56 "Kim" font=body align=left lines=2 flags=0
+fill 16,297 448x1 black
+text_box 16,298 78x64 "15 FEB" font=small align=left lines=1 flags=0
+text_box 94,302 370x56 "Emma" font=body align=left lines=2 flags=0
+fill 16,361 448x1 black
+text_box 16,362 78x64 "8 FEB" font=small align=left lines=1 flags=0
+text_box 94,366 370x56 "Walden" font=body align=left lines=2 flags=0
+fill 16,425 448x1 black
+text_box 16,426 78x64 "1 FEB" font=small align=left lines=1 flags=0
+text_box 94,430 370x56 "The Count of Monte Cristo" font=body align=left lines=2 flags=0
+fill 16,489 448x1 black
+text_box 16,490 78x64 "25 JAN" font=small align=left lines=1 flags=0
+text_box 94,494 370x56 "Jane Eyre" font=body align=left lines=2 flags=0
+fill 16,553 448x1 black
+text_box 16,554 78x64 "18 JAN" font=small align=left lines=1 flags=0
+text_box 94,558 370x56 "Don Quixote" font=body align=left lines=2 flags=0
+fill 16,617 448x1 black
+text_box 16,618 78x64 "11 JAN" font=small align=left lines=1 flags=0
+text_box 94,622 370x56 "Middlemarch" font=body align=left lines=2 flags=0
+fill 16,681 448x1 black
+text_box 16,682 78x64 "4 JAN" font=small align=left lines=1 flags=0
+text_box 94,686 370x56 "The Left Hand of Darkness" font=body align=left lines=2 flags=0
+button_hints "Back\n\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "READING STATS" font=title align=centre lines=1 flags=0
+text_box 16,72 448x52 "1 HR 12 MIN" font=title align=left lines=1 flags=1
+text_box 16,126 448x26 "THIS WEEK" font=small align=left lines=1 flags=0
+text_box 16,126 448x26 "5 DAY STREAK" font=small align=right lines=1 flags=1
+fill 16,158 448x3 black
+fill 19,310 26x30 light-grey
+stroke 19,310 26x30 black width=1 radius=0 corners=0
+text_box 16,284 32x25 "15" font=small align=centre lines=1 flags=0
+text_box 19,344 26x26 "T" font=small align=centre lines=1 flags=0
+fill 51,249 26x91 light-grey
+stroke 51,249 26x91 black width=1 radius=0 corners=0
+text_box 48,223 32x25 "45" font=small align=centre lines=1 flags=0
+text_box 51,344 26x26 "F" font=small align=centre lines=1 flags=0
+fill 83,249 26x91 light-grey
+stroke 83,249 26x91 black width=1 radius=0 corners=0
+text_box 80,223 32x25 "45" font=small align=centre lines=1 flags=0
+text_box 83,344 26x26 "S" font=small align=centre lines=1 flags=0
+fill 115,197 26x143 light-grey
+stroke 115,197 26x143 black width=1 radius=0 corners=0
+text_box 112,171 32x25 "70" font=small align=centre lines=1 flags=0
+text_box 115,344 26x26 "S" font=small align=centre lines=1 flags=0
+text_box 147,344 26x26 "M" font=small align=centre lines=1 flags=0
+fill 179,289 26x51 light-grey
+stroke 179,289 26x51 black width=1 radius=0 corners=0
+text_box 176,263 32x25 "25" font=small align=centre lines=1 flags=0
+text_box 179,344 26x26 "T" font=small align=centre lines=1 flags=0
+fill 211,249 26x91 light-grey
+stroke 211,249 26x91 black width=1 radius=0 corners=0
+text_box 208,223 32x25 "45" font=small align=centre lines=1 flags=0
+text_box 211,344 26x26 "W" font=small align=centre lines=1 flags=0
+fill 243,249 26x91 light-grey
+stroke 243,249 26x91 black width=1 radius=0 corners=0
+text_box 240,223 32x25 "45" font=small align=centre lines=1 flags=0
+text_box 243,344 26x26 "T" font=small align=centre lines=1 flags=0
+text_box 275,344 26x26 "F" font=small align=centre lines=1 flags=0
+fill 307,310 26x30 light-grey
+stroke 307,310 26x30 black width=1 radius=0 corners=0
+text_box 304,284 32x25 "15" font=small align=centre lines=1 flags=0
+text_box 307,344 26x26 "S" font=small align=centre lines=1 flags=0
+fill 339,310 26x30 black
+text_box 336,284 32x25 "15" font=small align=centre lines=1 flags=0
+text_box 339,344 26x26 "S" font=small align=centre lines=1 flags=0
+fill 371,289 26x51 black
+text_box 368,263 32x25 "25" font=small align=centre lines=1 flags=0
+text_box 371,344 26x26 "M" font=small align=centre lines=1 flags=0
+fill 403,289 26x51 black
+text_box 400,263 32x25 "25" font=small align=centre lines=1 flags=0
+text_box 403,344 26x26 "T" font=small align=centre lines=1 flags=0
+fill 435,326 26x14 black
+text_box 432,300 32x25 "7" font=small align=centre lines=1 flags=0
+fill 435,344 26x26 black
+text_box 435,344 26x26 "W" font=small align=centre lines=1 flags=2
+fill 19,340 442x1 black
+text_box 16,376 448x26 "ALL TIME: 41 HR 47 MIN IN 66 SESSIONS" font=small align=left lines=1 flags=0
+text_box 16,410 448x28 "FINISHED IN 2026" font=small align=left lines=1 flags=1
+text_box 16,410 448x28 "10 BOOKS" font=small align=right lines=1 flags=0
+fill 16,440 448x1 black
+text_box 16,442 78x64 "8 MAR" font=small align=left lines=1 flags=0
+text_box 94,446 370x56 "Dracula" font=body align=left lines=2 flags=0
+fill 16,505 448x1 black
+text_box 16,506 78x64 "1 MAR" font=small align=left lines=1 flags=0
+text_box 94,510 370x56 "Persuasion" font=body align=left lines=2 flags=0
+fill 16,569 448x1 black
+text_box 16,570 78x64 "22 FEB" font=small align=left lines=1 flags=0
+text_box 94,574 370x56 "Kim" font=body align=left lines=2 flags=0
+fill 16,633 448x1 black
+text_box 16,634 78x64 "15 FEB" font=small align=left lines=1 flags=0
+text_box 94,638 370x56 "Emma" font=body align=left lines=2 flags=0
+fill 16,697 448x1 black
+stroke 16,736 448x56 black width=2 radius=8 corners=15
+text_box 16,736 448x56 "ALL 10 BOOKS" font=body align=centre lines=1 flags=1
+button_hints "Exit\nBooks\n\n"
+refresh
+exit 0

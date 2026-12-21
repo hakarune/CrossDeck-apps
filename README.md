@@ -34,7 +34,12 @@ Copyright the CrossRetro authors, also GPL-3.0-or-later.
 - `tools/sudoku/make_bank.cpp`: makes Sudoku's puzzle bank.
 - `tools/make_catalog.py`: builds release zips in `dist/` and refreshes the
   catalog entries with the real size and SHA-256.
-- `tests/run_screens.py`: runs every screen trace in the desktop runner.
+- `tests/run_screens.py`: runs every screen trace in the desktop runner, with
+  the app's own test card (`screens/card/`) and clock (`screens/time.txt`)
+  when it has them.
+- `tools/check_layout.py`: plays every app with its traces and with random
+  input, as a touch reader and as one with buttons only, and reports faults,
+  hangs, text that is cut, missing or overlapping, and slow moves.
 
 ## Build
 
@@ -45,6 +50,7 @@ make                 # build every app with the RISC-V compiler
 make test-logic      # compile and run every host rules test
 make test-screens    # run the desktop-runner screen tests (needs deck-run)
 make test            # both
+make test-layout     # play every app and look for cut text, faults and slow moves
 ```
 
 `CROSSDECK=../CrossDeck` and `DECK_RUN=../CrossDeck/build/runtime-tests/deck-run`
@@ -124,15 +130,28 @@ test and a desktop-runner screen trace. Ported so far:
   across three rounds against the device.
 - **Insider** (`apps/insider`): a party game of questions, a secret insider
   and a hidden word for four to eight players on one device.
+- **Pomodoro** (`apps/pomodoro`): a focus timer of any length, in large figures
+  inside a ring that empties.
+- **Reading Stats** (`apps/readingstats`): this week's reading, the streak, two
+  weeks of minutes and the year's finished books, from the reader's own log.
 
-Still to port from CrossRetro:
-Chess, Connections, D&D Diagrams, Murdle, Sea Salt, Trivia, Go, Intercept,
-Mahjong, Train Tracks, Artillery, Ballerburg, Shogi, Calculator, Pomodoro,
-Notes, Flashcards, PET and Reading Quest, plus the remaining shelf apps. The
-emulators (Game Boy, Apple II) and the Z-machine stay out of the runtime. `catalog.json` lists
-only the apps that are built here; its release URLs point at GitHub releases
-that the owner creates (the local package zips are in `dist/` after
-`make packages`).
+### Still to port from CrossRetro
+
+- **Games:** Chess, Go, Shogi, Mahjong, Mahjong Solitaire, Artillery,
+  Ballerburg, Train Tracks, Trivia, The Intercept, Connections, Murdle,
+  D&Diagrams and Sea Salt. Toy Battle and Underhand are in CrossRetro's source
+  but not on its shelf.
+- **Apps:** Calculator, Notes, Sketchpad, Sign, Flashcards, Study, Wikipedia,
+  Bible, RSS, Weather, Wallpaper Finder, Pet and Reading Quest.
+
+The emulators (Game Boy, Apple II) and the Z-machine stay out of the runtime.
+
+### Releases
+
+`catalog.json` lists only the apps that are built here. Each entry points at
+the zip attached to a GitHub release named `<name>-<version>` and carries that
+zip's size and SHA-256, so a changed app needs a new version in its
+`manifest.json`, `make packages`, and a release with the zip from `dist/`.
 
 C++ apps are built without exceptions, RTTI or global constructors (the
 start-up code runs none), so globals take only constant initial values.

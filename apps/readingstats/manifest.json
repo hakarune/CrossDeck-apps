@@ -1,0 +1,10 @@
+{
+  "title": "Reading Stats",
+  "description": "How much you have read: this week, your streak in days, two weeks of minutes as a chart, and the books you finished this year.",
+  "id": "io.github.hakarune.crossdeck.readingstats",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["app", "reading"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readingstats",
+  "deck": {"min_runtime": "1.0"}
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pomodoro · CrossDeck Apps</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../">CrossDeck Apps</a></header>
+<main>
+<h1>Pomodoro</h1>
+<p>Pomodoro is a focus timer. Pick a length, start, and the reader counts down in large figures inside a ring of twelve segments that empties as the time goes. The screen changes every five seconds, not every second, to spare the panel and the battery.</p>
+<h2>How to use</h2>
+<p>On the first screen pick 15, 25 or 60 minutes, or Custom for any length up to 99:59:59, then Start. Pause freezes the countdown; from there Resume carries on and End drops the session. When the time is up the screen says so, and readers with a motor buzz for up to a minute.</p>
+<h2>Sleep and the clock</h2>
+<p>The reader still goes to sleep on its own timer, and it cannot ring while it is asleep. For a session that should ring, set Time to Sleep in the reader's settings longer than the session. If it does sleep, open Pomodoro again: the session has kept running, and it shows what is left or that the time is up.</p>
+<p>That needs the reader's clock, which is set when it joins Wi-Fi. Without it the countdown is only roughly right, and the screen says so.</p>
+<h2>Controls</h2>
+<p>Tap a button to use it. With the buttons, Prev and Next move between them, Select presses, and Back ends the session or leaves the app.</p>
+<h2>Files</h2>
+<p><code>pomodoro.sav</code>: the length you last chose and the session in progress.</p>
+
+<h2>Where it lives</h2>
+<p>The store installs it in <code>/plugins/io.github.hakarune.crossdeck.pomodoro/</code> on the SD card: <code>app.bin</code> and <code>manifest.json</code>, and any files listed above, which the app writes there itself. Updating the app keeps them; removing it deletes the folder.</p>
+<p class="note">Version 1.0.0. <a href="https://github.com/hakarune/CrossDeck-apps/tree/main/apps/pomodoro">Source</a>.</p>
+<footer>CrossDeck Apps, GPL-3.0-or-later. Ported from CrossRetro.
+<a href="https://github.com/hakarune/CrossDeck-apps">Source on GitHub</a>.</footer>
+</main>
+</body>
+</html>
