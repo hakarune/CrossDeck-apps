@@ -28,7 +28,7 @@ constexpr int kWin = 10000;
 constexpr int kInfinity = 1000000;
 // HARD's search: deepen to this depth while the budget lasts.
 constexpr int kHardMaxDepth = 16;
-constexpr uint32_t kHardBudget = 150000;
+constexpr uint32_t kHardBudget = 15000;  // CrossDeck: a tenth, a wait of seconds in the runtime
 constexpr int kNormalDepth = 2;
 
 inline uint32_t nextRandom(uint32_t& dice) {
@@ -94,7 +94,9 @@ inline bool bestAt(const Game& game, const int depth, Budget& budget, uint32_t& 
   for (int i = 0; i < n; ++i) {
     Game next = game;
     play(next, moves[i]);
-    const int value = search(next, depth - 1, -kInfinity, kInfinity, me, budget);
+    // CrossDeck: a move that cannot reach the best so far is dropped early. One
+    // that ties it is still scored exactly, so the choice does not change.
+    const int value = search(next, depth - 1, tieCount == 0 ? -kInfinity : best - 1, kInfinity, me, budget);
     if (budget.spent) return false;
     if (value > best) {
       best = value;

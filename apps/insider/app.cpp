@@ -424,10 +424,10 @@ void drawMenu() {
   y += 12;
 
   ui::Str<96> stats;
-  stats.add(record.rounds).add(" ROUNDS   ").add(record.won).add(" CAUGHT   ").add(record.lost).add(" AWAY   ")
+  stats.add(record.rounds).add(" ROUNDS, ").add(record.won).add(" CAUGHT, ").add(record.lost).add(" GOT AWAY, ")
       .add(record.outOfTime).add(" RAN OUT");
-  ui::text(ui::Rect{m, y, avail, lhSmall + 4}, stats.c_str(), DSN_FONT_SMALL, DSN_ALIGN_LEFT, 1, 0);
-  y += lhSmall + 14;
+  ui::text(ui::Rect{m, y, avail, lhSmall * 2 + 4}, stats.c_str(), DSN_FONT_SMALL, DSN_ALIGN_LEFT, 2, 0);
+  y += lhSmall * 2 + 14;
 
   ui::text(ui::Rect{m, y, avail, lhSmall + 4}, "AT THE TABLE", DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1, DSN_TEXT_BOLD);
   y += lhSmall + 10;

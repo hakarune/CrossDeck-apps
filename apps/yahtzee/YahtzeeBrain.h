@@ -137,9 +137,9 @@ void forEachOutcome(uint8_t* out, const int count, const int index, const int lo
 // The number of orderings a particular multiset has, which is its probability
 // weight before dividing by 6^count. Computed from the sorted faces the
 // enumeration produces.
-inline int64_t orderings(const uint8_t* die, const int count) {
-  int64_t result = 1;
-  int64_t chosen = 0;
+inline int32_t orderings(const uint8_t* die, const int count) {
+  int32_t result = 1;
+  int32_t chosen = 0;
   int run = 1;
   for (int i = 1; i <= count; ++i) {
     if (i < count && die[i] == die[i - 1]) {
@@ -174,6 +174,25 @@ inline int64_t orderings(const uint8_t* die, const int count) {
 // recorded rather than tuned away: bending a constant until one hand agrees
 // with folklore is how an evaluation stops meaning anything.
 inline uint8_t chooseHold(const Card& card, const uint8_t* die) {
+  // CrossDeck: the same five dice come up again and again across the keeps, and
+  // valuing a hand is the slow part, so each is worked out once. Indexed by the
+  // sorted faces; 0 is "not yet", so a value is kept plus kOffset.
+  constexpr int kOffset = 10000;
+  static int16_t values[6 * 6 * 6 * 6 * 6];
+  for (int16_t& value : values) value = 0;
+  const auto valueOf = [&](const uint8_t* faces) -> int32_t {
+    uint8_t sorted[kDice];
+    for (int i = 0; i < kDice; ++i) {
+      int at = i;
+      for (; at > 0 && sorted[at - 1] > faces[i]; --at) sorted[at] = sorted[at - 1];
+      sorted[at] = faces[i];
+    }
+    int key = 0;
+    for (int i = 0; i < kDice; ++i) key = key * 6 + sorted[i] - 1;
+    if (values[key] == 0) values[key] = static_cast<int16_t>(handValue(card, sorted) + kOffset);
+    return values[key] - kOffset;
+  };
+
   uint8_t bestMask = 0;
   int64_t bestValue = 0;
   // A flag, not a sentinel. takeValue is a score minus an opportunity cost and
@@ -189,19 +208,21 @@ inline uint8_t chooseHold(const Card& card, const uint8_t* die) {
     }
     const int free = kDice - kept;
 
-    int64_t total = 0;
-    int64_t weight = 0;
+    // CrossDeck: 32 bits hold every sum here (at most 7776 orderings of a hand
+    // worth under 200000), and the reader divides 64 bits slowly.
+    int32_t total = 0;
+    int32_t weight = 0;
     uint8_t rolled[kDice];
     forEachOutcome(rolled, free, 0, 1, [&](const uint8_t* faces) {
       for (int i = 0; i < free; ++i) hand[kept + i] = faces[i];
-      const int64_t ways = orderings(faces, free);
-      total += static_cast<int64_t>(handValue(card, hand)) * ways;
+      const int32_t ways = orderings(faces, free);
+      total += valueOf(hand) * ways;
       weight += ways;
     });
     if (weight == 0) continue;
     // Compare expectations on a common denominator rather than dividing, so
     // integer truncation cannot decide a close call.
-    const int64_t value = total * 7776 / weight;
+    const int64_t value = static_cast<int64_t>(total) * 7776 / weight;
 
     // Ties break toward keeping FEWER dice, then toward the lower mask.
     //

@@ -580,7 +580,9 @@ void drawClues() {
     }
     for (int i = 0; i < k; ++i) {
       const int y = lay.board.y - kClueGap - (k - i) * lay.slotH;
-      const ui::Rect box{x, y, lay.cell, lay.slotH};
+      // Room for two digits, which are wider than a small cell.
+      const int spare = buf[i] > 9 && lay.cell < 28 ? (28 - lay.cell) / 2 : 0;
+      const ui::Rect box{x - spare, y, lay.cell + 2 * spare, lay.slotH};
       drawNumberBox(box, buf[i], lay.font, sat);
     }
   }
@@ -594,9 +596,11 @@ void drawClues() {
       drawNumberBox(box, 0, lay.font, sat);
       continue;
     }
-    for (int i = 0; i < k; ++i) {
-      const int x = lay.board.x - kClueGap - (k - i) * lay.numW;
-      const ui::Rect box{x, y, lay.numW, lay.cell};
+    int x = lay.board.x - kClueGap;
+    for (int i = k - 1; i >= 0; --i) {
+      const int w = buf[i] > 9 && lay.numW < 28 ? 28 : lay.numW;
+      x -= w;
+      const ui::Rect box{x, y, w, lay.cell};
       drawNumberBox(box, buf[i], lay.font, sat);
     }
   }

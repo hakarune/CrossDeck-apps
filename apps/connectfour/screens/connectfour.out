@@ -1,1068 +1,1068 @@
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-fill_round 24,303 432x48 light-grey radius=12 corners=15
-stroke 24,303 432x48 black width=3 radius=12 corners=15
-text_box 24,303 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
-stroke 24,365 432x48 black width=2 radius=12 corners=15
-text_box 24,365 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-stroke 24,427 432x48 black width=2 radius=12 corners=15
-text_box 24,427 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,489 432x48 black width=2 radius=12 corners=15
-text_box 24,489 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+fill_round 24,274 432x68 light-grey radius=12 corners=15
+stroke 24,274 432x68 black width=3 radius=12 corners=15
+text_box 24,274 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,356 432x68 black width=2 radius=12 corners=15
+text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,520 432x68 black width=2 radius=12 corners=15
+text_box 24,520 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-text_box 0,48 480x44 "YOUR DROP. DARK DISCS ARE THE DEVICE'S." font=body align=centre lines=2 flags=0
-stroke 13,230 454x432 black width=3 radius=0 corners=0
-fill 16,233 448x426 light-grey
-fill_round 32,238 32x32 white radius=16 corners=15
-stroke 32,238 32x32 black width=2 radius=16 corners=15
-fill_round 96,238 32x32 white radius=16 corners=15
-stroke 96,238 32x32 black width=2 radius=16 corners=15
-fill_round 160,238 32x32 white radius=16 corners=15
-stroke 160,238 32x32 black width=2 radius=16 corners=15
-fill_round 224,238 32x32 white radius=16 corners=15
-stroke 224,238 32x32 black width=2 radius=16 corners=15
-fill_round 288,238 32x32 white radius=16 corners=15
-stroke 288,238 32x32 black width=2 radius=16 corners=15
-fill_round 352,238 32x32 white radius=16 corners=15
-stroke 352,238 32x32 black width=2 radius=16 corners=15
-fill_round 416,238 32x32 white radius=16 corners=15
-stroke 416,238 32x32 black width=2 radius=16 corners=15
-fill 16,272 448x3 black
-fill_round 22,601 52x52 white radius=26 corners=15
-stroke 22,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,537 52x52 white radius=26 corners=15
-stroke 22,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,473 52x52 white radius=26 corners=15
-stroke 22,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,409 52x52 white radius=26 corners=15
-stroke 22,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,345 52x52 white radius=26 corners=15
-stroke 22,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,281 52x52 white radius=26 corners=15
-stroke 22,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,601 52x52 white radius=26 corners=15
-stroke 86,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,537 52x52 white radius=26 corners=15
-stroke 86,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,473 52x52 white radius=26 corners=15
-stroke 86,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,409 52x52 white radius=26 corners=15
-stroke 86,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,345 52x52 white radius=26 corners=15
-stroke 86,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,281 52x52 white radius=26 corners=15
-stroke 86,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,601 52x52 white radius=26 corners=15
-stroke 150,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,537 52x52 white radius=26 corners=15
-stroke 150,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,473 52x52 white radius=26 corners=15
-stroke 150,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,409 52x52 white radius=26 corners=15
-stroke 150,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,345 52x52 white radius=26 corners=15
-stroke 150,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,281 52x52 white radius=26 corners=15
-stroke 150,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,601 52x52 white radius=26 corners=15
-stroke 214,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,537 52x52 white radius=26 corners=15
-stroke 214,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,473 52x52 white radius=26 corners=15
-stroke 214,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,409 52x52 white radius=26 corners=15
-stroke 214,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,345 52x52 white radius=26 corners=15
-stroke 214,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,281 52x52 white radius=26 corners=15
-stroke 214,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,601 52x52 white radius=26 corners=15
-stroke 278,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,537 52x52 white radius=26 corners=15
-stroke 278,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,473 52x52 white radius=26 corners=15
-stroke 278,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,409 52x52 white radius=26 corners=15
-stroke 278,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,345 52x52 white radius=26 corners=15
-stroke 278,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,281 52x52 white radius=26 corners=15
-stroke 278,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,601 52x52 white radius=26 corners=15
-stroke 342,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,537 52x52 white radius=26 corners=15
-stroke 342,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,473 52x52 white radius=26 corners=15
-stroke 342,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,409 52x52 white radius=26 corners=15
-stroke 342,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,345 52x52 white radius=26 corners=15
-stroke 342,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,281 52x52 white radius=26 corners=15
-stroke 342,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,601 52x52 white radius=26 corners=15
-stroke 406,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,537 52x52 white radius=26 corners=15
-stroke 406,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,473 52x52 white radius=26 corners=15
-stroke 406,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,409 52x52 white radius=26 corners=15
-stroke 406,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,345 52x52 white radius=26 corners=15
-stroke 406,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,281 52x52 white radius=26 corners=15
-stroke 406,281 52x52 dark-grey width=1 radius=26 corners=15
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+text_box 0,71 480x84 "YOUR DROP. DARK DISCS ARE THE DEVICE'S." font=body align=centre lines=2 flags=0
+stroke 13,261 454x432 black width=3 radius=0 corners=0
+fill 16,264 448x426 light-grey
+fill_round 32,269 32x32 white radius=16 corners=15
+stroke 32,269 32x32 black width=2 radius=16 corners=15
+fill_round 96,269 32x32 white radius=16 corners=15
+stroke 96,269 32x32 black width=2 radius=16 corners=15
+fill_round 160,269 32x32 white radius=16 corners=15
+stroke 160,269 32x32 black width=2 radius=16 corners=15
+fill_round 224,269 32x32 white radius=16 corners=15
+stroke 224,269 32x32 black width=2 radius=16 corners=15
+fill_round 288,269 32x32 white radius=16 corners=15
+stroke 288,269 32x32 black width=2 radius=16 corners=15
+fill_round 352,269 32x32 white radius=16 corners=15
+stroke 352,269 32x32 black width=2 radius=16 corners=15
+fill_round 416,269 32x32 white radius=16 corners=15
+stroke 416,269 32x32 black width=2 radius=16 corners=15
+fill 16,303 448x3 black
+fill_round 22,632 52x52 white radius=26 corners=15
+stroke 22,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,568 52x52 white radius=26 corners=15
+stroke 22,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,504 52x52 white radius=26 corners=15
+stroke 22,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,440 52x52 white radius=26 corners=15
+stroke 22,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,376 52x52 white radius=26 corners=15
+stroke 22,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,312 52x52 white radius=26 corners=15
+stroke 22,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,632 52x52 white radius=26 corners=15
+stroke 86,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,568 52x52 white radius=26 corners=15
+stroke 86,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,504 52x52 white radius=26 corners=15
+stroke 86,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,440 52x52 white radius=26 corners=15
+stroke 86,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,376 52x52 white radius=26 corners=15
+stroke 86,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,312 52x52 white radius=26 corners=15
+stroke 86,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,632 52x52 white radius=26 corners=15
+stroke 150,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,568 52x52 white radius=26 corners=15
+stroke 150,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,504 52x52 white radius=26 corners=15
+stroke 150,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,440 52x52 white radius=26 corners=15
+stroke 150,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,376 52x52 white radius=26 corners=15
+stroke 150,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,312 52x52 white radius=26 corners=15
+stroke 150,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,632 52x52 white radius=26 corners=15
+stroke 214,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,568 52x52 white radius=26 corners=15
+stroke 214,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,504 52x52 white radius=26 corners=15
+stroke 214,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,440 52x52 white radius=26 corners=15
+stroke 214,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,376 52x52 white radius=26 corners=15
+stroke 214,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,312 52x52 white radius=26 corners=15
+stroke 214,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,632 52x52 white radius=26 corners=15
+stroke 278,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,568 52x52 white radius=26 corners=15
+stroke 278,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,504 52x52 white radius=26 corners=15
+stroke 278,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,440 52x52 white radius=26 corners=15
+stroke 278,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,376 52x52 white radius=26 corners=15
+stroke 278,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,312 52x52 white radius=26 corners=15
+stroke 278,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,632 52x52 white radius=26 corners=15
+stroke 342,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,568 52x52 white radius=26 corners=15
+stroke 342,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,504 52x52 white radius=26 corners=15
+stroke 342,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,440 52x52 white radius=26 corners=15
+stroke 342,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,376 52x52 white radius=26 corners=15
+stroke 342,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,312 52x52 white radius=26 corners=15
+stroke 342,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,632 52x52 white radius=26 corners=15
+stroke 406,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,568 52x52 white radius=26 corners=15
+stroke 406,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,504 52x52 white radius=26 corners=15
+stroke 406,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,440 52x52 white radius=26 corners=15
+stroke 406,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,376 52x52 white radius=26 corners=15
+stroke 406,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,312 52x52 white radius=26 corners=15
+stroke 406,312 52x52 dark-grey width=1 radius=26 corners=15
 button_hints "Menu\nDrop\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-text_box 0,48 480x44 "DEVICE DROPPED IN COLUMN 4. YOUR DROP." font=body align=centre lines=2 flags=0
-stroke 13,230 454x432 black width=3 radius=0 corners=0
-fill 16,233 448x426 light-grey
-fill_round 32,238 32x32 white radius=16 corners=15
-stroke 32,238 32x32 black width=2 radius=16 corners=15
-fill_round 96,238 32x32 white radius=16 corners=15
-stroke 96,238 32x32 black width=2 radius=16 corners=15
-fill_round 160,238 32x32 white radius=16 corners=15
-stroke 160,238 32x32 black width=2 radius=16 corners=15
-fill_round 224,238 32x32 white radius=16 corners=15
-stroke 224,238 32x32 black width=2 radius=16 corners=15
-fill_round 288,238 32x32 white radius=16 corners=15
-stroke 288,238 32x32 black width=2 radius=16 corners=15
-fill_round 352,238 32x32 white radius=16 corners=15
-stroke 352,238 32x32 black width=2 radius=16 corners=15
-fill_round 416,238 32x32 white radius=16 corners=15
-stroke 416,238 32x32 black width=2 radius=16 corners=15
-fill 16,272 448x3 black
-fill_round 22,601 52x52 white radius=26 corners=15
-stroke 22,601 52x52 black width=4 radius=26 corners=15
-fill_round 22,537 52x52 white radius=26 corners=15
-stroke 22,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,473 52x52 white radius=26 corners=15
-stroke 22,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,409 52x52 white radius=26 corners=15
-stroke 22,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,345 52x52 white radius=26 corners=15
-stroke 22,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,281 52x52 white radius=26 corners=15
-stroke 22,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,601 52x52 white radius=26 corners=15
-stroke 86,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,537 52x52 white radius=26 corners=15
-stroke 86,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,473 52x52 white radius=26 corners=15
-stroke 86,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,409 52x52 white radius=26 corners=15
-stroke 86,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,345 52x52 white radius=26 corners=15
-stroke 86,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,281 52x52 white radius=26 corners=15
-stroke 86,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,601 52x52 white radius=26 corners=15
-stroke 150,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,537 52x52 white radius=26 corners=15
-stroke 150,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,473 52x52 white radius=26 corners=15
-stroke 150,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,409 52x52 white radius=26 corners=15
-stroke 150,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,345 52x52 white radius=26 corners=15
-stroke 150,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,281 52x52 white radius=26 corners=15
-stroke 150,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,601 52x52 black radius=26 corners=15
-fill_round 214,537 52x52 white radius=26 corners=15
-stroke 214,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,473 52x52 white radius=26 corners=15
-stroke 214,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,409 52x52 white radius=26 corners=15
-stroke 214,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,345 52x52 white radius=26 corners=15
-stroke 214,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,281 52x52 white radius=26 corners=15
-stroke 214,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,601 52x52 white radius=26 corners=15
-stroke 278,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,537 52x52 white radius=26 corners=15
-stroke 278,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,473 52x52 white radius=26 corners=15
-stroke 278,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,409 52x52 white radius=26 corners=15
-stroke 278,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,345 52x52 white radius=26 corners=15
-stroke 278,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,281 52x52 white radius=26 corners=15
-stroke 278,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,601 52x52 white radius=26 corners=15
-stroke 342,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,537 52x52 white radius=26 corners=15
-stroke 342,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,473 52x52 white radius=26 corners=15
-stroke 342,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,409 52x52 white radius=26 corners=15
-stroke 342,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,345 52x52 white radius=26 corners=15
-stroke 342,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,281 52x52 white radius=26 corners=15
-stroke 342,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,601 52x52 white radius=26 corners=15
-stroke 406,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,537 52x52 white radius=26 corners=15
-stroke 406,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,473 52x52 white radius=26 corners=15
-stroke 406,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,409 52x52 white radius=26 corners=15
-stroke 406,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,345 52x52 white radius=26 corners=15
-stroke 406,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,281 52x52 white radius=26 corners=15
-stroke 406,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 232,619 16x16 white radius=8 corners=15
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+text_box 0,71 480x84 "DEVICE DROPPED IN COLUMN 4. YOUR DROP." font=body align=centre lines=2 flags=0
+stroke 13,261 454x432 black width=3 radius=0 corners=0
+fill 16,264 448x426 light-grey
+fill_round 32,269 32x32 white radius=16 corners=15
+stroke 32,269 32x32 black width=2 radius=16 corners=15
+fill_round 96,269 32x32 white radius=16 corners=15
+stroke 96,269 32x32 black width=2 radius=16 corners=15
+fill_round 160,269 32x32 white radius=16 corners=15
+stroke 160,269 32x32 black width=2 radius=16 corners=15
+fill_round 224,269 32x32 white radius=16 corners=15
+stroke 224,269 32x32 black width=2 radius=16 corners=15
+fill_round 288,269 32x32 white radius=16 corners=15
+stroke 288,269 32x32 black width=2 radius=16 corners=15
+fill_round 352,269 32x32 white radius=16 corners=15
+stroke 352,269 32x32 black width=2 radius=16 corners=15
+fill_round 416,269 32x32 white radius=16 corners=15
+stroke 416,269 32x32 black width=2 radius=16 corners=15
+fill 16,303 448x3 black
+fill_round 22,632 52x52 white radius=26 corners=15
+stroke 22,632 52x52 black width=4 radius=26 corners=15
+fill_round 22,568 52x52 white radius=26 corners=15
+stroke 22,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,504 52x52 white radius=26 corners=15
+stroke 22,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,440 52x52 white radius=26 corners=15
+stroke 22,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,376 52x52 white radius=26 corners=15
+stroke 22,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,312 52x52 white radius=26 corners=15
+stroke 22,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,632 52x52 white radius=26 corners=15
+stroke 86,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,568 52x52 white radius=26 corners=15
+stroke 86,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,504 52x52 white radius=26 corners=15
+stroke 86,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,440 52x52 white radius=26 corners=15
+stroke 86,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,376 52x52 white radius=26 corners=15
+stroke 86,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,312 52x52 white radius=26 corners=15
+stroke 86,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,632 52x52 white radius=26 corners=15
+stroke 150,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,568 52x52 white radius=26 corners=15
+stroke 150,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,504 52x52 white radius=26 corners=15
+stroke 150,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,440 52x52 white radius=26 corners=15
+stroke 150,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,376 52x52 white radius=26 corners=15
+stroke 150,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,312 52x52 white radius=26 corners=15
+stroke 150,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,632 52x52 black radius=26 corners=15
+fill_round 214,568 52x52 white radius=26 corners=15
+stroke 214,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,504 52x52 white radius=26 corners=15
+stroke 214,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,440 52x52 white radius=26 corners=15
+stroke 214,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,376 52x52 white radius=26 corners=15
+stroke 214,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,312 52x52 white radius=26 corners=15
+stroke 214,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,632 52x52 white radius=26 corners=15
+stroke 278,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,568 52x52 white radius=26 corners=15
+stroke 278,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,504 52x52 white radius=26 corners=15
+stroke 278,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,440 52x52 white radius=26 corners=15
+stroke 278,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,376 52x52 white radius=26 corners=15
+stroke 278,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,312 52x52 white radius=26 corners=15
+stroke 278,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,632 52x52 white radius=26 corners=15
+stroke 342,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,568 52x52 white radius=26 corners=15
+stroke 342,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,504 52x52 white radius=26 corners=15
+stroke 342,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,440 52x52 white radius=26 corners=15
+stroke 342,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,376 52x52 white radius=26 corners=15
+stroke 342,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,312 52x52 white radius=26 corners=15
+stroke 342,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,632 52x52 white radius=26 corners=15
+stroke 406,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,568 52x52 white radius=26 corners=15
+stroke 406,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,504 52x52 white radius=26 corners=15
+stroke 406,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,440 52x52 white radius=26 corners=15
+stroke 406,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,376 52x52 white radius=26 corners=15
+stroke 406,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,312 52x52 white radius=26 corners=15
+stroke 406,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 232,650 16x16 white radius=8 corners=15
 button_hints "Menu\nDrop\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-text_box 0,48 480x44 "DEVICE DROPPED IN COLUMN 4. YOUR DROP." font=body align=centre lines=2 flags=0
-stroke 13,230 454x432 black width=3 radius=0 corners=0
-fill 16,233 448x426 light-grey
-fill_round 32,238 32x32 white radius=16 corners=15
-stroke 32,238 32x32 black width=2 radius=16 corners=15
-fill_round 96,238 32x32 white radius=16 corners=15
-stroke 96,238 32x32 black width=2 radius=16 corners=15
-fill_round 160,238 32x32 white radius=16 corners=15
-stroke 160,238 32x32 black width=2 radius=16 corners=15
-fill_round 224,238 32x32 white radius=16 corners=15
-stroke 224,238 32x32 black width=2 radius=16 corners=15
-fill_round 288,238 32x32 white radius=16 corners=15
-stroke 288,238 32x32 black width=2 radius=16 corners=15
-fill_round 352,238 32x32 white radius=16 corners=15
-stroke 352,238 32x32 black width=2 radius=16 corners=15
-fill_round 416,238 32x32 white radius=16 corners=15
-stroke 416,238 32x32 black width=2 radius=16 corners=15
-fill 16,272 448x3 black
-fill_round 22,601 52x52 white radius=26 corners=15
-stroke 22,601 52x52 black width=4 radius=26 corners=15
-fill_round 22,537 52x52 white radius=26 corners=15
-stroke 22,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,473 52x52 white radius=26 corners=15
-stroke 22,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,409 52x52 white radius=26 corners=15
-stroke 22,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,345 52x52 white radius=26 corners=15
-stroke 22,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,281 52x52 white radius=26 corners=15
-stroke 22,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,601 52x52 white radius=26 corners=15
-stroke 86,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,537 52x52 white radius=26 corners=15
-stroke 86,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,473 52x52 white radius=26 corners=15
-stroke 86,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,409 52x52 white radius=26 corners=15
-stroke 86,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,345 52x52 white radius=26 corners=15
-stroke 86,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,281 52x52 white radius=26 corners=15
-stroke 86,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,601 52x52 white radius=26 corners=15
-stroke 150,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,537 52x52 white radius=26 corners=15
-stroke 150,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,473 52x52 white radius=26 corners=15
-stroke 150,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,409 52x52 white radius=26 corners=15
-stroke 150,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,345 52x52 white radius=26 corners=15
-stroke 150,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,281 52x52 white radius=26 corners=15
-stroke 150,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,601 52x52 black radius=26 corners=15
-fill_round 214,537 52x52 white radius=26 corners=15
-stroke 214,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,473 52x52 white radius=26 corners=15
-stroke 214,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,409 52x52 white radius=26 corners=15
-stroke 214,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,345 52x52 white radius=26 corners=15
-stroke 214,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,281 52x52 white radius=26 corners=15
-stroke 214,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,601 52x52 white radius=26 corners=15
-stroke 278,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,537 52x52 white radius=26 corners=15
-stroke 278,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,473 52x52 white radius=26 corners=15
-stroke 278,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,409 52x52 white radius=26 corners=15
-stroke 278,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,345 52x52 white radius=26 corners=15
-stroke 278,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,281 52x52 white radius=26 corners=15
-stroke 278,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,601 52x52 white radius=26 corners=15
-stroke 342,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,537 52x52 white radius=26 corners=15
-stroke 342,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,473 52x52 white radius=26 corners=15
-stroke 342,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,409 52x52 white radius=26 corners=15
-stroke 342,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,345 52x52 white radius=26 corners=15
-stroke 342,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,281 52x52 white radius=26 corners=15
-stroke 342,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,601 52x52 white radius=26 corners=15
-stroke 406,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,537 52x52 white radius=26 corners=15
-stroke 406,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,473 52x52 white radius=26 corners=15
-stroke 406,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,409 52x52 white radius=26 corners=15
-stroke 406,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,345 52x52 white radius=26 corners=15
-stroke 406,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,281 52x52 white radius=26 corners=15
-stroke 406,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 232,619 16x16 white radius=8 corners=15
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+text_box 0,71 480x84 "DEVICE DROPPED IN COLUMN 4. YOUR DROP." font=body align=centre lines=2 flags=0
+stroke 13,261 454x432 black width=3 radius=0 corners=0
+fill 16,264 448x426 light-grey
+fill_round 32,269 32x32 white radius=16 corners=15
+stroke 32,269 32x32 black width=2 radius=16 corners=15
+fill_round 96,269 32x32 white radius=16 corners=15
+stroke 96,269 32x32 black width=2 radius=16 corners=15
+fill_round 160,269 32x32 white radius=16 corners=15
+stroke 160,269 32x32 black width=2 radius=16 corners=15
+fill_round 224,269 32x32 white radius=16 corners=15
+stroke 224,269 32x32 black width=2 radius=16 corners=15
+fill_round 288,269 32x32 white radius=16 corners=15
+stroke 288,269 32x32 black width=2 radius=16 corners=15
+fill_round 352,269 32x32 white radius=16 corners=15
+stroke 352,269 32x32 black width=2 radius=16 corners=15
+fill_round 416,269 32x32 white radius=16 corners=15
+stroke 416,269 32x32 black width=2 radius=16 corners=15
+fill 16,303 448x3 black
+fill_round 22,632 52x52 white radius=26 corners=15
+stroke 22,632 52x52 black width=4 radius=26 corners=15
+fill_round 22,568 52x52 white radius=26 corners=15
+stroke 22,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,504 52x52 white radius=26 corners=15
+stroke 22,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,440 52x52 white radius=26 corners=15
+stroke 22,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,376 52x52 white radius=26 corners=15
+stroke 22,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,312 52x52 white radius=26 corners=15
+stroke 22,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,632 52x52 white radius=26 corners=15
+stroke 86,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,568 52x52 white radius=26 corners=15
+stroke 86,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,504 52x52 white radius=26 corners=15
+stroke 86,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,440 52x52 white radius=26 corners=15
+stroke 86,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,376 52x52 white radius=26 corners=15
+stroke 86,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,312 52x52 white radius=26 corners=15
+stroke 86,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,632 52x52 white radius=26 corners=15
+stroke 150,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,568 52x52 white radius=26 corners=15
+stroke 150,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,504 52x52 white radius=26 corners=15
+stroke 150,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,440 52x52 white radius=26 corners=15
+stroke 150,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,376 52x52 white radius=26 corners=15
+stroke 150,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,312 52x52 white radius=26 corners=15
+stroke 150,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,632 52x52 black radius=26 corners=15
+fill_round 214,568 52x52 white radius=26 corners=15
+stroke 214,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,504 52x52 white radius=26 corners=15
+stroke 214,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,440 52x52 white radius=26 corners=15
+stroke 214,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,376 52x52 white radius=26 corners=15
+stroke 214,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,312 52x52 white radius=26 corners=15
+stroke 214,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,632 52x52 white radius=26 corners=15
+stroke 278,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,568 52x52 white radius=26 corners=15
+stroke 278,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,504 52x52 white radius=26 corners=15
+stroke 278,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,440 52x52 white radius=26 corners=15
+stroke 278,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,376 52x52 white radius=26 corners=15
+stroke 278,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,312 52x52 white radius=26 corners=15
+stroke 278,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,632 52x52 white radius=26 corners=15
+stroke 342,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,568 52x52 white radius=26 corners=15
+stroke 342,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,504 52x52 white radius=26 corners=15
+stroke 342,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,440 52x52 white radius=26 corners=15
+stroke 342,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,376 52x52 white radius=26 corners=15
+stroke 342,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,312 52x52 white radius=26 corners=15
+stroke 342,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,632 52x52 white radius=26 corners=15
+stroke 406,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,568 52x52 white radius=26 corners=15
+stroke 406,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,504 52x52 white radius=26 corners=15
+stroke 406,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,440 52x52 white radius=26 corners=15
+stroke 406,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,376 52x52 white radius=26 corners=15
+stroke 406,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,312 52x52 white radius=26 corners=15
+stroke 406,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 232,650 16x16 white radius=8 corners=15
 button_hints "Menu\nDrop\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-text_box 0,48 480x44 "DEVICE DROPPED IN COLUMN 5. YOUR DROP." font=body align=centre lines=2 flags=0
-stroke 13,230 454x432 black width=3 radius=0 corners=0
-fill 16,233 448x426 light-grey
-fill_round 32,238 32x32 white radius=16 corners=15
-stroke 32,238 32x32 black width=2 radius=16 corners=15
-fill_round 96,238 32x32 white radius=16 corners=15
-stroke 96,238 32x32 black width=2 radius=16 corners=15
-fill_round 160,238 32x32 white radius=16 corners=15
-stroke 160,238 32x32 black width=2 radius=16 corners=15
-fill_round 224,238 32x32 white radius=16 corners=15
-stroke 224,238 32x32 black width=2 radius=16 corners=15
-fill_round 288,238 32x32 white radius=16 corners=15
-stroke 288,238 32x32 black width=2 radius=16 corners=15
-fill_round 352,238 32x32 white radius=16 corners=15
-stroke 352,238 32x32 black width=2 radius=16 corners=15
-fill_round 416,238 32x32 white radius=16 corners=15
-stroke 416,238 32x32 black width=2 radius=16 corners=15
-fill 16,272 448x3 black
-fill_round 22,601 52x52 white radius=26 corners=15
-stroke 22,601 52x52 black width=4 radius=26 corners=15
-fill_round 22,537 52x52 white radius=26 corners=15
-stroke 22,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,473 52x52 white radius=26 corners=15
-stroke 22,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,409 52x52 white radius=26 corners=15
-stroke 22,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,345 52x52 white radius=26 corners=15
-stroke 22,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,281 52x52 white radius=26 corners=15
-stroke 22,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,601 52x52 white radius=26 corners=15
-stroke 86,601 52x52 black width=4 radius=26 corners=15
-fill_round 86,537 52x52 white radius=26 corners=15
-stroke 86,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,473 52x52 white radius=26 corners=15
-stroke 86,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,409 52x52 white radius=26 corners=15
-stroke 86,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,345 52x52 white radius=26 corners=15
-stroke 86,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,281 52x52 white radius=26 corners=15
-stroke 86,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,601 52x52 white radius=26 corners=15
-stroke 150,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,537 52x52 white radius=26 corners=15
-stroke 150,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,473 52x52 white radius=26 corners=15
-stroke 150,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,409 52x52 white radius=26 corners=15
-stroke 150,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,345 52x52 white radius=26 corners=15
-stroke 150,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,281 52x52 white radius=26 corners=15
-stroke 150,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,601 52x52 black radius=26 corners=15
-fill_round 214,537 52x52 white radius=26 corners=15
-stroke 214,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,473 52x52 white radius=26 corners=15
-stroke 214,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,409 52x52 white radius=26 corners=15
-stroke 214,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,345 52x52 white radius=26 corners=15
-stroke 214,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,281 52x52 white radius=26 corners=15
-stroke 214,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,601 52x52 black radius=26 corners=15
-fill_round 278,537 52x52 white radius=26 corners=15
-stroke 278,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,473 52x52 white radius=26 corners=15
-stroke 278,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,409 52x52 white radius=26 corners=15
-stroke 278,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,345 52x52 white radius=26 corners=15
-stroke 278,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,281 52x52 white radius=26 corners=15
-stroke 278,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,601 52x52 white radius=26 corners=15
-stroke 342,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,537 52x52 white radius=26 corners=15
-stroke 342,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,473 52x52 white radius=26 corners=15
-stroke 342,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,409 52x52 white radius=26 corners=15
-stroke 342,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,345 52x52 white radius=26 corners=15
-stroke 342,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,281 52x52 white radius=26 corners=15
-stroke 342,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,601 52x52 white radius=26 corners=15
-stroke 406,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,537 52x52 white radius=26 corners=15
-stroke 406,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,473 52x52 white radius=26 corners=15
-stroke 406,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,409 52x52 white radius=26 corners=15
-stroke 406,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,345 52x52 white radius=26 corners=15
-stroke 406,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,281 52x52 white radius=26 corners=15
-stroke 406,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 296,619 16x16 white radius=8 corners=15
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+text_box 0,71 480x84 "DEVICE DROPPED IN COLUMN 5. YOUR DROP." font=body align=centre lines=2 flags=0
+stroke 13,261 454x432 black width=3 radius=0 corners=0
+fill 16,264 448x426 light-grey
+fill_round 32,269 32x32 white radius=16 corners=15
+stroke 32,269 32x32 black width=2 radius=16 corners=15
+fill_round 96,269 32x32 white radius=16 corners=15
+stroke 96,269 32x32 black width=2 radius=16 corners=15
+fill_round 160,269 32x32 white radius=16 corners=15
+stroke 160,269 32x32 black width=2 radius=16 corners=15
+fill_round 224,269 32x32 white radius=16 corners=15
+stroke 224,269 32x32 black width=2 radius=16 corners=15
+fill_round 288,269 32x32 white radius=16 corners=15
+stroke 288,269 32x32 black width=2 radius=16 corners=15
+fill_round 352,269 32x32 white radius=16 corners=15
+stroke 352,269 32x32 black width=2 radius=16 corners=15
+fill_round 416,269 32x32 white radius=16 corners=15
+stroke 416,269 32x32 black width=2 radius=16 corners=15
+fill 16,303 448x3 black
+fill_round 22,632 52x52 white radius=26 corners=15
+stroke 22,632 52x52 black width=4 radius=26 corners=15
+fill_round 22,568 52x52 white radius=26 corners=15
+stroke 22,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,504 52x52 white radius=26 corners=15
+stroke 22,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,440 52x52 white radius=26 corners=15
+stroke 22,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,376 52x52 white radius=26 corners=15
+stroke 22,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,312 52x52 white radius=26 corners=15
+stroke 22,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,632 52x52 white radius=26 corners=15
+stroke 86,632 52x52 black width=4 radius=26 corners=15
+fill_round 86,568 52x52 white radius=26 corners=15
+stroke 86,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,504 52x52 white radius=26 corners=15
+stroke 86,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,440 52x52 white radius=26 corners=15
+stroke 86,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,376 52x52 white radius=26 corners=15
+stroke 86,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,312 52x52 white radius=26 corners=15
+stroke 86,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,632 52x52 white radius=26 corners=15
+stroke 150,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,568 52x52 white radius=26 corners=15
+stroke 150,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,504 52x52 white radius=26 corners=15
+stroke 150,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,440 52x52 white radius=26 corners=15
+stroke 150,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,376 52x52 white radius=26 corners=15
+stroke 150,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,312 52x52 white radius=26 corners=15
+stroke 150,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,632 52x52 black radius=26 corners=15
+fill_round 214,568 52x52 white radius=26 corners=15
+stroke 214,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,504 52x52 white radius=26 corners=15
+stroke 214,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,440 52x52 white radius=26 corners=15
+stroke 214,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,376 52x52 white radius=26 corners=15
+stroke 214,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,312 52x52 white radius=26 corners=15
+stroke 214,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,632 52x52 black radius=26 corners=15
+fill_round 278,568 52x52 white radius=26 corners=15
+stroke 278,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,504 52x52 white radius=26 corners=15
+stroke 278,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,440 52x52 white radius=26 corners=15
+stroke 278,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,376 52x52 white radius=26 corners=15
+stroke 278,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,312 52x52 white radius=26 corners=15
+stroke 278,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,632 52x52 white radius=26 corners=15
+stroke 342,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,568 52x52 white radius=26 corners=15
+stroke 342,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,504 52x52 white radius=26 corners=15
+stroke 342,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,440 52x52 white radius=26 corners=15
+stroke 342,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,376 52x52 white radius=26 corners=15
+stroke 342,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,312 52x52 white radius=26 corners=15
+stroke 342,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,632 52x52 white radius=26 corners=15
+stroke 406,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,568 52x52 white radius=26 corners=15
+stroke 406,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,504 52x52 white radius=26 corners=15
+stroke 406,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,440 52x52 white radius=26 corners=15
+stroke 406,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,376 52x52 white radius=26 corners=15
+stroke 406,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,312 52x52 white radius=26 corners=15
+stroke 406,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 296,650 16x16 white radius=8 corners=15
 button_hints "Menu\nDrop\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-text_box 0,48 480x44 "DEVICE DROPPED IN COLUMN 4. YOUR DROP." font=body align=centre lines=2 flags=0
-stroke 13,230 454x432 black width=3 radius=0 corners=0
-fill 16,233 448x426 light-grey
-fill_round 32,238 32x32 white radius=16 corners=15
-stroke 32,238 32x32 black width=2 radius=16 corners=15
-fill_round 96,238 32x32 white radius=16 corners=15
-stroke 96,238 32x32 black width=2 radius=16 corners=15
-fill_round 160,238 32x32 white radius=16 corners=15
-stroke 160,238 32x32 black width=2 radius=16 corners=15
-fill_round 224,238 32x32 white radius=16 corners=15
-stroke 224,238 32x32 black width=2 radius=16 corners=15
-fill_round 288,238 32x32 white radius=16 corners=15
-stroke 288,238 32x32 black width=2 radius=16 corners=15
-fill_round 352,238 32x32 white radius=16 corners=15
-stroke 352,238 32x32 black width=2 radius=16 corners=15
-fill_round 416,238 32x32 white radius=16 corners=15
-stroke 416,238 32x32 black width=2 radius=16 corners=15
-fill 16,272 448x3 black
-fill_round 22,601 52x52 white radius=26 corners=15
-stroke 22,601 52x52 black width=4 radius=26 corners=15
-fill_round 22,537 52x52 white radius=26 corners=15
-stroke 22,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,473 52x52 white radius=26 corners=15
-stroke 22,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,409 52x52 white radius=26 corners=15
-stroke 22,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,345 52x52 white radius=26 corners=15
-stroke 22,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,281 52x52 white radius=26 corners=15
-stroke 22,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,601 52x52 white radius=26 corners=15
-stroke 86,601 52x52 black width=4 radius=26 corners=15
-fill_round 86,537 52x52 white radius=26 corners=15
-stroke 86,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,473 52x52 white radius=26 corners=15
-stroke 86,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,409 52x52 white radius=26 corners=15
-stroke 86,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,345 52x52 white radius=26 corners=15
-stroke 86,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,281 52x52 white radius=26 corners=15
-stroke 86,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,601 52x52 white radius=26 corners=15
-stroke 150,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,537 52x52 white radius=26 corners=15
-stroke 150,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,473 52x52 white radius=26 corners=15
-stroke 150,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,409 52x52 white radius=26 corners=15
-stroke 150,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,345 52x52 white radius=26 corners=15
-stroke 150,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,281 52x52 white radius=26 corners=15
-stroke 150,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,601 52x52 black radius=26 corners=15
-fill_round 214,537 52x52 black radius=26 corners=15
-fill_round 214,473 52x52 white radius=26 corners=15
-stroke 214,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,409 52x52 white radius=26 corners=15
-stroke 214,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,345 52x52 white radius=26 corners=15
-stroke 214,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,281 52x52 white radius=26 corners=15
-stroke 214,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,601 52x52 black radius=26 corners=15
-fill_round 278,537 52x52 white radius=26 corners=15
-stroke 278,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,473 52x52 white radius=26 corners=15
-stroke 278,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,409 52x52 white radius=26 corners=15
-stroke 278,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,345 52x52 white radius=26 corners=15
-stroke 278,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,281 52x52 white radius=26 corners=15
-stroke 278,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,601 52x52 white radius=26 corners=15
-stroke 342,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,537 52x52 white radius=26 corners=15
-stroke 342,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,473 52x52 white radius=26 corners=15
-stroke 342,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,409 52x52 white radius=26 corners=15
-stroke 342,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,345 52x52 white radius=26 corners=15
-stroke 342,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,281 52x52 white radius=26 corners=15
-stroke 342,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,601 52x52 white radius=26 corners=15
-stroke 406,601 52x52 black width=4 radius=26 corners=15
-fill_round 406,537 52x52 white radius=26 corners=15
-stroke 406,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,473 52x52 white radius=26 corners=15
-stroke 406,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,409 52x52 white radius=26 corners=15
-stroke 406,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,345 52x52 white radius=26 corners=15
-stroke 406,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,281 52x52 white radius=26 corners=15
-stroke 406,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 232,555 16x16 white radius=8 corners=15
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+text_box 0,71 480x84 "DEVICE DROPPED IN COLUMN 4. YOUR DROP." font=body align=centre lines=2 flags=0
+stroke 13,261 454x432 black width=3 radius=0 corners=0
+fill 16,264 448x426 light-grey
+fill_round 32,269 32x32 white radius=16 corners=15
+stroke 32,269 32x32 black width=2 radius=16 corners=15
+fill_round 96,269 32x32 white radius=16 corners=15
+stroke 96,269 32x32 black width=2 radius=16 corners=15
+fill_round 160,269 32x32 white radius=16 corners=15
+stroke 160,269 32x32 black width=2 radius=16 corners=15
+fill_round 224,269 32x32 white radius=16 corners=15
+stroke 224,269 32x32 black width=2 radius=16 corners=15
+fill_round 288,269 32x32 white radius=16 corners=15
+stroke 288,269 32x32 black width=2 radius=16 corners=15
+fill_round 352,269 32x32 white radius=16 corners=15
+stroke 352,269 32x32 black width=2 radius=16 corners=15
+fill_round 416,269 32x32 white radius=16 corners=15
+stroke 416,269 32x32 black width=2 radius=16 corners=15
+fill 16,303 448x3 black
+fill_round 22,632 52x52 white radius=26 corners=15
+stroke 22,632 52x52 black width=4 radius=26 corners=15
+fill_round 22,568 52x52 white radius=26 corners=15
+stroke 22,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,504 52x52 white radius=26 corners=15
+stroke 22,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,440 52x52 white radius=26 corners=15
+stroke 22,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,376 52x52 white radius=26 corners=15
+stroke 22,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,312 52x52 white radius=26 corners=15
+stroke 22,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,632 52x52 white radius=26 corners=15
+stroke 86,632 52x52 black width=4 radius=26 corners=15
+fill_round 86,568 52x52 white radius=26 corners=15
+stroke 86,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,504 52x52 white radius=26 corners=15
+stroke 86,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,440 52x52 white radius=26 corners=15
+stroke 86,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,376 52x52 white radius=26 corners=15
+stroke 86,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,312 52x52 white radius=26 corners=15
+stroke 86,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,632 52x52 white radius=26 corners=15
+stroke 150,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,568 52x52 white radius=26 corners=15
+stroke 150,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,504 52x52 white radius=26 corners=15
+stroke 150,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,440 52x52 white radius=26 corners=15
+stroke 150,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,376 52x52 white radius=26 corners=15
+stroke 150,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,312 52x52 white radius=26 corners=15
+stroke 150,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,632 52x52 black radius=26 corners=15
+fill_round 214,568 52x52 black radius=26 corners=15
+fill_round 214,504 52x52 white radius=26 corners=15
+stroke 214,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,440 52x52 white radius=26 corners=15
+stroke 214,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,376 52x52 white radius=26 corners=15
+stroke 214,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,312 52x52 white radius=26 corners=15
+stroke 214,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,632 52x52 black radius=26 corners=15
+fill_round 278,568 52x52 white radius=26 corners=15
+stroke 278,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,504 52x52 white radius=26 corners=15
+stroke 278,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,440 52x52 white radius=26 corners=15
+stroke 278,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,376 52x52 white radius=26 corners=15
+stroke 278,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,312 52x52 white radius=26 corners=15
+stroke 278,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,632 52x52 white radius=26 corners=15
+stroke 342,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,568 52x52 white radius=26 corners=15
+stroke 342,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,504 52x52 white radius=26 corners=15
+stroke 342,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,440 52x52 white radius=26 corners=15
+stroke 342,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,376 52x52 white radius=26 corners=15
+stroke 342,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,312 52x52 white radius=26 corners=15
+stroke 342,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,632 52x52 white radius=26 corners=15
+stroke 406,632 52x52 black width=4 radius=26 corners=15
+fill_round 406,568 52x52 white radius=26 corners=15
+stroke 406,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,504 52x52 white radius=26 corners=15
+stroke 406,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,440 52x52 white radius=26 corners=15
+stroke 406,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,376 52x52 white radius=26 corners=15
+stroke 406,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,312 52x52 white radius=26 corners=15
+stroke 406,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 232,586 16x16 white radius=8 corners=15
 button_hints "Menu\nDrop\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-fill_round 24,303 432x48 light-grey radius=12 corners=15
-stroke 24,303 432x48 black width=3 radius=12 corners=15
-text_box 24,303 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
-stroke 24,365 432x48 black width=2 radius=12 corners=15
-text_box 24,365 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-stroke 24,427 432x48 black width=2 radius=12 corners=15
-text_box 24,427 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,489 432x48 black width=2 radius=12 corners=15
-text_box 24,489 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+fill_round 24,274 432x68 light-grey radius=12 corners=15
+stroke 24,274 432x68 black width=3 radius=12 corners=15
+text_box 24,274 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,356 432x68 black width=2 radius=12 corners=15
+text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,520 432x68 black width=2 radius=12 corners=15
+text_box 24,520 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-stroke 24,303 432x48 black width=2 radius=12 corners=15
-text_box 24,303 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
-fill_round 24,365 432x48 light-grey radius=12 corners=15
-stroke 24,365 432x48 black width=3 radius=12 corners=15
-text_box 24,365 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-stroke 24,427 432x48 black width=2 radius=12 corners=15
-text_box 24,427 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,489 432x48 black width=2 radius=12 corners=15
-text_box 24,489 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+stroke 24,274 432x68 black width=2 radius=12 corners=15
+text_box 24,274 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+fill_round 24,356 432x68 light-grey radius=12 corners=15
+stroke 24,356 432x68 black width=3 radius=12 corners=15
+text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,520 432x68 black width=2 radius=12 corners=15
+text_box 24,520 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-text_box 0,48 480x44 "LIGHT TO DROP (OUTLINED)" font=body align=centre lines=2 flags=0
-stroke 13,230 454x432 black width=3 radius=0 corners=0
-fill 16,233 448x426 light-grey
-fill_round 32,238 32x32 white radius=16 corners=15
-stroke 32,238 32x32 black width=2 radius=16 corners=15
-fill_round 96,238 32x32 white radius=16 corners=15
-stroke 96,238 32x32 black width=2 radius=16 corners=15
-fill_round 160,238 32x32 white radius=16 corners=15
-stroke 160,238 32x32 black width=2 radius=16 corners=15
-fill_round 224,238 32x32 white radius=16 corners=15
-stroke 224,238 32x32 black width=2 radius=16 corners=15
-fill_round 288,238 32x32 white radius=16 corners=15
-stroke 288,238 32x32 black width=2 radius=16 corners=15
-fill_round 352,238 32x32 white radius=16 corners=15
-stroke 352,238 32x32 black width=2 radius=16 corners=15
-fill_round 416,238 32x32 white radius=16 corners=15
-stroke 416,238 32x32 black width=2 radius=16 corners=15
-fill 16,272 448x3 black
-fill_round 22,601 52x52 white radius=26 corners=15
-stroke 22,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,537 52x52 white radius=26 corners=15
-stroke 22,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,473 52x52 white radius=26 corners=15
-stroke 22,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,409 52x52 white radius=26 corners=15
-stroke 22,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,345 52x52 white radius=26 corners=15
-stroke 22,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,281 52x52 white radius=26 corners=15
-stroke 22,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,601 52x52 white radius=26 corners=15
-stroke 86,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,537 52x52 white radius=26 corners=15
-stroke 86,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,473 52x52 white radius=26 corners=15
-stroke 86,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,409 52x52 white radius=26 corners=15
-stroke 86,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,345 52x52 white radius=26 corners=15
-stroke 86,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,281 52x52 white radius=26 corners=15
-stroke 86,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,601 52x52 white radius=26 corners=15
-stroke 150,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,537 52x52 white radius=26 corners=15
-stroke 150,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,473 52x52 white radius=26 corners=15
-stroke 150,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,409 52x52 white radius=26 corners=15
-stroke 150,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,345 52x52 white radius=26 corners=15
-stroke 150,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,281 52x52 white radius=26 corners=15
-stroke 150,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,601 52x52 white radius=26 corners=15
-stroke 214,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,537 52x52 white radius=26 corners=15
-stroke 214,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,473 52x52 white radius=26 corners=15
-stroke 214,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,409 52x52 white radius=26 corners=15
-stroke 214,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,345 52x52 white radius=26 corners=15
-stroke 214,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,281 52x52 white radius=26 corners=15
-stroke 214,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,601 52x52 white radius=26 corners=15
-stroke 278,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,537 52x52 white radius=26 corners=15
-stroke 278,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,473 52x52 white radius=26 corners=15
-stroke 278,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,409 52x52 white radius=26 corners=15
-stroke 278,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,345 52x52 white radius=26 corners=15
-stroke 278,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,281 52x52 white radius=26 corners=15
-stroke 278,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,601 52x52 white radius=26 corners=15
-stroke 342,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,537 52x52 white radius=26 corners=15
-stroke 342,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,473 52x52 white radius=26 corners=15
-stroke 342,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,409 52x52 white radius=26 corners=15
-stroke 342,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,345 52x52 white radius=26 corners=15
-stroke 342,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,281 52x52 white radius=26 corners=15
-stroke 342,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,601 52x52 white radius=26 corners=15
-stroke 406,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,537 52x52 white radius=26 corners=15
-stroke 406,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,473 52x52 white radius=26 corners=15
-stroke 406,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,409 52x52 white radius=26 corners=15
-stroke 406,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,345 52x52 white radius=26 corners=15
-stroke 406,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,281 52x52 white radius=26 corners=15
-stroke 406,281 52x52 dark-grey width=1 radius=26 corners=15
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+text_box 0,71 480x84 "LIGHT TO DROP (OUTLINED)" font=body align=centre lines=2 flags=0
+stroke 13,261 454x432 black width=3 radius=0 corners=0
+fill 16,264 448x426 light-grey
+fill_round 32,269 32x32 white radius=16 corners=15
+stroke 32,269 32x32 black width=2 radius=16 corners=15
+fill_round 96,269 32x32 white radius=16 corners=15
+stroke 96,269 32x32 black width=2 radius=16 corners=15
+fill_round 160,269 32x32 white radius=16 corners=15
+stroke 160,269 32x32 black width=2 radius=16 corners=15
+fill_round 224,269 32x32 white radius=16 corners=15
+stroke 224,269 32x32 black width=2 radius=16 corners=15
+fill_round 288,269 32x32 white radius=16 corners=15
+stroke 288,269 32x32 black width=2 radius=16 corners=15
+fill_round 352,269 32x32 white radius=16 corners=15
+stroke 352,269 32x32 black width=2 radius=16 corners=15
+fill_round 416,269 32x32 white radius=16 corners=15
+stroke 416,269 32x32 black width=2 radius=16 corners=15
+fill 16,303 448x3 black
+fill_round 22,632 52x52 white radius=26 corners=15
+stroke 22,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,568 52x52 white radius=26 corners=15
+stroke 22,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,504 52x52 white radius=26 corners=15
+stroke 22,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,440 52x52 white radius=26 corners=15
+stroke 22,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,376 52x52 white radius=26 corners=15
+stroke 22,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,312 52x52 white radius=26 corners=15
+stroke 22,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,632 52x52 white radius=26 corners=15
+stroke 86,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,568 52x52 white radius=26 corners=15
+stroke 86,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,504 52x52 white radius=26 corners=15
+stroke 86,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,440 52x52 white radius=26 corners=15
+stroke 86,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,376 52x52 white radius=26 corners=15
+stroke 86,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,312 52x52 white radius=26 corners=15
+stroke 86,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,632 52x52 white radius=26 corners=15
+stroke 150,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,568 52x52 white radius=26 corners=15
+stroke 150,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,504 52x52 white radius=26 corners=15
+stroke 150,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,440 52x52 white radius=26 corners=15
+stroke 150,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,376 52x52 white radius=26 corners=15
+stroke 150,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,312 52x52 white radius=26 corners=15
+stroke 150,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,632 52x52 white radius=26 corners=15
+stroke 214,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,568 52x52 white radius=26 corners=15
+stroke 214,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,504 52x52 white radius=26 corners=15
+stroke 214,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,440 52x52 white radius=26 corners=15
+stroke 214,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,376 52x52 white radius=26 corners=15
+stroke 214,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,312 52x52 white radius=26 corners=15
+stroke 214,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,632 52x52 white radius=26 corners=15
+stroke 278,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,568 52x52 white radius=26 corners=15
+stroke 278,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,504 52x52 white radius=26 corners=15
+stroke 278,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,440 52x52 white radius=26 corners=15
+stroke 278,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,376 52x52 white radius=26 corners=15
+stroke 278,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,312 52x52 white radius=26 corners=15
+stroke 278,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,632 52x52 white radius=26 corners=15
+stroke 342,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,568 52x52 white radius=26 corners=15
+stroke 342,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,504 52x52 white radius=26 corners=15
+stroke 342,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,440 52x52 white radius=26 corners=15
+stroke 342,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,376 52x52 white radius=26 corners=15
+stroke 342,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,312 52x52 white radius=26 corners=15
+stroke 342,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,632 52x52 white radius=26 corners=15
+stroke 406,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,568 52x52 white radius=26 corners=15
+stroke 406,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,504 52x52 white radius=26 corners=15
+stroke 406,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,440 52x52 white radius=26 corners=15
+stroke 406,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,376 52x52 white radius=26 corners=15
+stroke 406,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,312 52x52 white radius=26 corners=15
+stroke 406,312 52x52 dark-grey width=1 radius=26 corners=15
 button_hints "Menu\nDrop\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-text_box 0,48 480x44 "DARK TO DROP (SOLID)" font=body align=centre lines=2 flags=0
-stroke 13,230 454x432 black width=3 radius=0 corners=0
-fill 16,233 448x426 light-grey
-fill_round 32,238 32x32 black radius=16 corners=15
-fill_round 96,238 32x32 black radius=16 corners=15
-fill_round 160,238 32x32 black radius=16 corners=15
-fill_round 224,238 32x32 black radius=16 corners=15
-fill_round 288,238 32x32 black radius=16 corners=15
-fill_round 352,238 32x32 black radius=16 corners=15
-fill_round 416,238 32x32 black radius=16 corners=15
-fill 16,272 448x3 black
-fill_round 22,601 52x52 white radius=26 corners=15
-stroke 22,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,537 52x52 white radius=26 corners=15
-stroke 22,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,473 52x52 white radius=26 corners=15
-stroke 22,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,409 52x52 white radius=26 corners=15
-stroke 22,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,345 52x52 white radius=26 corners=15
-stroke 22,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,281 52x52 white radius=26 corners=15
-stroke 22,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,601 52x52 white radius=26 corners=15
-stroke 86,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,537 52x52 white radius=26 corners=15
-stroke 86,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,473 52x52 white radius=26 corners=15
-stroke 86,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,409 52x52 white radius=26 corners=15
-stroke 86,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,345 52x52 white radius=26 corners=15
-stroke 86,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,281 52x52 white radius=26 corners=15
-stroke 86,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,601 52x52 white radius=26 corners=15
-stroke 150,601 52x52 black width=4 radius=26 corners=15
-fill_round 150,537 52x52 white radius=26 corners=15
-stroke 150,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,473 52x52 white radius=26 corners=15
-stroke 150,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,409 52x52 white radius=26 corners=15
-stroke 150,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,345 52x52 white radius=26 corners=15
-stroke 150,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,281 52x52 white radius=26 corners=15
-stroke 150,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,601 52x52 white radius=26 corners=15
-stroke 214,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,537 52x52 white radius=26 corners=15
-stroke 214,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,473 52x52 white radius=26 corners=15
-stroke 214,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,409 52x52 white radius=26 corners=15
-stroke 214,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,345 52x52 white radius=26 corners=15
-stroke 214,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,281 52x52 white radius=26 corners=15
-stroke 214,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,601 52x52 white radius=26 corners=15
-stroke 278,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,537 52x52 white radius=26 corners=15
-stroke 278,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,473 52x52 white radius=26 corners=15
-stroke 278,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,409 52x52 white radius=26 corners=15
-stroke 278,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,345 52x52 white radius=26 corners=15
-stroke 278,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,281 52x52 white radius=26 corners=15
-stroke 278,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,601 52x52 white radius=26 corners=15
-stroke 342,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,537 52x52 white radius=26 corners=15
-stroke 342,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,473 52x52 white radius=26 corners=15
-stroke 342,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,409 52x52 white radius=26 corners=15
-stroke 342,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,345 52x52 white radius=26 corners=15
-stroke 342,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,281 52x52 white radius=26 corners=15
-stroke 342,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,601 52x52 white radius=26 corners=15
-stroke 406,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,537 52x52 white radius=26 corners=15
-stroke 406,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,473 52x52 white radius=26 corners=15
-stroke 406,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,409 52x52 white radius=26 corners=15
-stroke 406,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,345 52x52 white radius=26 corners=15
-stroke 406,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,281 52x52 white radius=26 corners=15
-stroke 406,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 168,619 16x16 black radius=8 corners=15
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+text_box 0,71 480x84 "DARK TO DROP (SOLID)" font=body align=centre lines=2 flags=0
+stroke 13,261 454x432 black width=3 radius=0 corners=0
+fill 16,264 448x426 light-grey
+fill_round 32,269 32x32 black radius=16 corners=15
+fill_round 96,269 32x32 black radius=16 corners=15
+fill_round 160,269 32x32 black radius=16 corners=15
+fill_round 224,269 32x32 black radius=16 corners=15
+fill_round 288,269 32x32 black radius=16 corners=15
+fill_round 352,269 32x32 black radius=16 corners=15
+fill_round 416,269 32x32 black radius=16 corners=15
+fill 16,303 448x3 black
+fill_round 22,632 52x52 white radius=26 corners=15
+stroke 22,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,568 52x52 white radius=26 corners=15
+stroke 22,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,504 52x52 white radius=26 corners=15
+stroke 22,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,440 52x52 white radius=26 corners=15
+stroke 22,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,376 52x52 white radius=26 corners=15
+stroke 22,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,312 52x52 white radius=26 corners=15
+stroke 22,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,632 52x52 white radius=26 corners=15
+stroke 86,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,568 52x52 white radius=26 corners=15
+stroke 86,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,504 52x52 white radius=26 corners=15
+stroke 86,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,440 52x52 white radius=26 corners=15
+stroke 86,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,376 52x52 white radius=26 corners=15
+stroke 86,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,312 52x52 white radius=26 corners=15
+stroke 86,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,632 52x52 white radius=26 corners=15
+stroke 150,632 52x52 black width=4 radius=26 corners=15
+fill_round 150,568 52x52 white radius=26 corners=15
+stroke 150,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,504 52x52 white radius=26 corners=15
+stroke 150,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,440 52x52 white radius=26 corners=15
+stroke 150,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,376 52x52 white radius=26 corners=15
+stroke 150,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,312 52x52 white radius=26 corners=15
+stroke 150,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,632 52x52 white radius=26 corners=15
+stroke 214,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,568 52x52 white radius=26 corners=15
+stroke 214,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,504 52x52 white radius=26 corners=15
+stroke 214,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,440 52x52 white radius=26 corners=15
+stroke 214,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,376 52x52 white radius=26 corners=15
+stroke 214,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,312 52x52 white radius=26 corners=15
+stroke 214,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,632 52x52 white radius=26 corners=15
+stroke 278,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,568 52x52 white radius=26 corners=15
+stroke 278,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,504 52x52 white radius=26 corners=15
+stroke 278,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,440 52x52 white radius=26 corners=15
+stroke 278,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,376 52x52 white radius=26 corners=15
+stroke 278,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,312 52x52 white radius=26 corners=15
+stroke 278,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,632 52x52 white radius=26 corners=15
+stroke 342,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,568 52x52 white radius=26 corners=15
+stroke 342,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,504 52x52 white radius=26 corners=15
+stroke 342,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,440 52x52 white radius=26 corners=15
+stroke 342,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,376 52x52 white radius=26 corners=15
+stroke 342,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,312 52x52 white radius=26 corners=15
+stroke 342,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,632 52x52 white radius=26 corners=15
+stroke 406,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,568 52x52 white radius=26 corners=15
+stroke 406,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,504 52x52 white radius=26 corners=15
+stroke 406,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,440 52x52 white radius=26 corners=15
+stroke 406,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,376 52x52 white radius=26 corners=15
+stroke 406,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,312 52x52 white radius=26 corners=15
+stroke 406,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 168,650 16x16 black radius=8 corners=15
 button_hints "Menu\nDrop\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-text_box 0,48 480x44 "DARK TO DROP (SOLID)" font=body align=centre lines=2 flags=0
-stroke 13,230 454x432 black width=3 radius=0 corners=0
-fill 16,233 448x426 light-grey
-fill_round 32,238 32x32 black radius=16 corners=15
-fill_round 96,238 32x32 black radius=16 corners=15
-fill_round 160,238 32x32 black radius=16 corners=15
-fill_round 224,238 32x32 black radius=16 corners=15
-fill_round 288,238 32x32 black radius=16 corners=15
-fill_round 352,238 32x32 black radius=16 corners=15
-fill_round 416,238 32x32 black radius=16 corners=15
-fill 16,272 448x3 black
-fill_round 22,601 52x52 white radius=26 corners=15
-stroke 22,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,537 52x52 white radius=26 corners=15
-stroke 22,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,473 52x52 white radius=26 corners=15
-stroke 22,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,409 52x52 white radius=26 corners=15
-stroke 22,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,345 52x52 white radius=26 corners=15
-stroke 22,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,281 52x52 white radius=26 corners=15
-stroke 22,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,601 52x52 white radius=26 corners=15
-stroke 86,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,537 52x52 white radius=26 corners=15
-stroke 86,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,473 52x52 white radius=26 corners=15
-stroke 86,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,409 52x52 white radius=26 corners=15
-stroke 86,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,345 52x52 white radius=26 corners=15
-stroke 86,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,281 52x52 white radius=26 corners=15
-stroke 86,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,601 52x52 white radius=26 corners=15
-stroke 150,601 52x52 black width=4 radius=26 corners=15
-fill_round 150,537 52x52 white radius=26 corners=15
-stroke 150,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,473 52x52 white radius=26 corners=15
-stroke 150,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,409 52x52 white radius=26 corners=15
-stroke 150,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,345 52x52 white radius=26 corners=15
-stroke 150,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,281 52x52 white radius=26 corners=15
-stroke 150,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,601 52x52 white radius=26 corners=15
-stroke 214,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,537 52x52 white radius=26 corners=15
-stroke 214,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,473 52x52 white radius=26 corners=15
-stroke 214,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,409 52x52 white radius=26 corners=15
-stroke 214,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,345 52x52 white radius=26 corners=15
-stroke 214,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,281 52x52 white radius=26 corners=15
-stroke 214,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,601 52x52 white radius=26 corners=15
-stroke 278,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,537 52x52 white radius=26 corners=15
-stroke 278,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,473 52x52 white radius=26 corners=15
-stroke 278,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,409 52x52 white radius=26 corners=15
-stroke 278,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,345 52x52 white radius=26 corners=15
-stroke 278,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,281 52x52 white radius=26 corners=15
-stroke 278,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,601 52x52 white radius=26 corners=15
-stroke 342,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,537 52x52 white radius=26 corners=15
-stroke 342,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,473 52x52 white radius=26 corners=15
-stroke 342,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,409 52x52 white radius=26 corners=15
-stroke 342,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,345 52x52 white radius=26 corners=15
-stroke 342,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,281 52x52 white radius=26 corners=15
-stroke 342,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,601 52x52 white radius=26 corners=15
-stroke 406,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,537 52x52 white radius=26 corners=15
-stroke 406,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,473 52x52 white radius=26 corners=15
-stroke 406,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,409 52x52 white radius=26 corners=15
-stroke 406,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,345 52x52 white radius=26 corners=15
-stroke 406,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,281 52x52 white radius=26 corners=15
-stroke 406,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 168,619 16x16 black radius=8 corners=15
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+text_box 0,71 480x84 "DARK TO DROP (SOLID)" font=body align=centre lines=2 flags=0
+stroke 13,261 454x432 black width=3 radius=0 corners=0
+fill 16,264 448x426 light-grey
+fill_round 32,269 32x32 black radius=16 corners=15
+fill_round 96,269 32x32 black radius=16 corners=15
+fill_round 160,269 32x32 black radius=16 corners=15
+fill_round 224,269 32x32 black radius=16 corners=15
+fill_round 288,269 32x32 black radius=16 corners=15
+fill_round 352,269 32x32 black radius=16 corners=15
+fill_round 416,269 32x32 black radius=16 corners=15
+fill 16,303 448x3 black
+fill_round 22,632 52x52 white radius=26 corners=15
+stroke 22,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,568 52x52 white radius=26 corners=15
+stroke 22,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,504 52x52 white radius=26 corners=15
+stroke 22,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,440 52x52 white radius=26 corners=15
+stroke 22,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,376 52x52 white radius=26 corners=15
+stroke 22,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,312 52x52 white radius=26 corners=15
+stroke 22,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,632 52x52 white radius=26 corners=15
+stroke 86,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,568 52x52 white radius=26 corners=15
+stroke 86,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,504 52x52 white radius=26 corners=15
+stroke 86,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,440 52x52 white radius=26 corners=15
+stroke 86,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,376 52x52 white radius=26 corners=15
+stroke 86,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,312 52x52 white radius=26 corners=15
+stroke 86,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,632 52x52 white radius=26 corners=15
+stroke 150,632 52x52 black width=4 radius=26 corners=15
+fill_round 150,568 52x52 white radius=26 corners=15
+stroke 150,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,504 52x52 white radius=26 corners=15
+stroke 150,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,440 52x52 white radius=26 corners=15
+stroke 150,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,376 52x52 white radius=26 corners=15
+stroke 150,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,312 52x52 white radius=26 corners=15
+stroke 150,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,632 52x52 white radius=26 corners=15
+stroke 214,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,568 52x52 white radius=26 corners=15
+stroke 214,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,504 52x52 white radius=26 corners=15
+stroke 214,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,440 52x52 white radius=26 corners=15
+stroke 214,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,376 52x52 white radius=26 corners=15
+stroke 214,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,312 52x52 white radius=26 corners=15
+stroke 214,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,632 52x52 white radius=26 corners=15
+stroke 278,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,568 52x52 white radius=26 corners=15
+stroke 278,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,504 52x52 white radius=26 corners=15
+stroke 278,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,440 52x52 white radius=26 corners=15
+stroke 278,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,376 52x52 white radius=26 corners=15
+stroke 278,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,312 52x52 white radius=26 corners=15
+stroke 278,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,632 52x52 white radius=26 corners=15
+stroke 342,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,568 52x52 white radius=26 corners=15
+stroke 342,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,504 52x52 white radius=26 corners=15
+stroke 342,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,440 52x52 white radius=26 corners=15
+stroke 342,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,376 52x52 white radius=26 corners=15
+stroke 342,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,312 52x52 white radius=26 corners=15
+stroke 342,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,632 52x52 white radius=26 corners=15
+stroke 406,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,568 52x52 white radius=26 corners=15
+stroke 406,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,504 52x52 white radius=26 corners=15
+stroke 406,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,440 52x52 white radius=26 corners=15
+stroke 406,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,376 52x52 white radius=26 corners=15
+stroke 406,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,312 52x52 white radius=26 corners=15
+stroke 406,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 168,650 16x16 black radius=8 corners=15
 button_hints "Menu\nDrop\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-text_box 0,48 480x44 "LIGHT TO DROP (OUTLINED)" font=body align=centre lines=2 flags=0
-stroke 13,230 454x432 black width=3 radius=0 corners=0
-fill 16,233 448x426 light-grey
-fill_round 32,238 32x32 white radius=16 corners=15
-stroke 32,238 32x32 black width=2 radius=16 corners=15
-fill_round 96,238 32x32 white radius=16 corners=15
-stroke 96,238 32x32 black width=2 radius=16 corners=15
-fill_round 160,238 32x32 white radius=16 corners=15
-stroke 160,238 32x32 black width=2 radius=16 corners=15
-fill_round 224,238 32x32 white radius=16 corners=15
-stroke 224,238 32x32 black width=2 radius=16 corners=15
-fill_round 288,238 32x32 white radius=16 corners=15
-stroke 288,238 32x32 black width=2 radius=16 corners=15
-fill_round 352,238 32x32 white radius=16 corners=15
-stroke 352,238 32x32 black width=2 radius=16 corners=15
-fill_round 416,238 32x32 white radius=16 corners=15
-stroke 416,238 32x32 black width=2 radius=16 corners=15
-fill 16,272 448x3 black
-fill_round 22,601 52x52 white radius=26 corners=15
-stroke 22,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,537 52x52 white radius=26 corners=15
-stroke 22,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,473 52x52 white radius=26 corners=15
-stroke 22,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,409 52x52 white radius=26 corners=15
-stroke 22,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,345 52x52 white radius=26 corners=15
-stroke 22,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 22,281 52x52 white radius=26 corners=15
-stroke 22,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,601 52x52 white radius=26 corners=15
-stroke 86,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,537 52x52 white radius=26 corners=15
-stroke 86,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,473 52x52 white radius=26 corners=15
-stroke 86,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,409 52x52 white radius=26 corners=15
-stroke 86,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,345 52x52 white radius=26 corners=15
-stroke 86,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 86,281 52x52 white radius=26 corners=15
-stroke 86,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,601 52x52 white radius=26 corners=15
-stroke 150,601 52x52 black width=4 radius=26 corners=15
-fill_round 150,537 52x52 white radius=26 corners=15
-stroke 150,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,473 52x52 white radius=26 corners=15
-stroke 150,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,409 52x52 white radius=26 corners=15
-stroke 150,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,345 52x52 white radius=26 corners=15
-stroke 150,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 150,281 52x52 white radius=26 corners=15
-stroke 150,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,601 52x52 black radius=26 corners=15
-fill_round 214,537 52x52 white radius=26 corners=15
-stroke 214,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,473 52x52 white radius=26 corners=15
-stroke 214,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,409 52x52 white radius=26 corners=15
-stroke 214,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,345 52x52 white radius=26 corners=15
-stroke 214,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 214,281 52x52 white radius=26 corners=15
-stroke 214,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,601 52x52 white radius=26 corners=15
-stroke 278,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,537 52x52 white radius=26 corners=15
-stroke 278,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,473 52x52 white radius=26 corners=15
-stroke 278,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,409 52x52 white radius=26 corners=15
-stroke 278,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,345 52x52 white radius=26 corners=15
-stroke 278,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 278,281 52x52 white radius=26 corners=15
-stroke 278,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,601 52x52 white radius=26 corners=15
-stroke 342,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,537 52x52 white radius=26 corners=15
-stroke 342,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,473 52x52 white radius=26 corners=15
-stroke 342,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,409 52x52 white radius=26 corners=15
-stroke 342,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,345 52x52 white radius=26 corners=15
-stroke 342,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 342,281 52x52 white radius=26 corners=15
-stroke 342,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,601 52x52 white radius=26 corners=15
-stroke 406,601 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,537 52x52 white radius=26 corners=15
-stroke 406,537 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,473 52x52 white radius=26 corners=15
-stroke 406,473 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,409 52x52 white radius=26 corners=15
-stroke 406,409 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,345 52x52 white radius=26 corners=15
-stroke 406,345 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 406,281 52x52 white radius=26 corners=15
-stroke 406,281 52x52 dark-grey width=1 radius=26 corners=15
-fill_round 232,619 16x16 white radius=8 corners=15
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+text_box 0,71 480x84 "LIGHT TO DROP (OUTLINED)" font=body align=centre lines=2 flags=0
+stroke 13,261 454x432 black width=3 radius=0 corners=0
+fill 16,264 448x426 light-grey
+fill_round 32,269 32x32 white radius=16 corners=15
+stroke 32,269 32x32 black width=2 radius=16 corners=15
+fill_round 96,269 32x32 white radius=16 corners=15
+stroke 96,269 32x32 black width=2 radius=16 corners=15
+fill_round 160,269 32x32 white radius=16 corners=15
+stroke 160,269 32x32 black width=2 radius=16 corners=15
+fill_round 224,269 32x32 white radius=16 corners=15
+stroke 224,269 32x32 black width=2 radius=16 corners=15
+fill_round 288,269 32x32 white radius=16 corners=15
+stroke 288,269 32x32 black width=2 radius=16 corners=15
+fill_round 352,269 32x32 white radius=16 corners=15
+stroke 352,269 32x32 black width=2 radius=16 corners=15
+fill_round 416,269 32x32 white radius=16 corners=15
+stroke 416,269 32x32 black width=2 radius=16 corners=15
+fill 16,303 448x3 black
+fill_round 22,632 52x52 white radius=26 corners=15
+stroke 22,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,568 52x52 white radius=26 corners=15
+stroke 22,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,504 52x52 white radius=26 corners=15
+stroke 22,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,440 52x52 white radius=26 corners=15
+stroke 22,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,376 52x52 white radius=26 corners=15
+stroke 22,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 22,312 52x52 white radius=26 corners=15
+stroke 22,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,632 52x52 white radius=26 corners=15
+stroke 86,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,568 52x52 white radius=26 corners=15
+stroke 86,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,504 52x52 white radius=26 corners=15
+stroke 86,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,440 52x52 white radius=26 corners=15
+stroke 86,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,376 52x52 white radius=26 corners=15
+stroke 86,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 86,312 52x52 white radius=26 corners=15
+stroke 86,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,632 52x52 white radius=26 corners=15
+stroke 150,632 52x52 black width=4 radius=26 corners=15
+fill_round 150,568 52x52 white radius=26 corners=15
+stroke 150,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,504 52x52 white radius=26 corners=15
+stroke 150,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,440 52x52 white radius=26 corners=15
+stroke 150,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,376 52x52 white radius=26 corners=15
+stroke 150,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 150,312 52x52 white radius=26 corners=15
+stroke 150,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,632 52x52 black radius=26 corners=15
+fill_round 214,568 52x52 white radius=26 corners=15
+stroke 214,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,504 52x52 white radius=26 corners=15
+stroke 214,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,440 52x52 white radius=26 corners=15
+stroke 214,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,376 52x52 white radius=26 corners=15
+stroke 214,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 214,312 52x52 white radius=26 corners=15
+stroke 214,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,632 52x52 white radius=26 corners=15
+stroke 278,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,568 52x52 white radius=26 corners=15
+stroke 278,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,504 52x52 white radius=26 corners=15
+stroke 278,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,440 52x52 white radius=26 corners=15
+stroke 278,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,376 52x52 white radius=26 corners=15
+stroke 278,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 278,312 52x52 white radius=26 corners=15
+stroke 278,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,632 52x52 white radius=26 corners=15
+stroke 342,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,568 52x52 white radius=26 corners=15
+stroke 342,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,504 52x52 white radius=26 corners=15
+stroke 342,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,440 52x52 white radius=26 corners=15
+stroke 342,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,376 52x52 white radius=26 corners=15
+stroke 342,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 342,312 52x52 white radius=26 corners=15
+stroke 342,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,632 52x52 white radius=26 corners=15
+stroke 406,632 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,568 52x52 white radius=26 corners=15
+stroke 406,568 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,504 52x52 white radius=26 corners=15
+stroke 406,504 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,440 52x52 white radius=26 corners=15
+stroke 406,440 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,376 52x52 white radius=26 corners=15
+stroke 406,376 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 406,312 52x52 white radius=26 corners=15
+stroke 406,312 52x52 dark-grey width=1 radius=26 corners=15
+fill_round 232,650 16x16 white radius=8 corners=15
 button_hints "Menu\nDrop\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-stroke 24,303 432x48 black width=2 radius=12 corners=15
-text_box 24,303 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
-fill_round 24,365 432x48 light-grey radius=12 corners=15
-stroke 24,365 432x48 black width=3 radius=12 corners=15
-text_box 24,365 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-stroke 24,427 432x48 black width=2 radius=12 corners=15
-text_box 24,427 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,489 432x48 black width=2 radius=12 corners=15
-text_box 24,489 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+stroke 24,274 432x68 black width=2 radius=12 corners=15
+text_box 24,274 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+fill_round 24,356 432x68 light-grey radius=12 corners=15
+stroke 24,356 432x68 black width=3 radius=12 corners=15
+text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,520 432x68 black width=2 radius=12 corners=15
+text_box 24,520 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-stroke 24,303 432x48 black width=2 radius=12 corners=15
-text_box 24,303 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
-stroke 24,365 432x48 black width=2 radius=12 corners=15
-text_box 24,365 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-fill_round 24,427 432x48 light-grey radius=12 corners=15
-stroke 24,427 432x48 black width=3 radius=12 corners=15
-text_box 24,427 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,489 432x48 black width=2 radius=12 corners=15
-text_box 24,489 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+stroke 24,274 432x68 black width=2 radius=12 corners=15
+text_box 24,274 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,356 432x68 black width=2 radius=12 corners=15
+text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+fill_round 24,438 432x68 light-grey radius=12 corners=15
+stroke 24,438 432x68 black width=3 radius=12 corners=15
+text_box 24,438 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,520 432x68 black width=2 radius=12 corners=15
+text_box 24,520 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-stroke 24,303 432x48 black width=2 radius=12 corners=15
-text_box 24,303 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
-stroke 24,365 432x48 black width=2 radius=12 corners=15
-text_box 24,365 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-fill_round 24,427 432x48 light-grey radius=12 corners=15
-stroke 24,427 432x48 black width=3 radius=12 corners=15
-text_box 24,427 432x48 "LEVEL: HARD" font=body align=centre lines=1 flags=1
-stroke 24,489 432x48 black width=2 radius=12 corners=15
-text_box 24,489 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+stroke 24,274 432x68 black width=2 radius=12 corners=15
+text_box 24,274 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,356 432x68 black width=2 radius=12 corners=15
+text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+fill_round 24,438 432x68 light-grey radius=12 corners=15
+stroke 24,438 432x68 black width=3 radius=12 corners=15
+text_box 24,438 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
+stroke 24,520 432x68 black width=2 radius=12 corners=15
+text_box 24,520 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-stroke 24,303 432x48 black width=2 radius=12 corners=15
-text_box 24,303 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
-stroke 24,365 432x48 black width=2 radius=12 corners=15
-text_box 24,365 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-stroke 24,427 432x48 black width=2 radius=12 corners=15
-text_box 24,427 432x48 "LEVEL: HARD" font=body align=centre lines=1 flags=1
-fill_round 24,489 432x48 light-grey radius=12 corners=15
-stroke 24,489 432x48 black width=3 radius=12 corners=15
-text_box 24,489 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+stroke 24,274 432x68 black width=2 radius=12 corners=15
+text_box 24,274 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,356 432x68 black width=2 radius=12 corners=15
+text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
+fill_round 24,520 432x68 light-grey radius=12 corners=15
+stroke 24,520 432x68 black width=3 radius=12 corners=15
+text_box 24,520 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,68 432x664 "DROP A DISC INTO A COLUMN: TAP THE COLUMN, OR MOVE THE FRAME WITH PREV AND NEXT AND PRESS SELECT." font=body align=centre lines=12 flags=0
+text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,91 432x641 "DROP A DISC INTO A COLUMN: TAP THE COLUMN, OR MOVE THE FRAME WITH PREV AND NEXT AND PRESS SELECT." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "1 / 4" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,68 432x664 "FOUR OF YOUR DISCS IN A LINE WINS: ACROSS, UP, OR ON EITHER DIAGONAL." font=body align=centre lines=12 flags=0
+text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,91 432x641 "FOUR OF YOUR DISCS IN A LINE WINS: ACROSS, UP, OR ON EITHER DIAGONAL." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "2 / 4" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,68 432x664 "A FULL COLUMN SHOWS A DIMMED SLOT AND TAKES NO MORE DISCS. A FULL BOARD WITH NO LINE IS A DRAW." font=body align=centre lines=12 flags=0
+text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,91 432x641 "A FULL COLUMN SHOWS A DIMMED SLOT AND TAKES NO MORE DISCS. A FULL BOARD WITH NO LINE IS A DRAW." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "3 / 4" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,68 432x664 "DARK DISCS ARE SOLID, LIGHT DISCS ARE OUTLINED. A DOT MARKS THE LAST DISC AND A LINE MARKS THE WINNING FOUR." font=body align=centre lines=12 flags=0
+text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,91 432x641 "DARK DISCS ARE SOLID, LIGHT DISCS ARE OUTLINED. A DOT MARKS THE LAST DISC AND A LINE MARKS THE WINNING FOUR." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "4 / 4" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
-text_box 0,12 480x28 "CONNECT FOUR" font=title align=centre lines=1 flags=0
-stroke 24,303 432x48 black width=2 radius=12 corners=15
-text_box 24,303 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
-stroke 24,365 432x48 black width=2 radius=12 corners=15
-text_box 24,365 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-stroke 24,427 432x48 black width=2 radius=12 corners=15
-text_box 24,427 432x48 "LEVEL: HARD" font=body align=centre lines=1 flags=1
-fill_round 24,489 432x48 light-grey radius=12 corners=15
-stroke 24,489 432x48 black width=3 radius=12 corners=15
-text_box 24,489 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "CONNECT FOUR" font=title align=centre lines=1 flags=0
+stroke 24,274 432x68 black width=2 radius=12 corners=15
+text_box 24,274 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,356 432x68 black width=2 radius=12 corners=15
+text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
+fill_round 24,520 432x68 light-grey radius=12 corners=15
+stroke 24,520 432x68 black width=3 radius=12 corners=15
+text_box 24,520 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 exit 0

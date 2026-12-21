@@ -2,7 +2,7 @@
   "title": "Dot to Dot",
   "description": "Join the numbered dots in order to reveal a hidden animal picture. Three levels with 10, 20 or 40 dots.",
   "id": "io.github.hakarune.crossdeck.dottodot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "requires": ["buttons"],
   "tags": ["game", "kids"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/dottodot",

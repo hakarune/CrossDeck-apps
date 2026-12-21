@@ -2,7 +2,7 @@
   "title": "Go Fish",
   "description": "Ask for a picture you hold and go again when you get it. Go Fish from the pond, lay down pairs, and face the device on three memory levels.",
   "id": "io.github.hakarune.crossdeck.gofish",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "requires": ["buttons"],
   "tags": ["game", "kids"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/gofish",

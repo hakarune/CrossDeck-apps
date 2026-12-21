@@ -263,11 +263,6 @@ void drawCardFace(const ui::Rect& r, const uint8_t card, const int visibleW, con
   }
 }
 
-void drawMiniBack(const ui::Rect& r, const bool inverted) {
-  roundFill(r, inverted ? DSN_COLOR_WHITE : DSN_COLOR_DARK_GRAY, 3);
-  ui::frame(r, DSN_COLOR_BLACK, 1, 3);
-}
-
 int handCardW() { return ui::width() < 440 ? 66 : 76; }
 int handCardH() { return handCardW() * 142 / 100; }
 
@@ -656,25 +651,23 @@ void drawSidePlaque(const ui::Rect& r, const hearts::Seat seat) {
   roundFill(r, invert ? DSN_COLOR_BLACK : DSN_COLOR_WHITE, 8);
   ui::frame(r, DSN_COLOR_BLACK, invert ? 0 : 1, 8);
   const uint8_t flags = invert ? DSN_TEXT_INVERTED : 0;
-  ui::text(ui::Rect{r.x + 2, r.y + 4, r.w - 4, 22}, seatName(seat), DSN_FONT_BODY, DSN_ALIGN_CENTER, 1,
+  ui::text(ui::Rect{r.x + 2, r.y + 6, r.w - 4, 26}, seatName(seat), DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1,
            static_cast<uint8_t>(flags | DSN_TEXT_BOLD));
-  const int miniW = 14;
-  const int miniH = 20;
-  const int step = 7;
-  const int span = miniW + step * 4;
-  const int bx = r.x + (r.w - span) / 2;
-  for (int k = 0; k < 5; ++k) {
-    drawMiniBack(ui::Rect{bx + k * step, r.y + 28, miniW, miniH}, invert);
-  }
+  // The narrow plaque holds four short lines: the hand still held, what this
+  // hand has taken, and the running total.
+  const int line = ui::lineHeight(DSN_FONT_SMALL);
+  int y = r.y + 34;
   ui::Str<24> cards;
-  cards.add(G().hands[s].count).add(" CARDS");
-  ui::text(ui::Rect{r.x + 2, r.y + 51, r.w - 4, 16}, cards.c_str(), DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1, flags);
+  cards.add("HAS ").add(G().hands[s].count);
+  ui::text(ui::Rect{r.x + 2, y, r.w - 4, line}, cards.c_str(), DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1, flags);
+  y += line;
   ui::Str<24> hand;
-  hand.add("TAKEN ").add(taken);
-  ui::text(ui::Rect{r.x + 2, r.y + 68, r.w - 4, 16}, hand.c_str(), DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1, flags);
+  hand.add("NOW ").add(taken);
+  ui::text(ui::Rect{r.x + 2, y, r.w - 4, line}, hand.c_str(), DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1, flags);
+  y += line;
   ui::Str<24> tot;
-  tot.add("TOTAL ").add(total);
-  ui::text(ui::Rect{r.x + 2, r.y + 87, r.w - 4, 22}, tot.c_str(), DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1,
+  tot.add("ALL ").add(total);
+  ui::text(ui::Rect{r.x + 2, y, r.w - 4, line}, tot.c_str(), DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1,
            static_cast<uint8_t>(flags | DSN_TEXT_BOLD));
 }
 
@@ -727,7 +720,7 @@ void drawPassPanel(const ui::Rect& panel) {
       drawCardFace(slot, chosen[i], slot.w, 0);
     }
   }
-  ui::text(ui::Rect{panel.x + 8, panel.y + 164, panel.w - 16, 18}, "TAP A CHOSEN CARD TO TAKE IT BACK",
+  ui::text(ui::Rect{panel.x + 8, panel.y + 164, panel.w - 16, 18}, ui::say("TAP ONE TO UNPICK IT", "PICK IT AGAIN TO UNDO"),
            DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1, 0);
 }
 
@@ -850,7 +843,7 @@ void drawPlay() {
   if (G().phase == hearts::Phase::Passing) {
     ui::Str<24> line;
     line.add("PICKED ").add(pickedCount).add(" OF 3");
-    ui::text(ui::Rect{16, southBarY + 8, 200, lhBody + 2}, line.c_str(), DSN_FONT_BODY, DSN_ALIGN_LEFT, 1,
+    ui::text(ui::Rect{16, southBarY + 8, W - 32 - 156, lhBody + 2}, line.c_str(), DSN_FONT_BODY, DSN_ALIGN_LEFT, 1,
              DSN_TEXT_BOLD);
     const int bw = 140;
     const int bh = 38;
@@ -1070,7 +1063,7 @@ void drawScore() {
   ui::frame(go, DSN_COLOR_BLACK, 3, 10);
   ui::text(go, gameOver ? "PLAY AGAIN" : "NEXT HAND", DSN_FONT_BODY, DSN_ALIGN_CENTER, 1, DSN_TEXT_BOLD);
   scoreNextHit = toHit(go);
-  ui::text(ui::Rect{m + 226, footY, W - m - (m + 226), footH}, "LOWEST WINS. FIRST TO 100 ENDS IT", DSN_FONT_SMALL,
+  ui::text(ui::Rect{m + 226, footY, W - m - (m + 226), footH}, "LOWEST WINS AT 100", DSN_FONT_SMALL,
            DSN_ALIGN_RIGHT, 2, 0);
   ui::hints("Menu\nNext\n\n");
   dsn_refresh();

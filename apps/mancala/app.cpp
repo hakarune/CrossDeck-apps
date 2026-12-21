@@ -312,7 +312,7 @@ void buildStatus(ui::Str<128>& out) {
     } else if (took) {
       out.add(g.lastMover == 0 ? "P1" : "P2").add(" TOOK ").add(g.lastTaken).add(". PLAYER ").add(who).add(" TO MOVE");
     } else {
-      out.add("PLAYER ").add(who).add(": TAP A PIT");
+      out.add("PLAYER ").add(who).add(ui::say(": TAP A PIT", ": PICK A PIT"));
     }
     return;
   }
@@ -327,7 +327,7 @@ void buildStatus(ui::Str<128>& out) {
   } else if (deviceLast && !again) {
     out.add("DEVICE MOVED. ");
   }
-  out.add("YOUR TURN: TAP A PIT");
+  out.add(ui::say("YOUR TURN: TAP A PIT", "YOUR TURN: PICK A PIT"));
 }
 
 void drawPlay() {

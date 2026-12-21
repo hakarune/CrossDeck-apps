@@ -1,5 +1,5 @@
 # Builds every CrossDeck app with the RISC-V compiler from CrossDeck's runtime SDK.
-# Usage: make [CROSSDECK=../CrossDeck] [test|test-logic|test-screens|packages|clean]
+# Usage: make [CROSSDECK=../CrossDeck] [test|test-logic|test-screens|test-layout|packages|clean]
 
 CROSSDECK ?= ../CrossDeck
 SDK ?= $(CROSSDECK)/runtime/sdk
@@ -68,6 +68,10 @@ test-screens: all
 
 test: test-logic test-screens
 
+# Not part of test: it takes minutes.
+test-layout: all
+	$(PYTHON) tools/check_layout.py --runner "$(DECK_RUN)" --crossdeck "$(CROSSDECK)" --build build
+
 # Remakes Sudoku's puzzle bank with its own generator (see apps/sudoku/bank.h).
 sudoku-bank:
 	@mkdir -p build/tools
@@ -85,4 +89,4 @@ pages:
 clean:
 	rm -rf build dist
 
-.PHONY: all test test-logic test-screens packages pages sudoku-bank clean
+.PHONY: all test test-logic test-screens test-layout packages pages sudoku-bank clean

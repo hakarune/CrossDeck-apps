@@ -1,287 +1,257 @@
 clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-fill_round 24,305 432x48 light-grey radius=12 corners=15
-stroke 24,305 432x48 black width=3 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,367 432x48 black width=2 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: 6 PAIRS" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "OLD MAID" font=title align=centre lines=1 flags=0
+fill_round 24,276 432x68 light-grey radius=12 corners=15
+stroke 24,276 432x68 black width=3 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: 6 PAIRS" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-stroke 24,305 432x48 black width=2 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,367 432x48 black width=2 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: 6 PAIRS" font=body align=centre lines=1 flags=1
-fill_round 24,491 432x48 light-grey radius=12 corners=15
-stroke 24,491 432x48 black width=3 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "OLD MAID" font=title align=centre lines=1 flags=0
+stroke 24,276 432x68 black width=2 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: 6 PAIRS" font=body align=centre lines=1 flags=1
+fill_round 24,522 432x68 light-grey radius=12 corners=15
+stroke 24,522 432x68 black width=3 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,72 432x660 "THERE ARE TWO OF EVERY PICTURE, AND ONE OLD MAID. PAIRS GO DOWN BY THEMSELVES." font=body align=centre lines=12 flags=0
+text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,95 432x637 "THERE ARE TWO OF EVERY PICTURE, AND ONE OLD MAID. PAIRS GO DOWN BY THEMSELVES." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "1 / 4" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-stroke 24,305 432x48 black width=2 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,367 432x48 black width=2 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: 6 PAIRS" font=body align=centre lines=1 flags=1
-fill_round 24,491 432x48 light-grey radius=12 corners=15
-stroke 24,491 432x48 black width=3 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "OLD MAID" font=title align=centre lines=1 flags=0
+stroke 24,276 432x68 black width=2 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: 6 PAIRS" font=body align=centre lines=1 flags=1
+fill_round 24,522 432x68 light-grey radius=12 corners=15
+stroke 24,522 432x68 black width=3 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-fill_round 24,305 432x48 light-grey radius=12 corners=15
-stroke 24,305 432x48 black width=3 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,367 432x48 black width=2 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: 6 PAIRS" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "OLD MAID" font=title align=centre lines=1 flags=0
+fill_round 24,276 432x68 light-grey radius=12 corners=15
+stroke 24,276 432x68 black width=3 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: 6 PAIRS" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP ONE OF THE DEVICE'S CARDS TO TAKE IT." font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
-text_box 24,195 432x20 "THE DEVICE: 2 CARDS" font=small align=centre lines=1 flags=1
-text_box 24,503 432x20 "YOU: 2 PAIRS DOWN" font=small align=centre lines=1 flags=1
-fill 160,435 160x2 light-grey
-fill 182,219 54x72 white
-bitmap 186,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 182,219 54x72 black width=2 radius=0 corners=0
-fill 244,219 54x72 white
-bitmap 248,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 244,219 54x72 black width=2 radius=0 corners=0
-fill 151,527 54x72 white
-stroke 151,527 54x72 black width=2 radius=0 corners=0
-bitmap 156,541 44x44 80x80 format=1 mode=1 color=black rotation=0
-fill 213,527 54x72 white
-stroke 213,527 54x72 black width=2 radius=0 corners=0
-bitmap 218,541 44x44 80x80 format=1 mode=1 color=black rotation=0
-fill 275,527 54x72 white
-stroke 275,527 54x72 black width=2 radius=0 corners=0
-bitmap 280,541 44x44 80x80 format=1 mode=1 color=black rotation=0
+text_box 0,12 480x51 "OLD MAID" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP ONE OF THE DEVICE'S CARDS TO TAKE IT." font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,250 432x25 "THE DEVICE: 2 CARDS" font=small align=centre lines=1 flags=1
+text_box 24,506 432x25 "YOU: 2 PAIRS DOWN" font=small align=centre lines=1 flags=1
+fill 160,466 160x2 light-grey
+fill 182,276 54x72 white
+bitmap 186,279 45x66 64x92 format=1 mode=1 color=black rotation=0
+stroke 182,276 54x72 black width=2 radius=0 corners=0
+fill 244,276 54x72 white
+bitmap 248,279 45x66 64x92 format=1 mode=1 color=black rotation=0
+stroke 244,276 54x72 black width=2 radius=0 corners=0
+fill 151,532 54x72 white
+stroke 151,532 54x72 black width=2 radius=0 corners=0
+bitmap 156,546 44x44 80x80 format=1 mode=1 color=black rotation=0
+fill 213,532 54x72 white
+stroke 213,532 54x72 black width=2 radius=0 corners=0
+bitmap 218,546 44x44 80x80 format=1 mode=1 color=black rotation=0
+fill 275,532 54x72 white
+stroke 275,532 54x72 black width=2 radius=0 corners=0
+bitmap 280,546 44x44 80x80 format=1 mode=1 color=black rotation=0
 button_hints "Menu\nTake\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-text_box 24,366 432x56 "THE DEVICE WINS" font=title align=centre lines=2 flags=0
-text_box 24,430 432x60 "YOU HAD THE OLD MAID" font=body align=centre lines=3 flags=0
+text_box 0,12 480x51 "OLD MAID" font=title align=centre lines=1 flags=0
+fill_round 24,276 432x68 light-grey radius=12 corners=15
+stroke 24,276 432x68 black width=3 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: 6 PAIRS" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x51 "OLD MAID" font=title align=centre lines=1 flags=0
+stroke 24,276 432x68 black width=2 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,358 432x68 light-grey radius=12 corners=15
+stroke 24,358 432x68 black width=3 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: 6 PAIRS" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x51 "OLD MAID" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 1 GOES FIRST. TAP ONE OF THEIR CARDS." font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 1'S TURN" font=small align=centre lines=1 flags=3
+text_box 24,250 432x25 "PLAYER 2: 2 CARDS" font=small align=centre lines=1 flags=1
+text_box 24,506 432x25 "PLAYER 1: 3 PAIRS DOWN" font=small align=centre lines=1 flags=1
+fill 160,466 160x2 light-grey
+fill 182,276 54x72 white
+bitmap 186,279 45x66 64x92 format=1 mode=1 color=black rotation=0
+stroke 182,276 54x72 black width=2 radius=0 corners=0
+fill 244,276 54x72 white
+bitmap 248,279 45x66 64x92 format=1 mode=1 color=black rotation=0
+stroke 244,276 54x72 black width=2 radius=0 corners=0
+fill 213,532 54x72 white
+stroke 213,532 54x72 black width=2 radius=0 corners=0
+bitmap 218,546 44x44 80x80 format=1 mode=1 color=black rotation=0
+button_hints "Menu\nTake\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x51 "OLD MAID" font=title align=centre lines=1 flags=0
+text_box 24,331 432x102 "PLAYER 1 WINS!" font=title align=centre lines=2 flags=0
+text_box 24,441 432x120 "PLAYER 2 HAD THE OLD MAID" font=body align=centre lines=3 flags=0
 button_hints "Menu\nAgain\n\n"
 refresh
 clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-fill_round 24,305 432x48 light-grey radius=12 corners=15
-stroke 24,305 432x48 black width=3 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,367 432x48 black width=2 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: 6 PAIRS" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-button_hints "Exit\nSelect\nUp\nDown"
-refresh
-clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-stroke 24,305 432x48 black width=2 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,367 432x48 light-grey radius=12 corners=15
-stroke 24,367 432x48 black width=3 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: 6 PAIRS" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-button_hints "Exit\nSelect\nUp\nDown"
-refresh
-clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 1 GOES FIRST. TAP ONE OF THEIR CARDS." font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 1'S TURN" font=body align=centre lines=1 flags=3
-text_box 24,195 432x20 "PLAYER 2: 4 CARDS" font=small align=centre lines=1 flags=1
-text_box 24,503 432x20 "PLAYER 1: 2 PAIRS DOWN" font=small align=centre lines=1 flags=1
-fill 160,435 160x2 light-grey
-fill 120,219 54x72 white
-bitmap 124,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 120,219 54x72 black width=2 radius=0 corners=0
-fill 182,219 54x72 white
-bitmap 186,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 182,219 54x72 black width=2 radius=0 corners=0
-fill 244,219 54x72 white
-bitmap 248,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 244,219 54x72 black width=2 radius=0 corners=0
-fill 306,219 54x72 white
-bitmap 310,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 306,219 54x72 black width=2 radius=0 corners=0
-fill 151,527 54x72 white
-stroke 151,527 54x72 black width=2 radius=0 corners=0
-bitmap 156,541 44x44 80x80 format=1 mode=1 color=black rotation=0
-fill 213,527 54x72 white
-stroke 213,527 54x72 black width=2 radius=0 corners=0
-bitmap 218,541 44x44 80x80 format=1 mode=1 color=black rotation=0
-fill 275,527 54x72 white
-stroke 275,527 54x72 black width=2 radius=0 corners=0
-bitmap 280,541 44x44 80x80 format=1 mode=1 color=black rotation=0
+text_box 0,12 480x51 "OLD MAID" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 1 GOES FIRST. TAP ONE OF THEIR CARDS." font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 1'S TURN" font=small align=centre lines=1 flags=3
+text_box 24,250 432x25 "PLAYER 2: 4 CARDS" font=small align=centre lines=1 flags=1
+text_box 24,506 432x25 "PLAYER 1: 1 PAIRS DOWN" font=small align=centre lines=1 flags=1
+fill 160,466 160x2 light-grey
+fill 120,276 54x72 white
+bitmap 124,279 45x66 64x92 format=1 mode=1 color=black rotation=0
+stroke 120,276 54x72 black width=2 radius=0 corners=0
+fill 182,276 54x72 white
+bitmap 186,279 45x66 64x92 format=1 mode=1 color=black rotation=0
+stroke 182,276 54x72 black width=2 radius=0 corners=0
+fill 244,276 54x72 white
+bitmap 248,279 45x66 64x92 format=1 mode=1 color=black rotation=0
+stroke 244,276 54x72 black width=2 radius=0 corners=0
+fill 306,276 54x72 white
+bitmap 310,279 45x66 64x92 format=1 mode=1 color=black rotation=0
+stroke 306,276 54x72 black width=2 radius=0 corners=0
+fill 89,532 54x72 white
+stroke 89,532 54x72 black width=2 radius=0 corners=0
+bitmap 94,546 44x44 80x80 format=1 mode=1 color=black rotation=0
+fill 151,532 54x72 white
+stroke 151,532 54x72 black width=2 radius=0 corners=0
+bitmap 156,546 44x44 80x80 format=1 mode=1 color=black rotation=0
+fill 213,532 54x72 white
+stroke 213,532 54x72 black width=2 radius=0 corners=0
+bitmap 218,546 44x44 80x80 format=1 mode=1 color=black rotation=0
+fill 275,532 54x72 white
+stroke 275,532 54x72 black width=2 radius=0 corners=0
+bitmap 280,546 44x44 80x80 format=1 mode=1 color=black rotation=0
+fill 337,532 54x72 white
+stroke 337,532 54x72 black width=2 radius=0 corners=0
+bitmap 342,546 44x44 80x80 format=1 mode=1 color=black rotation=0
 button_hints "Menu\nTake\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "OLD MAID" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 1 TOOK YOUR OLD MAID." font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 2'S TURN" font=body align=centre lines=1 flags=3
-text_box 24,195 432x20 "PLAYER 1: 4 CARDS" font=small align=centre lines=1 flags=1
-text_box 24,503 432x20 "PLAYER 2: 1 PAIRS DOWN" font=small align=centre lines=1 flags=1
-fill 160,435 160x2 light-grey
-fill 120,219 54x72 white
-bitmap 124,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 120,219 54x72 black width=2 radius=0 corners=0
-fill 182,219 54x72 white
-bitmap 186,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 182,219 54x72 black width=2 radius=0 corners=0
-fill 244,219 54x72 white
-bitmap 248,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 244,219 54x72 black width=2 radius=0 corners=0
-fill 306,219 54x72 white
-bitmap 310,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 306,219 54x72 black width=2 radius=0 corners=0
-fill 151,527 54x72 white
-stroke 151,527 54x72 black width=2 radius=0 corners=0
-bitmap 156,541 44x44 80x80 format=1 mode=1 color=black rotation=0
-fill 213,527 54x72 white
-stroke 213,527 54x72 black width=2 radius=0 corners=0
-bitmap 218,541 44x44 80x80 format=1 mode=1 color=black rotation=0
-fill 275,527 54x72 white
-stroke 275,527 54x72 black width=2 radius=0 corners=0
-bitmap 280,541 44x44 80x80 format=1 mode=1 color=black rotation=0
+text_box 0,12 480x51 "OLD MAID" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 1 TOOK YOUR DOG AND MADE A PAIR!" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 2'S TURN" font=small align=centre lines=1 flags=3
+text_box 24,250 432x25 "PLAYER 1: 4 CARDS" font=small align=centre lines=1 flags=1
+text_box 24,506 432x25 "PLAYER 2: 1 PAIRS DOWN" font=small align=centre lines=1 flags=1
+fill 160,466 160x2 light-grey
+fill 120,276 54x72 white
+bitmap 124,279 45x66 64x92 format=1 mode=1 color=black rotation=0
+stroke 120,276 54x72 black width=2 radius=0 corners=0
+fill 182,276 54x72 white
+bitmap 186,279 45x66 64x92 format=1 mode=1 color=black rotation=0
+stroke 182,276 54x72 black width=2 radius=0 corners=0
+fill 244,276 54x72 white
+bitmap 248,279 45x66 64x92 format=1 mode=1 color=black rotation=0
+stroke 244,276 54x72 black width=2 radius=0 corners=0
+fill 306,276 54x72 white
+bitmap 310,279 45x66 64x92 format=1 mode=1 color=black rotation=0
+stroke 306,276 54x72 black width=2 radius=0 corners=0
+fill 151,532 54x72 white
+stroke 151,532 54x72 black width=2 radius=0 corners=0
+bitmap 156,546 44x44 80x80 format=1 mode=1 color=black rotation=0
+fill 213,532 54x72 white
+stroke 213,532 54x72 black width=2 radius=0 corners=0
+bitmap 218,546 44x44 80x80 format=1 mode=1 color=black rotation=0
+fill 275,532 54x72 white
+stroke 275,532 54x72 black width=2 radius=0 corners=0
+bitmap 280,546 44x44 80x80 format=1 mode=1 color=black rotation=0
 button_hints "Menu\nTake\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 1 TOOK YOUR OLD MAID." font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 2'S TURN" font=body align=centre lines=1 flags=3
-text_box 24,195 432x20 "PLAYER 1: 4 CARDS" font=small align=centre lines=1 flags=1
-text_box 24,503 432x20 "PLAYER 2: 1 PAIRS DOWN" font=small align=centre lines=1 flags=1
-fill 160,435 160x2 light-grey
-fill 120,219 54x72 white
-bitmap 124,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 120,219 54x72 black width=2 radius=0 corners=0
-fill 182,219 54x72 white
-bitmap 186,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 182,219 54x72 black width=2 radius=0 corners=0
-fill 244,219 54x72 white
-bitmap 248,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 244,219 54x72 black width=2 radius=0 corners=0
-fill 306,219 54x72 white
-bitmap 310,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 306,219 54x72 black width=2 radius=0 corners=0
-fill 151,527 54x72 white
-stroke 151,527 54x72 black width=2 radius=0 corners=0
-bitmap 156,541 44x44 80x80 format=1 mode=1 color=black rotation=0
-fill 213,527 54x72 white
-stroke 213,527 54x72 black width=2 radius=0 corners=0
-bitmap 218,541 44x44 80x80 format=1 mode=1 color=black rotation=0
-fill 275,527 54x72 white
-stroke 275,527 54x72 black width=2 radius=0 corners=0
-bitmap 280,541 44x44 80x80 format=1 mode=1 color=black rotation=0
-button_hints "Menu\nTake\nPrev\nNext"
-refresh
-clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "OLD MAID" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 2 TOOK YOUR UMBRELLA AND MADE A PAIR!" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 1'S TURN" font=body align=centre lines=1 flags=3
-text_box 24,195 432x20 "PLAYER 2: 2 CARDS" font=small align=centre lines=1 flags=1
-text_box 24,503 432x20 "PLAYER 1: 2 PAIRS DOWN" font=small align=centre lines=1 flags=1
-fill 160,435 160x2 light-grey
-fill 182,219 54x72 white
-bitmap 186,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 182,219 54x72 black width=2 radius=0 corners=0
-fill 244,219 54x72 white
-bitmap 248,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 244,219 54x72 black width=2 radius=0 corners=0
-fill 151,527 54x72 white
-stroke 151,527 54x72 black width=2 radius=0 corners=0
-bitmap 156,541 44x44 80x80 format=1 mode=1 color=black rotation=0
-fill 213,527 54x72 white
-stroke 213,527 54x72 black width=2 radius=0 corners=0
-bitmap 218,541 44x44 80x80 format=1 mode=1 color=black rotation=0
-fill 275,527 54x72 white
-stroke 275,527 54x72 black width=2 radius=0 corners=0
-bitmap 280,541 44x44 80x80 format=1 mode=1 color=black rotation=0
+text_box 0,12 480x51 "OLD MAID" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 2 TOOK YOUR OLD MAID." font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 1'S TURN" font=small align=centre lines=1 flags=3
+text_box 24,250 432x25 "PLAYER 2: 4 CARDS" font=small align=centre lines=1 flags=1
+text_box 24,506 432x25 "PLAYER 1: 2 PAIRS DOWN" font=small align=centre lines=1 flags=1
+fill 160,466 160x2 light-grey
+fill 120,276 54x72 white
+bitmap 124,279 45x66 64x92 format=1 mode=1 color=black rotation=0
+stroke 120,276 54x72 black width=2 radius=0 corners=0
+fill 182,276 54x72 white
+bitmap 186,279 45x66 64x92 format=1 mode=1 color=black rotation=0
+stroke 182,276 54x72 black width=2 radius=0 corners=0
+fill 244,276 54x72 white
+bitmap 248,279 45x66 64x92 format=1 mode=1 color=black rotation=0
+stroke 244,276 54x72 black width=2 radius=0 corners=0
+fill 306,276 54x72 white
+bitmap 310,279 45x66 64x92 format=1 mode=1 color=black rotation=0
+stroke 306,276 54x72 black width=2 radius=0 corners=0
+fill 151,532 54x72 white
+stroke 151,532 54x72 black width=2 radius=0 corners=0
+bitmap 156,546 44x44 80x80 format=1 mode=1 color=black rotation=0
+fill 213,532 54x72 white
+stroke 213,532 54x72 black width=2 radius=0 corners=0
+bitmap 218,546 44x44 80x80 format=1 mode=1 color=black rotation=0
+fill 275,532 54x72 white
+stroke 275,532 54x72 black width=2 radius=0 corners=0
+bitmap 280,546 44x44 80x80 format=1 mode=1 color=black rotation=0
 button_hints "Menu\nTake\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
-button_hints "Menu\nReady\n\n"
-refresh
-clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 1 TOOK YOUR ICE CREAM AND MADE A PAIR!" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 2'S TURN" font=body align=centre lines=1 flags=3
-text_box 24,195 432x20 "PLAYER 1: 2 CARDS" font=small align=centre lines=1 flags=1
-text_box 24,503 432x20 "PLAYER 2: 2 PAIRS DOWN" font=small align=centre lines=1 flags=1
-fill 160,435 160x2 light-grey
-fill 182,219 54x72 white
-bitmap 186,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 182,219 54x72 black width=2 radius=0 corners=0
-fill 244,219 54x72 white
-bitmap 248,222 45x66 64x92 format=1 mode=1 color=black rotation=0
-stroke 244,219 54x72 black width=2 radius=0 corners=0
-fill 213,527 54x72 white
-stroke 213,527 54x72 black width=2 radius=0 corners=0
-bitmap 218,541 44x44 80x80 format=1 mode=1 color=black rotation=0
-button_hints "Menu\nTake\nPrev\nNext"
-refresh
-clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-text_box 24,366 432x56 "PLAYER 2 WINS!" font=title align=centre lines=2 flags=0
-text_box 24,430 432x60 "PLAYER 1 HAD THE OLD MAID" font=body align=centre lines=3 flags=0
-button_hints "Menu\nAgain\n\n"
-refresh
-clear
-text_box 0,12 480x28 "OLD MAID" font=title align=centre lines=1 flags=0
-stroke 24,305 432x48 black width=2 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,367 432x48 light-grey radius=12 corners=15
-stroke 24,367 432x48 black width=3 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: 6 PAIRS" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "OLD MAID" font=title align=centre lines=1 flags=0
+stroke 24,276 432x68 black width=2 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,358 432x68 light-grey radius=12 corners=15
+stroke 24,358 432x68 black width=3 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: 6 PAIRS" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 exit 0

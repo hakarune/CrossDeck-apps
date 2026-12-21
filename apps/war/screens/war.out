@@ -1,327 +1,327 @@
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-fill_round 24,305 432x48 light-grey radius=12 corners=15
-stroke 24,305 432x48 black width=3 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,367 432x48 black width=2 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: SHORT" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+fill_round 24,276 432x68 light-grey radius=12 corners=15
+stroke 24,276 432x68 black width=3 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: SHORT" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x26 "THE DEVICE: 10 CARDS" font=small align=left lines=1 flags=1
-fill 24,207 129x172 white
-bitmap 32,212 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,207 129x172 black width=2 radius=0 corners=0
-text_box 24,436 432x26 "YOU: 10 CARDS" font=small align=left lines=1 flags=1
-fill 24,515 129x172 white
-bitmap 32,520 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,515 129x172 black width=2 radius=0 corners=0
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,211 432x26 "THE DEVICE: 10 CARDS" font=small align=left lines=1 flags=1
+fill 24,264 129x172 white
+bitmap 32,269 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,264 129x172 black width=2 radius=0 corners=0
+text_box 24,467 432x26 "YOU: 10 CARDS" font=small align=left lines=1 flags=1
+fill 24,520 129x172 white
+bitmap 32,525 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,520 129x172 black width=2 radius=0 corners=0
 button_hints "Menu\nFlip\n\n"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "THE SAME! IT'S A WAR!" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x26 "THE DEVICE: 10 CARDS" font=small align=left lines=1 flags=1
-fill 24,207 129x172 white
-bitmap 32,212 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,207 129x172 black width=2 radius=0 corners=0
-fill 327,207 129x172 white
-stroke 327,207 129x172 black width=3 radius=0 corners=0
-text_box 327,209 129x32 "7" font=title align=centre lines=1 flags=1
-fill_round 343,276 18x18 black radius=9 corners=15
-fill_round 368,276 18x18 black radius=9 corners=15
-fill_round 393,276 18x18 black radius=9 corners=15
-fill_round 418,276 18x18 black radius=9 corners=15
-fill_round 355,320 18x18 black radius=9 corners=15
-fill_round 380,320 18x18 black radius=9 corners=15
-fill_round 405,320 18x18 black radius=9 corners=15
-text_box 24,436 432x26 "YOU: 10 CARDS" font=small align=left lines=1 flags=1
-fill 24,515 129x172 white
-bitmap 32,520 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,515 129x172 black width=2 radius=0 corners=0
-fill 327,515 129x172 white
-stroke 327,515 129x172 black width=3 radius=0 corners=0
-text_box 327,517 129x32 "7" font=title align=centre lines=1 flags=1
-fill_round 343,584 18x18 black radius=9 corners=15
-fill_round 368,584 18x18 black radius=9 corners=15
-fill_round 393,584 18x18 black radius=9 corners=15
-fill_round 418,584 18x18 black radius=9 corners=15
-fill_round 355,628 18x18 black radius=9 corners=15
-fill_round 380,628 18x18 black radius=9 corners=15
-fill_round 405,628 18x18 black radius=9 corners=15
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "THE SAME! IT'S A WAR!" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,211 432x26 "THE DEVICE: 10 CARDS" font=small align=left lines=1 flags=1
+fill 24,264 129x172 white
+bitmap 32,269 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,264 129x172 black width=2 radius=0 corners=0
+fill 327,264 129x172 white
+stroke 327,264 129x172 black width=3 radius=0 corners=0
+text_box 327,266 129x55 "7" font=title align=centre lines=1 flags=1
+fill_round 343,349 18x18 black radius=9 corners=15
+fill_round 368,349 18x18 black radius=9 corners=15
+fill_round 393,349 18x18 black radius=9 corners=15
+fill_round 418,349 18x18 black radius=9 corners=15
+fill_round 355,386 18x18 black radius=9 corners=15
+fill_round 380,386 18x18 black radius=9 corners=15
+fill_round 405,386 18x18 black radius=9 corners=15
+text_box 24,467 432x26 "YOU: 10 CARDS" font=small align=left lines=1 flags=1
+fill 24,520 129x172 white
+bitmap 32,525 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,520 129x172 black width=2 radius=0 corners=0
+fill 327,520 129x172 white
+stroke 327,520 129x172 black width=3 radius=0 corners=0
+text_box 327,522 129x55 "7" font=title align=centre lines=1 flags=1
+fill_round 343,605 18x18 black radius=9 corners=15
+fill_round 368,605 18x18 black radius=9 corners=15
+fill_round 393,605 18x18 black radius=9 corners=15
+fill_round 418,605 18x18 black radius=9 corners=15
+fill_round 355,642 18x18 black radius=9 corners=15
+fill_round 380,642 18x18 black radius=9 corners=15
+fill_round 405,642 18x18 black radius=9 corners=15
 button_hints "Menu\nFlip\n\n"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "YOU TAKE 6 CARDS" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x26 "THE DEVICE: 7 CARDS" font=small align=left lines=1 flags=1
-fill 24,207 129x172 white
-bitmap 32,212 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,207 129x172 black width=2 radius=0 corners=0
-fill 327,207 129x172 white
-stroke 327,207 129x172 black width=3 radius=0 corners=0
-text_box 327,209 129x32 "2" font=title align=centre lines=1 flags=1
-fill_round 361,299 18x18 black radius=9 corners=15
-fill_round 404,299 18x18 black radius=9 corners=15
-text_box 24,436 432x26 "YOU: 13 CARDS" font=small align=left lines=1 flags=1
-fill 24,515 129x172 white
-bitmap 32,520 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,515 129x172 black width=2 radius=0 corners=0
-fill 327,515 129x172 white
-stroke 327,515 129x172 black width=3 radius=0 corners=0
-text_box 327,517 129x32 "3" font=title align=centre lines=1 flags=1
-fill_round 350,607 18x18 black radius=9 corners=15
-fill_round 382,607 18x18 black radius=9 corners=15
-fill_round 414,607 18x18 black radius=9 corners=15
-stroke 327,515 129x172 black width=4 radius=8 corners=15
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "YOU TAKE 6 CARDS" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,211 432x26 "THE DEVICE: 7 CARDS" font=small align=left lines=1 flags=1
+fill 24,264 129x172 white
+bitmap 32,269 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,264 129x172 black width=2 radius=0 corners=0
+fill 327,264 129x172 white
+stroke 327,264 129x172 black width=3 radius=0 corners=0
+text_box 327,266 129x55 "2" font=title align=centre lines=1 flags=1
+fill_round 361,367 18x18 black radius=9 corners=15
+fill_round 404,367 18x18 black radius=9 corners=15
+text_box 24,467 432x26 "YOU: 13 CARDS" font=small align=left lines=1 flags=1
+fill 24,520 129x172 white
+bitmap 32,525 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,520 129x172 black width=2 radius=0 corners=0
+fill 327,520 129x172 white
+stroke 327,520 129x172 black width=3 radius=0 corners=0
+text_box 327,522 129x55 "3" font=title align=centre lines=1 flags=1
+fill_round 350,623 18x18 black radius=9 corners=15
+fill_round 382,623 18x18 black radius=9 corners=15
+fill_round 414,623 18x18 black radius=9 corners=15
+stroke 327,520 129x172 black width=4 radius=8 corners=15
 button_hints "Menu\nFlip\n\n"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "YOU TAKE 2 CARDS" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x26 "THE DEVICE: 6 CARDS" font=small align=left lines=1 flags=1
-fill 24,207 129x172 white
-bitmap 32,212 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,207 129x172 black width=2 radius=0 corners=0
-fill 327,207 129x172 white
-stroke 327,207 129x172 black width=3 radius=0 corners=0
-text_box 327,209 129x32 "6" font=title align=centre lines=1 flags=1
-fill_round 350,276 18x18 black radius=9 corners=15
-fill_round 382,276 18x18 black radius=9 corners=15
-fill_round 414,276 18x18 black radius=9 corners=15
-fill_round 350,320 18x18 black radius=9 corners=15
-fill_round 382,320 18x18 black radius=9 corners=15
-fill_round 414,320 18x18 black radius=9 corners=15
-text_box 24,436 432x26 "YOU: 14 CARDS" font=small align=left lines=1 flags=1
-fill 24,515 129x172 white
-bitmap 32,520 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,515 129x172 black width=2 radius=0 corners=0
-fill 327,515 129x172 white
-stroke 327,515 129x172 black width=3 radius=0 corners=0
-text_box 327,517 129x32 "10" font=title align=centre lines=1 flags=1
-fill_round 343,573 18x18 black radius=9 corners=15
-fill_round 368,573 18x18 black radius=9 corners=15
-fill_round 393,573 18x18 black radius=9 corners=15
-fill_round 418,573 18x18 black radius=9 corners=15
-fill_round 343,606 18x18 black radius=9 corners=15
-fill_round 368,606 18x18 black radius=9 corners=15
-fill_round 393,606 18x18 black radius=9 corners=15
-fill_round 418,606 18x18 black radius=9 corners=15
-fill_round 368,639 18x18 black radius=9 corners=15
-fill_round 393,639 18x18 black radius=9 corners=15
-stroke 327,515 129x172 black width=4 radius=8 corners=15
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "YOU TAKE 2 CARDS" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,211 432x26 "THE DEVICE: 6 CARDS" font=small align=left lines=1 flags=1
+fill 24,264 129x172 white
+bitmap 32,269 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,264 129x172 black width=2 radius=0 corners=0
+fill 327,264 129x172 white
+stroke 327,264 129x172 black width=3 radius=0 corners=0
+text_box 327,266 129x55 "6" font=title align=centre lines=1 flags=1
+fill_round 350,349 18x18 black radius=9 corners=15
+fill_round 382,349 18x18 black radius=9 corners=15
+fill_round 414,349 18x18 black radius=9 corners=15
+fill_round 350,386 18x18 black radius=9 corners=15
+fill_round 382,386 18x18 black radius=9 corners=15
+fill_round 414,386 18x18 black radius=9 corners=15
+text_box 24,467 432x26 "YOU: 14 CARDS" font=small align=left lines=1 flags=1
+fill 24,520 129x172 white
+bitmap 32,525 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,520 129x172 black width=2 radius=0 corners=0
+fill 327,520 129x172 white
+stroke 327,520 129x172 black width=3 radius=0 corners=0
+text_box 327,522 129x55 "10" font=title align=centre lines=1 flags=1
+fill_round 343,595 18x18 black radius=9 corners=15
+fill_round 368,595 18x18 black radius=9 corners=15
+fill_round 393,595 18x18 black radius=9 corners=15
+fill_round 418,595 18x18 black radius=9 corners=15
+fill_round 343,622 18x18 black radius=9 corners=15
+fill_round 368,622 18x18 black radius=9 corners=15
+fill_round 393,622 18x18 black radius=9 corners=15
+fill_round 418,622 18x18 black radius=9 corners=15
+fill_round 368,649 18x18 black radius=9 corners=15
+fill_round 393,649 18x18 black radius=9 corners=15
+stroke 327,520 129x172 black width=4 radius=8 corners=15
 button_hints "Menu\nFlip\n\n"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-fill_round 24,305 432x48 light-grey radius=12 corners=15
-stroke 24,305 432x48 black width=3 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,367 432x48 black width=2 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: SHORT" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+fill_round 24,276 432x68 light-grey radius=12 corners=15
+stroke 24,276 432x68 black width=3 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: SHORT" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-stroke 24,305 432x48 black width=2 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,367 432x48 light-grey radius=12 corners=15
-stroke 24,367 432x48 black width=3 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: SHORT" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+stroke 24,276 432x68 black width=2 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,358 432x68 light-grey radius=12 corners=15
+stroke 24,358 432x68 black width=3 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: SHORT" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 1'S TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x26 "PLAYER 2: 10 CARDS" font=small align=left lines=1 flags=1
-fill 24,207 129x172 white
-bitmap 32,212 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,207 129x172 black width=2 radius=0 corners=0
-text_box 24,436 432x26 "PLAYER 1: 10 CARDS" font=small align=left lines=1 flags=1
-fill 24,515 129x172 white
-bitmap 32,520 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,515 129x172 black width=2 radius=0 corners=0
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 1'S TURN" font=small align=centre lines=1 flags=3
+text_box 24,211 432x26 "PLAYER 2: 10 CARDS" font=small align=left lines=1 flags=1
+fill 24,264 129x172 white
+bitmap 32,269 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,264 129x172 black width=2 radius=0 corners=0
+text_box 24,467 432x26 "PLAYER 1: 10 CARDS" font=small align=left lines=1 flags=1
+fill 24,520 129x172 white
+bitmap 32,525 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,520 129x172 black width=2 radius=0 corners=0
 button_hints "Menu\nFlip\n\n"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 2'S TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x26 "PLAYER 2: 10 CARDS" font=small align=left lines=1 flags=1
-fill 24,207 129x172 white
-bitmap 32,212 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,207 129x172 black width=2 radius=0 corners=0
-text_box 24,436 432x26 "PLAYER 1: 10 CARDS" font=small align=left lines=1 flags=1
-fill 24,515 129x172 white
-bitmap 32,520 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,515 129x172 black width=2 radius=0 corners=0
-fill 327,515 129x172 white
-stroke 327,515 129x172 black width=3 radius=0 corners=0
-text_box 327,517 129x32 "9" font=title align=centre lines=1 flags=1
-fill_round 343,573 18x18 black radius=9 corners=15
-fill_round 368,573 18x18 black radius=9 corners=15
-fill_round 393,573 18x18 black radius=9 corners=15
-fill_round 418,573 18x18 black radius=9 corners=15
-fill_round 343,606 18x18 black radius=9 corners=15
-fill_round 368,606 18x18 black radius=9 corners=15
-fill_round 393,606 18x18 black radius=9 corners=15
-fill_round 418,606 18x18 black radius=9 corners=15
-fill_round 380,639 18x18 black radius=9 corners=15
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 2'S TURN" font=small align=centre lines=1 flags=3
+text_box 24,211 432x26 "PLAYER 2: 10 CARDS" font=small align=left lines=1 flags=1
+fill 24,264 129x172 white
+bitmap 32,269 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,264 129x172 black width=2 radius=0 corners=0
+text_box 24,467 432x26 "PLAYER 1: 10 CARDS" font=small align=left lines=1 flags=1
+fill 24,520 129x172 white
+bitmap 32,525 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,520 129x172 black width=2 radius=0 corners=0
+fill 327,520 129x172 white
+stroke 327,520 129x172 black width=3 radius=0 corners=0
+text_box 327,522 129x55 "9" font=title align=centre lines=1 flags=1
+fill_round 343,595 18x18 black radius=9 corners=15
+fill_round 368,595 18x18 black radius=9 corners=15
+fill_round 393,595 18x18 black radius=9 corners=15
+fill_round 418,595 18x18 black radius=9 corners=15
+fill_round 343,622 18x18 black radius=9 corners=15
+fill_round 368,622 18x18 black radius=9 corners=15
+fill_round 393,622 18x18 black radius=9 corners=15
+fill_round 418,622 18x18 black radius=9 corners=15
+fill_round 380,649 18x18 black radius=9 corners=15
 button_hints "Menu\nFlip\n\n"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 1 TAKES 2 CARDS" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 1'S TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x26 "PLAYER 2: 9 CARDS" font=small align=left lines=1 flags=1
-fill 24,207 129x172 white
-bitmap 32,212 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,207 129x172 black width=2 radius=0 corners=0
-fill 327,207 129x172 white
-stroke 327,207 129x172 black width=3 radius=0 corners=0
-text_box 327,209 129x32 "2" font=title align=centre lines=1 flags=1
-fill_round 361,299 18x18 black radius=9 corners=15
-fill_round 404,299 18x18 black radius=9 corners=15
-text_box 24,436 432x26 "PLAYER 1: 11 CARDS" font=small align=left lines=1 flags=1
-fill 24,515 129x172 white
-bitmap 32,520 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,515 129x172 black width=2 radius=0 corners=0
-fill 327,515 129x172 white
-stroke 327,515 129x172 black width=3 radius=0 corners=0
-text_box 327,517 129x32 "9" font=title align=centre lines=1 flags=1
-fill_round 343,573 18x18 black radius=9 corners=15
-fill_round 368,573 18x18 black radius=9 corners=15
-fill_round 393,573 18x18 black radius=9 corners=15
-fill_round 418,573 18x18 black radius=9 corners=15
-fill_round 343,606 18x18 black radius=9 corners=15
-fill_round 368,606 18x18 black radius=9 corners=15
-fill_round 393,606 18x18 black radius=9 corners=15
-fill_round 418,606 18x18 black radius=9 corners=15
-fill_round 380,639 18x18 black radius=9 corners=15
-stroke 327,515 129x172 black width=4 radius=8 corners=15
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 1 TAKES 2 CARDS" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 1'S TURN" font=small align=centre lines=1 flags=3
+text_box 24,211 432x26 "PLAYER 2: 9 CARDS" font=small align=left lines=1 flags=1
+fill 24,264 129x172 white
+bitmap 32,269 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,264 129x172 black width=2 radius=0 corners=0
+fill 327,264 129x172 white
+stroke 327,264 129x172 black width=3 radius=0 corners=0
+text_box 327,266 129x55 "2" font=title align=centre lines=1 flags=1
+fill_round 361,367 18x18 black radius=9 corners=15
+fill_round 404,367 18x18 black radius=9 corners=15
+text_box 24,467 432x26 "PLAYER 1: 11 CARDS" font=small align=left lines=1 flags=1
+fill 24,520 129x172 white
+bitmap 32,525 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,520 129x172 black width=2 radius=0 corners=0
+fill 327,520 129x172 white
+stroke 327,520 129x172 black width=3 radius=0 corners=0
+text_box 327,522 129x55 "9" font=title align=centre lines=1 flags=1
+fill_round 343,595 18x18 black radius=9 corners=15
+fill_round 368,595 18x18 black radius=9 corners=15
+fill_round 393,595 18x18 black radius=9 corners=15
+fill_round 418,595 18x18 black radius=9 corners=15
+fill_round 343,622 18x18 black radius=9 corners=15
+fill_round 368,622 18x18 black radius=9 corners=15
+fill_round 393,622 18x18 black radius=9 corners=15
+fill_round 418,622 18x18 black radius=9 corners=15
+fill_round 380,649 18x18 black radius=9 corners=15
+stroke 327,520 129x172 black width=4 radius=8 corners=15
 button_hints "Menu\nFlip\n\n"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 2'S TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x26 "PLAYER 2: 9 CARDS" font=small align=left lines=1 flags=1
-fill 24,207 129x172 white
-bitmap 32,212 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,207 129x172 black width=2 radius=0 corners=0
-text_box 24,436 432x26 "PLAYER 1: 11 CARDS" font=small align=left lines=1 flags=1
-fill 24,515 129x172 white
-bitmap 32,520 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,515 129x172 black width=2 radius=0 corners=0
-fill 327,515 129x172 white
-stroke 327,515 129x172 black width=3 radius=0 corners=0
-text_box 327,517 129x32 "6" font=title align=centre lines=1 flags=1
-fill_round 350,584 18x18 black radius=9 corners=15
-fill_round 382,584 18x18 black radius=9 corners=15
-fill_round 414,584 18x18 black radius=9 corners=15
-fill_round 350,628 18x18 black radius=9 corners=15
-fill_round 382,628 18x18 black radius=9 corners=15
-fill_round 414,628 18x18 black radius=9 corners=15
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 2'S TURN" font=small align=centre lines=1 flags=3
+text_box 24,211 432x26 "PLAYER 2: 9 CARDS" font=small align=left lines=1 flags=1
+fill 24,264 129x172 white
+bitmap 32,269 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,264 129x172 black width=2 radius=0 corners=0
+text_box 24,467 432x26 "PLAYER 1: 11 CARDS" font=small align=left lines=1 flags=1
+fill 24,520 129x172 white
+bitmap 32,525 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,520 129x172 black width=2 radius=0 corners=0
+fill 327,520 129x172 white
+stroke 327,520 129x172 black width=3 radius=0 corners=0
+text_box 327,522 129x55 "6" font=title align=centre lines=1 flags=1
+fill_round 350,605 18x18 black radius=9 corners=15
+fill_round 382,605 18x18 black radius=9 corners=15
+fill_round 414,605 18x18 black radius=9 corners=15
+fill_round 350,642 18x18 black radius=9 corners=15
+fill_round 382,642 18x18 black radius=9 corners=15
+fill_round 414,642 18x18 black radius=9 corners=15
 button_hints "Menu\nFlip\n\n"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 2 TAKES 2 CARDS" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 1'S TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x26 "PLAYER 2: 10 CARDS" font=small align=left lines=1 flags=1
-fill 24,207 129x172 white
-bitmap 32,212 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,207 129x172 black width=2 radius=0 corners=0
-fill 327,207 129x172 white
-stroke 327,207 129x172 black width=3 radius=0 corners=0
-text_box 327,209 129x32 "7" font=title align=centre lines=1 flags=1
-fill_round 343,276 18x18 black radius=9 corners=15
-fill_round 368,276 18x18 black radius=9 corners=15
-fill_round 393,276 18x18 black radius=9 corners=15
-fill_round 418,276 18x18 black radius=9 corners=15
-fill_round 355,320 18x18 black radius=9 corners=15
-fill_round 380,320 18x18 black radius=9 corners=15
-fill_round 405,320 18x18 black radius=9 corners=15
-stroke 327,207 129x172 black width=4 radius=8 corners=15
-text_box 24,436 432x26 "PLAYER 1: 10 CARDS" font=small align=left lines=1 flags=1
-fill 24,515 129x172 white
-bitmap 32,520 112x162 64x92 format=1 mode=1 color=black rotation=0
-stroke 24,515 129x172 black width=2 radius=0 corners=0
-fill 327,515 129x172 white
-stroke 327,515 129x172 black width=3 radius=0 corners=0
-text_box 327,517 129x32 "6" font=title align=centre lines=1 flags=1
-fill_round 350,584 18x18 black radius=9 corners=15
-fill_round 382,584 18x18 black radius=9 corners=15
-fill_round 414,584 18x18 black radius=9 corners=15
-fill_round 350,628 18x18 black radius=9 corners=15
-fill_round 382,628 18x18 black radius=9 corners=15
-fill_round 414,628 18x18 black radius=9 corners=15
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 2 TAKES 2 CARDS" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 1'S TURN" font=small align=centre lines=1 flags=3
+text_box 24,211 432x26 "PLAYER 2: 10 CARDS" font=small align=left lines=1 flags=1
+fill 24,264 129x172 white
+bitmap 32,269 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,264 129x172 black width=2 radius=0 corners=0
+fill 327,264 129x172 white
+stroke 327,264 129x172 black width=3 radius=0 corners=0
+text_box 327,266 129x55 "7" font=title align=centre lines=1 flags=1
+fill_round 343,349 18x18 black radius=9 corners=15
+fill_round 368,349 18x18 black radius=9 corners=15
+fill_round 393,349 18x18 black radius=9 corners=15
+fill_round 418,349 18x18 black radius=9 corners=15
+fill_round 355,386 18x18 black radius=9 corners=15
+fill_round 380,386 18x18 black radius=9 corners=15
+fill_round 405,386 18x18 black radius=9 corners=15
+stroke 327,264 129x172 black width=4 radius=8 corners=15
+text_box 24,467 432x26 "PLAYER 1: 10 CARDS" font=small align=left lines=1 flags=1
+fill 24,520 129x172 white
+bitmap 32,525 112x162 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,520 129x172 black width=2 radius=0 corners=0
+fill 327,520 129x172 white
+stroke 327,520 129x172 black width=3 radius=0 corners=0
+text_box 327,522 129x55 "6" font=title align=centre lines=1 flags=1
+fill_round 350,605 18x18 black radius=9 corners=15
+fill_round 382,605 18x18 black radius=9 corners=15
+fill_round 414,605 18x18 black radius=9 corners=15
+fill_round 350,642 18x18 black radius=9 corners=15
+fill_round 382,642 18x18 black radius=9 corners=15
+fill_round 414,642 18x18 black radius=9 corners=15
 button_hints "Menu\nFlip\n\n"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "WAR" font=title align=centre lines=1 flags=0
-stroke 24,305 432x48 black width=2 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,367 432x48 light-grey radius=12 corners=15
-stroke 24,367 432x48 black width=3 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: SHORT" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "WAR" font=title align=centre lines=1 flags=0
+stroke 24,276 432x68 black width=2 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,358 432x68 light-grey radius=12 corners=15
+stroke 24,358 432x68 black width=3 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: SHORT" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 exit 0

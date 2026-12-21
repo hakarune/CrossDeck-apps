@@ -2,7 +2,7 @@
   "title": "Jaipur",
   "description": "Trade spices, cloth, leather and jewels in an ancient market. Take cards, exchange goods, sell at the top of the pile and race the device to two seals of excellence.",
   "id": "io.github.hakarune.crossdeck.jaipur",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "requires": ["buttons"],
   "tags": ["game", "cards"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/jaipur",

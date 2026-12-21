@@ -2,7 +2,7 @@
   "title": "Old Maid",
   "description": "Two of every picture and one Old Maid. Take a card from the other hand unseen; if it pairs, put the pair down. Whoever is left holding the Old Maid loses. Play the device or pass the reader between two players.",
   "id": "io.github.hakarune.crossdeck.oldmaid",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "requires": ["buttons"],
   "tags": ["game", "kids"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/oldmaid",

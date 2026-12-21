@@ -1,2120 +1,2120 @@
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-fill_round 24,305 432x48 light-grey radius=12 corners=15
-stroke 24,305 432x48 black width=3 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,367 432x48 black width=2 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: SMALL" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+fill_round 24,276 432x68 light-grey radius=12 corners=15
+stroke 24,276 432x68 black width=3 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: SMALL" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-stroke 24,305 432x48 black width=2 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,367 432x48 light-grey radius=12 corners=15
-stroke 24,367 432x48 black width=3 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: SMALL" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+stroke 24,276 432x68 black width=2 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,358 432x68 light-grey radius=12 corners=15
+stroke 24,358 432x68 black width=3 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: SMALL" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP OR PRESS SELECT TO ROLL" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 1'S TURN" font=body align=centre lines=1 flags=3
-text_box 27,581 66x14 "1" font=small align=left lines=1 flags=0
-fill 96,580 72x72 light-grey
-text_box 99,581 66x14 "2" font=small align=left lines=1 flags=0
-text_box 171,581 66x14 "3" font=small align=left lines=1 flags=0
-fill 240,580 72x72 light-grey
-text_box 243,581 66x14 "4" font=small align=left lines=1 flags=0
-text_box 315,581 66x14 "5" font=small align=left lines=1 flags=0
-fill 384,580 72x72 light-grey
-text_box 387,581 66x14 "6" font=small align=left lines=1 flags=0
-text_box 387,509 66x14 "7" font=small align=left lines=1 flags=0
-fill 312,508 72x72 light-grey
-text_box 315,509 66x14 "8" font=small align=left lines=1 flags=0
-text_box 243,509 66x14 "9" font=small align=left lines=1 flags=0
-fill 168,508 72x72 light-grey
-text_box 171,509 66x14 "10" font=small align=left lines=1 flags=0
-text_box 99,509 66x14 "11" font=small align=left lines=1 flags=0
-fill 24,508 72x72 light-grey
-text_box 27,509 66x14 "12" font=small align=left lines=1 flags=0
-text_box 27,437 66x14 "13" font=small align=left lines=1 flags=0
-fill 96,436 72x72 light-grey
-text_box 99,437 66x14 "14" font=small align=left lines=1 flags=0
-text_box 171,437 66x14 "15" font=small align=left lines=1 flags=0
-fill 240,436 72x72 light-grey
-text_box 243,437 66x14 "16" font=small align=left lines=1 flags=0
-text_box 315,437 66x14 "17" font=small align=left lines=1 flags=0
-fill 384,436 72x72 light-grey
-text_box 387,437 66x14 "18" font=small align=left lines=1 flags=0
-text_box 387,365 66x14 "19" font=small align=left lines=1 flags=0
-fill 312,364 72x72 light-grey
-text_box 315,365 66x14 "20" font=small align=left lines=1 flags=0
-text_box 243,365 66x14 "21" font=small align=left lines=1 flags=0
-fill 168,364 72x72 light-grey
-text_box 171,365 66x14 "22" font=small align=left lines=1 flags=0
-text_box 99,365 66x14 "23" font=small align=left lines=1 flags=0
-fill 24,364 72x72 light-grey
-text_box 27,365 66x14 "24" font=small align=left lines=1 flags=0
-text_box 27,293 66x14 "25" font=small align=left lines=1 flags=0
-fill 96,292 72x72 light-grey
-text_box 99,293 66x14 "26" font=small align=left lines=1 flags=0
-text_box 171,293 66x14 "27" font=small align=left lines=1 flags=0
-fill 240,292 72x72 light-grey
-text_box 243,293 66x14 "28" font=small align=left lines=1 flags=0
-text_box 315,293 66x14 "29" font=small align=left lines=1 flags=0
-fill 384,292 72x72 light-grey
-text_box 387,293 66x14 "30" font=small align=left lines=1 flags=0
-text_box 387,221 66x14 "31" font=small align=left lines=1 flags=0
-fill 312,220 72x72 light-grey
-text_box 315,221 66x14 "32" font=small align=left lines=1 flags=0
-text_box 243,221 66x14 "33" font=small align=left lines=1 flags=0
-fill 168,220 72x72 light-grey
-text_box 171,221 66x14 "34" font=small align=left lines=1 flags=0
-text_box 99,221 66x14 "35" font=small align=left lines=1 flags=0
-fill 24,220 72x72 light-grey
-text_box 27,221 66x14 "36" font=small align=left lines=1 flags=0
-line 96,220 -> 96,651 width=1 black
-line 24,292 -> 455,292 width=1 black
-line 168,220 -> 168,651 width=1 black
-line 24,364 -> 455,364 width=1 black
-line 240,220 -> 240,651 width=1 black
-line 24,436 -> 455,436 width=1 black
-line 312,220 -> 312,651 width=1 black
-line 24,508 -> 455,508 width=1 black
-line 384,220 -> 384,651 width=1 black
-line 24,580 -> 455,580 width=1 black
-stroke 24,220 432x432 black width=4 radius=0 corners=0
-line 142,621 -> 214,477 width=3 black
-line 122,611 -> 194,467 width=3 black
-line 156,593 -> 136,583 width=3 black
-line 170,564 -> 150,554 width=3 black
-line 185,535 -> 165,525 width=3 black
-line 199,506 -> 179,496 width=3 black
-line 360,544 -> 360,400 width=3 black
-line 336,544 -> 336,400 width=3 black
-line 360,516 -> 336,516 width=3 black
-line 360,487 -> 336,487 width=3 black
-line 360,458 -> 336,458 width=3 black
-line 360,429 -> 336,429 width=3 black
-line 356,464 -> 212,320 width=3 black
-line 340,480 -> 196,336 width=3 black
-line 332,440 -> 316,456 width=3 black
-line 308,416 -> 292,432 width=3 black
-line 284,392 -> 268,408 width=3 black
-line 260,368 -> 244,384 width=3 black
-line 236,344 -> 220,360 width=3 black
-line 168,484 -> 168,492 width=8 black
-line 168,492 -> 164,504 width=8 black
-line 164,504 -> 161,517 width=8 black
-line 161,517 -> 161,525 width=8 black
-line 161,525 -> 169,525 width=8 black
-line 169,525 -> 181,521 width=8 black
-line 181,521 -> 193,517 width=8 black
-line 193,517 -> 201,517 width=7 black
-line 201,517 -> 201,525 width=7 black
-line 201,525 -> 197,537 width=7 black
-line 197,537 -> 193,549 width=7 black
-line 193,549 -> 194,558 width=7 black
-line 194,558 -> 202,558 width=7 black
-line 202,558 -> 214,554 width=7 black
-line 214,554 -> 226,550 width=6 black
-line 226,550 -> 234,550 width=6 black
-line 234,550 -> 234,558 width=6 black
-line 234,558 -> 230,570 width=6 black
-line 230,570 -> 226,582 width=6 black
-line 226,582 -> 226,590 width=6 black
-line 226,590 -> 235,591 width=6 black
-line 235,591 -> 247,587 width=5 black
-line 247,587 -> 259,583 width=5 black
-line 259,583 -> 267,583 width=5 black
-line 267,583 -> 267,591 width=5 black
-line 267,591 -> 263,603 width=5 black
-line 263,603 -> 259,615 width=5 black
-line 259,615 -> 259,623 width=5 black
-line 259,623 -> 268,624 width=4 black
-fill_round 118,458 28x28 black radius=14 corners=15
-fill_round 125,466 6x6 white radius=3 corners=15
-fill_round 133,466 6x6 white radius=3 corners=15
-line 72,355 -> 78,361 width=8 black
-line 78,361 -> 72,366 width=8 black
-line 72,366 -> 60,372 width=8 black
-line 60,372 -> 48,377 width=8 black
-line 48,377 -> 42,383 width=8 black
-line 42,383 -> 48,388 width=7 black
-line 48,388 -> 60,394 width=7 black
-line 60,394 -> 72,400 width=7 black
-line 72,400 -> 78,405 width=7 black
-line 78,405 -> 72,411 width=7 black
-line 72,411 -> 60,416 width=6 black
-line 60,416 -> 48,422 width=6 black
-line 48,422 -> 42,427 width=6 black
-line 42,427 -> 48,433 width=6 black
-line 48,433 -> 60,438 width=6 black
-line 60,438 -> 72,444 width=5 black
-line 72,444 -> 78,449 width=5 black
-line 78,449 -> 72,455 width=5 black
-line 72,455 -> 60,460 width=5 black
-line 60,460 -> 48,466 width=5 black
-line 48,466 -> 42,472 width=4 black
-fill_round 46,314 28x28 black radius=14 corners=15
-fill_round 53,322 6x6 white radius=3 corners=15
-fill_round 61,322 6x6 white radius=3 corners=15
-line 312,268 -> 312,276 width=8 black
-line 312,276 -> 308,288 width=8 black
-line 308,288 -> 305,301 width=8 black
-line 305,301 -> 305,309 width=8 black
-line 305,309 -> 313,309 width=8 black
-line 313,309 -> 325,305 width=8 black
-line 325,305 -> 337,301 width=8 black
-line 337,301 -> 345,301 width=7 black
-line 345,301 -> 345,309 width=7 black
-line 345,309 -> 341,321 width=7 black
-line 341,321 -> 337,333 width=7 black
-line 337,333 -> 338,342 width=7 black
-line 338,342 -> 346,342 width=7 black
-line 346,342 -> 358,338 width=7 black
-line 358,338 -> 370,334 width=6 black
-line 370,334 -> 378,334 width=6 black
-line 378,334 -> 378,342 width=6 black
-line 378,342 -> 374,354 width=6 black
-line 374,354 -> 370,366 width=6 black
-line 370,366 -> 370,374 width=6 black
-line 370,374 -> 379,375 width=6 black
-line 379,375 -> 391,371 width=5 black
-line 391,371 -> 403,367 width=5 black
-line 403,367 -> 411,367 width=5 black
-line 411,367 -> 411,375 width=5 black
-line 411,375 -> 407,387 width=5 black
-line 407,387 -> 403,399 width=5 black
-line 403,399 -> 403,407 width=5 black
-line 403,407 -> 412,408 width=4 black
-fill_round 262,242 28x28 black radius=14 corners=15
-fill_round 269,250 6x6 white radius=3 corners=15
-fill_round 277,250 6x6 white radius=3 corners=15
-fill_round 30,654 24x24 white radius=12 corners=15
-fill_round 32,656 20x20 black radius=10 corners=15
-fill_round 66,654 24x24 white radius=12 corners=15
-fill_round 68,656 20x20 black radius=10 corners=15
-fill_round 71,659 14x14 white radius=7 corners=15
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP OR PRESS SELECT TO ROLL" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 1'S TURN" font=small align=centre lines=1 flags=3
+text_box 27,612 66x25 "1" font=small align=left lines=1 flags=0
+fill 96,611 72x72 light-grey
+text_box 99,612 66x25 "2" font=small align=left lines=1 flags=0
+text_box 171,612 66x25 "3" font=small align=left lines=1 flags=0
+fill 240,611 72x72 light-grey
+text_box 243,612 66x25 "4" font=small align=left lines=1 flags=0
+text_box 315,612 66x25 "5" font=small align=left lines=1 flags=0
+fill 384,611 72x72 light-grey
+text_box 387,612 66x25 "6" font=small align=left lines=1 flags=0
+text_box 387,540 66x25 "7" font=small align=left lines=1 flags=0
+fill 312,539 72x72 light-grey
+text_box 315,540 66x25 "8" font=small align=left lines=1 flags=0
+text_box 243,540 66x25 "9" font=small align=left lines=1 flags=0
+fill 168,539 72x72 light-grey
+text_box 171,540 66x25 "10" font=small align=left lines=1 flags=0
+text_box 99,540 66x25 "11" font=small align=left lines=1 flags=0
+fill 24,539 72x72 light-grey
+text_box 27,540 66x25 "12" font=small align=left lines=1 flags=0
+text_box 27,468 66x25 "13" font=small align=left lines=1 flags=0
+fill 96,467 72x72 light-grey
+text_box 99,468 66x25 "14" font=small align=left lines=1 flags=0
+text_box 171,468 66x25 "15" font=small align=left lines=1 flags=0
+fill 240,467 72x72 light-grey
+text_box 243,468 66x25 "16" font=small align=left lines=1 flags=0
+text_box 315,468 66x25 "17" font=small align=left lines=1 flags=0
+fill 384,467 72x72 light-grey
+text_box 387,468 66x25 "18" font=small align=left lines=1 flags=0
+text_box 387,396 66x25 "19" font=small align=left lines=1 flags=0
+fill 312,395 72x72 light-grey
+text_box 315,396 66x25 "20" font=small align=left lines=1 flags=0
+text_box 243,396 66x25 "21" font=small align=left lines=1 flags=0
+fill 168,395 72x72 light-grey
+text_box 171,396 66x25 "22" font=small align=left lines=1 flags=0
+text_box 99,396 66x25 "23" font=small align=left lines=1 flags=0
+fill 24,395 72x72 light-grey
+text_box 27,396 66x25 "24" font=small align=left lines=1 flags=0
+text_box 27,324 66x25 "25" font=small align=left lines=1 flags=0
+fill 96,323 72x72 light-grey
+text_box 99,324 66x25 "26" font=small align=left lines=1 flags=0
+text_box 171,324 66x25 "27" font=small align=left lines=1 flags=0
+fill 240,323 72x72 light-grey
+text_box 243,324 66x25 "28" font=small align=left lines=1 flags=0
+text_box 315,324 66x25 "29" font=small align=left lines=1 flags=0
+fill 384,323 72x72 light-grey
+text_box 387,324 66x25 "30" font=small align=left lines=1 flags=0
+text_box 387,252 66x25 "31" font=small align=left lines=1 flags=0
+fill 312,251 72x72 light-grey
+text_box 315,252 66x25 "32" font=small align=left lines=1 flags=0
+text_box 243,252 66x25 "33" font=small align=left lines=1 flags=0
+fill 168,251 72x72 light-grey
+text_box 171,252 66x25 "34" font=small align=left lines=1 flags=0
+text_box 99,252 66x25 "35" font=small align=left lines=1 flags=0
+fill 24,251 72x72 light-grey
+text_box 27,252 66x25 "36" font=small align=left lines=1 flags=0
+line 96,251 -> 96,682 width=1 black
+line 24,323 -> 455,323 width=1 black
+line 168,251 -> 168,682 width=1 black
+line 24,395 -> 455,395 width=1 black
+line 240,251 -> 240,682 width=1 black
+line 24,467 -> 455,467 width=1 black
+line 312,251 -> 312,682 width=1 black
+line 24,539 -> 455,539 width=1 black
+line 384,251 -> 384,682 width=1 black
+line 24,611 -> 455,611 width=1 black
+stroke 24,251 432x432 black width=4 radius=0 corners=0
+line 142,652 -> 214,508 width=3 black
+line 122,642 -> 194,498 width=3 black
+line 156,624 -> 136,614 width=3 black
+line 170,595 -> 150,585 width=3 black
+line 185,566 -> 165,556 width=3 black
+line 199,537 -> 179,527 width=3 black
+line 360,575 -> 360,431 width=3 black
+line 336,575 -> 336,431 width=3 black
+line 360,547 -> 336,547 width=3 black
+line 360,518 -> 336,518 width=3 black
+line 360,489 -> 336,489 width=3 black
+line 360,460 -> 336,460 width=3 black
+line 356,495 -> 212,351 width=3 black
+line 340,511 -> 196,367 width=3 black
+line 332,471 -> 316,487 width=3 black
+line 308,447 -> 292,463 width=3 black
+line 284,423 -> 268,439 width=3 black
+line 260,399 -> 244,415 width=3 black
+line 236,375 -> 220,391 width=3 black
+line 168,515 -> 168,523 width=8 black
+line 168,523 -> 164,535 width=8 black
+line 164,535 -> 161,548 width=8 black
+line 161,548 -> 161,556 width=8 black
+line 161,556 -> 169,556 width=8 black
+line 169,556 -> 181,552 width=8 black
+line 181,552 -> 193,548 width=8 black
+line 193,548 -> 201,548 width=7 black
+line 201,548 -> 201,556 width=7 black
+line 201,556 -> 197,568 width=7 black
+line 197,568 -> 193,580 width=7 black
+line 193,580 -> 194,589 width=7 black
+line 194,589 -> 202,589 width=7 black
+line 202,589 -> 214,585 width=7 black
+line 214,585 -> 226,581 width=6 black
+line 226,581 -> 234,581 width=6 black
+line 234,581 -> 234,589 width=6 black
+line 234,589 -> 230,601 width=6 black
+line 230,601 -> 226,613 width=6 black
+line 226,613 -> 226,621 width=6 black
+line 226,621 -> 235,622 width=6 black
+line 235,622 -> 247,618 width=5 black
+line 247,618 -> 259,614 width=5 black
+line 259,614 -> 267,614 width=5 black
+line 267,614 -> 267,622 width=5 black
+line 267,622 -> 263,634 width=5 black
+line 263,634 -> 259,646 width=5 black
+line 259,646 -> 259,654 width=5 black
+line 259,654 -> 268,655 width=4 black
+fill_round 118,489 28x28 black radius=14 corners=15
+fill_round 125,497 6x6 white radius=3 corners=15
+fill_round 133,497 6x6 white radius=3 corners=15
+line 72,386 -> 78,392 width=8 black
+line 78,392 -> 72,397 width=8 black
+line 72,397 -> 60,403 width=8 black
+line 60,403 -> 48,408 width=8 black
+line 48,408 -> 42,414 width=8 black
+line 42,414 -> 48,419 width=7 black
+line 48,419 -> 60,425 width=7 black
+line 60,425 -> 72,431 width=7 black
+line 72,431 -> 78,436 width=7 black
+line 78,436 -> 72,442 width=7 black
+line 72,442 -> 60,447 width=6 black
+line 60,447 -> 48,453 width=6 black
+line 48,453 -> 42,458 width=6 black
+line 42,458 -> 48,464 width=6 black
+line 48,464 -> 60,469 width=6 black
+line 60,469 -> 72,475 width=5 black
+line 72,475 -> 78,480 width=5 black
+line 78,480 -> 72,486 width=5 black
+line 72,486 -> 60,491 width=5 black
+line 60,491 -> 48,497 width=5 black
+line 48,497 -> 42,503 width=4 black
+fill_round 46,345 28x28 black radius=14 corners=15
+fill_round 53,353 6x6 white radius=3 corners=15
+fill_round 61,353 6x6 white radius=3 corners=15
+line 312,299 -> 312,307 width=8 black
+line 312,307 -> 308,319 width=8 black
+line 308,319 -> 305,332 width=8 black
+line 305,332 -> 305,340 width=8 black
+line 305,340 -> 313,340 width=8 black
+line 313,340 -> 325,336 width=8 black
+line 325,336 -> 337,332 width=8 black
+line 337,332 -> 345,332 width=7 black
+line 345,332 -> 345,340 width=7 black
+line 345,340 -> 341,352 width=7 black
+line 341,352 -> 337,364 width=7 black
+line 337,364 -> 338,373 width=7 black
+line 338,373 -> 346,373 width=7 black
+line 346,373 -> 358,369 width=7 black
+line 358,369 -> 370,365 width=6 black
+line 370,365 -> 378,365 width=6 black
+line 378,365 -> 378,373 width=6 black
+line 378,373 -> 374,385 width=6 black
+line 374,385 -> 370,397 width=6 black
+line 370,397 -> 370,405 width=6 black
+line 370,405 -> 379,406 width=6 black
+line 379,406 -> 391,402 width=5 black
+line 391,402 -> 403,398 width=5 black
+line 403,398 -> 411,398 width=5 black
+line 411,398 -> 411,406 width=5 black
+line 411,406 -> 407,418 width=5 black
+line 407,418 -> 403,430 width=5 black
+line 403,430 -> 403,438 width=5 black
+line 403,438 -> 412,439 width=4 black
+fill_round 262,273 28x28 black radius=14 corners=15
+fill_round 269,281 6x6 white radius=3 corners=15
+fill_round 277,281 6x6 white radius=3 corners=15
+fill_round 30,685 24x24 white radius=12 corners=15
+fill_round 32,687 20x20 black radius=10 corners=15
+fill_round 66,685 24x24 white radius=12 corners=15
+fill_round 68,687 20x20 black radius=10 corners=15
+fill_round 71,690 14x14 white radius=7 corners=15
 button_hints "Menu\nRoll\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 1 ROLLED 1.  PLAYER 1: 1  PLAYER 2: 0" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 2'S TURN" font=body align=centre lines=1 flags=3
-text_box 27,581 66x14 "1" font=small align=left lines=1 flags=0
-fill 96,580 72x72 light-grey
-text_box 99,581 66x14 "2" font=small align=left lines=1 flags=0
-text_box 171,581 66x14 "3" font=small align=left lines=1 flags=0
-fill 240,580 72x72 light-grey
-text_box 243,581 66x14 "4" font=small align=left lines=1 flags=0
-text_box 315,581 66x14 "5" font=small align=left lines=1 flags=0
-fill 384,580 72x72 light-grey
-text_box 387,581 66x14 "6" font=small align=left lines=1 flags=0
-text_box 387,509 66x14 "7" font=small align=left lines=1 flags=0
-fill 312,508 72x72 light-grey
-text_box 315,509 66x14 "8" font=small align=left lines=1 flags=0
-text_box 243,509 66x14 "9" font=small align=left lines=1 flags=0
-fill 168,508 72x72 light-grey
-text_box 171,509 66x14 "10" font=small align=left lines=1 flags=0
-text_box 99,509 66x14 "11" font=small align=left lines=1 flags=0
-fill 24,508 72x72 light-grey
-text_box 27,509 66x14 "12" font=small align=left lines=1 flags=0
-text_box 27,437 66x14 "13" font=small align=left lines=1 flags=0
-fill 96,436 72x72 light-grey
-text_box 99,437 66x14 "14" font=small align=left lines=1 flags=0
-text_box 171,437 66x14 "15" font=small align=left lines=1 flags=0
-fill 240,436 72x72 light-grey
-text_box 243,437 66x14 "16" font=small align=left lines=1 flags=0
-text_box 315,437 66x14 "17" font=small align=left lines=1 flags=0
-fill 384,436 72x72 light-grey
-text_box 387,437 66x14 "18" font=small align=left lines=1 flags=0
-text_box 387,365 66x14 "19" font=small align=left lines=1 flags=0
-fill 312,364 72x72 light-grey
-text_box 315,365 66x14 "20" font=small align=left lines=1 flags=0
-text_box 243,365 66x14 "21" font=small align=left lines=1 flags=0
-fill 168,364 72x72 light-grey
-text_box 171,365 66x14 "22" font=small align=left lines=1 flags=0
-text_box 99,365 66x14 "23" font=small align=left lines=1 flags=0
-fill 24,364 72x72 light-grey
-text_box 27,365 66x14 "24" font=small align=left lines=1 flags=0
-text_box 27,293 66x14 "25" font=small align=left lines=1 flags=0
-fill 96,292 72x72 light-grey
-text_box 99,293 66x14 "26" font=small align=left lines=1 flags=0
-text_box 171,293 66x14 "27" font=small align=left lines=1 flags=0
-fill 240,292 72x72 light-grey
-text_box 243,293 66x14 "28" font=small align=left lines=1 flags=0
-text_box 315,293 66x14 "29" font=small align=left lines=1 flags=0
-fill 384,292 72x72 light-grey
-text_box 387,293 66x14 "30" font=small align=left lines=1 flags=0
-text_box 387,221 66x14 "31" font=small align=left lines=1 flags=0
-fill 312,220 72x72 light-grey
-text_box 315,221 66x14 "32" font=small align=left lines=1 flags=0
-text_box 243,221 66x14 "33" font=small align=left lines=1 flags=0
-fill 168,220 72x72 light-grey
-text_box 171,221 66x14 "34" font=small align=left lines=1 flags=0
-text_box 99,221 66x14 "35" font=small align=left lines=1 flags=0
-fill 24,220 72x72 light-grey
-text_box 27,221 66x14 "36" font=small align=left lines=1 flags=0
-line 96,220 -> 96,651 width=1 black
-line 24,292 -> 455,292 width=1 black
-line 168,220 -> 168,651 width=1 black
-line 24,364 -> 455,364 width=1 black
-line 240,220 -> 240,651 width=1 black
-line 24,436 -> 455,436 width=1 black
-line 312,220 -> 312,651 width=1 black
-line 24,508 -> 455,508 width=1 black
-line 384,220 -> 384,651 width=1 black
-line 24,580 -> 455,580 width=1 black
-stroke 24,220 432x432 black width=4 radius=0 corners=0
-line 142,621 -> 214,477 width=3 black
-line 122,611 -> 194,467 width=3 black
-line 156,593 -> 136,583 width=3 black
-line 170,564 -> 150,554 width=3 black
-line 185,535 -> 165,525 width=3 black
-line 199,506 -> 179,496 width=3 black
-line 360,544 -> 360,400 width=3 black
-line 336,544 -> 336,400 width=3 black
-line 360,516 -> 336,516 width=3 black
-line 360,487 -> 336,487 width=3 black
-line 360,458 -> 336,458 width=3 black
-line 360,429 -> 336,429 width=3 black
-line 356,464 -> 212,320 width=3 black
-line 340,480 -> 196,336 width=3 black
-line 332,440 -> 316,456 width=3 black
-line 308,416 -> 292,432 width=3 black
-line 284,392 -> 268,408 width=3 black
-line 260,368 -> 244,384 width=3 black
-line 236,344 -> 220,360 width=3 black
-line 168,484 -> 168,492 width=8 black
-line 168,492 -> 164,504 width=8 black
-line 164,504 -> 161,517 width=8 black
-line 161,517 -> 161,525 width=8 black
-line 161,525 -> 169,525 width=8 black
-line 169,525 -> 181,521 width=8 black
-line 181,521 -> 193,517 width=8 black
-line 193,517 -> 201,517 width=7 black
-line 201,517 -> 201,525 width=7 black
-line 201,525 -> 197,537 width=7 black
-line 197,537 -> 193,549 width=7 black
-line 193,549 -> 194,558 width=7 black
-line 194,558 -> 202,558 width=7 black
-line 202,558 -> 214,554 width=7 black
-line 214,554 -> 226,550 width=6 black
-line 226,550 -> 234,550 width=6 black
-line 234,550 -> 234,558 width=6 black
-line 234,558 -> 230,570 width=6 black
-line 230,570 -> 226,582 width=6 black
-line 226,582 -> 226,590 width=6 black
-line 226,590 -> 235,591 width=6 black
-line 235,591 -> 247,587 width=5 black
-line 247,587 -> 259,583 width=5 black
-line 259,583 -> 267,583 width=5 black
-line 267,583 -> 267,591 width=5 black
-line 267,591 -> 263,603 width=5 black
-line 263,603 -> 259,615 width=5 black
-line 259,615 -> 259,623 width=5 black
-line 259,623 -> 268,624 width=4 black
-fill_round 118,458 28x28 black radius=14 corners=15
-fill_round 125,466 6x6 white radius=3 corners=15
-fill_round 133,466 6x6 white radius=3 corners=15
-line 72,355 -> 78,361 width=8 black
-line 78,361 -> 72,366 width=8 black
-line 72,366 -> 60,372 width=8 black
-line 60,372 -> 48,377 width=8 black
-line 48,377 -> 42,383 width=8 black
-line 42,383 -> 48,388 width=7 black
-line 48,388 -> 60,394 width=7 black
-line 60,394 -> 72,400 width=7 black
-line 72,400 -> 78,405 width=7 black
-line 78,405 -> 72,411 width=7 black
-line 72,411 -> 60,416 width=6 black
-line 60,416 -> 48,422 width=6 black
-line 48,422 -> 42,427 width=6 black
-line 42,427 -> 48,433 width=6 black
-line 48,433 -> 60,438 width=6 black
-line 60,438 -> 72,444 width=5 black
-line 72,444 -> 78,449 width=5 black
-line 78,449 -> 72,455 width=5 black
-line 72,455 -> 60,460 width=5 black
-line 60,460 -> 48,466 width=5 black
-line 48,466 -> 42,472 width=4 black
-fill_round 46,314 28x28 black radius=14 corners=15
-fill_round 53,322 6x6 white radius=3 corners=15
-fill_round 61,322 6x6 white radius=3 corners=15
-line 312,268 -> 312,276 width=8 black
-line 312,276 -> 308,288 width=8 black
-line 308,288 -> 305,301 width=8 black
-line 305,301 -> 305,309 width=8 black
-line 305,309 -> 313,309 width=8 black
-line 313,309 -> 325,305 width=8 black
-line 325,305 -> 337,301 width=8 black
-line 337,301 -> 345,301 width=7 black
-line 345,301 -> 345,309 width=7 black
-line 345,309 -> 341,321 width=7 black
-line 341,321 -> 337,333 width=7 black
-line 337,333 -> 338,342 width=7 black
-line 338,342 -> 346,342 width=7 black
-line 346,342 -> 358,338 width=7 black
-line 358,338 -> 370,334 width=6 black
-line 370,334 -> 378,334 width=6 black
-line 378,334 -> 378,342 width=6 black
-line 378,342 -> 374,354 width=6 black
-line 374,354 -> 370,366 width=6 black
-line 370,366 -> 370,374 width=6 black
-line 370,374 -> 379,375 width=6 black
-line 379,375 -> 391,371 width=5 black
-line 391,371 -> 403,367 width=5 black
-line 403,367 -> 411,367 width=5 black
-line 411,367 -> 411,375 width=5 black
-line 411,375 -> 407,387 width=5 black
-line 407,387 -> 403,399 width=5 black
-line 403,399 -> 403,407 width=5 black
-line 403,407 -> 412,408 width=4 black
-fill_round 262,242 28x28 black radius=14 corners=15
-fill_round 269,250 6x6 white radius=3 corners=15
-fill_round 277,250 6x6 white radius=3 corners=15
-fill_round 30,604 24x24 white radius=12 corners=15
-fill_round 32,606 20x20 black radius=10 corners=15
-fill_round 66,654 24x24 white radius=12 corners=15
-fill_round 68,656 20x20 black radius=10 corners=15
-fill_round 71,659 14x14 white radius=7 corners=15
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 1 ROLLED 1.  PLAYER 1: 1  PLAYER 2: 0" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 2'S TURN" font=small align=centre lines=1 flags=3
+text_box 27,612 66x25 "1" font=small align=left lines=1 flags=0
+fill 96,611 72x72 light-grey
+text_box 99,612 66x25 "2" font=small align=left lines=1 flags=0
+text_box 171,612 66x25 "3" font=small align=left lines=1 flags=0
+fill 240,611 72x72 light-grey
+text_box 243,612 66x25 "4" font=small align=left lines=1 flags=0
+text_box 315,612 66x25 "5" font=small align=left lines=1 flags=0
+fill 384,611 72x72 light-grey
+text_box 387,612 66x25 "6" font=small align=left lines=1 flags=0
+text_box 387,540 66x25 "7" font=small align=left lines=1 flags=0
+fill 312,539 72x72 light-grey
+text_box 315,540 66x25 "8" font=small align=left lines=1 flags=0
+text_box 243,540 66x25 "9" font=small align=left lines=1 flags=0
+fill 168,539 72x72 light-grey
+text_box 171,540 66x25 "10" font=small align=left lines=1 flags=0
+text_box 99,540 66x25 "11" font=small align=left lines=1 flags=0
+fill 24,539 72x72 light-grey
+text_box 27,540 66x25 "12" font=small align=left lines=1 flags=0
+text_box 27,468 66x25 "13" font=small align=left lines=1 flags=0
+fill 96,467 72x72 light-grey
+text_box 99,468 66x25 "14" font=small align=left lines=1 flags=0
+text_box 171,468 66x25 "15" font=small align=left lines=1 flags=0
+fill 240,467 72x72 light-grey
+text_box 243,468 66x25 "16" font=small align=left lines=1 flags=0
+text_box 315,468 66x25 "17" font=small align=left lines=1 flags=0
+fill 384,467 72x72 light-grey
+text_box 387,468 66x25 "18" font=small align=left lines=1 flags=0
+text_box 387,396 66x25 "19" font=small align=left lines=1 flags=0
+fill 312,395 72x72 light-grey
+text_box 315,396 66x25 "20" font=small align=left lines=1 flags=0
+text_box 243,396 66x25 "21" font=small align=left lines=1 flags=0
+fill 168,395 72x72 light-grey
+text_box 171,396 66x25 "22" font=small align=left lines=1 flags=0
+text_box 99,396 66x25 "23" font=small align=left lines=1 flags=0
+fill 24,395 72x72 light-grey
+text_box 27,396 66x25 "24" font=small align=left lines=1 flags=0
+text_box 27,324 66x25 "25" font=small align=left lines=1 flags=0
+fill 96,323 72x72 light-grey
+text_box 99,324 66x25 "26" font=small align=left lines=1 flags=0
+text_box 171,324 66x25 "27" font=small align=left lines=1 flags=0
+fill 240,323 72x72 light-grey
+text_box 243,324 66x25 "28" font=small align=left lines=1 flags=0
+text_box 315,324 66x25 "29" font=small align=left lines=1 flags=0
+fill 384,323 72x72 light-grey
+text_box 387,324 66x25 "30" font=small align=left lines=1 flags=0
+text_box 387,252 66x25 "31" font=small align=left lines=1 flags=0
+fill 312,251 72x72 light-grey
+text_box 315,252 66x25 "32" font=small align=left lines=1 flags=0
+text_box 243,252 66x25 "33" font=small align=left lines=1 flags=0
+fill 168,251 72x72 light-grey
+text_box 171,252 66x25 "34" font=small align=left lines=1 flags=0
+text_box 99,252 66x25 "35" font=small align=left lines=1 flags=0
+fill 24,251 72x72 light-grey
+text_box 27,252 66x25 "36" font=small align=left lines=1 flags=0
+line 96,251 -> 96,682 width=1 black
+line 24,323 -> 455,323 width=1 black
+line 168,251 -> 168,682 width=1 black
+line 24,395 -> 455,395 width=1 black
+line 240,251 -> 240,682 width=1 black
+line 24,467 -> 455,467 width=1 black
+line 312,251 -> 312,682 width=1 black
+line 24,539 -> 455,539 width=1 black
+line 384,251 -> 384,682 width=1 black
+line 24,611 -> 455,611 width=1 black
+stroke 24,251 432x432 black width=4 radius=0 corners=0
+line 142,652 -> 214,508 width=3 black
+line 122,642 -> 194,498 width=3 black
+line 156,624 -> 136,614 width=3 black
+line 170,595 -> 150,585 width=3 black
+line 185,566 -> 165,556 width=3 black
+line 199,537 -> 179,527 width=3 black
+line 360,575 -> 360,431 width=3 black
+line 336,575 -> 336,431 width=3 black
+line 360,547 -> 336,547 width=3 black
+line 360,518 -> 336,518 width=3 black
+line 360,489 -> 336,489 width=3 black
+line 360,460 -> 336,460 width=3 black
+line 356,495 -> 212,351 width=3 black
+line 340,511 -> 196,367 width=3 black
+line 332,471 -> 316,487 width=3 black
+line 308,447 -> 292,463 width=3 black
+line 284,423 -> 268,439 width=3 black
+line 260,399 -> 244,415 width=3 black
+line 236,375 -> 220,391 width=3 black
+line 168,515 -> 168,523 width=8 black
+line 168,523 -> 164,535 width=8 black
+line 164,535 -> 161,548 width=8 black
+line 161,548 -> 161,556 width=8 black
+line 161,556 -> 169,556 width=8 black
+line 169,556 -> 181,552 width=8 black
+line 181,552 -> 193,548 width=8 black
+line 193,548 -> 201,548 width=7 black
+line 201,548 -> 201,556 width=7 black
+line 201,556 -> 197,568 width=7 black
+line 197,568 -> 193,580 width=7 black
+line 193,580 -> 194,589 width=7 black
+line 194,589 -> 202,589 width=7 black
+line 202,589 -> 214,585 width=7 black
+line 214,585 -> 226,581 width=6 black
+line 226,581 -> 234,581 width=6 black
+line 234,581 -> 234,589 width=6 black
+line 234,589 -> 230,601 width=6 black
+line 230,601 -> 226,613 width=6 black
+line 226,613 -> 226,621 width=6 black
+line 226,621 -> 235,622 width=6 black
+line 235,622 -> 247,618 width=5 black
+line 247,618 -> 259,614 width=5 black
+line 259,614 -> 267,614 width=5 black
+line 267,614 -> 267,622 width=5 black
+line 267,622 -> 263,634 width=5 black
+line 263,634 -> 259,646 width=5 black
+line 259,646 -> 259,654 width=5 black
+line 259,654 -> 268,655 width=4 black
+fill_round 118,489 28x28 black radius=14 corners=15
+fill_round 125,497 6x6 white radius=3 corners=15
+fill_round 133,497 6x6 white radius=3 corners=15
+line 72,386 -> 78,392 width=8 black
+line 78,392 -> 72,397 width=8 black
+line 72,397 -> 60,403 width=8 black
+line 60,403 -> 48,408 width=8 black
+line 48,408 -> 42,414 width=8 black
+line 42,414 -> 48,419 width=7 black
+line 48,419 -> 60,425 width=7 black
+line 60,425 -> 72,431 width=7 black
+line 72,431 -> 78,436 width=7 black
+line 78,436 -> 72,442 width=7 black
+line 72,442 -> 60,447 width=6 black
+line 60,447 -> 48,453 width=6 black
+line 48,453 -> 42,458 width=6 black
+line 42,458 -> 48,464 width=6 black
+line 48,464 -> 60,469 width=6 black
+line 60,469 -> 72,475 width=5 black
+line 72,475 -> 78,480 width=5 black
+line 78,480 -> 72,486 width=5 black
+line 72,486 -> 60,491 width=5 black
+line 60,491 -> 48,497 width=5 black
+line 48,497 -> 42,503 width=4 black
+fill_round 46,345 28x28 black radius=14 corners=15
+fill_round 53,353 6x6 white radius=3 corners=15
+fill_round 61,353 6x6 white radius=3 corners=15
+line 312,299 -> 312,307 width=8 black
+line 312,307 -> 308,319 width=8 black
+line 308,319 -> 305,332 width=8 black
+line 305,332 -> 305,340 width=8 black
+line 305,340 -> 313,340 width=8 black
+line 313,340 -> 325,336 width=8 black
+line 325,336 -> 337,332 width=8 black
+line 337,332 -> 345,332 width=7 black
+line 345,332 -> 345,340 width=7 black
+line 345,340 -> 341,352 width=7 black
+line 341,352 -> 337,364 width=7 black
+line 337,364 -> 338,373 width=7 black
+line 338,373 -> 346,373 width=7 black
+line 346,373 -> 358,369 width=7 black
+line 358,369 -> 370,365 width=6 black
+line 370,365 -> 378,365 width=6 black
+line 378,365 -> 378,373 width=6 black
+line 378,373 -> 374,385 width=6 black
+line 374,385 -> 370,397 width=6 black
+line 370,397 -> 370,405 width=6 black
+line 370,405 -> 379,406 width=6 black
+line 379,406 -> 391,402 width=5 black
+line 391,402 -> 403,398 width=5 black
+line 403,398 -> 411,398 width=5 black
+line 411,398 -> 411,406 width=5 black
+line 411,406 -> 407,418 width=5 black
+line 407,418 -> 403,430 width=5 black
+line 403,430 -> 403,438 width=5 black
+line 403,438 -> 412,439 width=4 black
+fill_round 262,273 28x28 black radius=14 corners=15
+fill_round 269,281 6x6 white radius=3 corners=15
+fill_round 277,281 6x6 white radius=3 corners=15
+fill_round 30,635 24x24 white radius=12 corners=15
+fill_round 32,637 20x20 black radius=10 corners=15
+fill_round 66,685 24x24 white radius=12 corners=15
+fill_round 68,687 20x20 black radius=10 corners=15
+fill_round 71,690 14x14 white radius=7 corners=15
 button_hints "Menu\nRoll\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 2 ROLLED 1.  PLAYER 1: 1  PLAYER 2: 1" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 1'S TURN" font=body align=centre lines=1 flags=3
-text_box 27,581 66x14 "1" font=small align=left lines=1 flags=0
-fill 96,580 72x72 light-grey
-text_box 99,581 66x14 "2" font=small align=left lines=1 flags=0
-text_box 171,581 66x14 "3" font=small align=left lines=1 flags=0
-fill 240,580 72x72 light-grey
-text_box 243,581 66x14 "4" font=small align=left lines=1 flags=0
-text_box 315,581 66x14 "5" font=small align=left lines=1 flags=0
-fill 384,580 72x72 light-grey
-text_box 387,581 66x14 "6" font=small align=left lines=1 flags=0
-text_box 387,509 66x14 "7" font=small align=left lines=1 flags=0
-fill 312,508 72x72 light-grey
-text_box 315,509 66x14 "8" font=small align=left lines=1 flags=0
-text_box 243,509 66x14 "9" font=small align=left lines=1 flags=0
-fill 168,508 72x72 light-grey
-text_box 171,509 66x14 "10" font=small align=left lines=1 flags=0
-text_box 99,509 66x14 "11" font=small align=left lines=1 flags=0
-fill 24,508 72x72 light-grey
-text_box 27,509 66x14 "12" font=small align=left lines=1 flags=0
-text_box 27,437 66x14 "13" font=small align=left lines=1 flags=0
-fill 96,436 72x72 light-grey
-text_box 99,437 66x14 "14" font=small align=left lines=1 flags=0
-text_box 171,437 66x14 "15" font=small align=left lines=1 flags=0
-fill 240,436 72x72 light-grey
-text_box 243,437 66x14 "16" font=small align=left lines=1 flags=0
-text_box 315,437 66x14 "17" font=small align=left lines=1 flags=0
-fill 384,436 72x72 light-grey
-text_box 387,437 66x14 "18" font=small align=left lines=1 flags=0
-text_box 387,365 66x14 "19" font=small align=left lines=1 flags=0
-fill 312,364 72x72 light-grey
-text_box 315,365 66x14 "20" font=small align=left lines=1 flags=0
-text_box 243,365 66x14 "21" font=small align=left lines=1 flags=0
-fill 168,364 72x72 light-grey
-text_box 171,365 66x14 "22" font=small align=left lines=1 flags=0
-text_box 99,365 66x14 "23" font=small align=left lines=1 flags=0
-fill 24,364 72x72 light-grey
-text_box 27,365 66x14 "24" font=small align=left lines=1 flags=0
-text_box 27,293 66x14 "25" font=small align=left lines=1 flags=0
-fill 96,292 72x72 light-grey
-text_box 99,293 66x14 "26" font=small align=left lines=1 flags=0
-text_box 171,293 66x14 "27" font=small align=left lines=1 flags=0
-fill 240,292 72x72 light-grey
-text_box 243,293 66x14 "28" font=small align=left lines=1 flags=0
-text_box 315,293 66x14 "29" font=small align=left lines=1 flags=0
-fill 384,292 72x72 light-grey
-text_box 387,293 66x14 "30" font=small align=left lines=1 flags=0
-text_box 387,221 66x14 "31" font=small align=left lines=1 flags=0
-fill 312,220 72x72 light-grey
-text_box 315,221 66x14 "32" font=small align=left lines=1 flags=0
-text_box 243,221 66x14 "33" font=small align=left lines=1 flags=0
-fill 168,220 72x72 light-grey
-text_box 171,221 66x14 "34" font=small align=left lines=1 flags=0
-text_box 99,221 66x14 "35" font=small align=left lines=1 flags=0
-fill 24,220 72x72 light-grey
-text_box 27,221 66x14 "36" font=small align=left lines=1 flags=0
-line 96,220 -> 96,651 width=1 black
-line 24,292 -> 455,292 width=1 black
-line 168,220 -> 168,651 width=1 black
-line 24,364 -> 455,364 width=1 black
-line 240,220 -> 240,651 width=1 black
-line 24,436 -> 455,436 width=1 black
-line 312,220 -> 312,651 width=1 black
-line 24,508 -> 455,508 width=1 black
-line 384,220 -> 384,651 width=1 black
-line 24,580 -> 455,580 width=1 black
-stroke 24,220 432x432 black width=4 radius=0 corners=0
-line 142,621 -> 214,477 width=3 black
-line 122,611 -> 194,467 width=3 black
-line 156,593 -> 136,583 width=3 black
-line 170,564 -> 150,554 width=3 black
-line 185,535 -> 165,525 width=3 black
-line 199,506 -> 179,496 width=3 black
-line 360,544 -> 360,400 width=3 black
-line 336,544 -> 336,400 width=3 black
-line 360,516 -> 336,516 width=3 black
-line 360,487 -> 336,487 width=3 black
-line 360,458 -> 336,458 width=3 black
-line 360,429 -> 336,429 width=3 black
-line 356,464 -> 212,320 width=3 black
-line 340,480 -> 196,336 width=3 black
-line 332,440 -> 316,456 width=3 black
-line 308,416 -> 292,432 width=3 black
-line 284,392 -> 268,408 width=3 black
-line 260,368 -> 244,384 width=3 black
-line 236,344 -> 220,360 width=3 black
-line 168,484 -> 168,492 width=8 black
-line 168,492 -> 164,504 width=8 black
-line 164,504 -> 161,517 width=8 black
-line 161,517 -> 161,525 width=8 black
-line 161,525 -> 169,525 width=8 black
-line 169,525 -> 181,521 width=8 black
-line 181,521 -> 193,517 width=8 black
-line 193,517 -> 201,517 width=7 black
-line 201,517 -> 201,525 width=7 black
-line 201,525 -> 197,537 width=7 black
-line 197,537 -> 193,549 width=7 black
-line 193,549 -> 194,558 width=7 black
-line 194,558 -> 202,558 width=7 black
-line 202,558 -> 214,554 width=7 black
-line 214,554 -> 226,550 width=6 black
-line 226,550 -> 234,550 width=6 black
-line 234,550 -> 234,558 width=6 black
-line 234,558 -> 230,570 width=6 black
-line 230,570 -> 226,582 width=6 black
-line 226,582 -> 226,590 width=6 black
-line 226,590 -> 235,591 width=6 black
-line 235,591 -> 247,587 width=5 black
-line 247,587 -> 259,583 width=5 black
-line 259,583 -> 267,583 width=5 black
-line 267,583 -> 267,591 width=5 black
-line 267,591 -> 263,603 width=5 black
-line 263,603 -> 259,615 width=5 black
-line 259,615 -> 259,623 width=5 black
-line 259,623 -> 268,624 width=4 black
-fill_round 118,458 28x28 black radius=14 corners=15
-fill_round 125,466 6x6 white radius=3 corners=15
-fill_round 133,466 6x6 white radius=3 corners=15
-line 72,355 -> 78,361 width=8 black
-line 78,361 -> 72,366 width=8 black
-line 72,366 -> 60,372 width=8 black
-line 60,372 -> 48,377 width=8 black
-line 48,377 -> 42,383 width=8 black
-line 42,383 -> 48,388 width=7 black
-line 48,388 -> 60,394 width=7 black
-line 60,394 -> 72,400 width=7 black
-line 72,400 -> 78,405 width=7 black
-line 78,405 -> 72,411 width=7 black
-line 72,411 -> 60,416 width=6 black
-line 60,416 -> 48,422 width=6 black
-line 48,422 -> 42,427 width=6 black
-line 42,427 -> 48,433 width=6 black
-line 48,433 -> 60,438 width=6 black
-line 60,438 -> 72,444 width=5 black
-line 72,444 -> 78,449 width=5 black
-line 78,449 -> 72,455 width=5 black
-line 72,455 -> 60,460 width=5 black
-line 60,460 -> 48,466 width=5 black
-line 48,466 -> 42,472 width=4 black
-fill_round 46,314 28x28 black radius=14 corners=15
-fill_round 53,322 6x6 white radius=3 corners=15
-fill_round 61,322 6x6 white radius=3 corners=15
-line 312,268 -> 312,276 width=8 black
-line 312,276 -> 308,288 width=8 black
-line 308,288 -> 305,301 width=8 black
-line 305,301 -> 305,309 width=8 black
-line 305,309 -> 313,309 width=8 black
-line 313,309 -> 325,305 width=8 black
-line 325,305 -> 337,301 width=8 black
-line 337,301 -> 345,301 width=7 black
-line 345,301 -> 345,309 width=7 black
-line 345,309 -> 341,321 width=7 black
-line 341,321 -> 337,333 width=7 black
-line 337,333 -> 338,342 width=7 black
-line 338,342 -> 346,342 width=7 black
-line 346,342 -> 358,338 width=7 black
-line 358,338 -> 370,334 width=6 black
-line 370,334 -> 378,334 width=6 black
-line 378,334 -> 378,342 width=6 black
-line 378,342 -> 374,354 width=6 black
-line 374,354 -> 370,366 width=6 black
-line 370,366 -> 370,374 width=6 black
-line 370,374 -> 379,375 width=6 black
-line 379,375 -> 391,371 width=5 black
-line 391,371 -> 403,367 width=5 black
-line 403,367 -> 411,367 width=5 black
-line 411,367 -> 411,375 width=5 black
-line 411,375 -> 407,387 width=5 black
-line 407,387 -> 403,399 width=5 black
-line 403,399 -> 403,407 width=5 black
-line 403,407 -> 412,408 width=4 black
-fill_round 262,242 28x28 black radius=14 corners=15
-fill_round 269,250 6x6 white radius=3 corners=15
-fill_round 277,250 6x6 white radius=3 corners=15
-fill_round 30,604 24x24 white radius=12 corners=15
-fill_round 32,606 20x20 black radius=10 corners=15
-fill_round 66,604 24x24 white radius=12 corners=15
-fill_round 68,606 20x20 black radius=10 corners=15
-fill_round 71,609 14x14 white radius=7 corners=15
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 2 ROLLED 1.  PLAYER 1: 1  PLAYER 2: 1" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 1'S TURN" font=small align=centre lines=1 flags=3
+text_box 27,612 66x25 "1" font=small align=left lines=1 flags=0
+fill 96,611 72x72 light-grey
+text_box 99,612 66x25 "2" font=small align=left lines=1 flags=0
+text_box 171,612 66x25 "3" font=small align=left lines=1 flags=0
+fill 240,611 72x72 light-grey
+text_box 243,612 66x25 "4" font=small align=left lines=1 flags=0
+text_box 315,612 66x25 "5" font=small align=left lines=1 flags=0
+fill 384,611 72x72 light-grey
+text_box 387,612 66x25 "6" font=small align=left lines=1 flags=0
+text_box 387,540 66x25 "7" font=small align=left lines=1 flags=0
+fill 312,539 72x72 light-grey
+text_box 315,540 66x25 "8" font=small align=left lines=1 flags=0
+text_box 243,540 66x25 "9" font=small align=left lines=1 flags=0
+fill 168,539 72x72 light-grey
+text_box 171,540 66x25 "10" font=small align=left lines=1 flags=0
+text_box 99,540 66x25 "11" font=small align=left lines=1 flags=0
+fill 24,539 72x72 light-grey
+text_box 27,540 66x25 "12" font=small align=left lines=1 flags=0
+text_box 27,468 66x25 "13" font=small align=left lines=1 flags=0
+fill 96,467 72x72 light-grey
+text_box 99,468 66x25 "14" font=small align=left lines=1 flags=0
+text_box 171,468 66x25 "15" font=small align=left lines=1 flags=0
+fill 240,467 72x72 light-grey
+text_box 243,468 66x25 "16" font=small align=left lines=1 flags=0
+text_box 315,468 66x25 "17" font=small align=left lines=1 flags=0
+fill 384,467 72x72 light-grey
+text_box 387,468 66x25 "18" font=small align=left lines=1 flags=0
+text_box 387,396 66x25 "19" font=small align=left lines=1 flags=0
+fill 312,395 72x72 light-grey
+text_box 315,396 66x25 "20" font=small align=left lines=1 flags=0
+text_box 243,396 66x25 "21" font=small align=left lines=1 flags=0
+fill 168,395 72x72 light-grey
+text_box 171,396 66x25 "22" font=small align=left lines=1 flags=0
+text_box 99,396 66x25 "23" font=small align=left lines=1 flags=0
+fill 24,395 72x72 light-grey
+text_box 27,396 66x25 "24" font=small align=left lines=1 flags=0
+text_box 27,324 66x25 "25" font=small align=left lines=1 flags=0
+fill 96,323 72x72 light-grey
+text_box 99,324 66x25 "26" font=small align=left lines=1 flags=0
+text_box 171,324 66x25 "27" font=small align=left lines=1 flags=0
+fill 240,323 72x72 light-grey
+text_box 243,324 66x25 "28" font=small align=left lines=1 flags=0
+text_box 315,324 66x25 "29" font=small align=left lines=1 flags=0
+fill 384,323 72x72 light-grey
+text_box 387,324 66x25 "30" font=small align=left lines=1 flags=0
+text_box 387,252 66x25 "31" font=small align=left lines=1 flags=0
+fill 312,251 72x72 light-grey
+text_box 315,252 66x25 "32" font=small align=left lines=1 flags=0
+text_box 243,252 66x25 "33" font=small align=left lines=1 flags=0
+fill 168,251 72x72 light-grey
+text_box 171,252 66x25 "34" font=small align=left lines=1 flags=0
+text_box 99,252 66x25 "35" font=small align=left lines=1 flags=0
+fill 24,251 72x72 light-grey
+text_box 27,252 66x25 "36" font=small align=left lines=1 flags=0
+line 96,251 -> 96,682 width=1 black
+line 24,323 -> 455,323 width=1 black
+line 168,251 -> 168,682 width=1 black
+line 24,395 -> 455,395 width=1 black
+line 240,251 -> 240,682 width=1 black
+line 24,467 -> 455,467 width=1 black
+line 312,251 -> 312,682 width=1 black
+line 24,539 -> 455,539 width=1 black
+line 384,251 -> 384,682 width=1 black
+line 24,611 -> 455,611 width=1 black
+stroke 24,251 432x432 black width=4 radius=0 corners=0
+line 142,652 -> 214,508 width=3 black
+line 122,642 -> 194,498 width=3 black
+line 156,624 -> 136,614 width=3 black
+line 170,595 -> 150,585 width=3 black
+line 185,566 -> 165,556 width=3 black
+line 199,537 -> 179,527 width=3 black
+line 360,575 -> 360,431 width=3 black
+line 336,575 -> 336,431 width=3 black
+line 360,547 -> 336,547 width=3 black
+line 360,518 -> 336,518 width=3 black
+line 360,489 -> 336,489 width=3 black
+line 360,460 -> 336,460 width=3 black
+line 356,495 -> 212,351 width=3 black
+line 340,511 -> 196,367 width=3 black
+line 332,471 -> 316,487 width=3 black
+line 308,447 -> 292,463 width=3 black
+line 284,423 -> 268,439 width=3 black
+line 260,399 -> 244,415 width=3 black
+line 236,375 -> 220,391 width=3 black
+line 168,515 -> 168,523 width=8 black
+line 168,523 -> 164,535 width=8 black
+line 164,535 -> 161,548 width=8 black
+line 161,548 -> 161,556 width=8 black
+line 161,556 -> 169,556 width=8 black
+line 169,556 -> 181,552 width=8 black
+line 181,552 -> 193,548 width=8 black
+line 193,548 -> 201,548 width=7 black
+line 201,548 -> 201,556 width=7 black
+line 201,556 -> 197,568 width=7 black
+line 197,568 -> 193,580 width=7 black
+line 193,580 -> 194,589 width=7 black
+line 194,589 -> 202,589 width=7 black
+line 202,589 -> 214,585 width=7 black
+line 214,585 -> 226,581 width=6 black
+line 226,581 -> 234,581 width=6 black
+line 234,581 -> 234,589 width=6 black
+line 234,589 -> 230,601 width=6 black
+line 230,601 -> 226,613 width=6 black
+line 226,613 -> 226,621 width=6 black
+line 226,621 -> 235,622 width=6 black
+line 235,622 -> 247,618 width=5 black
+line 247,618 -> 259,614 width=5 black
+line 259,614 -> 267,614 width=5 black
+line 267,614 -> 267,622 width=5 black
+line 267,622 -> 263,634 width=5 black
+line 263,634 -> 259,646 width=5 black
+line 259,646 -> 259,654 width=5 black
+line 259,654 -> 268,655 width=4 black
+fill_round 118,489 28x28 black radius=14 corners=15
+fill_round 125,497 6x6 white radius=3 corners=15
+fill_round 133,497 6x6 white radius=3 corners=15
+line 72,386 -> 78,392 width=8 black
+line 78,392 -> 72,397 width=8 black
+line 72,397 -> 60,403 width=8 black
+line 60,403 -> 48,408 width=8 black
+line 48,408 -> 42,414 width=8 black
+line 42,414 -> 48,419 width=7 black
+line 48,419 -> 60,425 width=7 black
+line 60,425 -> 72,431 width=7 black
+line 72,431 -> 78,436 width=7 black
+line 78,436 -> 72,442 width=7 black
+line 72,442 -> 60,447 width=6 black
+line 60,447 -> 48,453 width=6 black
+line 48,453 -> 42,458 width=6 black
+line 42,458 -> 48,464 width=6 black
+line 48,464 -> 60,469 width=6 black
+line 60,469 -> 72,475 width=5 black
+line 72,475 -> 78,480 width=5 black
+line 78,480 -> 72,486 width=5 black
+line 72,486 -> 60,491 width=5 black
+line 60,491 -> 48,497 width=5 black
+line 48,497 -> 42,503 width=4 black
+fill_round 46,345 28x28 black radius=14 corners=15
+fill_round 53,353 6x6 white radius=3 corners=15
+fill_round 61,353 6x6 white radius=3 corners=15
+line 312,299 -> 312,307 width=8 black
+line 312,307 -> 308,319 width=8 black
+line 308,319 -> 305,332 width=8 black
+line 305,332 -> 305,340 width=8 black
+line 305,340 -> 313,340 width=8 black
+line 313,340 -> 325,336 width=8 black
+line 325,336 -> 337,332 width=8 black
+line 337,332 -> 345,332 width=7 black
+line 345,332 -> 345,340 width=7 black
+line 345,340 -> 341,352 width=7 black
+line 341,352 -> 337,364 width=7 black
+line 337,364 -> 338,373 width=7 black
+line 338,373 -> 346,373 width=7 black
+line 346,373 -> 358,369 width=7 black
+line 358,369 -> 370,365 width=6 black
+line 370,365 -> 378,365 width=6 black
+line 378,365 -> 378,373 width=6 black
+line 378,373 -> 374,385 width=6 black
+line 374,385 -> 370,397 width=6 black
+line 370,397 -> 370,405 width=6 black
+line 370,405 -> 379,406 width=6 black
+line 379,406 -> 391,402 width=5 black
+line 391,402 -> 403,398 width=5 black
+line 403,398 -> 411,398 width=5 black
+line 411,398 -> 411,406 width=5 black
+line 411,406 -> 407,418 width=5 black
+line 407,418 -> 403,430 width=5 black
+line 403,430 -> 403,438 width=5 black
+line 403,438 -> 412,439 width=4 black
+fill_round 262,273 28x28 black radius=14 corners=15
+fill_round 269,281 6x6 white radius=3 corners=15
+fill_round 277,281 6x6 white radius=3 corners=15
+fill_round 30,635 24x24 white radius=12 corners=15
+fill_round 32,637 20x20 black radius=10 corners=15
+fill_round 66,635 24x24 white radius=12 corners=15
+fill_round 68,637 20x20 black radius=10 corners=15
+fill_round 71,640 14x14 white radius=7 corners=15
 button_hints "Menu\nRoll\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 1 ROLLED 5.  PLAYER 1: 6  PLAYER 2: 1" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 2'S TURN" font=body align=centre lines=1 flags=3
-text_box 27,581 66x14 "1" font=small align=left lines=1 flags=0
-fill 96,580 72x72 light-grey
-text_box 99,581 66x14 "2" font=small align=left lines=1 flags=0
-text_box 171,581 66x14 "3" font=small align=left lines=1 flags=0
-fill 240,580 72x72 light-grey
-text_box 243,581 66x14 "4" font=small align=left lines=1 flags=0
-text_box 315,581 66x14 "5" font=small align=left lines=1 flags=0
-fill 384,580 72x72 light-grey
-text_box 387,581 66x14 "6" font=small align=left lines=1 flags=0
-text_box 387,509 66x14 "7" font=small align=left lines=1 flags=0
-fill 312,508 72x72 light-grey
-text_box 315,509 66x14 "8" font=small align=left lines=1 flags=0
-text_box 243,509 66x14 "9" font=small align=left lines=1 flags=0
-fill 168,508 72x72 light-grey
-text_box 171,509 66x14 "10" font=small align=left lines=1 flags=0
-text_box 99,509 66x14 "11" font=small align=left lines=1 flags=0
-fill 24,508 72x72 light-grey
-text_box 27,509 66x14 "12" font=small align=left lines=1 flags=0
-text_box 27,437 66x14 "13" font=small align=left lines=1 flags=0
-fill 96,436 72x72 light-grey
-text_box 99,437 66x14 "14" font=small align=left lines=1 flags=0
-text_box 171,437 66x14 "15" font=small align=left lines=1 flags=0
-fill 240,436 72x72 light-grey
-text_box 243,437 66x14 "16" font=small align=left lines=1 flags=0
-text_box 315,437 66x14 "17" font=small align=left lines=1 flags=0
-fill 384,436 72x72 light-grey
-text_box 387,437 66x14 "18" font=small align=left lines=1 flags=0
-text_box 387,365 66x14 "19" font=small align=left lines=1 flags=0
-fill 312,364 72x72 light-grey
-text_box 315,365 66x14 "20" font=small align=left lines=1 flags=0
-text_box 243,365 66x14 "21" font=small align=left lines=1 flags=0
-fill 168,364 72x72 light-grey
-text_box 171,365 66x14 "22" font=small align=left lines=1 flags=0
-text_box 99,365 66x14 "23" font=small align=left lines=1 flags=0
-fill 24,364 72x72 light-grey
-text_box 27,365 66x14 "24" font=small align=left lines=1 flags=0
-text_box 27,293 66x14 "25" font=small align=left lines=1 flags=0
-fill 96,292 72x72 light-grey
-text_box 99,293 66x14 "26" font=small align=left lines=1 flags=0
-text_box 171,293 66x14 "27" font=small align=left lines=1 flags=0
-fill 240,292 72x72 light-grey
-text_box 243,293 66x14 "28" font=small align=left lines=1 flags=0
-text_box 315,293 66x14 "29" font=small align=left lines=1 flags=0
-fill 384,292 72x72 light-grey
-text_box 387,293 66x14 "30" font=small align=left lines=1 flags=0
-text_box 387,221 66x14 "31" font=small align=left lines=1 flags=0
-fill 312,220 72x72 light-grey
-text_box 315,221 66x14 "32" font=small align=left lines=1 flags=0
-text_box 243,221 66x14 "33" font=small align=left lines=1 flags=0
-fill 168,220 72x72 light-grey
-text_box 171,221 66x14 "34" font=small align=left lines=1 flags=0
-text_box 99,221 66x14 "35" font=small align=left lines=1 flags=0
-fill 24,220 72x72 light-grey
-text_box 27,221 66x14 "36" font=small align=left lines=1 flags=0
-line 96,220 -> 96,651 width=1 black
-line 24,292 -> 455,292 width=1 black
-line 168,220 -> 168,651 width=1 black
-line 24,364 -> 455,364 width=1 black
-line 240,220 -> 240,651 width=1 black
-line 24,436 -> 455,436 width=1 black
-line 312,220 -> 312,651 width=1 black
-line 24,508 -> 455,508 width=1 black
-line 384,220 -> 384,651 width=1 black
-line 24,580 -> 455,580 width=1 black
-stroke 24,220 432x432 black width=4 radius=0 corners=0
-line 142,621 -> 214,477 width=3 black
-line 122,611 -> 194,467 width=3 black
-line 156,593 -> 136,583 width=3 black
-line 170,564 -> 150,554 width=3 black
-line 185,535 -> 165,525 width=3 black
-line 199,506 -> 179,496 width=3 black
-line 360,544 -> 360,400 width=3 black
-line 336,544 -> 336,400 width=3 black
-line 360,516 -> 336,516 width=3 black
-line 360,487 -> 336,487 width=3 black
-line 360,458 -> 336,458 width=3 black
-line 360,429 -> 336,429 width=3 black
-line 356,464 -> 212,320 width=3 black
-line 340,480 -> 196,336 width=3 black
-line 332,440 -> 316,456 width=3 black
-line 308,416 -> 292,432 width=3 black
-line 284,392 -> 268,408 width=3 black
-line 260,368 -> 244,384 width=3 black
-line 236,344 -> 220,360 width=3 black
-line 168,484 -> 168,492 width=8 black
-line 168,492 -> 164,504 width=8 black
-line 164,504 -> 161,517 width=8 black
-line 161,517 -> 161,525 width=8 black
-line 161,525 -> 169,525 width=8 black
-line 169,525 -> 181,521 width=8 black
-line 181,521 -> 193,517 width=8 black
-line 193,517 -> 201,517 width=7 black
-line 201,517 -> 201,525 width=7 black
-line 201,525 -> 197,537 width=7 black
-line 197,537 -> 193,549 width=7 black
-line 193,549 -> 194,558 width=7 black
-line 194,558 -> 202,558 width=7 black
-line 202,558 -> 214,554 width=7 black
-line 214,554 -> 226,550 width=6 black
-line 226,550 -> 234,550 width=6 black
-line 234,550 -> 234,558 width=6 black
-line 234,558 -> 230,570 width=6 black
-line 230,570 -> 226,582 width=6 black
-line 226,582 -> 226,590 width=6 black
-line 226,590 -> 235,591 width=6 black
-line 235,591 -> 247,587 width=5 black
-line 247,587 -> 259,583 width=5 black
-line 259,583 -> 267,583 width=5 black
-line 267,583 -> 267,591 width=5 black
-line 267,591 -> 263,603 width=5 black
-line 263,603 -> 259,615 width=5 black
-line 259,615 -> 259,623 width=5 black
-line 259,623 -> 268,624 width=4 black
-fill_round 118,458 28x28 black radius=14 corners=15
-fill_round 125,466 6x6 white radius=3 corners=15
-fill_round 133,466 6x6 white radius=3 corners=15
-line 72,355 -> 78,361 width=8 black
-line 78,361 -> 72,366 width=8 black
-line 72,366 -> 60,372 width=8 black
-line 60,372 -> 48,377 width=8 black
-line 48,377 -> 42,383 width=8 black
-line 42,383 -> 48,388 width=7 black
-line 48,388 -> 60,394 width=7 black
-line 60,394 -> 72,400 width=7 black
-line 72,400 -> 78,405 width=7 black
-line 78,405 -> 72,411 width=7 black
-line 72,411 -> 60,416 width=6 black
-line 60,416 -> 48,422 width=6 black
-line 48,422 -> 42,427 width=6 black
-line 42,427 -> 48,433 width=6 black
-line 48,433 -> 60,438 width=6 black
-line 60,438 -> 72,444 width=5 black
-line 72,444 -> 78,449 width=5 black
-line 78,449 -> 72,455 width=5 black
-line 72,455 -> 60,460 width=5 black
-line 60,460 -> 48,466 width=5 black
-line 48,466 -> 42,472 width=4 black
-fill_round 46,314 28x28 black radius=14 corners=15
-fill_round 53,322 6x6 white radius=3 corners=15
-fill_round 61,322 6x6 white radius=3 corners=15
-line 312,268 -> 312,276 width=8 black
-line 312,276 -> 308,288 width=8 black
-line 308,288 -> 305,301 width=8 black
-line 305,301 -> 305,309 width=8 black
-line 305,309 -> 313,309 width=8 black
-line 313,309 -> 325,305 width=8 black
-line 325,305 -> 337,301 width=8 black
-line 337,301 -> 345,301 width=7 black
-line 345,301 -> 345,309 width=7 black
-line 345,309 -> 341,321 width=7 black
-line 341,321 -> 337,333 width=7 black
-line 337,333 -> 338,342 width=7 black
-line 338,342 -> 346,342 width=7 black
-line 346,342 -> 358,338 width=7 black
-line 358,338 -> 370,334 width=6 black
-line 370,334 -> 378,334 width=6 black
-line 378,334 -> 378,342 width=6 black
-line 378,342 -> 374,354 width=6 black
-line 374,354 -> 370,366 width=6 black
-line 370,366 -> 370,374 width=6 black
-line 370,374 -> 379,375 width=6 black
-line 379,375 -> 391,371 width=5 black
-line 391,371 -> 403,367 width=5 black
-line 403,367 -> 411,367 width=5 black
-line 411,367 -> 411,375 width=5 black
-line 411,375 -> 407,387 width=5 black
-line 407,387 -> 403,399 width=5 black
-line 403,399 -> 403,407 width=5 black
-line 403,407 -> 412,408 width=4 black
-fill_round 262,242 28x28 black radius=14 corners=15
-fill_round 269,250 6x6 white radius=3 corners=15
-fill_round 277,250 6x6 white radius=3 corners=15
-fill_round 390,604 24x24 white radius=12 corners=15
-fill_round 392,606 20x20 black radius=10 corners=15
-fill_round 66,604 24x24 white radius=12 corners=15
-fill_round 68,606 20x20 black radius=10 corners=15
-fill_round 71,609 14x14 white radius=7 corners=15
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 1 ROLLED 5.  PLAYER 1: 6  PLAYER 2: 1" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 2'S TURN" font=small align=centre lines=1 flags=3
+text_box 27,612 66x25 "1" font=small align=left lines=1 flags=0
+fill 96,611 72x72 light-grey
+text_box 99,612 66x25 "2" font=small align=left lines=1 flags=0
+text_box 171,612 66x25 "3" font=small align=left lines=1 flags=0
+fill 240,611 72x72 light-grey
+text_box 243,612 66x25 "4" font=small align=left lines=1 flags=0
+text_box 315,612 66x25 "5" font=small align=left lines=1 flags=0
+fill 384,611 72x72 light-grey
+text_box 387,612 66x25 "6" font=small align=left lines=1 flags=0
+text_box 387,540 66x25 "7" font=small align=left lines=1 flags=0
+fill 312,539 72x72 light-grey
+text_box 315,540 66x25 "8" font=small align=left lines=1 flags=0
+text_box 243,540 66x25 "9" font=small align=left lines=1 flags=0
+fill 168,539 72x72 light-grey
+text_box 171,540 66x25 "10" font=small align=left lines=1 flags=0
+text_box 99,540 66x25 "11" font=small align=left lines=1 flags=0
+fill 24,539 72x72 light-grey
+text_box 27,540 66x25 "12" font=small align=left lines=1 flags=0
+text_box 27,468 66x25 "13" font=small align=left lines=1 flags=0
+fill 96,467 72x72 light-grey
+text_box 99,468 66x25 "14" font=small align=left lines=1 flags=0
+text_box 171,468 66x25 "15" font=small align=left lines=1 flags=0
+fill 240,467 72x72 light-grey
+text_box 243,468 66x25 "16" font=small align=left lines=1 flags=0
+text_box 315,468 66x25 "17" font=small align=left lines=1 flags=0
+fill 384,467 72x72 light-grey
+text_box 387,468 66x25 "18" font=small align=left lines=1 flags=0
+text_box 387,396 66x25 "19" font=small align=left lines=1 flags=0
+fill 312,395 72x72 light-grey
+text_box 315,396 66x25 "20" font=small align=left lines=1 flags=0
+text_box 243,396 66x25 "21" font=small align=left lines=1 flags=0
+fill 168,395 72x72 light-grey
+text_box 171,396 66x25 "22" font=small align=left lines=1 flags=0
+text_box 99,396 66x25 "23" font=small align=left lines=1 flags=0
+fill 24,395 72x72 light-grey
+text_box 27,396 66x25 "24" font=small align=left lines=1 flags=0
+text_box 27,324 66x25 "25" font=small align=left lines=1 flags=0
+fill 96,323 72x72 light-grey
+text_box 99,324 66x25 "26" font=small align=left lines=1 flags=0
+text_box 171,324 66x25 "27" font=small align=left lines=1 flags=0
+fill 240,323 72x72 light-grey
+text_box 243,324 66x25 "28" font=small align=left lines=1 flags=0
+text_box 315,324 66x25 "29" font=small align=left lines=1 flags=0
+fill 384,323 72x72 light-grey
+text_box 387,324 66x25 "30" font=small align=left lines=1 flags=0
+text_box 387,252 66x25 "31" font=small align=left lines=1 flags=0
+fill 312,251 72x72 light-grey
+text_box 315,252 66x25 "32" font=small align=left lines=1 flags=0
+text_box 243,252 66x25 "33" font=small align=left lines=1 flags=0
+fill 168,251 72x72 light-grey
+text_box 171,252 66x25 "34" font=small align=left lines=1 flags=0
+text_box 99,252 66x25 "35" font=small align=left lines=1 flags=0
+fill 24,251 72x72 light-grey
+text_box 27,252 66x25 "36" font=small align=left lines=1 flags=0
+line 96,251 -> 96,682 width=1 black
+line 24,323 -> 455,323 width=1 black
+line 168,251 -> 168,682 width=1 black
+line 24,395 -> 455,395 width=1 black
+line 240,251 -> 240,682 width=1 black
+line 24,467 -> 455,467 width=1 black
+line 312,251 -> 312,682 width=1 black
+line 24,539 -> 455,539 width=1 black
+line 384,251 -> 384,682 width=1 black
+line 24,611 -> 455,611 width=1 black
+stroke 24,251 432x432 black width=4 radius=0 corners=0
+line 142,652 -> 214,508 width=3 black
+line 122,642 -> 194,498 width=3 black
+line 156,624 -> 136,614 width=3 black
+line 170,595 -> 150,585 width=3 black
+line 185,566 -> 165,556 width=3 black
+line 199,537 -> 179,527 width=3 black
+line 360,575 -> 360,431 width=3 black
+line 336,575 -> 336,431 width=3 black
+line 360,547 -> 336,547 width=3 black
+line 360,518 -> 336,518 width=3 black
+line 360,489 -> 336,489 width=3 black
+line 360,460 -> 336,460 width=3 black
+line 356,495 -> 212,351 width=3 black
+line 340,511 -> 196,367 width=3 black
+line 332,471 -> 316,487 width=3 black
+line 308,447 -> 292,463 width=3 black
+line 284,423 -> 268,439 width=3 black
+line 260,399 -> 244,415 width=3 black
+line 236,375 -> 220,391 width=3 black
+line 168,515 -> 168,523 width=8 black
+line 168,523 -> 164,535 width=8 black
+line 164,535 -> 161,548 width=8 black
+line 161,548 -> 161,556 width=8 black
+line 161,556 -> 169,556 width=8 black
+line 169,556 -> 181,552 width=8 black
+line 181,552 -> 193,548 width=8 black
+line 193,548 -> 201,548 width=7 black
+line 201,548 -> 201,556 width=7 black
+line 201,556 -> 197,568 width=7 black
+line 197,568 -> 193,580 width=7 black
+line 193,580 -> 194,589 width=7 black
+line 194,589 -> 202,589 width=7 black
+line 202,589 -> 214,585 width=7 black
+line 214,585 -> 226,581 width=6 black
+line 226,581 -> 234,581 width=6 black
+line 234,581 -> 234,589 width=6 black
+line 234,589 -> 230,601 width=6 black
+line 230,601 -> 226,613 width=6 black
+line 226,613 -> 226,621 width=6 black
+line 226,621 -> 235,622 width=6 black
+line 235,622 -> 247,618 width=5 black
+line 247,618 -> 259,614 width=5 black
+line 259,614 -> 267,614 width=5 black
+line 267,614 -> 267,622 width=5 black
+line 267,622 -> 263,634 width=5 black
+line 263,634 -> 259,646 width=5 black
+line 259,646 -> 259,654 width=5 black
+line 259,654 -> 268,655 width=4 black
+fill_round 118,489 28x28 black radius=14 corners=15
+fill_round 125,497 6x6 white radius=3 corners=15
+fill_round 133,497 6x6 white radius=3 corners=15
+line 72,386 -> 78,392 width=8 black
+line 78,392 -> 72,397 width=8 black
+line 72,397 -> 60,403 width=8 black
+line 60,403 -> 48,408 width=8 black
+line 48,408 -> 42,414 width=8 black
+line 42,414 -> 48,419 width=7 black
+line 48,419 -> 60,425 width=7 black
+line 60,425 -> 72,431 width=7 black
+line 72,431 -> 78,436 width=7 black
+line 78,436 -> 72,442 width=7 black
+line 72,442 -> 60,447 width=6 black
+line 60,447 -> 48,453 width=6 black
+line 48,453 -> 42,458 width=6 black
+line 42,458 -> 48,464 width=6 black
+line 48,464 -> 60,469 width=6 black
+line 60,469 -> 72,475 width=5 black
+line 72,475 -> 78,480 width=5 black
+line 78,480 -> 72,486 width=5 black
+line 72,486 -> 60,491 width=5 black
+line 60,491 -> 48,497 width=5 black
+line 48,497 -> 42,503 width=4 black
+fill_round 46,345 28x28 black radius=14 corners=15
+fill_round 53,353 6x6 white radius=3 corners=15
+fill_round 61,353 6x6 white radius=3 corners=15
+line 312,299 -> 312,307 width=8 black
+line 312,307 -> 308,319 width=8 black
+line 308,319 -> 305,332 width=8 black
+line 305,332 -> 305,340 width=8 black
+line 305,340 -> 313,340 width=8 black
+line 313,340 -> 325,336 width=8 black
+line 325,336 -> 337,332 width=8 black
+line 337,332 -> 345,332 width=7 black
+line 345,332 -> 345,340 width=7 black
+line 345,340 -> 341,352 width=7 black
+line 341,352 -> 337,364 width=7 black
+line 337,364 -> 338,373 width=7 black
+line 338,373 -> 346,373 width=7 black
+line 346,373 -> 358,369 width=7 black
+line 358,369 -> 370,365 width=6 black
+line 370,365 -> 378,365 width=6 black
+line 378,365 -> 378,373 width=6 black
+line 378,373 -> 374,385 width=6 black
+line 374,385 -> 370,397 width=6 black
+line 370,397 -> 370,405 width=6 black
+line 370,405 -> 379,406 width=6 black
+line 379,406 -> 391,402 width=5 black
+line 391,402 -> 403,398 width=5 black
+line 403,398 -> 411,398 width=5 black
+line 411,398 -> 411,406 width=5 black
+line 411,406 -> 407,418 width=5 black
+line 407,418 -> 403,430 width=5 black
+line 403,430 -> 403,438 width=5 black
+line 403,438 -> 412,439 width=4 black
+fill_round 262,273 28x28 black radius=14 corners=15
+fill_round 269,281 6x6 white radius=3 corners=15
+fill_round 277,281 6x6 white radius=3 corners=15
+fill_round 390,635 24x24 white radius=12 corners=15
+fill_round 392,637 20x20 black radius=10 corners=15
+fill_round 66,635 24x24 white radius=12 corners=15
+fill_round 68,637 20x20 black radius=10 corners=15
+fill_round 71,640 14x14 white radius=7 corners=15
 button_hints "Menu\nRoll\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 2 ROLLED 1 UP A LADDER!  PLAYER 1: 6  PLAYER 2: 15" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 1'S TURN" font=body align=centre lines=1 flags=3
-text_box 27,581 66x14 "1" font=small align=left lines=1 flags=0
-fill 96,580 72x72 light-grey
-text_box 99,581 66x14 "2" font=small align=left lines=1 flags=0
-text_box 171,581 66x14 "3" font=small align=left lines=1 flags=0
-fill 240,580 72x72 light-grey
-text_box 243,581 66x14 "4" font=small align=left lines=1 flags=0
-text_box 315,581 66x14 "5" font=small align=left lines=1 flags=0
-fill 384,580 72x72 light-grey
-text_box 387,581 66x14 "6" font=small align=left lines=1 flags=0
-text_box 387,509 66x14 "7" font=small align=left lines=1 flags=0
-fill 312,508 72x72 light-grey
-text_box 315,509 66x14 "8" font=small align=left lines=1 flags=0
-text_box 243,509 66x14 "9" font=small align=left lines=1 flags=0
-fill 168,508 72x72 light-grey
-text_box 171,509 66x14 "10" font=small align=left lines=1 flags=0
-text_box 99,509 66x14 "11" font=small align=left lines=1 flags=0
-fill 24,508 72x72 light-grey
-text_box 27,509 66x14 "12" font=small align=left lines=1 flags=0
-text_box 27,437 66x14 "13" font=small align=left lines=1 flags=0
-fill 96,436 72x72 light-grey
-text_box 99,437 66x14 "14" font=small align=left lines=1 flags=0
-text_box 171,437 66x14 "15" font=small align=left lines=1 flags=0
-fill 240,436 72x72 light-grey
-text_box 243,437 66x14 "16" font=small align=left lines=1 flags=0
-text_box 315,437 66x14 "17" font=small align=left lines=1 flags=0
-fill 384,436 72x72 light-grey
-text_box 387,437 66x14 "18" font=small align=left lines=1 flags=0
-text_box 387,365 66x14 "19" font=small align=left lines=1 flags=0
-fill 312,364 72x72 light-grey
-text_box 315,365 66x14 "20" font=small align=left lines=1 flags=0
-text_box 243,365 66x14 "21" font=small align=left lines=1 flags=0
-fill 168,364 72x72 light-grey
-text_box 171,365 66x14 "22" font=small align=left lines=1 flags=0
-text_box 99,365 66x14 "23" font=small align=left lines=1 flags=0
-fill 24,364 72x72 light-grey
-text_box 27,365 66x14 "24" font=small align=left lines=1 flags=0
-text_box 27,293 66x14 "25" font=small align=left lines=1 flags=0
-fill 96,292 72x72 light-grey
-text_box 99,293 66x14 "26" font=small align=left lines=1 flags=0
-text_box 171,293 66x14 "27" font=small align=left lines=1 flags=0
-fill 240,292 72x72 light-grey
-text_box 243,293 66x14 "28" font=small align=left lines=1 flags=0
-text_box 315,293 66x14 "29" font=small align=left lines=1 flags=0
-fill 384,292 72x72 light-grey
-text_box 387,293 66x14 "30" font=small align=left lines=1 flags=0
-text_box 387,221 66x14 "31" font=small align=left lines=1 flags=0
-fill 312,220 72x72 light-grey
-text_box 315,221 66x14 "32" font=small align=left lines=1 flags=0
-text_box 243,221 66x14 "33" font=small align=left lines=1 flags=0
-fill 168,220 72x72 light-grey
-text_box 171,221 66x14 "34" font=small align=left lines=1 flags=0
-text_box 99,221 66x14 "35" font=small align=left lines=1 flags=0
-fill 24,220 72x72 light-grey
-text_box 27,221 66x14 "36" font=small align=left lines=1 flags=0
-line 96,220 -> 96,651 width=1 black
-line 24,292 -> 455,292 width=1 black
-line 168,220 -> 168,651 width=1 black
-line 24,364 -> 455,364 width=1 black
-line 240,220 -> 240,651 width=1 black
-line 24,436 -> 455,436 width=1 black
-line 312,220 -> 312,651 width=1 black
-line 24,508 -> 455,508 width=1 black
-line 384,220 -> 384,651 width=1 black
-line 24,580 -> 455,580 width=1 black
-stroke 24,220 432x432 black width=4 radius=0 corners=0
-line 142,621 -> 214,477 width=3 black
-line 122,611 -> 194,467 width=3 black
-line 156,593 -> 136,583 width=3 black
-line 170,564 -> 150,554 width=3 black
-line 185,535 -> 165,525 width=3 black
-line 199,506 -> 179,496 width=3 black
-line 360,544 -> 360,400 width=3 black
-line 336,544 -> 336,400 width=3 black
-line 360,516 -> 336,516 width=3 black
-line 360,487 -> 336,487 width=3 black
-line 360,458 -> 336,458 width=3 black
-line 360,429 -> 336,429 width=3 black
-line 356,464 -> 212,320 width=3 black
-line 340,480 -> 196,336 width=3 black
-line 332,440 -> 316,456 width=3 black
-line 308,416 -> 292,432 width=3 black
-line 284,392 -> 268,408 width=3 black
-line 260,368 -> 244,384 width=3 black
-line 236,344 -> 220,360 width=3 black
-line 168,484 -> 168,492 width=8 black
-line 168,492 -> 164,504 width=8 black
-line 164,504 -> 161,517 width=8 black
-line 161,517 -> 161,525 width=8 black
-line 161,525 -> 169,525 width=8 black
-line 169,525 -> 181,521 width=8 black
-line 181,521 -> 193,517 width=8 black
-line 193,517 -> 201,517 width=7 black
-line 201,517 -> 201,525 width=7 black
-line 201,525 -> 197,537 width=7 black
-line 197,537 -> 193,549 width=7 black
-line 193,549 -> 194,558 width=7 black
-line 194,558 -> 202,558 width=7 black
-line 202,558 -> 214,554 width=7 black
-line 214,554 -> 226,550 width=6 black
-line 226,550 -> 234,550 width=6 black
-line 234,550 -> 234,558 width=6 black
-line 234,558 -> 230,570 width=6 black
-line 230,570 -> 226,582 width=6 black
-line 226,582 -> 226,590 width=6 black
-line 226,590 -> 235,591 width=6 black
-line 235,591 -> 247,587 width=5 black
-line 247,587 -> 259,583 width=5 black
-line 259,583 -> 267,583 width=5 black
-line 267,583 -> 267,591 width=5 black
-line 267,591 -> 263,603 width=5 black
-line 263,603 -> 259,615 width=5 black
-line 259,615 -> 259,623 width=5 black
-line 259,623 -> 268,624 width=4 black
-fill_round 118,458 28x28 black radius=14 corners=15
-fill_round 125,466 6x6 white radius=3 corners=15
-fill_round 133,466 6x6 white radius=3 corners=15
-line 72,355 -> 78,361 width=8 black
-line 78,361 -> 72,366 width=8 black
-line 72,366 -> 60,372 width=8 black
-line 60,372 -> 48,377 width=8 black
-line 48,377 -> 42,383 width=8 black
-line 42,383 -> 48,388 width=7 black
-line 48,388 -> 60,394 width=7 black
-line 60,394 -> 72,400 width=7 black
-line 72,400 -> 78,405 width=7 black
-line 78,405 -> 72,411 width=7 black
-line 72,411 -> 60,416 width=6 black
-line 60,416 -> 48,422 width=6 black
-line 48,422 -> 42,427 width=6 black
-line 42,427 -> 48,433 width=6 black
-line 48,433 -> 60,438 width=6 black
-line 60,438 -> 72,444 width=5 black
-line 72,444 -> 78,449 width=5 black
-line 78,449 -> 72,455 width=5 black
-line 72,455 -> 60,460 width=5 black
-line 60,460 -> 48,466 width=5 black
-line 48,466 -> 42,472 width=4 black
-fill_round 46,314 28x28 black radius=14 corners=15
-fill_round 53,322 6x6 white radius=3 corners=15
-fill_round 61,322 6x6 white radius=3 corners=15
-line 312,268 -> 312,276 width=8 black
-line 312,276 -> 308,288 width=8 black
-line 308,288 -> 305,301 width=8 black
-line 305,301 -> 305,309 width=8 black
-line 305,309 -> 313,309 width=8 black
-line 313,309 -> 325,305 width=8 black
-line 325,305 -> 337,301 width=8 black
-line 337,301 -> 345,301 width=7 black
-line 345,301 -> 345,309 width=7 black
-line 345,309 -> 341,321 width=7 black
-line 341,321 -> 337,333 width=7 black
-line 337,333 -> 338,342 width=7 black
-line 338,342 -> 346,342 width=7 black
-line 346,342 -> 358,338 width=7 black
-line 358,338 -> 370,334 width=6 black
-line 370,334 -> 378,334 width=6 black
-line 378,334 -> 378,342 width=6 black
-line 378,342 -> 374,354 width=6 black
-line 374,354 -> 370,366 width=6 black
-line 370,366 -> 370,374 width=6 black
-line 370,374 -> 379,375 width=6 black
-line 379,375 -> 391,371 width=5 black
-line 391,371 -> 403,367 width=5 black
-line 403,367 -> 411,367 width=5 black
-line 411,367 -> 411,375 width=5 black
-line 411,375 -> 407,387 width=5 black
-line 407,387 -> 403,399 width=5 black
-line 403,399 -> 403,407 width=5 black
-line 403,407 -> 412,408 width=4 black
-fill_round 262,242 28x28 black radius=14 corners=15
-fill_round 269,250 6x6 white radius=3 corners=15
-fill_round 277,250 6x6 white radius=3 corners=15
-fill_round 390,604 24x24 white radius=12 corners=15
-fill_round 392,606 20x20 black radius=10 corners=15
-fill_round 210,460 24x24 white radius=12 corners=15
-fill_round 212,462 20x20 black radius=10 corners=15
-fill_round 215,465 14x14 white radius=7 corners=15
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 2 ROLLED 1 UP A LADDER!  PLAYER 1: 6  PLAYER 2: 15" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 1'S TURN" font=small align=centre lines=1 flags=3
+text_box 27,612 66x25 "1" font=small align=left lines=1 flags=0
+fill 96,611 72x72 light-grey
+text_box 99,612 66x25 "2" font=small align=left lines=1 flags=0
+text_box 171,612 66x25 "3" font=small align=left lines=1 flags=0
+fill 240,611 72x72 light-grey
+text_box 243,612 66x25 "4" font=small align=left lines=1 flags=0
+text_box 315,612 66x25 "5" font=small align=left lines=1 flags=0
+fill 384,611 72x72 light-grey
+text_box 387,612 66x25 "6" font=small align=left lines=1 flags=0
+text_box 387,540 66x25 "7" font=small align=left lines=1 flags=0
+fill 312,539 72x72 light-grey
+text_box 315,540 66x25 "8" font=small align=left lines=1 flags=0
+text_box 243,540 66x25 "9" font=small align=left lines=1 flags=0
+fill 168,539 72x72 light-grey
+text_box 171,540 66x25 "10" font=small align=left lines=1 flags=0
+text_box 99,540 66x25 "11" font=small align=left lines=1 flags=0
+fill 24,539 72x72 light-grey
+text_box 27,540 66x25 "12" font=small align=left lines=1 flags=0
+text_box 27,468 66x25 "13" font=small align=left lines=1 flags=0
+fill 96,467 72x72 light-grey
+text_box 99,468 66x25 "14" font=small align=left lines=1 flags=0
+text_box 171,468 66x25 "15" font=small align=left lines=1 flags=0
+fill 240,467 72x72 light-grey
+text_box 243,468 66x25 "16" font=small align=left lines=1 flags=0
+text_box 315,468 66x25 "17" font=small align=left lines=1 flags=0
+fill 384,467 72x72 light-grey
+text_box 387,468 66x25 "18" font=small align=left lines=1 flags=0
+text_box 387,396 66x25 "19" font=small align=left lines=1 flags=0
+fill 312,395 72x72 light-grey
+text_box 315,396 66x25 "20" font=small align=left lines=1 flags=0
+text_box 243,396 66x25 "21" font=small align=left lines=1 flags=0
+fill 168,395 72x72 light-grey
+text_box 171,396 66x25 "22" font=small align=left lines=1 flags=0
+text_box 99,396 66x25 "23" font=small align=left lines=1 flags=0
+fill 24,395 72x72 light-grey
+text_box 27,396 66x25 "24" font=small align=left lines=1 flags=0
+text_box 27,324 66x25 "25" font=small align=left lines=1 flags=0
+fill 96,323 72x72 light-grey
+text_box 99,324 66x25 "26" font=small align=left lines=1 flags=0
+text_box 171,324 66x25 "27" font=small align=left lines=1 flags=0
+fill 240,323 72x72 light-grey
+text_box 243,324 66x25 "28" font=small align=left lines=1 flags=0
+text_box 315,324 66x25 "29" font=small align=left lines=1 flags=0
+fill 384,323 72x72 light-grey
+text_box 387,324 66x25 "30" font=small align=left lines=1 flags=0
+text_box 387,252 66x25 "31" font=small align=left lines=1 flags=0
+fill 312,251 72x72 light-grey
+text_box 315,252 66x25 "32" font=small align=left lines=1 flags=0
+text_box 243,252 66x25 "33" font=small align=left lines=1 flags=0
+fill 168,251 72x72 light-grey
+text_box 171,252 66x25 "34" font=small align=left lines=1 flags=0
+text_box 99,252 66x25 "35" font=small align=left lines=1 flags=0
+fill 24,251 72x72 light-grey
+text_box 27,252 66x25 "36" font=small align=left lines=1 flags=0
+line 96,251 -> 96,682 width=1 black
+line 24,323 -> 455,323 width=1 black
+line 168,251 -> 168,682 width=1 black
+line 24,395 -> 455,395 width=1 black
+line 240,251 -> 240,682 width=1 black
+line 24,467 -> 455,467 width=1 black
+line 312,251 -> 312,682 width=1 black
+line 24,539 -> 455,539 width=1 black
+line 384,251 -> 384,682 width=1 black
+line 24,611 -> 455,611 width=1 black
+stroke 24,251 432x432 black width=4 radius=0 corners=0
+line 142,652 -> 214,508 width=3 black
+line 122,642 -> 194,498 width=3 black
+line 156,624 -> 136,614 width=3 black
+line 170,595 -> 150,585 width=3 black
+line 185,566 -> 165,556 width=3 black
+line 199,537 -> 179,527 width=3 black
+line 360,575 -> 360,431 width=3 black
+line 336,575 -> 336,431 width=3 black
+line 360,547 -> 336,547 width=3 black
+line 360,518 -> 336,518 width=3 black
+line 360,489 -> 336,489 width=3 black
+line 360,460 -> 336,460 width=3 black
+line 356,495 -> 212,351 width=3 black
+line 340,511 -> 196,367 width=3 black
+line 332,471 -> 316,487 width=3 black
+line 308,447 -> 292,463 width=3 black
+line 284,423 -> 268,439 width=3 black
+line 260,399 -> 244,415 width=3 black
+line 236,375 -> 220,391 width=3 black
+line 168,515 -> 168,523 width=8 black
+line 168,523 -> 164,535 width=8 black
+line 164,535 -> 161,548 width=8 black
+line 161,548 -> 161,556 width=8 black
+line 161,556 -> 169,556 width=8 black
+line 169,556 -> 181,552 width=8 black
+line 181,552 -> 193,548 width=8 black
+line 193,548 -> 201,548 width=7 black
+line 201,548 -> 201,556 width=7 black
+line 201,556 -> 197,568 width=7 black
+line 197,568 -> 193,580 width=7 black
+line 193,580 -> 194,589 width=7 black
+line 194,589 -> 202,589 width=7 black
+line 202,589 -> 214,585 width=7 black
+line 214,585 -> 226,581 width=6 black
+line 226,581 -> 234,581 width=6 black
+line 234,581 -> 234,589 width=6 black
+line 234,589 -> 230,601 width=6 black
+line 230,601 -> 226,613 width=6 black
+line 226,613 -> 226,621 width=6 black
+line 226,621 -> 235,622 width=6 black
+line 235,622 -> 247,618 width=5 black
+line 247,618 -> 259,614 width=5 black
+line 259,614 -> 267,614 width=5 black
+line 267,614 -> 267,622 width=5 black
+line 267,622 -> 263,634 width=5 black
+line 263,634 -> 259,646 width=5 black
+line 259,646 -> 259,654 width=5 black
+line 259,654 -> 268,655 width=4 black
+fill_round 118,489 28x28 black radius=14 corners=15
+fill_round 125,497 6x6 white radius=3 corners=15
+fill_round 133,497 6x6 white radius=3 corners=15
+line 72,386 -> 78,392 width=8 black
+line 78,392 -> 72,397 width=8 black
+line 72,397 -> 60,403 width=8 black
+line 60,403 -> 48,408 width=8 black
+line 48,408 -> 42,414 width=8 black
+line 42,414 -> 48,419 width=7 black
+line 48,419 -> 60,425 width=7 black
+line 60,425 -> 72,431 width=7 black
+line 72,431 -> 78,436 width=7 black
+line 78,436 -> 72,442 width=7 black
+line 72,442 -> 60,447 width=6 black
+line 60,447 -> 48,453 width=6 black
+line 48,453 -> 42,458 width=6 black
+line 42,458 -> 48,464 width=6 black
+line 48,464 -> 60,469 width=6 black
+line 60,469 -> 72,475 width=5 black
+line 72,475 -> 78,480 width=5 black
+line 78,480 -> 72,486 width=5 black
+line 72,486 -> 60,491 width=5 black
+line 60,491 -> 48,497 width=5 black
+line 48,497 -> 42,503 width=4 black
+fill_round 46,345 28x28 black radius=14 corners=15
+fill_round 53,353 6x6 white radius=3 corners=15
+fill_round 61,353 6x6 white radius=3 corners=15
+line 312,299 -> 312,307 width=8 black
+line 312,307 -> 308,319 width=8 black
+line 308,319 -> 305,332 width=8 black
+line 305,332 -> 305,340 width=8 black
+line 305,340 -> 313,340 width=8 black
+line 313,340 -> 325,336 width=8 black
+line 325,336 -> 337,332 width=8 black
+line 337,332 -> 345,332 width=7 black
+line 345,332 -> 345,340 width=7 black
+line 345,340 -> 341,352 width=7 black
+line 341,352 -> 337,364 width=7 black
+line 337,364 -> 338,373 width=7 black
+line 338,373 -> 346,373 width=7 black
+line 346,373 -> 358,369 width=7 black
+line 358,369 -> 370,365 width=6 black
+line 370,365 -> 378,365 width=6 black
+line 378,365 -> 378,373 width=6 black
+line 378,373 -> 374,385 width=6 black
+line 374,385 -> 370,397 width=6 black
+line 370,397 -> 370,405 width=6 black
+line 370,405 -> 379,406 width=6 black
+line 379,406 -> 391,402 width=5 black
+line 391,402 -> 403,398 width=5 black
+line 403,398 -> 411,398 width=5 black
+line 411,398 -> 411,406 width=5 black
+line 411,406 -> 407,418 width=5 black
+line 407,418 -> 403,430 width=5 black
+line 403,430 -> 403,438 width=5 black
+line 403,438 -> 412,439 width=4 black
+fill_round 262,273 28x28 black radius=14 corners=15
+fill_round 269,281 6x6 white radius=3 corners=15
+fill_round 277,281 6x6 white radius=3 corners=15
+fill_round 390,635 24x24 white radius=12 corners=15
+fill_round 392,637 20x20 black radius=10 corners=15
+fill_round 210,491 24x24 white radius=12 corners=15
+fill_round 212,493 20x20 black radius=10 corners=15
+fill_round 215,496 14x14 white radius=7 corners=15
 button_hints "Menu\nRoll\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 1 ROLLED 2 UP A LADDER!  PLAYER 1: 20  PLAYER 2: 15" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 2'S TURN" font=body align=centre lines=1 flags=3
-text_box 27,581 66x14 "1" font=small align=left lines=1 flags=0
-fill 96,580 72x72 light-grey
-text_box 99,581 66x14 "2" font=small align=left lines=1 flags=0
-text_box 171,581 66x14 "3" font=small align=left lines=1 flags=0
-fill 240,580 72x72 light-grey
-text_box 243,581 66x14 "4" font=small align=left lines=1 flags=0
-text_box 315,581 66x14 "5" font=small align=left lines=1 flags=0
-fill 384,580 72x72 light-grey
-text_box 387,581 66x14 "6" font=small align=left lines=1 flags=0
-text_box 387,509 66x14 "7" font=small align=left lines=1 flags=0
-fill 312,508 72x72 light-grey
-text_box 315,509 66x14 "8" font=small align=left lines=1 flags=0
-text_box 243,509 66x14 "9" font=small align=left lines=1 flags=0
-fill 168,508 72x72 light-grey
-text_box 171,509 66x14 "10" font=small align=left lines=1 flags=0
-text_box 99,509 66x14 "11" font=small align=left lines=1 flags=0
-fill 24,508 72x72 light-grey
-text_box 27,509 66x14 "12" font=small align=left lines=1 flags=0
-text_box 27,437 66x14 "13" font=small align=left lines=1 flags=0
-fill 96,436 72x72 light-grey
-text_box 99,437 66x14 "14" font=small align=left lines=1 flags=0
-text_box 171,437 66x14 "15" font=small align=left lines=1 flags=0
-fill 240,436 72x72 light-grey
-text_box 243,437 66x14 "16" font=small align=left lines=1 flags=0
-text_box 315,437 66x14 "17" font=small align=left lines=1 flags=0
-fill 384,436 72x72 light-grey
-text_box 387,437 66x14 "18" font=small align=left lines=1 flags=0
-text_box 387,365 66x14 "19" font=small align=left lines=1 flags=0
-fill 312,364 72x72 light-grey
-text_box 315,365 66x14 "20" font=small align=left lines=1 flags=0
-text_box 243,365 66x14 "21" font=small align=left lines=1 flags=0
-fill 168,364 72x72 light-grey
-text_box 171,365 66x14 "22" font=small align=left lines=1 flags=0
-text_box 99,365 66x14 "23" font=small align=left lines=1 flags=0
-fill 24,364 72x72 light-grey
-text_box 27,365 66x14 "24" font=small align=left lines=1 flags=0
-text_box 27,293 66x14 "25" font=small align=left lines=1 flags=0
-fill 96,292 72x72 light-grey
-text_box 99,293 66x14 "26" font=small align=left lines=1 flags=0
-text_box 171,293 66x14 "27" font=small align=left lines=1 flags=0
-fill 240,292 72x72 light-grey
-text_box 243,293 66x14 "28" font=small align=left lines=1 flags=0
-text_box 315,293 66x14 "29" font=small align=left lines=1 flags=0
-fill 384,292 72x72 light-grey
-text_box 387,293 66x14 "30" font=small align=left lines=1 flags=0
-text_box 387,221 66x14 "31" font=small align=left lines=1 flags=0
-fill 312,220 72x72 light-grey
-text_box 315,221 66x14 "32" font=small align=left lines=1 flags=0
-text_box 243,221 66x14 "33" font=small align=left lines=1 flags=0
-fill 168,220 72x72 light-grey
-text_box 171,221 66x14 "34" font=small align=left lines=1 flags=0
-text_box 99,221 66x14 "35" font=small align=left lines=1 flags=0
-fill 24,220 72x72 light-grey
-text_box 27,221 66x14 "36" font=small align=left lines=1 flags=0
-line 96,220 -> 96,651 width=1 black
-line 24,292 -> 455,292 width=1 black
-line 168,220 -> 168,651 width=1 black
-line 24,364 -> 455,364 width=1 black
-line 240,220 -> 240,651 width=1 black
-line 24,436 -> 455,436 width=1 black
-line 312,220 -> 312,651 width=1 black
-line 24,508 -> 455,508 width=1 black
-line 384,220 -> 384,651 width=1 black
-line 24,580 -> 455,580 width=1 black
-stroke 24,220 432x432 black width=4 radius=0 corners=0
-line 142,621 -> 214,477 width=3 black
-line 122,611 -> 194,467 width=3 black
-line 156,593 -> 136,583 width=3 black
-line 170,564 -> 150,554 width=3 black
-line 185,535 -> 165,525 width=3 black
-line 199,506 -> 179,496 width=3 black
-line 360,544 -> 360,400 width=3 black
-line 336,544 -> 336,400 width=3 black
-line 360,516 -> 336,516 width=3 black
-line 360,487 -> 336,487 width=3 black
-line 360,458 -> 336,458 width=3 black
-line 360,429 -> 336,429 width=3 black
-line 356,464 -> 212,320 width=3 black
-line 340,480 -> 196,336 width=3 black
-line 332,440 -> 316,456 width=3 black
-line 308,416 -> 292,432 width=3 black
-line 284,392 -> 268,408 width=3 black
-line 260,368 -> 244,384 width=3 black
-line 236,344 -> 220,360 width=3 black
-line 168,484 -> 168,492 width=8 black
-line 168,492 -> 164,504 width=8 black
-line 164,504 -> 161,517 width=8 black
-line 161,517 -> 161,525 width=8 black
-line 161,525 -> 169,525 width=8 black
-line 169,525 -> 181,521 width=8 black
-line 181,521 -> 193,517 width=8 black
-line 193,517 -> 201,517 width=7 black
-line 201,517 -> 201,525 width=7 black
-line 201,525 -> 197,537 width=7 black
-line 197,537 -> 193,549 width=7 black
-line 193,549 -> 194,558 width=7 black
-line 194,558 -> 202,558 width=7 black
-line 202,558 -> 214,554 width=7 black
-line 214,554 -> 226,550 width=6 black
-line 226,550 -> 234,550 width=6 black
-line 234,550 -> 234,558 width=6 black
-line 234,558 -> 230,570 width=6 black
-line 230,570 -> 226,582 width=6 black
-line 226,582 -> 226,590 width=6 black
-line 226,590 -> 235,591 width=6 black
-line 235,591 -> 247,587 width=5 black
-line 247,587 -> 259,583 width=5 black
-line 259,583 -> 267,583 width=5 black
-line 267,583 -> 267,591 width=5 black
-line 267,591 -> 263,603 width=5 black
-line 263,603 -> 259,615 width=5 black
-line 259,615 -> 259,623 width=5 black
-line 259,623 -> 268,624 width=4 black
-fill_round 118,458 28x28 black radius=14 corners=15
-fill_round 125,466 6x6 white radius=3 corners=15
-fill_round 133,466 6x6 white radius=3 corners=15
-line 72,355 -> 78,361 width=8 black
-line 78,361 -> 72,366 width=8 black
-line 72,366 -> 60,372 width=8 black
-line 60,372 -> 48,377 width=8 black
-line 48,377 -> 42,383 width=8 black
-line 42,383 -> 48,388 width=7 black
-line 48,388 -> 60,394 width=7 black
-line 60,394 -> 72,400 width=7 black
-line 72,400 -> 78,405 width=7 black
-line 78,405 -> 72,411 width=7 black
-line 72,411 -> 60,416 width=6 black
-line 60,416 -> 48,422 width=6 black
-line 48,422 -> 42,427 width=6 black
-line 42,427 -> 48,433 width=6 black
-line 48,433 -> 60,438 width=6 black
-line 60,438 -> 72,444 width=5 black
-line 72,444 -> 78,449 width=5 black
-line 78,449 -> 72,455 width=5 black
-line 72,455 -> 60,460 width=5 black
-line 60,460 -> 48,466 width=5 black
-line 48,466 -> 42,472 width=4 black
-fill_round 46,314 28x28 black radius=14 corners=15
-fill_round 53,322 6x6 white radius=3 corners=15
-fill_round 61,322 6x6 white radius=3 corners=15
-line 312,268 -> 312,276 width=8 black
-line 312,276 -> 308,288 width=8 black
-line 308,288 -> 305,301 width=8 black
-line 305,301 -> 305,309 width=8 black
-line 305,309 -> 313,309 width=8 black
-line 313,309 -> 325,305 width=8 black
-line 325,305 -> 337,301 width=8 black
-line 337,301 -> 345,301 width=7 black
-line 345,301 -> 345,309 width=7 black
-line 345,309 -> 341,321 width=7 black
-line 341,321 -> 337,333 width=7 black
-line 337,333 -> 338,342 width=7 black
-line 338,342 -> 346,342 width=7 black
-line 346,342 -> 358,338 width=7 black
-line 358,338 -> 370,334 width=6 black
-line 370,334 -> 378,334 width=6 black
-line 378,334 -> 378,342 width=6 black
-line 378,342 -> 374,354 width=6 black
-line 374,354 -> 370,366 width=6 black
-line 370,366 -> 370,374 width=6 black
-line 370,374 -> 379,375 width=6 black
-line 379,375 -> 391,371 width=5 black
-line 391,371 -> 403,367 width=5 black
-line 403,367 -> 411,367 width=5 black
-line 411,367 -> 411,375 width=5 black
-line 411,375 -> 407,387 width=5 black
-line 407,387 -> 403,399 width=5 black
-line 403,399 -> 403,407 width=5 black
-line 403,407 -> 412,408 width=4 black
-fill_round 262,242 28x28 black radius=14 corners=15
-fill_round 269,250 6x6 white radius=3 corners=15
-fill_round 277,250 6x6 white radius=3 corners=15
-fill_round 318,388 24x24 white radius=12 corners=15
-fill_round 320,390 20x20 black radius=10 corners=15
-fill_round 210,460 24x24 white radius=12 corners=15
-fill_round 212,462 20x20 black radius=10 corners=15
-fill_round 215,465 14x14 white radius=7 corners=15
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 1 ROLLED 2 UP A LADDER!  PLAYER 1: 20  PLAYER 2: 15" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 2'S TURN" font=small align=centre lines=1 flags=3
+text_box 27,612 66x25 "1" font=small align=left lines=1 flags=0
+fill 96,611 72x72 light-grey
+text_box 99,612 66x25 "2" font=small align=left lines=1 flags=0
+text_box 171,612 66x25 "3" font=small align=left lines=1 flags=0
+fill 240,611 72x72 light-grey
+text_box 243,612 66x25 "4" font=small align=left lines=1 flags=0
+text_box 315,612 66x25 "5" font=small align=left lines=1 flags=0
+fill 384,611 72x72 light-grey
+text_box 387,612 66x25 "6" font=small align=left lines=1 flags=0
+text_box 387,540 66x25 "7" font=small align=left lines=1 flags=0
+fill 312,539 72x72 light-grey
+text_box 315,540 66x25 "8" font=small align=left lines=1 flags=0
+text_box 243,540 66x25 "9" font=small align=left lines=1 flags=0
+fill 168,539 72x72 light-grey
+text_box 171,540 66x25 "10" font=small align=left lines=1 flags=0
+text_box 99,540 66x25 "11" font=small align=left lines=1 flags=0
+fill 24,539 72x72 light-grey
+text_box 27,540 66x25 "12" font=small align=left lines=1 flags=0
+text_box 27,468 66x25 "13" font=small align=left lines=1 flags=0
+fill 96,467 72x72 light-grey
+text_box 99,468 66x25 "14" font=small align=left lines=1 flags=0
+text_box 171,468 66x25 "15" font=small align=left lines=1 flags=0
+fill 240,467 72x72 light-grey
+text_box 243,468 66x25 "16" font=small align=left lines=1 flags=0
+text_box 315,468 66x25 "17" font=small align=left lines=1 flags=0
+fill 384,467 72x72 light-grey
+text_box 387,468 66x25 "18" font=small align=left lines=1 flags=0
+text_box 387,396 66x25 "19" font=small align=left lines=1 flags=0
+fill 312,395 72x72 light-grey
+text_box 315,396 66x25 "20" font=small align=left lines=1 flags=0
+text_box 243,396 66x25 "21" font=small align=left lines=1 flags=0
+fill 168,395 72x72 light-grey
+text_box 171,396 66x25 "22" font=small align=left lines=1 flags=0
+text_box 99,396 66x25 "23" font=small align=left lines=1 flags=0
+fill 24,395 72x72 light-grey
+text_box 27,396 66x25 "24" font=small align=left lines=1 flags=0
+text_box 27,324 66x25 "25" font=small align=left lines=1 flags=0
+fill 96,323 72x72 light-grey
+text_box 99,324 66x25 "26" font=small align=left lines=1 flags=0
+text_box 171,324 66x25 "27" font=small align=left lines=1 flags=0
+fill 240,323 72x72 light-grey
+text_box 243,324 66x25 "28" font=small align=left lines=1 flags=0
+text_box 315,324 66x25 "29" font=small align=left lines=1 flags=0
+fill 384,323 72x72 light-grey
+text_box 387,324 66x25 "30" font=small align=left lines=1 flags=0
+text_box 387,252 66x25 "31" font=small align=left lines=1 flags=0
+fill 312,251 72x72 light-grey
+text_box 315,252 66x25 "32" font=small align=left lines=1 flags=0
+text_box 243,252 66x25 "33" font=small align=left lines=1 flags=0
+fill 168,251 72x72 light-grey
+text_box 171,252 66x25 "34" font=small align=left lines=1 flags=0
+text_box 99,252 66x25 "35" font=small align=left lines=1 flags=0
+fill 24,251 72x72 light-grey
+text_box 27,252 66x25 "36" font=small align=left lines=1 flags=0
+line 96,251 -> 96,682 width=1 black
+line 24,323 -> 455,323 width=1 black
+line 168,251 -> 168,682 width=1 black
+line 24,395 -> 455,395 width=1 black
+line 240,251 -> 240,682 width=1 black
+line 24,467 -> 455,467 width=1 black
+line 312,251 -> 312,682 width=1 black
+line 24,539 -> 455,539 width=1 black
+line 384,251 -> 384,682 width=1 black
+line 24,611 -> 455,611 width=1 black
+stroke 24,251 432x432 black width=4 radius=0 corners=0
+line 142,652 -> 214,508 width=3 black
+line 122,642 -> 194,498 width=3 black
+line 156,624 -> 136,614 width=3 black
+line 170,595 -> 150,585 width=3 black
+line 185,566 -> 165,556 width=3 black
+line 199,537 -> 179,527 width=3 black
+line 360,575 -> 360,431 width=3 black
+line 336,575 -> 336,431 width=3 black
+line 360,547 -> 336,547 width=3 black
+line 360,518 -> 336,518 width=3 black
+line 360,489 -> 336,489 width=3 black
+line 360,460 -> 336,460 width=3 black
+line 356,495 -> 212,351 width=3 black
+line 340,511 -> 196,367 width=3 black
+line 332,471 -> 316,487 width=3 black
+line 308,447 -> 292,463 width=3 black
+line 284,423 -> 268,439 width=3 black
+line 260,399 -> 244,415 width=3 black
+line 236,375 -> 220,391 width=3 black
+line 168,515 -> 168,523 width=8 black
+line 168,523 -> 164,535 width=8 black
+line 164,535 -> 161,548 width=8 black
+line 161,548 -> 161,556 width=8 black
+line 161,556 -> 169,556 width=8 black
+line 169,556 -> 181,552 width=8 black
+line 181,552 -> 193,548 width=8 black
+line 193,548 -> 201,548 width=7 black
+line 201,548 -> 201,556 width=7 black
+line 201,556 -> 197,568 width=7 black
+line 197,568 -> 193,580 width=7 black
+line 193,580 -> 194,589 width=7 black
+line 194,589 -> 202,589 width=7 black
+line 202,589 -> 214,585 width=7 black
+line 214,585 -> 226,581 width=6 black
+line 226,581 -> 234,581 width=6 black
+line 234,581 -> 234,589 width=6 black
+line 234,589 -> 230,601 width=6 black
+line 230,601 -> 226,613 width=6 black
+line 226,613 -> 226,621 width=6 black
+line 226,621 -> 235,622 width=6 black
+line 235,622 -> 247,618 width=5 black
+line 247,618 -> 259,614 width=5 black
+line 259,614 -> 267,614 width=5 black
+line 267,614 -> 267,622 width=5 black
+line 267,622 -> 263,634 width=5 black
+line 263,634 -> 259,646 width=5 black
+line 259,646 -> 259,654 width=5 black
+line 259,654 -> 268,655 width=4 black
+fill_round 118,489 28x28 black radius=14 corners=15
+fill_round 125,497 6x6 white radius=3 corners=15
+fill_round 133,497 6x6 white radius=3 corners=15
+line 72,386 -> 78,392 width=8 black
+line 78,392 -> 72,397 width=8 black
+line 72,397 -> 60,403 width=8 black
+line 60,403 -> 48,408 width=8 black
+line 48,408 -> 42,414 width=8 black
+line 42,414 -> 48,419 width=7 black
+line 48,419 -> 60,425 width=7 black
+line 60,425 -> 72,431 width=7 black
+line 72,431 -> 78,436 width=7 black
+line 78,436 -> 72,442 width=7 black
+line 72,442 -> 60,447 width=6 black
+line 60,447 -> 48,453 width=6 black
+line 48,453 -> 42,458 width=6 black
+line 42,458 -> 48,464 width=6 black
+line 48,464 -> 60,469 width=6 black
+line 60,469 -> 72,475 width=5 black
+line 72,475 -> 78,480 width=5 black
+line 78,480 -> 72,486 width=5 black
+line 72,486 -> 60,491 width=5 black
+line 60,491 -> 48,497 width=5 black
+line 48,497 -> 42,503 width=4 black
+fill_round 46,345 28x28 black radius=14 corners=15
+fill_round 53,353 6x6 white radius=3 corners=15
+fill_round 61,353 6x6 white radius=3 corners=15
+line 312,299 -> 312,307 width=8 black
+line 312,307 -> 308,319 width=8 black
+line 308,319 -> 305,332 width=8 black
+line 305,332 -> 305,340 width=8 black
+line 305,340 -> 313,340 width=8 black
+line 313,340 -> 325,336 width=8 black
+line 325,336 -> 337,332 width=8 black
+line 337,332 -> 345,332 width=7 black
+line 345,332 -> 345,340 width=7 black
+line 345,340 -> 341,352 width=7 black
+line 341,352 -> 337,364 width=7 black
+line 337,364 -> 338,373 width=7 black
+line 338,373 -> 346,373 width=7 black
+line 346,373 -> 358,369 width=7 black
+line 358,369 -> 370,365 width=6 black
+line 370,365 -> 378,365 width=6 black
+line 378,365 -> 378,373 width=6 black
+line 378,373 -> 374,385 width=6 black
+line 374,385 -> 370,397 width=6 black
+line 370,397 -> 370,405 width=6 black
+line 370,405 -> 379,406 width=6 black
+line 379,406 -> 391,402 width=5 black
+line 391,402 -> 403,398 width=5 black
+line 403,398 -> 411,398 width=5 black
+line 411,398 -> 411,406 width=5 black
+line 411,406 -> 407,418 width=5 black
+line 407,418 -> 403,430 width=5 black
+line 403,430 -> 403,438 width=5 black
+line 403,438 -> 412,439 width=4 black
+fill_round 262,273 28x28 black radius=14 corners=15
+fill_round 269,281 6x6 white radius=3 corners=15
+fill_round 277,281 6x6 white radius=3 corners=15
+fill_round 318,419 24x24 white radius=12 corners=15
+fill_round 320,421 20x20 black radius=10 corners=15
+fill_round 210,491 24x24 white radius=12 corners=15
+fill_round 212,493 20x20 black radius=10 corners=15
+fill_round 215,496 14x14 white radius=7 corners=15
 button_hints "Menu\nRoll\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 2 ROLLED 3.  PLAYER 1: 20  PLAYER 2: 18" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 1'S TURN" font=body align=centre lines=1 flags=3
-text_box 27,581 66x14 "1" font=small align=left lines=1 flags=0
-fill 96,580 72x72 light-grey
-text_box 99,581 66x14 "2" font=small align=left lines=1 flags=0
-text_box 171,581 66x14 "3" font=small align=left lines=1 flags=0
-fill 240,580 72x72 light-grey
-text_box 243,581 66x14 "4" font=small align=left lines=1 flags=0
-text_box 315,581 66x14 "5" font=small align=left lines=1 flags=0
-fill 384,580 72x72 light-grey
-text_box 387,581 66x14 "6" font=small align=left lines=1 flags=0
-text_box 387,509 66x14 "7" font=small align=left lines=1 flags=0
-fill 312,508 72x72 light-grey
-text_box 315,509 66x14 "8" font=small align=left lines=1 flags=0
-text_box 243,509 66x14 "9" font=small align=left lines=1 flags=0
-fill 168,508 72x72 light-grey
-text_box 171,509 66x14 "10" font=small align=left lines=1 flags=0
-text_box 99,509 66x14 "11" font=small align=left lines=1 flags=0
-fill 24,508 72x72 light-grey
-text_box 27,509 66x14 "12" font=small align=left lines=1 flags=0
-text_box 27,437 66x14 "13" font=small align=left lines=1 flags=0
-fill 96,436 72x72 light-grey
-text_box 99,437 66x14 "14" font=small align=left lines=1 flags=0
-text_box 171,437 66x14 "15" font=small align=left lines=1 flags=0
-fill 240,436 72x72 light-grey
-text_box 243,437 66x14 "16" font=small align=left lines=1 flags=0
-text_box 315,437 66x14 "17" font=small align=left lines=1 flags=0
-fill 384,436 72x72 light-grey
-text_box 387,437 66x14 "18" font=small align=left lines=1 flags=0
-text_box 387,365 66x14 "19" font=small align=left lines=1 flags=0
-fill 312,364 72x72 light-grey
-text_box 315,365 66x14 "20" font=small align=left lines=1 flags=0
-text_box 243,365 66x14 "21" font=small align=left lines=1 flags=0
-fill 168,364 72x72 light-grey
-text_box 171,365 66x14 "22" font=small align=left lines=1 flags=0
-text_box 99,365 66x14 "23" font=small align=left lines=1 flags=0
-fill 24,364 72x72 light-grey
-text_box 27,365 66x14 "24" font=small align=left lines=1 flags=0
-text_box 27,293 66x14 "25" font=small align=left lines=1 flags=0
-fill 96,292 72x72 light-grey
-text_box 99,293 66x14 "26" font=small align=left lines=1 flags=0
-text_box 171,293 66x14 "27" font=small align=left lines=1 flags=0
-fill 240,292 72x72 light-grey
-text_box 243,293 66x14 "28" font=small align=left lines=1 flags=0
-text_box 315,293 66x14 "29" font=small align=left lines=1 flags=0
-fill 384,292 72x72 light-grey
-text_box 387,293 66x14 "30" font=small align=left lines=1 flags=0
-text_box 387,221 66x14 "31" font=small align=left lines=1 flags=0
-fill 312,220 72x72 light-grey
-text_box 315,221 66x14 "32" font=small align=left lines=1 flags=0
-text_box 243,221 66x14 "33" font=small align=left lines=1 flags=0
-fill 168,220 72x72 light-grey
-text_box 171,221 66x14 "34" font=small align=left lines=1 flags=0
-text_box 99,221 66x14 "35" font=small align=left lines=1 flags=0
-fill 24,220 72x72 light-grey
-text_box 27,221 66x14 "36" font=small align=left lines=1 flags=0
-line 96,220 -> 96,651 width=1 black
-line 24,292 -> 455,292 width=1 black
-line 168,220 -> 168,651 width=1 black
-line 24,364 -> 455,364 width=1 black
-line 240,220 -> 240,651 width=1 black
-line 24,436 -> 455,436 width=1 black
-line 312,220 -> 312,651 width=1 black
-line 24,508 -> 455,508 width=1 black
-line 384,220 -> 384,651 width=1 black
-line 24,580 -> 455,580 width=1 black
-stroke 24,220 432x432 black width=4 radius=0 corners=0
-line 142,621 -> 214,477 width=3 black
-line 122,611 -> 194,467 width=3 black
-line 156,593 -> 136,583 width=3 black
-line 170,564 -> 150,554 width=3 black
-line 185,535 -> 165,525 width=3 black
-line 199,506 -> 179,496 width=3 black
-line 360,544 -> 360,400 width=3 black
-line 336,544 -> 336,400 width=3 black
-line 360,516 -> 336,516 width=3 black
-line 360,487 -> 336,487 width=3 black
-line 360,458 -> 336,458 width=3 black
-line 360,429 -> 336,429 width=3 black
-line 356,464 -> 212,320 width=3 black
-line 340,480 -> 196,336 width=3 black
-line 332,440 -> 316,456 width=3 black
-line 308,416 -> 292,432 width=3 black
-line 284,392 -> 268,408 width=3 black
-line 260,368 -> 244,384 width=3 black
-line 236,344 -> 220,360 width=3 black
-line 168,484 -> 168,492 width=8 black
-line 168,492 -> 164,504 width=8 black
-line 164,504 -> 161,517 width=8 black
-line 161,517 -> 161,525 width=8 black
-line 161,525 -> 169,525 width=8 black
-line 169,525 -> 181,521 width=8 black
-line 181,521 -> 193,517 width=8 black
-line 193,517 -> 201,517 width=7 black
-line 201,517 -> 201,525 width=7 black
-line 201,525 -> 197,537 width=7 black
-line 197,537 -> 193,549 width=7 black
-line 193,549 -> 194,558 width=7 black
-line 194,558 -> 202,558 width=7 black
-line 202,558 -> 214,554 width=7 black
-line 214,554 -> 226,550 width=6 black
-line 226,550 -> 234,550 width=6 black
-line 234,550 -> 234,558 width=6 black
-line 234,558 -> 230,570 width=6 black
-line 230,570 -> 226,582 width=6 black
-line 226,582 -> 226,590 width=6 black
-line 226,590 -> 235,591 width=6 black
-line 235,591 -> 247,587 width=5 black
-line 247,587 -> 259,583 width=5 black
-line 259,583 -> 267,583 width=5 black
-line 267,583 -> 267,591 width=5 black
-line 267,591 -> 263,603 width=5 black
-line 263,603 -> 259,615 width=5 black
-line 259,615 -> 259,623 width=5 black
-line 259,623 -> 268,624 width=4 black
-fill_round 118,458 28x28 black radius=14 corners=15
-fill_round 125,466 6x6 white radius=3 corners=15
-fill_round 133,466 6x6 white radius=3 corners=15
-line 72,355 -> 78,361 width=8 black
-line 78,361 -> 72,366 width=8 black
-line 72,366 -> 60,372 width=8 black
-line 60,372 -> 48,377 width=8 black
-line 48,377 -> 42,383 width=8 black
-line 42,383 -> 48,388 width=7 black
-line 48,388 -> 60,394 width=7 black
-line 60,394 -> 72,400 width=7 black
-line 72,400 -> 78,405 width=7 black
-line 78,405 -> 72,411 width=7 black
-line 72,411 -> 60,416 width=6 black
-line 60,416 -> 48,422 width=6 black
-line 48,422 -> 42,427 width=6 black
-line 42,427 -> 48,433 width=6 black
-line 48,433 -> 60,438 width=6 black
-line 60,438 -> 72,444 width=5 black
-line 72,444 -> 78,449 width=5 black
-line 78,449 -> 72,455 width=5 black
-line 72,455 -> 60,460 width=5 black
-line 60,460 -> 48,466 width=5 black
-line 48,466 -> 42,472 width=4 black
-fill_round 46,314 28x28 black radius=14 corners=15
-fill_round 53,322 6x6 white radius=3 corners=15
-fill_round 61,322 6x6 white radius=3 corners=15
-line 312,268 -> 312,276 width=8 black
-line 312,276 -> 308,288 width=8 black
-line 308,288 -> 305,301 width=8 black
-line 305,301 -> 305,309 width=8 black
-line 305,309 -> 313,309 width=8 black
-line 313,309 -> 325,305 width=8 black
-line 325,305 -> 337,301 width=8 black
-line 337,301 -> 345,301 width=7 black
-line 345,301 -> 345,309 width=7 black
-line 345,309 -> 341,321 width=7 black
-line 341,321 -> 337,333 width=7 black
-line 337,333 -> 338,342 width=7 black
-line 338,342 -> 346,342 width=7 black
-line 346,342 -> 358,338 width=7 black
-line 358,338 -> 370,334 width=6 black
-line 370,334 -> 378,334 width=6 black
-line 378,334 -> 378,342 width=6 black
-line 378,342 -> 374,354 width=6 black
-line 374,354 -> 370,366 width=6 black
-line 370,366 -> 370,374 width=6 black
-line 370,374 -> 379,375 width=6 black
-line 379,375 -> 391,371 width=5 black
-line 391,371 -> 403,367 width=5 black
-line 403,367 -> 411,367 width=5 black
-line 411,367 -> 411,375 width=5 black
-line 411,375 -> 407,387 width=5 black
-line 407,387 -> 403,399 width=5 black
-line 403,399 -> 403,407 width=5 black
-line 403,407 -> 412,408 width=4 black
-fill_round 262,242 28x28 black radius=14 corners=15
-fill_round 269,250 6x6 white radius=3 corners=15
-fill_round 277,250 6x6 white radius=3 corners=15
-fill_round 318,388 24x24 white radius=12 corners=15
-fill_round 320,390 20x20 black radius=10 corners=15
-fill_round 426,460 24x24 white radius=12 corners=15
-fill_round 428,462 20x20 black radius=10 corners=15
-fill_round 431,465 14x14 white radius=7 corners=15
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 2 ROLLED 3.  PLAYER 1: 20  PLAYER 2: 18" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 1'S TURN" font=small align=centre lines=1 flags=3
+text_box 27,612 66x25 "1" font=small align=left lines=1 flags=0
+fill 96,611 72x72 light-grey
+text_box 99,612 66x25 "2" font=small align=left lines=1 flags=0
+text_box 171,612 66x25 "3" font=small align=left lines=1 flags=0
+fill 240,611 72x72 light-grey
+text_box 243,612 66x25 "4" font=small align=left lines=1 flags=0
+text_box 315,612 66x25 "5" font=small align=left lines=1 flags=0
+fill 384,611 72x72 light-grey
+text_box 387,612 66x25 "6" font=small align=left lines=1 flags=0
+text_box 387,540 66x25 "7" font=small align=left lines=1 flags=0
+fill 312,539 72x72 light-grey
+text_box 315,540 66x25 "8" font=small align=left lines=1 flags=0
+text_box 243,540 66x25 "9" font=small align=left lines=1 flags=0
+fill 168,539 72x72 light-grey
+text_box 171,540 66x25 "10" font=small align=left lines=1 flags=0
+text_box 99,540 66x25 "11" font=small align=left lines=1 flags=0
+fill 24,539 72x72 light-grey
+text_box 27,540 66x25 "12" font=small align=left lines=1 flags=0
+text_box 27,468 66x25 "13" font=small align=left lines=1 flags=0
+fill 96,467 72x72 light-grey
+text_box 99,468 66x25 "14" font=small align=left lines=1 flags=0
+text_box 171,468 66x25 "15" font=small align=left lines=1 flags=0
+fill 240,467 72x72 light-grey
+text_box 243,468 66x25 "16" font=small align=left lines=1 flags=0
+text_box 315,468 66x25 "17" font=small align=left lines=1 flags=0
+fill 384,467 72x72 light-grey
+text_box 387,468 66x25 "18" font=small align=left lines=1 flags=0
+text_box 387,396 66x25 "19" font=small align=left lines=1 flags=0
+fill 312,395 72x72 light-grey
+text_box 315,396 66x25 "20" font=small align=left lines=1 flags=0
+text_box 243,396 66x25 "21" font=small align=left lines=1 flags=0
+fill 168,395 72x72 light-grey
+text_box 171,396 66x25 "22" font=small align=left lines=1 flags=0
+text_box 99,396 66x25 "23" font=small align=left lines=1 flags=0
+fill 24,395 72x72 light-grey
+text_box 27,396 66x25 "24" font=small align=left lines=1 flags=0
+text_box 27,324 66x25 "25" font=small align=left lines=1 flags=0
+fill 96,323 72x72 light-grey
+text_box 99,324 66x25 "26" font=small align=left lines=1 flags=0
+text_box 171,324 66x25 "27" font=small align=left lines=1 flags=0
+fill 240,323 72x72 light-grey
+text_box 243,324 66x25 "28" font=small align=left lines=1 flags=0
+text_box 315,324 66x25 "29" font=small align=left lines=1 flags=0
+fill 384,323 72x72 light-grey
+text_box 387,324 66x25 "30" font=small align=left lines=1 flags=0
+text_box 387,252 66x25 "31" font=small align=left lines=1 flags=0
+fill 312,251 72x72 light-grey
+text_box 315,252 66x25 "32" font=small align=left lines=1 flags=0
+text_box 243,252 66x25 "33" font=small align=left lines=1 flags=0
+fill 168,251 72x72 light-grey
+text_box 171,252 66x25 "34" font=small align=left lines=1 flags=0
+text_box 99,252 66x25 "35" font=small align=left lines=1 flags=0
+fill 24,251 72x72 light-grey
+text_box 27,252 66x25 "36" font=small align=left lines=1 flags=0
+line 96,251 -> 96,682 width=1 black
+line 24,323 -> 455,323 width=1 black
+line 168,251 -> 168,682 width=1 black
+line 24,395 -> 455,395 width=1 black
+line 240,251 -> 240,682 width=1 black
+line 24,467 -> 455,467 width=1 black
+line 312,251 -> 312,682 width=1 black
+line 24,539 -> 455,539 width=1 black
+line 384,251 -> 384,682 width=1 black
+line 24,611 -> 455,611 width=1 black
+stroke 24,251 432x432 black width=4 radius=0 corners=0
+line 142,652 -> 214,508 width=3 black
+line 122,642 -> 194,498 width=3 black
+line 156,624 -> 136,614 width=3 black
+line 170,595 -> 150,585 width=3 black
+line 185,566 -> 165,556 width=3 black
+line 199,537 -> 179,527 width=3 black
+line 360,575 -> 360,431 width=3 black
+line 336,575 -> 336,431 width=3 black
+line 360,547 -> 336,547 width=3 black
+line 360,518 -> 336,518 width=3 black
+line 360,489 -> 336,489 width=3 black
+line 360,460 -> 336,460 width=3 black
+line 356,495 -> 212,351 width=3 black
+line 340,511 -> 196,367 width=3 black
+line 332,471 -> 316,487 width=3 black
+line 308,447 -> 292,463 width=3 black
+line 284,423 -> 268,439 width=3 black
+line 260,399 -> 244,415 width=3 black
+line 236,375 -> 220,391 width=3 black
+line 168,515 -> 168,523 width=8 black
+line 168,523 -> 164,535 width=8 black
+line 164,535 -> 161,548 width=8 black
+line 161,548 -> 161,556 width=8 black
+line 161,556 -> 169,556 width=8 black
+line 169,556 -> 181,552 width=8 black
+line 181,552 -> 193,548 width=8 black
+line 193,548 -> 201,548 width=7 black
+line 201,548 -> 201,556 width=7 black
+line 201,556 -> 197,568 width=7 black
+line 197,568 -> 193,580 width=7 black
+line 193,580 -> 194,589 width=7 black
+line 194,589 -> 202,589 width=7 black
+line 202,589 -> 214,585 width=7 black
+line 214,585 -> 226,581 width=6 black
+line 226,581 -> 234,581 width=6 black
+line 234,581 -> 234,589 width=6 black
+line 234,589 -> 230,601 width=6 black
+line 230,601 -> 226,613 width=6 black
+line 226,613 -> 226,621 width=6 black
+line 226,621 -> 235,622 width=6 black
+line 235,622 -> 247,618 width=5 black
+line 247,618 -> 259,614 width=5 black
+line 259,614 -> 267,614 width=5 black
+line 267,614 -> 267,622 width=5 black
+line 267,622 -> 263,634 width=5 black
+line 263,634 -> 259,646 width=5 black
+line 259,646 -> 259,654 width=5 black
+line 259,654 -> 268,655 width=4 black
+fill_round 118,489 28x28 black radius=14 corners=15
+fill_round 125,497 6x6 white radius=3 corners=15
+fill_round 133,497 6x6 white radius=3 corners=15
+line 72,386 -> 78,392 width=8 black
+line 78,392 -> 72,397 width=8 black
+line 72,397 -> 60,403 width=8 black
+line 60,403 -> 48,408 width=8 black
+line 48,408 -> 42,414 width=8 black
+line 42,414 -> 48,419 width=7 black
+line 48,419 -> 60,425 width=7 black
+line 60,425 -> 72,431 width=7 black
+line 72,431 -> 78,436 width=7 black
+line 78,436 -> 72,442 width=7 black
+line 72,442 -> 60,447 width=6 black
+line 60,447 -> 48,453 width=6 black
+line 48,453 -> 42,458 width=6 black
+line 42,458 -> 48,464 width=6 black
+line 48,464 -> 60,469 width=6 black
+line 60,469 -> 72,475 width=5 black
+line 72,475 -> 78,480 width=5 black
+line 78,480 -> 72,486 width=5 black
+line 72,486 -> 60,491 width=5 black
+line 60,491 -> 48,497 width=5 black
+line 48,497 -> 42,503 width=4 black
+fill_round 46,345 28x28 black radius=14 corners=15
+fill_round 53,353 6x6 white radius=3 corners=15
+fill_round 61,353 6x6 white radius=3 corners=15
+line 312,299 -> 312,307 width=8 black
+line 312,307 -> 308,319 width=8 black
+line 308,319 -> 305,332 width=8 black
+line 305,332 -> 305,340 width=8 black
+line 305,340 -> 313,340 width=8 black
+line 313,340 -> 325,336 width=8 black
+line 325,336 -> 337,332 width=8 black
+line 337,332 -> 345,332 width=7 black
+line 345,332 -> 345,340 width=7 black
+line 345,340 -> 341,352 width=7 black
+line 341,352 -> 337,364 width=7 black
+line 337,364 -> 338,373 width=7 black
+line 338,373 -> 346,373 width=7 black
+line 346,373 -> 358,369 width=7 black
+line 358,369 -> 370,365 width=6 black
+line 370,365 -> 378,365 width=6 black
+line 378,365 -> 378,373 width=6 black
+line 378,373 -> 374,385 width=6 black
+line 374,385 -> 370,397 width=6 black
+line 370,397 -> 370,405 width=6 black
+line 370,405 -> 379,406 width=6 black
+line 379,406 -> 391,402 width=5 black
+line 391,402 -> 403,398 width=5 black
+line 403,398 -> 411,398 width=5 black
+line 411,398 -> 411,406 width=5 black
+line 411,406 -> 407,418 width=5 black
+line 407,418 -> 403,430 width=5 black
+line 403,430 -> 403,438 width=5 black
+line 403,438 -> 412,439 width=4 black
+fill_round 262,273 28x28 black radius=14 corners=15
+fill_round 269,281 6x6 white radius=3 corners=15
+fill_round 277,281 6x6 white radius=3 corners=15
+fill_round 318,419 24x24 white radius=12 corners=15
+fill_round 320,421 20x20 black radius=10 corners=15
+fill_round 426,491 24x24 white radius=12 corners=15
+fill_round 428,493 20x20 black radius=10 corners=15
+fill_round 431,496 14x14 white radius=7 corners=15
 button_hints "Menu\nRoll\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 1 ROLLED 6.  PLAYER 1: 26  PLAYER 2: 18" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 2'S TURN" font=body align=centre lines=1 flags=3
-text_box 27,581 66x14 "1" font=small align=left lines=1 flags=0
-fill 96,580 72x72 light-grey
-text_box 99,581 66x14 "2" font=small align=left lines=1 flags=0
-text_box 171,581 66x14 "3" font=small align=left lines=1 flags=0
-fill 240,580 72x72 light-grey
-text_box 243,581 66x14 "4" font=small align=left lines=1 flags=0
-text_box 315,581 66x14 "5" font=small align=left lines=1 flags=0
-fill 384,580 72x72 light-grey
-text_box 387,581 66x14 "6" font=small align=left lines=1 flags=0
-text_box 387,509 66x14 "7" font=small align=left lines=1 flags=0
-fill 312,508 72x72 light-grey
-text_box 315,509 66x14 "8" font=small align=left lines=1 flags=0
-text_box 243,509 66x14 "9" font=small align=left lines=1 flags=0
-fill 168,508 72x72 light-grey
-text_box 171,509 66x14 "10" font=small align=left lines=1 flags=0
-text_box 99,509 66x14 "11" font=small align=left lines=1 flags=0
-fill 24,508 72x72 light-grey
-text_box 27,509 66x14 "12" font=small align=left lines=1 flags=0
-text_box 27,437 66x14 "13" font=small align=left lines=1 flags=0
-fill 96,436 72x72 light-grey
-text_box 99,437 66x14 "14" font=small align=left lines=1 flags=0
-text_box 171,437 66x14 "15" font=small align=left lines=1 flags=0
-fill 240,436 72x72 light-grey
-text_box 243,437 66x14 "16" font=small align=left lines=1 flags=0
-text_box 315,437 66x14 "17" font=small align=left lines=1 flags=0
-fill 384,436 72x72 light-grey
-text_box 387,437 66x14 "18" font=small align=left lines=1 flags=0
-text_box 387,365 66x14 "19" font=small align=left lines=1 flags=0
-fill 312,364 72x72 light-grey
-text_box 315,365 66x14 "20" font=small align=left lines=1 flags=0
-text_box 243,365 66x14 "21" font=small align=left lines=1 flags=0
-fill 168,364 72x72 light-grey
-text_box 171,365 66x14 "22" font=small align=left lines=1 flags=0
-text_box 99,365 66x14 "23" font=small align=left lines=1 flags=0
-fill 24,364 72x72 light-grey
-text_box 27,365 66x14 "24" font=small align=left lines=1 flags=0
-text_box 27,293 66x14 "25" font=small align=left lines=1 flags=0
-fill 96,292 72x72 light-grey
-text_box 99,293 66x14 "26" font=small align=left lines=1 flags=0
-text_box 171,293 66x14 "27" font=small align=left lines=1 flags=0
-fill 240,292 72x72 light-grey
-text_box 243,293 66x14 "28" font=small align=left lines=1 flags=0
-text_box 315,293 66x14 "29" font=small align=left lines=1 flags=0
-fill 384,292 72x72 light-grey
-text_box 387,293 66x14 "30" font=small align=left lines=1 flags=0
-text_box 387,221 66x14 "31" font=small align=left lines=1 flags=0
-fill 312,220 72x72 light-grey
-text_box 315,221 66x14 "32" font=small align=left lines=1 flags=0
-text_box 243,221 66x14 "33" font=small align=left lines=1 flags=0
-fill 168,220 72x72 light-grey
-text_box 171,221 66x14 "34" font=small align=left lines=1 flags=0
-text_box 99,221 66x14 "35" font=small align=left lines=1 flags=0
-fill 24,220 72x72 light-grey
-text_box 27,221 66x14 "36" font=small align=left lines=1 flags=0
-line 96,220 -> 96,651 width=1 black
-line 24,292 -> 455,292 width=1 black
-line 168,220 -> 168,651 width=1 black
-line 24,364 -> 455,364 width=1 black
-line 240,220 -> 240,651 width=1 black
-line 24,436 -> 455,436 width=1 black
-line 312,220 -> 312,651 width=1 black
-line 24,508 -> 455,508 width=1 black
-line 384,220 -> 384,651 width=1 black
-line 24,580 -> 455,580 width=1 black
-stroke 24,220 432x432 black width=4 radius=0 corners=0
-line 142,621 -> 214,477 width=3 black
-line 122,611 -> 194,467 width=3 black
-line 156,593 -> 136,583 width=3 black
-line 170,564 -> 150,554 width=3 black
-line 185,535 -> 165,525 width=3 black
-line 199,506 -> 179,496 width=3 black
-line 360,544 -> 360,400 width=3 black
-line 336,544 -> 336,400 width=3 black
-line 360,516 -> 336,516 width=3 black
-line 360,487 -> 336,487 width=3 black
-line 360,458 -> 336,458 width=3 black
-line 360,429 -> 336,429 width=3 black
-line 356,464 -> 212,320 width=3 black
-line 340,480 -> 196,336 width=3 black
-line 332,440 -> 316,456 width=3 black
-line 308,416 -> 292,432 width=3 black
-line 284,392 -> 268,408 width=3 black
-line 260,368 -> 244,384 width=3 black
-line 236,344 -> 220,360 width=3 black
-line 168,484 -> 168,492 width=8 black
-line 168,492 -> 164,504 width=8 black
-line 164,504 -> 161,517 width=8 black
-line 161,517 -> 161,525 width=8 black
-line 161,525 -> 169,525 width=8 black
-line 169,525 -> 181,521 width=8 black
-line 181,521 -> 193,517 width=8 black
-line 193,517 -> 201,517 width=7 black
-line 201,517 -> 201,525 width=7 black
-line 201,525 -> 197,537 width=7 black
-line 197,537 -> 193,549 width=7 black
-line 193,549 -> 194,558 width=7 black
-line 194,558 -> 202,558 width=7 black
-line 202,558 -> 214,554 width=7 black
-line 214,554 -> 226,550 width=6 black
-line 226,550 -> 234,550 width=6 black
-line 234,550 -> 234,558 width=6 black
-line 234,558 -> 230,570 width=6 black
-line 230,570 -> 226,582 width=6 black
-line 226,582 -> 226,590 width=6 black
-line 226,590 -> 235,591 width=6 black
-line 235,591 -> 247,587 width=5 black
-line 247,587 -> 259,583 width=5 black
-line 259,583 -> 267,583 width=5 black
-line 267,583 -> 267,591 width=5 black
-line 267,591 -> 263,603 width=5 black
-line 263,603 -> 259,615 width=5 black
-line 259,615 -> 259,623 width=5 black
-line 259,623 -> 268,624 width=4 black
-fill_round 118,458 28x28 black radius=14 corners=15
-fill_round 125,466 6x6 white radius=3 corners=15
-fill_round 133,466 6x6 white radius=3 corners=15
-line 72,355 -> 78,361 width=8 black
-line 78,361 -> 72,366 width=8 black
-line 72,366 -> 60,372 width=8 black
-line 60,372 -> 48,377 width=8 black
-line 48,377 -> 42,383 width=8 black
-line 42,383 -> 48,388 width=7 black
-line 48,388 -> 60,394 width=7 black
-line 60,394 -> 72,400 width=7 black
-line 72,400 -> 78,405 width=7 black
-line 78,405 -> 72,411 width=7 black
-line 72,411 -> 60,416 width=6 black
-line 60,416 -> 48,422 width=6 black
-line 48,422 -> 42,427 width=6 black
-line 42,427 -> 48,433 width=6 black
-line 48,433 -> 60,438 width=6 black
-line 60,438 -> 72,444 width=5 black
-line 72,444 -> 78,449 width=5 black
-line 78,449 -> 72,455 width=5 black
-line 72,455 -> 60,460 width=5 black
-line 60,460 -> 48,466 width=5 black
-line 48,466 -> 42,472 width=4 black
-fill_round 46,314 28x28 black radius=14 corners=15
-fill_round 53,322 6x6 white radius=3 corners=15
-fill_round 61,322 6x6 white radius=3 corners=15
-line 312,268 -> 312,276 width=8 black
-line 312,276 -> 308,288 width=8 black
-line 308,288 -> 305,301 width=8 black
-line 305,301 -> 305,309 width=8 black
-line 305,309 -> 313,309 width=8 black
-line 313,309 -> 325,305 width=8 black
-line 325,305 -> 337,301 width=8 black
-line 337,301 -> 345,301 width=7 black
-line 345,301 -> 345,309 width=7 black
-line 345,309 -> 341,321 width=7 black
-line 341,321 -> 337,333 width=7 black
-line 337,333 -> 338,342 width=7 black
-line 338,342 -> 346,342 width=7 black
-line 346,342 -> 358,338 width=7 black
-line 358,338 -> 370,334 width=6 black
-line 370,334 -> 378,334 width=6 black
-line 378,334 -> 378,342 width=6 black
-line 378,342 -> 374,354 width=6 black
-line 374,354 -> 370,366 width=6 black
-line 370,366 -> 370,374 width=6 black
-line 370,374 -> 379,375 width=6 black
-line 379,375 -> 391,371 width=5 black
-line 391,371 -> 403,367 width=5 black
-line 403,367 -> 411,367 width=5 black
-line 411,367 -> 411,375 width=5 black
-line 411,375 -> 407,387 width=5 black
-line 407,387 -> 403,399 width=5 black
-line 403,399 -> 403,407 width=5 black
-line 403,407 -> 412,408 width=4 black
-fill_round 262,242 28x28 black radius=14 corners=15
-fill_round 269,250 6x6 white radius=3 corners=15
-fill_round 277,250 6x6 white radius=3 corners=15
-fill_round 102,316 24x24 white radius=12 corners=15
-fill_round 104,318 20x20 black radius=10 corners=15
-fill_round 426,460 24x24 white radius=12 corners=15
-fill_round 428,462 20x20 black radius=10 corners=15
-fill_round 431,465 14x14 white radius=7 corners=15
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 1 ROLLED 6.  PLAYER 1: 26  PLAYER 2: 18" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 2'S TURN" font=small align=centre lines=1 flags=3
+text_box 27,612 66x25 "1" font=small align=left lines=1 flags=0
+fill 96,611 72x72 light-grey
+text_box 99,612 66x25 "2" font=small align=left lines=1 flags=0
+text_box 171,612 66x25 "3" font=small align=left lines=1 flags=0
+fill 240,611 72x72 light-grey
+text_box 243,612 66x25 "4" font=small align=left lines=1 flags=0
+text_box 315,612 66x25 "5" font=small align=left lines=1 flags=0
+fill 384,611 72x72 light-grey
+text_box 387,612 66x25 "6" font=small align=left lines=1 flags=0
+text_box 387,540 66x25 "7" font=small align=left lines=1 flags=0
+fill 312,539 72x72 light-grey
+text_box 315,540 66x25 "8" font=small align=left lines=1 flags=0
+text_box 243,540 66x25 "9" font=small align=left lines=1 flags=0
+fill 168,539 72x72 light-grey
+text_box 171,540 66x25 "10" font=small align=left lines=1 flags=0
+text_box 99,540 66x25 "11" font=small align=left lines=1 flags=0
+fill 24,539 72x72 light-grey
+text_box 27,540 66x25 "12" font=small align=left lines=1 flags=0
+text_box 27,468 66x25 "13" font=small align=left lines=1 flags=0
+fill 96,467 72x72 light-grey
+text_box 99,468 66x25 "14" font=small align=left lines=1 flags=0
+text_box 171,468 66x25 "15" font=small align=left lines=1 flags=0
+fill 240,467 72x72 light-grey
+text_box 243,468 66x25 "16" font=small align=left lines=1 flags=0
+text_box 315,468 66x25 "17" font=small align=left lines=1 flags=0
+fill 384,467 72x72 light-grey
+text_box 387,468 66x25 "18" font=small align=left lines=1 flags=0
+text_box 387,396 66x25 "19" font=small align=left lines=1 flags=0
+fill 312,395 72x72 light-grey
+text_box 315,396 66x25 "20" font=small align=left lines=1 flags=0
+text_box 243,396 66x25 "21" font=small align=left lines=1 flags=0
+fill 168,395 72x72 light-grey
+text_box 171,396 66x25 "22" font=small align=left lines=1 flags=0
+text_box 99,396 66x25 "23" font=small align=left lines=1 flags=0
+fill 24,395 72x72 light-grey
+text_box 27,396 66x25 "24" font=small align=left lines=1 flags=0
+text_box 27,324 66x25 "25" font=small align=left lines=1 flags=0
+fill 96,323 72x72 light-grey
+text_box 99,324 66x25 "26" font=small align=left lines=1 flags=0
+text_box 171,324 66x25 "27" font=small align=left lines=1 flags=0
+fill 240,323 72x72 light-grey
+text_box 243,324 66x25 "28" font=small align=left lines=1 flags=0
+text_box 315,324 66x25 "29" font=small align=left lines=1 flags=0
+fill 384,323 72x72 light-grey
+text_box 387,324 66x25 "30" font=small align=left lines=1 flags=0
+text_box 387,252 66x25 "31" font=small align=left lines=1 flags=0
+fill 312,251 72x72 light-grey
+text_box 315,252 66x25 "32" font=small align=left lines=1 flags=0
+text_box 243,252 66x25 "33" font=small align=left lines=1 flags=0
+fill 168,251 72x72 light-grey
+text_box 171,252 66x25 "34" font=small align=left lines=1 flags=0
+text_box 99,252 66x25 "35" font=small align=left lines=1 flags=0
+fill 24,251 72x72 light-grey
+text_box 27,252 66x25 "36" font=small align=left lines=1 flags=0
+line 96,251 -> 96,682 width=1 black
+line 24,323 -> 455,323 width=1 black
+line 168,251 -> 168,682 width=1 black
+line 24,395 -> 455,395 width=1 black
+line 240,251 -> 240,682 width=1 black
+line 24,467 -> 455,467 width=1 black
+line 312,251 -> 312,682 width=1 black
+line 24,539 -> 455,539 width=1 black
+line 384,251 -> 384,682 width=1 black
+line 24,611 -> 455,611 width=1 black
+stroke 24,251 432x432 black width=4 radius=0 corners=0
+line 142,652 -> 214,508 width=3 black
+line 122,642 -> 194,498 width=3 black
+line 156,624 -> 136,614 width=3 black
+line 170,595 -> 150,585 width=3 black
+line 185,566 -> 165,556 width=3 black
+line 199,537 -> 179,527 width=3 black
+line 360,575 -> 360,431 width=3 black
+line 336,575 -> 336,431 width=3 black
+line 360,547 -> 336,547 width=3 black
+line 360,518 -> 336,518 width=3 black
+line 360,489 -> 336,489 width=3 black
+line 360,460 -> 336,460 width=3 black
+line 356,495 -> 212,351 width=3 black
+line 340,511 -> 196,367 width=3 black
+line 332,471 -> 316,487 width=3 black
+line 308,447 -> 292,463 width=3 black
+line 284,423 -> 268,439 width=3 black
+line 260,399 -> 244,415 width=3 black
+line 236,375 -> 220,391 width=3 black
+line 168,515 -> 168,523 width=8 black
+line 168,523 -> 164,535 width=8 black
+line 164,535 -> 161,548 width=8 black
+line 161,548 -> 161,556 width=8 black
+line 161,556 -> 169,556 width=8 black
+line 169,556 -> 181,552 width=8 black
+line 181,552 -> 193,548 width=8 black
+line 193,548 -> 201,548 width=7 black
+line 201,548 -> 201,556 width=7 black
+line 201,556 -> 197,568 width=7 black
+line 197,568 -> 193,580 width=7 black
+line 193,580 -> 194,589 width=7 black
+line 194,589 -> 202,589 width=7 black
+line 202,589 -> 214,585 width=7 black
+line 214,585 -> 226,581 width=6 black
+line 226,581 -> 234,581 width=6 black
+line 234,581 -> 234,589 width=6 black
+line 234,589 -> 230,601 width=6 black
+line 230,601 -> 226,613 width=6 black
+line 226,613 -> 226,621 width=6 black
+line 226,621 -> 235,622 width=6 black
+line 235,622 -> 247,618 width=5 black
+line 247,618 -> 259,614 width=5 black
+line 259,614 -> 267,614 width=5 black
+line 267,614 -> 267,622 width=5 black
+line 267,622 -> 263,634 width=5 black
+line 263,634 -> 259,646 width=5 black
+line 259,646 -> 259,654 width=5 black
+line 259,654 -> 268,655 width=4 black
+fill_round 118,489 28x28 black radius=14 corners=15
+fill_round 125,497 6x6 white radius=3 corners=15
+fill_round 133,497 6x6 white radius=3 corners=15
+line 72,386 -> 78,392 width=8 black
+line 78,392 -> 72,397 width=8 black
+line 72,397 -> 60,403 width=8 black
+line 60,403 -> 48,408 width=8 black
+line 48,408 -> 42,414 width=8 black
+line 42,414 -> 48,419 width=7 black
+line 48,419 -> 60,425 width=7 black
+line 60,425 -> 72,431 width=7 black
+line 72,431 -> 78,436 width=7 black
+line 78,436 -> 72,442 width=7 black
+line 72,442 -> 60,447 width=6 black
+line 60,447 -> 48,453 width=6 black
+line 48,453 -> 42,458 width=6 black
+line 42,458 -> 48,464 width=6 black
+line 48,464 -> 60,469 width=6 black
+line 60,469 -> 72,475 width=5 black
+line 72,475 -> 78,480 width=5 black
+line 78,480 -> 72,486 width=5 black
+line 72,486 -> 60,491 width=5 black
+line 60,491 -> 48,497 width=5 black
+line 48,497 -> 42,503 width=4 black
+fill_round 46,345 28x28 black radius=14 corners=15
+fill_round 53,353 6x6 white radius=3 corners=15
+fill_round 61,353 6x6 white radius=3 corners=15
+line 312,299 -> 312,307 width=8 black
+line 312,307 -> 308,319 width=8 black
+line 308,319 -> 305,332 width=8 black
+line 305,332 -> 305,340 width=8 black
+line 305,340 -> 313,340 width=8 black
+line 313,340 -> 325,336 width=8 black
+line 325,336 -> 337,332 width=8 black
+line 337,332 -> 345,332 width=7 black
+line 345,332 -> 345,340 width=7 black
+line 345,340 -> 341,352 width=7 black
+line 341,352 -> 337,364 width=7 black
+line 337,364 -> 338,373 width=7 black
+line 338,373 -> 346,373 width=7 black
+line 346,373 -> 358,369 width=7 black
+line 358,369 -> 370,365 width=6 black
+line 370,365 -> 378,365 width=6 black
+line 378,365 -> 378,373 width=6 black
+line 378,373 -> 374,385 width=6 black
+line 374,385 -> 370,397 width=6 black
+line 370,397 -> 370,405 width=6 black
+line 370,405 -> 379,406 width=6 black
+line 379,406 -> 391,402 width=5 black
+line 391,402 -> 403,398 width=5 black
+line 403,398 -> 411,398 width=5 black
+line 411,398 -> 411,406 width=5 black
+line 411,406 -> 407,418 width=5 black
+line 407,418 -> 403,430 width=5 black
+line 403,430 -> 403,438 width=5 black
+line 403,438 -> 412,439 width=4 black
+fill_round 262,273 28x28 black radius=14 corners=15
+fill_round 269,281 6x6 white radius=3 corners=15
+fill_round 277,281 6x6 white radius=3 corners=15
+fill_round 102,347 24x24 white radius=12 corners=15
+fill_round 104,349 20x20 black radius=10 corners=15
+fill_round 426,491 24x24 white radius=12 corners=15
+fill_round 428,493 20x20 black radius=10 corners=15
+fill_round 431,496 14x14 white radius=7 corners=15
 button_hints "Menu\nRoll\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 2 ROLLED 4.  PLAYER 1: 26  PLAYER 2: 22" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 1'S TURN" font=body align=centre lines=1 flags=3
-text_box 27,581 66x14 "1" font=small align=left lines=1 flags=0
-fill 96,580 72x72 light-grey
-text_box 99,581 66x14 "2" font=small align=left lines=1 flags=0
-text_box 171,581 66x14 "3" font=small align=left lines=1 flags=0
-fill 240,580 72x72 light-grey
-text_box 243,581 66x14 "4" font=small align=left lines=1 flags=0
-text_box 315,581 66x14 "5" font=small align=left lines=1 flags=0
-fill 384,580 72x72 light-grey
-text_box 387,581 66x14 "6" font=small align=left lines=1 flags=0
-text_box 387,509 66x14 "7" font=small align=left lines=1 flags=0
-fill 312,508 72x72 light-grey
-text_box 315,509 66x14 "8" font=small align=left lines=1 flags=0
-text_box 243,509 66x14 "9" font=small align=left lines=1 flags=0
-fill 168,508 72x72 light-grey
-text_box 171,509 66x14 "10" font=small align=left lines=1 flags=0
-text_box 99,509 66x14 "11" font=small align=left lines=1 flags=0
-fill 24,508 72x72 light-grey
-text_box 27,509 66x14 "12" font=small align=left lines=1 flags=0
-text_box 27,437 66x14 "13" font=small align=left lines=1 flags=0
-fill 96,436 72x72 light-grey
-text_box 99,437 66x14 "14" font=small align=left lines=1 flags=0
-text_box 171,437 66x14 "15" font=small align=left lines=1 flags=0
-fill 240,436 72x72 light-grey
-text_box 243,437 66x14 "16" font=small align=left lines=1 flags=0
-text_box 315,437 66x14 "17" font=small align=left lines=1 flags=0
-fill 384,436 72x72 light-grey
-text_box 387,437 66x14 "18" font=small align=left lines=1 flags=0
-text_box 387,365 66x14 "19" font=small align=left lines=1 flags=0
-fill 312,364 72x72 light-grey
-text_box 315,365 66x14 "20" font=small align=left lines=1 flags=0
-text_box 243,365 66x14 "21" font=small align=left lines=1 flags=0
-fill 168,364 72x72 light-grey
-text_box 171,365 66x14 "22" font=small align=left lines=1 flags=0
-text_box 99,365 66x14 "23" font=small align=left lines=1 flags=0
-fill 24,364 72x72 light-grey
-text_box 27,365 66x14 "24" font=small align=left lines=1 flags=0
-text_box 27,293 66x14 "25" font=small align=left lines=1 flags=0
-fill 96,292 72x72 light-grey
-text_box 99,293 66x14 "26" font=small align=left lines=1 flags=0
-text_box 171,293 66x14 "27" font=small align=left lines=1 flags=0
-fill 240,292 72x72 light-grey
-text_box 243,293 66x14 "28" font=small align=left lines=1 flags=0
-text_box 315,293 66x14 "29" font=small align=left lines=1 flags=0
-fill 384,292 72x72 light-grey
-text_box 387,293 66x14 "30" font=small align=left lines=1 flags=0
-text_box 387,221 66x14 "31" font=small align=left lines=1 flags=0
-fill 312,220 72x72 light-grey
-text_box 315,221 66x14 "32" font=small align=left lines=1 flags=0
-text_box 243,221 66x14 "33" font=small align=left lines=1 flags=0
-fill 168,220 72x72 light-grey
-text_box 171,221 66x14 "34" font=small align=left lines=1 flags=0
-text_box 99,221 66x14 "35" font=small align=left lines=1 flags=0
-fill 24,220 72x72 light-grey
-text_box 27,221 66x14 "36" font=small align=left lines=1 flags=0
-line 96,220 -> 96,651 width=1 black
-line 24,292 -> 455,292 width=1 black
-line 168,220 -> 168,651 width=1 black
-line 24,364 -> 455,364 width=1 black
-line 240,220 -> 240,651 width=1 black
-line 24,436 -> 455,436 width=1 black
-line 312,220 -> 312,651 width=1 black
-line 24,508 -> 455,508 width=1 black
-line 384,220 -> 384,651 width=1 black
-line 24,580 -> 455,580 width=1 black
-stroke 24,220 432x432 black width=4 radius=0 corners=0
-line 142,621 -> 214,477 width=3 black
-line 122,611 -> 194,467 width=3 black
-line 156,593 -> 136,583 width=3 black
-line 170,564 -> 150,554 width=3 black
-line 185,535 -> 165,525 width=3 black
-line 199,506 -> 179,496 width=3 black
-line 360,544 -> 360,400 width=3 black
-line 336,544 -> 336,400 width=3 black
-line 360,516 -> 336,516 width=3 black
-line 360,487 -> 336,487 width=3 black
-line 360,458 -> 336,458 width=3 black
-line 360,429 -> 336,429 width=3 black
-line 356,464 -> 212,320 width=3 black
-line 340,480 -> 196,336 width=3 black
-line 332,440 -> 316,456 width=3 black
-line 308,416 -> 292,432 width=3 black
-line 284,392 -> 268,408 width=3 black
-line 260,368 -> 244,384 width=3 black
-line 236,344 -> 220,360 width=3 black
-line 168,484 -> 168,492 width=8 black
-line 168,492 -> 164,504 width=8 black
-line 164,504 -> 161,517 width=8 black
-line 161,517 -> 161,525 width=8 black
-line 161,525 -> 169,525 width=8 black
-line 169,525 -> 181,521 width=8 black
-line 181,521 -> 193,517 width=8 black
-line 193,517 -> 201,517 width=7 black
-line 201,517 -> 201,525 width=7 black
-line 201,525 -> 197,537 width=7 black
-line 197,537 -> 193,549 width=7 black
-line 193,549 -> 194,558 width=7 black
-line 194,558 -> 202,558 width=7 black
-line 202,558 -> 214,554 width=7 black
-line 214,554 -> 226,550 width=6 black
-line 226,550 -> 234,550 width=6 black
-line 234,550 -> 234,558 width=6 black
-line 234,558 -> 230,570 width=6 black
-line 230,570 -> 226,582 width=6 black
-line 226,582 -> 226,590 width=6 black
-line 226,590 -> 235,591 width=6 black
-line 235,591 -> 247,587 width=5 black
-line 247,587 -> 259,583 width=5 black
-line 259,583 -> 267,583 width=5 black
-line 267,583 -> 267,591 width=5 black
-line 267,591 -> 263,603 width=5 black
-line 263,603 -> 259,615 width=5 black
-line 259,615 -> 259,623 width=5 black
-line 259,623 -> 268,624 width=4 black
-fill_round 118,458 28x28 black radius=14 corners=15
-fill_round 125,466 6x6 white radius=3 corners=15
-fill_round 133,466 6x6 white radius=3 corners=15
-line 72,355 -> 78,361 width=8 black
-line 78,361 -> 72,366 width=8 black
-line 72,366 -> 60,372 width=8 black
-line 60,372 -> 48,377 width=8 black
-line 48,377 -> 42,383 width=8 black
-line 42,383 -> 48,388 width=7 black
-line 48,388 -> 60,394 width=7 black
-line 60,394 -> 72,400 width=7 black
-line 72,400 -> 78,405 width=7 black
-line 78,405 -> 72,411 width=7 black
-line 72,411 -> 60,416 width=6 black
-line 60,416 -> 48,422 width=6 black
-line 48,422 -> 42,427 width=6 black
-line 42,427 -> 48,433 width=6 black
-line 48,433 -> 60,438 width=6 black
-line 60,438 -> 72,444 width=5 black
-line 72,444 -> 78,449 width=5 black
-line 78,449 -> 72,455 width=5 black
-line 72,455 -> 60,460 width=5 black
-line 60,460 -> 48,466 width=5 black
-line 48,466 -> 42,472 width=4 black
-fill_round 46,314 28x28 black radius=14 corners=15
-fill_round 53,322 6x6 white radius=3 corners=15
-fill_round 61,322 6x6 white radius=3 corners=15
-line 312,268 -> 312,276 width=8 black
-line 312,276 -> 308,288 width=8 black
-line 308,288 -> 305,301 width=8 black
-line 305,301 -> 305,309 width=8 black
-line 305,309 -> 313,309 width=8 black
-line 313,309 -> 325,305 width=8 black
-line 325,305 -> 337,301 width=8 black
-line 337,301 -> 345,301 width=7 black
-line 345,301 -> 345,309 width=7 black
-line 345,309 -> 341,321 width=7 black
-line 341,321 -> 337,333 width=7 black
-line 337,333 -> 338,342 width=7 black
-line 338,342 -> 346,342 width=7 black
-line 346,342 -> 358,338 width=7 black
-line 358,338 -> 370,334 width=6 black
-line 370,334 -> 378,334 width=6 black
-line 378,334 -> 378,342 width=6 black
-line 378,342 -> 374,354 width=6 black
-line 374,354 -> 370,366 width=6 black
-line 370,366 -> 370,374 width=6 black
-line 370,374 -> 379,375 width=6 black
-line 379,375 -> 391,371 width=5 black
-line 391,371 -> 403,367 width=5 black
-line 403,367 -> 411,367 width=5 black
-line 411,367 -> 411,375 width=5 black
-line 411,375 -> 407,387 width=5 black
-line 407,387 -> 403,399 width=5 black
-line 403,399 -> 403,407 width=5 black
-line 403,407 -> 412,408 width=4 black
-fill_round 262,242 28x28 black radius=14 corners=15
-fill_round 269,250 6x6 white radius=3 corners=15
-fill_round 277,250 6x6 white radius=3 corners=15
-fill_round 102,316 24x24 white radius=12 corners=15
-fill_round 104,318 20x20 black radius=10 corners=15
-fill_round 210,388 24x24 white radius=12 corners=15
-fill_round 212,390 20x20 black radius=10 corners=15
-fill_round 215,393 14x14 white radius=7 corners=15
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 2 ROLLED 4.  PLAYER 1: 26  PLAYER 2: 22" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 1'S TURN" font=small align=centre lines=1 flags=3
+text_box 27,612 66x25 "1" font=small align=left lines=1 flags=0
+fill 96,611 72x72 light-grey
+text_box 99,612 66x25 "2" font=small align=left lines=1 flags=0
+text_box 171,612 66x25 "3" font=small align=left lines=1 flags=0
+fill 240,611 72x72 light-grey
+text_box 243,612 66x25 "4" font=small align=left lines=1 flags=0
+text_box 315,612 66x25 "5" font=small align=left lines=1 flags=0
+fill 384,611 72x72 light-grey
+text_box 387,612 66x25 "6" font=small align=left lines=1 flags=0
+text_box 387,540 66x25 "7" font=small align=left lines=1 flags=0
+fill 312,539 72x72 light-grey
+text_box 315,540 66x25 "8" font=small align=left lines=1 flags=0
+text_box 243,540 66x25 "9" font=small align=left lines=1 flags=0
+fill 168,539 72x72 light-grey
+text_box 171,540 66x25 "10" font=small align=left lines=1 flags=0
+text_box 99,540 66x25 "11" font=small align=left lines=1 flags=0
+fill 24,539 72x72 light-grey
+text_box 27,540 66x25 "12" font=small align=left lines=1 flags=0
+text_box 27,468 66x25 "13" font=small align=left lines=1 flags=0
+fill 96,467 72x72 light-grey
+text_box 99,468 66x25 "14" font=small align=left lines=1 flags=0
+text_box 171,468 66x25 "15" font=small align=left lines=1 flags=0
+fill 240,467 72x72 light-grey
+text_box 243,468 66x25 "16" font=small align=left lines=1 flags=0
+text_box 315,468 66x25 "17" font=small align=left lines=1 flags=0
+fill 384,467 72x72 light-grey
+text_box 387,468 66x25 "18" font=small align=left lines=1 flags=0
+text_box 387,396 66x25 "19" font=small align=left lines=1 flags=0
+fill 312,395 72x72 light-grey
+text_box 315,396 66x25 "20" font=small align=left lines=1 flags=0
+text_box 243,396 66x25 "21" font=small align=left lines=1 flags=0
+fill 168,395 72x72 light-grey
+text_box 171,396 66x25 "22" font=small align=left lines=1 flags=0
+text_box 99,396 66x25 "23" font=small align=left lines=1 flags=0
+fill 24,395 72x72 light-grey
+text_box 27,396 66x25 "24" font=small align=left lines=1 flags=0
+text_box 27,324 66x25 "25" font=small align=left lines=1 flags=0
+fill 96,323 72x72 light-grey
+text_box 99,324 66x25 "26" font=small align=left lines=1 flags=0
+text_box 171,324 66x25 "27" font=small align=left lines=1 flags=0
+fill 240,323 72x72 light-grey
+text_box 243,324 66x25 "28" font=small align=left lines=1 flags=0
+text_box 315,324 66x25 "29" font=small align=left lines=1 flags=0
+fill 384,323 72x72 light-grey
+text_box 387,324 66x25 "30" font=small align=left lines=1 flags=0
+text_box 387,252 66x25 "31" font=small align=left lines=1 flags=0
+fill 312,251 72x72 light-grey
+text_box 315,252 66x25 "32" font=small align=left lines=1 flags=0
+text_box 243,252 66x25 "33" font=small align=left lines=1 flags=0
+fill 168,251 72x72 light-grey
+text_box 171,252 66x25 "34" font=small align=left lines=1 flags=0
+text_box 99,252 66x25 "35" font=small align=left lines=1 flags=0
+fill 24,251 72x72 light-grey
+text_box 27,252 66x25 "36" font=small align=left lines=1 flags=0
+line 96,251 -> 96,682 width=1 black
+line 24,323 -> 455,323 width=1 black
+line 168,251 -> 168,682 width=1 black
+line 24,395 -> 455,395 width=1 black
+line 240,251 -> 240,682 width=1 black
+line 24,467 -> 455,467 width=1 black
+line 312,251 -> 312,682 width=1 black
+line 24,539 -> 455,539 width=1 black
+line 384,251 -> 384,682 width=1 black
+line 24,611 -> 455,611 width=1 black
+stroke 24,251 432x432 black width=4 radius=0 corners=0
+line 142,652 -> 214,508 width=3 black
+line 122,642 -> 194,498 width=3 black
+line 156,624 -> 136,614 width=3 black
+line 170,595 -> 150,585 width=3 black
+line 185,566 -> 165,556 width=3 black
+line 199,537 -> 179,527 width=3 black
+line 360,575 -> 360,431 width=3 black
+line 336,575 -> 336,431 width=3 black
+line 360,547 -> 336,547 width=3 black
+line 360,518 -> 336,518 width=3 black
+line 360,489 -> 336,489 width=3 black
+line 360,460 -> 336,460 width=3 black
+line 356,495 -> 212,351 width=3 black
+line 340,511 -> 196,367 width=3 black
+line 332,471 -> 316,487 width=3 black
+line 308,447 -> 292,463 width=3 black
+line 284,423 -> 268,439 width=3 black
+line 260,399 -> 244,415 width=3 black
+line 236,375 -> 220,391 width=3 black
+line 168,515 -> 168,523 width=8 black
+line 168,523 -> 164,535 width=8 black
+line 164,535 -> 161,548 width=8 black
+line 161,548 -> 161,556 width=8 black
+line 161,556 -> 169,556 width=8 black
+line 169,556 -> 181,552 width=8 black
+line 181,552 -> 193,548 width=8 black
+line 193,548 -> 201,548 width=7 black
+line 201,548 -> 201,556 width=7 black
+line 201,556 -> 197,568 width=7 black
+line 197,568 -> 193,580 width=7 black
+line 193,580 -> 194,589 width=7 black
+line 194,589 -> 202,589 width=7 black
+line 202,589 -> 214,585 width=7 black
+line 214,585 -> 226,581 width=6 black
+line 226,581 -> 234,581 width=6 black
+line 234,581 -> 234,589 width=6 black
+line 234,589 -> 230,601 width=6 black
+line 230,601 -> 226,613 width=6 black
+line 226,613 -> 226,621 width=6 black
+line 226,621 -> 235,622 width=6 black
+line 235,622 -> 247,618 width=5 black
+line 247,618 -> 259,614 width=5 black
+line 259,614 -> 267,614 width=5 black
+line 267,614 -> 267,622 width=5 black
+line 267,622 -> 263,634 width=5 black
+line 263,634 -> 259,646 width=5 black
+line 259,646 -> 259,654 width=5 black
+line 259,654 -> 268,655 width=4 black
+fill_round 118,489 28x28 black radius=14 corners=15
+fill_round 125,497 6x6 white radius=3 corners=15
+fill_round 133,497 6x6 white radius=3 corners=15
+line 72,386 -> 78,392 width=8 black
+line 78,392 -> 72,397 width=8 black
+line 72,397 -> 60,403 width=8 black
+line 60,403 -> 48,408 width=8 black
+line 48,408 -> 42,414 width=8 black
+line 42,414 -> 48,419 width=7 black
+line 48,419 -> 60,425 width=7 black
+line 60,425 -> 72,431 width=7 black
+line 72,431 -> 78,436 width=7 black
+line 78,436 -> 72,442 width=7 black
+line 72,442 -> 60,447 width=6 black
+line 60,447 -> 48,453 width=6 black
+line 48,453 -> 42,458 width=6 black
+line 42,458 -> 48,464 width=6 black
+line 48,464 -> 60,469 width=6 black
+line 60,469 -> 72,475 width=5 black
+line 72,475 -> 78,480 width=5 black
+line 78,480 -> 72,486 width=5 black
+line 72,486 -> 60,491 width=5 black
+line 60,491 -> 48,497 width=5 black
+line 48,497 -> 42,503 width=4 black
+fill_round 46,345 28x28 black radius=14 corners=15
+fill_round 53,353 6x6 white radius=3 corners=15
+fill_round 61,353 6x6 white radius=3 corners=15
+line 312,299 -> 312,307 width=8 black
+line 312,307 -> 308,319 width=8 black
+line 308,319 -> 305,332 width=8 black
+line 305,332 -> 305,340 width=8 black
+line 305,340 -> 313,340 width=8 black
+line 313,340 -> 325,336 width=8 black
+line 325,336 -> 337,332 width=8 black
+line 337,332 -> 345,332 width=7 black
+line 345,332 -> 345,340 width=7 black
+line 345,340 -> 341,352 width=7 black
+line 341,352 -> 337,364 width=7 black
+line 337,364 -> 338,373 width=7 black
+line 338,373 -> 346,373 width=7 black
+line 346,373 -> 358,369 width=7 black
+line 358,369 -> 370,365 width=6 black
+line 370,365 -> 378,365 width=6 black
+line 378,365 -> 378,373 width=6 black
+line 378,373 -> 374,385 width=6 black
+line 374,385 -> 370,397 width=6 black
+line 370,397 -> 370,405 width=6 black
+line 370,405 -> 379,406 width=6 black
+line 379,406 -> 391,402 width=5 black
+line 391,402 -> 403,398 width=5 black
+line 403,398 -> 411,398 width=5 black
+line 411,398 -> 411,406 width=5 black
+line 411,406 -> 407,418 width=5 black
+line 407,418 -> 403,430 width=5 black
+line 403,430 -> 403,438 width=5 black
+line 403,438 -> 412,439 width=4 black
+fill_round 262,273 28x28 black radius=14 corners=15
+fill_round 269,281 6x6 white radius=3 corners=15
+fill_round 277,281 6x6 white radius=3 corners=15
+fill_round 102,347 24x24 white radius=12 corners=15
+fill_round 104,349 20x20 black radius=10 corners=15
+fill_round 210,419 24x24 white radius=12 corners=15
+fill_round 212,421 20x20 black radius=10 corners=15
+fill_round 215,424 14x14 white radius=7 corners=15
 button_hints "Menu\nRoll\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 1 ROLLED 5.  PLAYER 1: 31  PLAYER 2: 22" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 2'S TURN" font=body align=centre lines=1 flags=3
-text_box 27,581 66x14 "1" font=small align=left lines=1 flags=0
-fill 96,580 72x72 light-grey
-text_box 99,581 66x14 "2" font=small align=left lines=1 flags=0
-text_box 171,581 66x14 "3" font=small align=left lines=1 flags=0
-fill 240,580 72x72 light-grey
-text_box 243,581 66x14 "4" font=small align=left lines=1 flags=0
-text_box 315,581 66x14 "5" font=small align=left lines=1 flags=0
-fill 384,580 72x72 light-grey
-text_box 387,581 66x14 "6" font=small align=left lines=1 flags=0
-text_box 387,509 66x14 "7" font=small align=left lines=1 flags=0
-fill 312,508 72x72 light-grey
-text_box 315,509 66x14 "8" font=small align=left lines=1 flags=0
-text_box 243,509 66x14 "9" font=small align=left lines=1 flags=0
-fill 168,508 72x72 light-grey
-text_box 171,509 66x14 "10" font=small align=left lines=1 flags=0
-text_box 99,509 66x14 "11" font=small align=left lines=1 flags=0
-fill 24,508 72x72 light-grey
-text_box 27,509 66x14 "12" font=small align=left lines=1 flags=0
-text_box 27,437 66x14 "13" font=small align=left lines=1 flags=0
-fill 96,436 72x72 light-grey
-text_box 99,437 66x14 "14" font=small align=left lines=1 flags=0
-text_box 171,437 66x14 "15" font=small align=left lines=1 flags=0
-fill 240,436 72x72 light-grey
-text_box 243,437 66x14 "16" font=small align=left lines=1 flags=0
-text_box 315,437 66x14 "17" font=small align=left lines=1 flags=0
-fill 384,436 72x72 light-grey
-text_box 387,437 66x14 "18" font=small align=left lines=1 flags=0
-text_box 387,365 66x14 "19" font=small align=left lines=1 flags=0
-fill 312,364 72x72 light-grey
-text_box 315,365 66x14 "20" font=small align=left lines=1 flags=0
-text_box 243,365 66x14 "21" font=small align=left lines=1 flags=0
-fill 168,364 72x72 light-grey
-text_box 171,365 66x14 "22" font=small align=left lines=1 flags=0
-text_box 99,365 66x14 "23" font=small align=left lines=1 flags=0
-fill 24,364 72x72 light-grey
-text_box 27,365 66x14 "24" font=small align=left lines=1 flags=0
-text_box 27,293 66x14 "25" font=small align=left lines=1 flags=0
-fill 96,292 72x72 light-grey
-text_box 99,293 66x14 "26" font=small align=left lines=1 flags=0
-text_box 171,293 66x14 "27" font=small align=left lines=1 flags=0
-fill 240,292 72x72 light-grey
-text_box 243,293 66x14 "28" font=small align=left lines=1 flags=0
-text_box 315,293 66x14 "29" font=small align=left lines=1 flags=0
-fill 384,292 72x72 light-grey
-text_box 387,293 66x14 "30" font=small align=left lines=1 flags=0
-text_box 387,221 66x14 "31" font=small align=left lines=1 flags=0
-fill 312,220 72x72 light-grey
-text_box 315,221 66x14 "32" font=small align=left lines=1 flags=0
-text_box 243,221 66x14 "33" font=small align=left lines=1 flags=0
-fill 168,220 72x72 light-grey
-text_box 171,221 66x14 "34" font=small align=left lines=1 flags=0
-text_box 99,221 66x14 "35" font=small align=left lines=1 flags=0
-fill 24,220 72x72 light-grey
-text_box 27,221 66x14 "36" font=small align=left lines=1 flags=0
-line 96,220 -> 96,651 width=1 black
-line 24,292 -> 455,292 width=1 black
-line 168,220 -> 168,651 width=1 black
-line 24,364 -> 455,364 width=1 black
-line 240,220 -> 240,651 width=1 black
-line 24,436 -> 455,436 width=1 black
-line 312,220 -> 312,651 width=1 black
-line 24,508 -> 455,508 width=1 black
-line 384,220 -> 384,651 width=1 black
-line 24,580 -> 455,580 width=1 black
-stroke 24,220 432x432 black width=4 radius=0 corners=0
-line 142,621 -> 214,477 width=3 black
-line 122,611 -> 194,467 width=3 black
-line 156,593 -> 136,583 width=3 black
-line 170,564 -> 150,554 width=3 black
-line 185,535 -> 165,525 width=3 black
-line 199,506 -> 179,496 width=3 black
-line 360,544 -> 360,400 width=3 black
-line 336,544 -> 336,400 width=3 black
-line 360,516 -> 336,516 width=3 black
-line 360,487 -> 336,487 width=3 black
-line 360,458 -> 336,458 width=3 black
-line 360,429 -> 336,429 width=3 black
-line 356,464 -> 212,320 width=3 black
-line 340,480 -> 196,336 width=3 black
-line 332,440 -> 316,456 width=3 black
-line 308,416 -> 292,432 width=3 black
-line 284,392 -> 268,408 width=3 black
-line 260,368 -> 244,384 width=3 black
-line 236,344 -> 220,360 width=3 black
-line 168,484 -> 168,492 width=8 black
-line 168,492 -> 164,504 width=8 black
-line 164,504 -> 161,517 width=8 black
-line 161,517 -> 161,525 width=8 black
-line 161,525 -> 169,525 width=8 black
-line 169,525 -> 181,521 width=8 black
-line 181,521 -> 193,517 width=8 black
-line 193,517 -> 201,517 width=7 black
-line 201,517 -> 201,525 width=7 black
-line 201,525 -> 197,537 width=7 black
-line 197,537 -> 193,549 width=7 black
-line 193,549 -> 194,558 width=7 black
-line 194,558 -> 202,558 width=7 black
-line 202,558 -> 214,554 width=7 black
-line 214,554 -> 226,550 width=6 black
-line 226,550 -> 234,550 width=6 black
-line 234,550 -> 234,558 width=6 black
-line 234,558 -> 230,570 width=6 black
-line 230,570 -> 226,582 width=6 black
-line 226,582 -> 226,590 width=6 black
-line 226,590 -> 235,591 width=6 black
-line 235,591 -> 247,587 width=5 black
-line 247,587 -> 259,583 width=5 black
-line 259,583 -> 267,583 width=5 black
-line 267,583 -> 267,591 width=5 black
-line 267,591 -> 263,603 width=5 black
-line 263,603 -> 259,615 width=5 black
-line 259,615 -> 259,623 width=5 black
-line 259,623 -> 268,624 width=4 black
-fill_round 118,458 28x28 black radius=14 corners=15
-fill_round 125,466 6x6 white radius=3 corners=15
-fill_round 133,466 6x6 white radius=3 corners=15
-line 72,355 -> 78,361 width=8 black
-line 78,361 -> 72,366 width=8 black
-line 72,366 -> 60,372 width=8 black
-line 60,372 -> 48,377 width=8 black
-line 48,377 -> 42,383 width=8 black
-line 42,383 -> 48,388 width=7 black
-line 48,388 -> 60,394 width=7 black
-line 60,394 -> 72,400 width=7 black
-line 72,400 -> 78,405 width=7 black
-line 78,405 -> 72,411 width=7 black
-line 72,411 -> 60,416 width=6 black
-line 60,416 -> 48,422 width=6 black
-line 48,422 -> 42,427 width=6 black
-line 42,427 -> 48,433 width=6 black
-line 48,433 -> 60,438 width=6 black
-line 60,438 -> 72,444 width=5 black
-line 72,444 -> 78,449 width=5 black
-line 78,449 -> 72,455 width=5 black
-line 72,455 -> 60,460 width=5 black
-line 60,460 -> 48,466 width=5 black
-line 48,466 -> 42,472 width=4 black
-fill_round 46,314 28x28 black radius=14 corners=15
-fill_round 53,322 6x6 white radius=3 corners=15
-fill_round 61,322 6x6 white radius=3 corners=15
-line 312,268 -> 312,276 width=8 black
-line 312,276 -> 308,288 width=8 black
-line 308,288 -> 305,301 width=8 black
-line 305,301 -> 305,309 width=8 black
-line 305,309 -> 313,309 width=8 black
-line 313,309 -> 325,305 width=8 black
-line 325,305 -> 337,301 width=8 black
-line 337,301 -> 345,301 width=7 black
-line 345,301 -> 345,309 width=7 black
-line 345,309 -> 341,321 width=7 black
-line 341,321 -> 337,333 width=7 black
-line 337,333 -> 338,342 width=7 black
-line 338,342 -> 346,342 width=7 black
-line 346,342 -> 358,338 width=7 black
-line 358,338 -> 370,334 width=6 black
-line 370,334 -> 378,334 width=6 black
-line 378,334 -> 378,342 width=6 black
-line 378,342 -> 374,354 width=6 black
-line 374,354 -> 370,366 width=6 black
-line 370,366 -> 370,374 width=6 black
-line 370,374 -> 379,375 width=6 black
-line 379,375 -> 391,371 width=5 black
-line 391,371 -> 403,367 width=5 black
-line 403,367 -> 411,367 width=5 black
-line 411,367 -> 411,375 width=5 black
-line 411,375 -> 407,387 width=5 black
-line 407,387 -> 403,399 width=5 black
-line 403,399 -> 403,407 width=5 black
-line 403,407 -> 412,408 width=4 black
-fill_round 262,242 28x28 black radius=14 corners=15
-fill_round 269,250 6x6 white radius=3 corners=15
-fill_round 277,250 6x6 white radius=3 corners=15
-fill_round 390,244 24x24 white radius=12 corners=15
-fill_round 392,246 20x20 black radius=10 corners=15
-fill_round 210,388 24x24 white radius=12 corners=15
-fill_round 212,390 20x20 black radius=10 corners=15
-fill_round 215,393 14x14 white radius=7 corners=15
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 1 ROLLED 5.  PLAYER 1: 31  PLAYER 2: 22" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 2'S TURN" font=small align=centre lines=1 flags=3
+text_box 27,612 66x25 "1" font=small align=left lines=1 flags=0
+fill 96,611 72x72 light-grey
+text_box 99,612 66x25 "2" font=small align=left lines=1 flags=0
+text_box 171,612 66x25 "3" font=small align=left lines=1 flags=0
+fill 240,611 72x72 light-grey
+text_box 243,612 66x25 "4" font=small align=left lines=1 flags=0
+text_box 315,612 66x25 "5" font=small align=left lines=1 flags=0
+fill 384,611 72x72 light-grey
+text_box 387,612 66x25 "6" font=small align=left lines=1 flags=0
+text_box 387,540 66x25 "7" font=small align=left lines=1 flags=0
+fill 312,539 72x72 light-grey
+text_box 315,540 66x25 "8" font=small align=left lines=1 flags=0
+text_box 243,540 66x25 "9" font=small align=left lines=1 flags=0
+fill 168,539 72x72 light-grey
+text_box 171,540 66x25 "10" font=small align=left lines=1 flags=0
+text_box 99,540 66x25 "11" font=small align=left lines=1 flags=0
+fill 24,539 72x72 light-grey
+text_box 27,540 66x25 "12" font=small align=left lines=1 flags=0
+text_box 27,468 66x25 "13" font=small align=left lines=1 flags=0
+fill 96,467 72x72 light-grey
+text_box 99,468 66x25 "14" font=small align=left lines=1 flags=0
+text_box 171,468 66x25 "15" font=small align=left lines=1 flags=0
+fill 240,467 72x72 light-grey
+text_box 243,468 66x25 "16" font=small align=left lines=1 flags=0
+text_box 315,468 66x25 "17" font=small align=left lines=1 flags=0
+fill 384,467 72x72 light-grey
+text_box 387,468 66x25 "18" font=small align=left lines=1 flags=0
+text_box 387,396 66x25 "19" font=small align=left lines=1 flags=0
+fill 312,395 72x72 light-grey
+text_box 315,396 66x25 "20" font=small align=left lines=1 flags=0
+text_box 243,396 66x25 "21" font=small align=left lines=1 flags=0
+fill 168,395 72x72 light-grey
+text_box 171,396 66x25 "22" font=small align=left lines=1 flags=0
+text_box 99,396 66x25 "23" font=small align=left lines=1 flags=0
+fill 24,395 72x72 light-grey
+text_box 27,396 66x25 "24" font=small align=left lines=1 flags=0
+text_box 27,324 66x25 "25" font=small align=left lines=1 flags=0
+fill 96,323 72x72 light-grey
+text_box 99,324 66x25 "26" font=small align=left lines=1 flags=0
+text_box 171,324 66x25 "27" font=small align=left lines=1 flags=0
+fill 240,323 72x72 light-grey
+text_box 243,324 66x25 "28" font=small align=left lines=1 flags=0
+text_box 315,324 66x25 "29" font=small align=left lines=1 flags=0
+fill 384,323 72x72 light-grey
+text_box 387,324 66x25 "30" font=small align=left lines=1 flags=0
+text_box 387,252 66x25 "31" font=small align=left lines=1 flags=0
+fill 312,251 72x72 light-grey
+text_box 315,252 66x25 "32" font=small align=left lines=1 flags=0
+text_box 243,252 66x25 "33" font=small align=left lines=1 flags=0
+fill 168,251 72x72 light-grey
+text_box 171,252 66x25 "34" font=small align=left lines=1 flags=0
+text_box 99,252 66x25 "35" font=small align=left lines=1 flags=0
+fill 24,251 72x72 light-grey
+text_box 27,252 66x25 "36" font=small align=left lines=1 flags=0
+line 96,251 -> 96,682 width=1 black
+line 24,323 -> 455,323 width=1 black
+line 168,251 -> 168,682 width=1 black
+line 24,395 -> 455,395 width=1 black
+line 240,251 -> 240,682 width=1 black
+line 24,467 -> 455,467 width=1 black
+line 312,251 -> 312,682 width=1 black
+line 24,539 -> 455,539 width=1 black
+line 384,251 -> 384,682 width=1 black
+line 24,611 -> 455,611 width=1 black
+stroke 24,251 432x432 black width=4 radius=0 corners=0
+line 142,652 -> 214,508 width=3 black
+line 122,642 -> 194,498 width=3 black
+line 156,624 -> 136,614 width=3 black
+line 170,595 -> 150,585 width=3 black
+line 185,566 -> 165,556 width=3 black
+line 199,537 -> 179,527 width=3 black
+line 360,575 -> 360,431 width=3 black
+line 336,575 -> 336,431 width=3 black
+line 360,547 -> 336,547 width=3 black
+line 360,518 -> 336,518 width=3 black
+line 360,489 -> 336,489 width=3 black
+line 360,460 -> 336,460 width=3 black
+line 356,495 -> 212,351 width=3 black
+line 340,511 -> 196,367 width=3 black
+line 332,471 -> 316,487 width=3 black
+line 308,447 -> 292,463 width=3 black
+line 284,423 -> 268,439 width=3 black
+line 260,399 -> 244,415 width=3 black
+line 236,375 -> 220,391 width=3 black
+line 168,515 -> 168,523 width=8 black
+line 168,523 -> 164,535 width=8 black
+line 164,535 -> 161,548 width=8 black
+line 161,548 -> 161,556 width=8 black
+line 161,556 -> 169,556 width=8 black
+line 169,556 -> 181,552 width=8 black
+line 181,552 -> 193,548 width=8 black
+line 193,548 -> 201,548 width=7 black
+line 201,548 -> 201,556 width=7 black
+line 201,556 -> 197,568 width=7 black
+line 197,568 -> 193,580 width=7 black
+line 193,580 -> 194,589 width=7 black
+line 194,589 -> 202,589 width=7 black
+line 202,589 -> 214,585 width=7 black
+line 214,585 -> 226,581 width=6 black
+line 226,581 -> 234,581 width=6 black
+line 234,581 -> 234,589 width=6 black
+line 234,589 -> 230,601 width=6 black
+line 230,601 -> 226,613 width=6 black
+line 226,613 -> 226,621 width=6 black
+line 226,621 -> 235,622 width=6 black
+line 235,622 -> 247,618 width=5 black
+line 247,618 -> 259,614 width=5 black
+line 259,614 -> 267,614 width=5 black
+line 267,614 -> 267,622 width=5 black
+line 267,622 -> 263,634 width=5 black
+line 263,634 -> 259,646 width=5 black
+line 259,646 -> 259,654 width=5 black
+line 259,654 -> 268,655 width=4 black
+fill_round 118,489 28x28 black radius=14 corners=15
+fill_round 125,497 6x6 white radius=3 corners=15
+fill_round 133,497 6x6 white radius=3 corners=15
+line 72,386 -> 78,392 width=8 black
+line 78,392 -> 72,397 width=8 black
+line 72,397 -> 60,403 width=8 black
+line 60,403 -> 48,408 width=8 black
+line 48,408 -> 42,414 width=8 black
+line 42,414 -> 48,419 width=7 black
+line 48,419 -> 60,425 width=7 black
+line 60,425 -> 72,431 width=7 black
+line 72,431 -> 78,436 width=7 black
+line 78,436 -> 72,442 width=7 black
+line 72,442 -> 60,447 width=6 black
+line 60,447 -> 48,453 width=6 black
+line 48,453 -> 42,458 width=6 black
+line 42,458 -> 48,464 width=6 black
+line 48,464 -> 60,469 width=6 black
+line 60,469 -> 72,475 width=5 black
+line 72,475 -> 78,480 width=5 black
+line 78,480 -> 72,486 width=5 black
+line 72,486 -> 60,491 width=5 black
+line 60,491 -> 48,497 width=5 black
+line 48,497 -> 42,503 width=4 black
+fill_round 46,345 28x28 black radius=14 corners=15
+fill_round 53,353 6x6 white radius=3 corners=15
+fill_round 61,353 6x6 white radius=3 corners=15
+line 312,299 -> 312,307 width=8 black
+line 312,307 -> 308,319 width=8 black
+line 308,319 -> 305,332 width=8 black
+line 305,332 -> 305,340 width=8 black
+line 305,340 -> 313,340 width=8 black
+line 313,340 -> 325,336 width=8 black
+line 325,336 -> 337,332 width=8 black
+line 337,332 -> 345,332 width=7 black
+line 345,332 -> 345,340 width=7 black
+line 345,340 -> 341,352 width=7 black
+line 341,352 -> 337,364 width=7 black
+line 337,364 -> 338,373 width=7 black
+line 338,373 -> 346,373 width=7 black
+line 346,373 -> 358,369 width=7 black
+line 358,369 -> 370,365 width=6 black
+line 370,365 -> 378,365 width=6 black
+line 378,365 -> 378,373 width=6 black
+line 378,373 -> 374,385 width=6 black
+line 374,385 -> 370,397 width=6 black
+line 370,397 -> 370,405 width=6 black
+line 370,405 -> 379,406 width=6 black
+line 379,406 -> 391,402 width=5 black
+line 391,402 -> 403,398 width=5 black
+line 403,398 -> 411,398 width=5 black
+line 411,398 -> 411,406 width=5 black
+line 411,406 -> 407,418 width=5 black
+line 407,418 -> 403,430 width=5 black
+line 403,430 -> 403,438 width=5 black
+line 403,438 -> 412,439 width=4 black
+fill_round 262,273 28x28 black radius=14 corners=15
+fill_round 269,281 6x6 white radius=3 corners=15
+fill_round 277,281 6x6 white radius=3 corners=15
+fill_round 390,275 24x24 white radius=12 corners=15
+fill_round 392,277 20x20 black radius=10 corners=15
+fill_round 210,419 24x24 white radius=12 corners=15
+fill_round 212,421 20x20 black radius=10 corners=15
+fill_round 215,424 14x14 white radius=7 corners=15
 button_hints "Menu\nRoll\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 2 ROLLED 4.  PLAYER 1: 31  PLAYER 2: 26" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 1'S TURN" font=body align=centre lines=1 flags=3
-text_box 27,581 66x14 "1" font=small align=left lines=1 flags=0
-fill 96,580 72x72 light-grey
-text_box 99,581 66x14 "2" font=small align=left lines=1 flags=0
-text_box 171,581 66x14 "3" font=small align=left lines=1 flags=0
-fill 240,580 72x72 light-grey
-text_box 243,581 66x14 "4" font=small align=left lines=1 flags=0
-text_box 315,581 66x14 "5" font=small align=left lines=1 flags=0
-fill 384,580 72x72 light-grey
-text_box 387,581 66x14 "6" font=small align=left lines=1 flags=0
-text_box 387,509 66x14 "7" font=small align=left lines=1 flags=0
-fill 312,508 72x72 light-grey
-text_box 315,509 66x14 "8" font=small align=left lines=1 flags=0
-text_box 243,509 66x14 "9" font=small align=left lines=1 flags=0
-fill 168,508 72x72 light-grey
-text_box 171,509 66x14 "10" font=small align=left lines=1 flags=0
-text_box 99,509 66x14 "11" font=small align=left lines=1 flags=0
-fill 24,508 72x72 light-grey
-text_box 27,509 66x14 "12" font=small align=left lines=1 flags=0
-text_box 27,437 66x14 "13" font=small align=left lines=1 flags=0
-fill 96,436 72x72 light-grey
-text_box 99,437 66x14 "14" font=small align=left lines=1 flags=0
-text_box 171,437 66x14 "15" font=small align=left lines=1 flags=0
-fill 240,436 72x72 light-grey
-text_box 243,437 66x14 "16" font=small align=left lines=1 flags=0
-text_box 315,437 66x14 "17" font=small align=left lines=1 flags=0
-fill 384,436 72x72 light-grey
-text_box 387,437 66x14 "18" font=small align=left lines=1 flags=0
-text_box 387,365 66x14 "19" font=small align=left lines=1 flags=0
-fill 312,364 72x72 light-grey
-text_box 315,365 66x14 "20" font=small align=left lines=1 flags=0
-text_box 243,365 66x14 "21" font=small align=left lines=1 flags=0
-fill 168,364 72x72 light-grey
-text_box 171,365 66x14 "22" font=small align=left lines=1 flags=0
-text_box 99,365 66x14 "23" font=small align=left lines=1 flags=0
-fill 24,364 72x72 light-grey
-text_box 27,365 66x14 "24" font=small align=left lines=1 flags=0
-text_box 27,293 66x14 "25" font=small align=left lines=1 flags=0
-fill 96,292 72x72 light-grey
-text_box 99,293 66x14 "26" font=small align=left lines=1 flags=0
-text_box 171,293 66x14 "27" font=small align=left lines=1 flags=0
-fill 240,292 72x72 light-grey
-text_box 243,293 66x14 "28" font=small align=left lines=1 flags=0
-text_box 315,293 66x14 "29" font=small align=left lines=1 flags=0
-fill 384,292 72x72 light-grey
-text_box 387,293 66x14 "30" font=small align=left lines=1 flags=0
-text_box 387,221 66x14 "31" font=small align=left lines=1 flags=0
-fill 312,220 72x72 light-grey
-text_box 315,221 66x14 "32" font=small align=left lines=1 flags=0
-text_box 243,221 66x14 "33" font=small align=left lines=1 flags=0
-fill 168,220 72x72 light-grey
-text_box 171,221 66x14 "34" font=small align=left lines=1 flags=0
-text_box 99,221 66x14 "35" font=small align=left lines=1 flags=0
-fill 24,220 72x72 light-grey
-text_box 27,221 66x14 "36" font=small align=left lines=1 flags=0
-line 96,220 -> 96,651 width=1 black
-line 24,292 -> 455,292 width=1 black
-line 168,220 -> 168,651 width=1 black
-line 24,364 -> 455,364 width=1 black
-line 240,220 -> 240,651 width=1 black
-line 24,436 -> 455,436 width=1 black
-line 312,220 -> 312,651 width=1 black
-line 24,508 -> 455,508 width=1 black
-line 384,220 -> 384,651 width=1 black
-line 24,580 -> 455,580 width=1 black
-stroke 24,220 432x432 black width=4 radius=0 corners=0
-line 142,621 -> 214,477 width=3 black
-line 122,611 -> 194,467 width=3 black
-line 156,593 -> 136,583 width=3 black
-line 170,564 -> 150,554 width=3 black
-line 185,535 -> 165,525 width=3 black
-line 199,506 -> 179,496 width=3 black
-line 360,544 -> 360,400 width=3 black
-line 336,544 -> 336,400 width=3 black
-line 360,516 -> 336,516 width=3 black
-line 360,487 -> 336,487 width=3 black
-line 360,458 -> 336,458 width=3 black
-line 360,429 -> 336,429 width=3 black
-line 356,464 -> 212,320 width=3 black
-line 340,480 -> 196,336 width=3 black
-line 332,440 -> 316,456 width=3 black
-line 308,416 -> 292,432 width=3 black
-line 284,392 -> 268,408 width=3 black
-line 260,368 -> 244,384 width=3 black
-line 236,344 -> 220,360 width=3 black
-line 168,484 -> 168,492 width=8 black
-line 168,492 -> 164,504 width=8 black
-line 164,504 -> 161,517 width=8 black
-line 161,517 -> 161,525 width=8 black
-line 161,525 -> 169,525 width=8 black
-line 169,525 -> 181,521 width=8 black
-line 181,521 -> 193,517 width=8 black
-line 193,517 -> 201,517 width=7 black
-line 201,517 -> 201,525 width=7 black
-line 201,525 -> 197,537 width=7 black
-line 197,537 -> 193,549 width=7 black
-line 193,549 -> 194,558 width=7 black
-line 194,558 -> 202,558 width=7 black
-line 202,558 -> 214,554 width=7 black
-line 214,554 -> 226,550 width=6 black
-line 226,550 -> 234,550 width=6 black
-line 234,550 -> 234,558 width=6 black
-line 234,558 -> 230,570 width=6 black
-line 230,570 -> 226,582 width=6 black
-line 226,582 -> 226,590 width=6 black
-line 226,590 -> 235,591 width=6 black
-line 235,591 -> 247,587 width=5 black
-line 247,587 -> 259,583 width=5 black
-line 259,583 -> 267,583 width=5 black
-line 267,583 -> 267,591 width=5 black
-line 267,591 -> 263,603 width=5 black
-line 263,603 -> 259,615 width=5 black
-line 259,615 -> 259,623 width=5 black
-line 259,623 -> 268,624 width=4 black
-fill_round 118,458 28x28 black radius=14 corners=15
-fill_round 125,466 6x6 white radius=3 corners=15
-fill_round 133,466 6x6 white radius=3 corners=15
-line 72,355 -> 78,361 width=8 black
-line 78,361 -> 72,366 width=8 black
-line 72,366 -> 60,372 width=8 black
-line 60,372 -> 48,377 width=8 black
-line 48,377 -> 42,383 width=8 black
-line 42,383 -> 48,388 width=7 black
-line 48,388 -> 60,394 width=7 black
-line 60,394 -> 72,400 width=7 black
-line 72,400 -> 78,405 width=7 black
-line 78,405 -> 72,411 width=7 black
-line 72,411 -> 60,416 width=6 black
-line 60,416 -> 48,422 width=6 black
-line 48,422 -> 42,427 width=6 black
-line 42,427 -> 48,433 width=6 black
-line 48,433 -> 60,438 width=6 black
-line 60,438 -> 72,444 width=5 black
-line 72,444 -> 78,449 width=5 black
-line 78,449 -> 72,455 width=5 black
-line 72,455 -> 60,460 width=5 black
-line 60,460 -> 48,466 width=5 black
-line 48,466 -> 42,472 width=4 black
-fill_round 46,314 28x28 black radius=14 corners=15
-fill_round 53,322 6x6 white radius=3 corners=15
-fill_round 61,322 6x6 white radius=3 corners=15
-line 312,268 -> 312,276 width=8 black
-line 312,276 -> 308,288 width=8 black
-line 308,288 -> 305,301 width=8 black
-line 305,301 -> 305,309 width=8 black
-line 305,309 -> 313,309 width=8 black
-line 313,309 -> 325,305 width=8 black
-line 325,305 -> 337,301 width=8 black
-line 337,301 -> 345,301 width=7 black
-line 345,301 -> 345,309 width=7 black
-line 345,309 -> 341,321 width=7 black
-line 341,321 -> 337,333 width=7 black
-line 337,333 -> 338,342 width=7 black
-line 338,342 -> 346,342 width=7 black
-line 346,342 -> 358,338 width=7 black
-line 358,338 -> 370,334 width=6 black
-line 370,334 -> 378,334 width=6 black
-line 378,334 -> 378,342 width=6 black
-line 378,342 -> 374,354 width=6 black
-line 374,354 -> 370,366 width=6 black
-line 370,366 -> 370,374 width=6 black
-line 370,374 -> 379,375 width=6 black
-line 379,375 -> 391,371 width=5 black
-line 391,371 -> 403,367 width=5 black
-line 403,367 -> 411,367 width=5 black
-line 411,367 -> 411,375 width=5 black
-line 411,375 -> 407,387 width=5 black
-line 407,387 -> 403,399 width=5 black
-line 403,399 -> 403,407 width=5 black
-line 403,407 -> 412,408 width=4 black
-fill_round 262,242 28x28 black radius=14 corners=15
-fill_round 269,250 6x6 white radius=3 corners=15
-fill_round 277,250 6x6 white radius=3 corners=15
-fill_round 390,244 24x24 white radius=12 corners=15
-fill_round 392,246 20x20 black radius=10 corners=15
-fill_round 138,316 24x24 white radius=12 corners=15
-fill_round 140,318 20x20 black radius=10 corners=15
-fill_round 143,321 14x14 white radius=7 corners=15
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 2 ROLLED 4.  PLAYER 1: 31  PLAYER 2: 26" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 1'S TURN" font=small align=centre lines=1 flags=3
+text_box 27,612 66x25 "1" font=small align=left lines=1 flags=0
+fill 96,611 72x72 light-grey
+text_box 99,612 66x25 "2" font=small align=left lines=1 flags=0
+text_box 171,612 66x25 "3" font=small align=left lines=1 flags=0
+fill 240,611 72x72 light-grey
+text_box 243,612 66x25 "4" font=small align=left lines=1 flags=0
+text_box 315,612 66x25 "5" font=small align=left lines=1 flags=0
+fill 384,611 72x72 light-grey
+text_box 387,612 66x25 "6" font=small align=left lines=1 flags=0
+text_box 387,540 66x25 "7" font=small align=left lines=1 flags=0
+fill 312,539 72x72 light-grey
+text_box 315,540 66x25 "8" font=small align=left lines=1 flags=0
+text_box 243,540 66x25 "9" font=small align=left lines=1 flags=0
+fill 168,539 72x72 light-grey
+text_box 171,540 66x25 "10" font=small align=left lines=1 flags=0
+text_box 99,540 66x25 "11" font=small align=left lines=1 flags=0
+fill 24,539 72x72 light-grey
+text_box 27,540 66x25 "12" font=small align=left lines=1 flags=0
+text_box 27,468 66x25 "13" font=small align=left lines=1 flags=0
+fill 96,467 72x72 light-grey
+text_box 99,468 66x25 "14" font=small align=left lines=1 flags=0
+text_box 171,468 66x25 "15" font=small align=left lines=1 flags=0
+fill 240,467 72x72 light-grey
+text_box 243,468 66x25 "16" font=small align=left lines=1 flags=0
+text_box 315,468 66x25 "17" font=small align=left lines=1 flags=0
+fill 384,467 72x72 light-grey
+text_box 387,468 66x25 "18" font=small align=left lines=1 flags=0
+text_box 387,396 66x25 "19" font=small align=left lines=1 flags=0
+fill 312,395 72x72 light-grey
+text_box 315,396 66x25 "20" font=small align=left lines=1 flags=0
+text_box 243,396 66x25 "21" font=small align=left lines=1 flags=0
+fill 168,395 72x72 light-grey
+text_box 171,396 66x25 "22" font=small align=left lines=1 flags=0
+text_box 99,396 66x25 "23" font=small align=left lines=1 flags=0
+fill 24,395 72x72 light-grey
+text_box 27,396 66x25 "24" font=small align=left lines=1 flags=0
+text_box 27,324 66x25 "25" font=small align=left lines=1 flags=0
+fill 96,323 72x72 light-grey
+text_box 99,324 66x25 "26" font=small align=left lines=1 flags=0
+text_box 171,324 66x25 "27" font=small align=left lines=1 flags=0
+fill 240,323 72x72 light-grey
+text_box 243,324 66x25 "28" font=small align=left lines=1 flags=0
+text_box 315,324 66x25 "29" font=small align=left lines=1 flags=0
+fill 384,323 72x72 light-grey
+text_box 387,324 66x25 "30" font=small align=left lines=1 flags=0
+text_box 387,252 66x25 "31" font=small align=left lines=1 flags=0
+fill 312,251 72x72 light-grey
+text_box 315,252 66x25 "32" font=small align=left lines=1 flags=0
+text_box 243,252 66x25 "33" font=small align=left lines=1 flags=0
+fill 168,251 72x72 light-grey
+text_box 171,252 66x25 "34" font=small align=left lines=1 flags=0
+text_box 99,252 66x25 "35" font=small align=left lines=1 flags=0
+fill 24,251 72x72 light-grey
+text_box 27,252 66x25 "36" font=small align=left lines=1 flags=0
+line 96,251 -> 96,682 width=1 black
+line 24,323 -> 455,323 width=1 black
+line 168,251 -> 168,682 width=1 black
+line 24,395 -> 455,395 width=1 black
+line 240,251 -> 240,682 width=1 black
+line 24,467 -> 455,467 width=1 black
+line 312,251 -> 312,682 width=1 black
+line 24,539 -> 455,539 width=1 black
+line 384,251 -> 384,682 width=1 black
+line 24,611 -> 455,611 width=1 black
+stroke 24,251 432x432 black width=4 radius=0 corners=0
+line 142,652 -> 214,508 width=3 black
+line 122,642 -> 194,498 width=3 black
+line 156,624 -> 136,614 width=3 black
+line 170,595 -> 150,585 width=3 black
+line 185,566 -> 165,556 width=3 black
+line 199,537 -> 179,527 width=3 black
+line 360,575 -> 360,431 width=3 black
+line 336,575 -> 336,431 width=3 black
+line 360,547 -> 336,547 width=3 black
+line 360,518 -> 336,518 width=3 black
+line 360,489 -> 336,489 width=3 black
+line 360,460 -> 336,460 width=3 black
+line 356,495 -> 212,351 width=3 black
+line 340,511 -> 196,367 width=3 black
+line 332,471 -> 316,487 width=3 black
+line 308,447 -> 292,463 width=3 black
+line 284,423 -> 268,439 width=3 black
+line 260,399 -> 244,415 width=3 black
+line 236,375 -> 220,391 width=3 black
+line 168,515 -> 168,523 width=8 black
+line 168,523 -> 164,535 width=8 black
+line 164,535 -> 161,548 width=8 black
+line 161,548 -> 161,556 width=8 black
+line 161,556 -> 169,556 width=8 black
+line 169,556 -> 181,552 width=8 black
+line 181,552 -> 193,548 width=8 black
+line 193,548 -> 201,548 width=7 black
+line 201,548 -> 201,556 width=7 black
+line 201,556 -> 197,568 width=7 black
+line 197,568 -> 193,580 width=7 black
+line 193,580 -> 194,589 width=7 black
+line 194,589 -> 202,589 width=7 black
+line 202,589 -> 214,585 width=7 black
+line 214,585 -> 226,581 width=6 black
+line 226,581 -> 234,581 width=6 black
+line 234,581 -> 234,589 width=6 black
+line 234,589 -> 230,601 width=6 black
+line 230,601 -> 226,613 width=6 black
+line 226,613 -> 226,621 width=6 black
+line 226,621 -> 235,622 width=6 black
+line 235,622 -> 247,618 width=5 black
+line 247,618 -> 259,614 width=5 black
+line 259,614 -> 267,614 width=5 black
+line 267,614 -> 267,622 width=5 black
+line 267,622 -> 263,634 width=5 black
+line 263,634 -> 259,646 width=5 black
+line 259,646 -> 259,654 width=5 black
+line 259,654 -> 268,655 width=4 black
+fill_round 118,489 28x28 black radius=14 corners=15
+fill_round 125,497 6x6 white radius=3 corners=15
+fill_round 133,497 6x6 white radius=3 corners=15
+line 72,386 -> 78,392 width=8 black
+line 78,392 -> 72,397 width=8 black
+line 72,397 -> 60,403 width=8 black
+line 60,403 -> 48,408 width=8 black
+line 48,408 -> 42,414 width=8 black
+line 42,414 -> 48,419 width=7 black
+line 48,419 -> 60,425 width=7 black
+line 60,425 -> 72,431 width=7 black
+line 72,431 -> 78,436 width=7 black
+line 78,436 -> 72,442 width=7 black
+line 72,442 -> 60,447 width=6 black
+line 60,447 -> 48,453 width=6 black
+line 48,453 -> 42,458 width=6 black
+line 42,458 -> 48,464 width=6 black
+line 48,464 -> 60,469 width=6 black
+line 60,469 -> 72,475 width=5 black
+line 72,475 -> 78,480 width=5 black
+line 78,480 -> 72,486 width=5 black
+line 72,486 -> 60,491 width=5 black
+line 60,491 -> 48,497 width=5 black
+line 48,497 -> 42,503 width=4 black
+fill_round 46,345 28x28 black radius=14 corners=15
+fill_round 53,353 6x6 white radius=3 corners=15
+fill_round 61,353 6x6 white radius=3 corners=15
+line 312,299 -> 312,307 width=8 black
+line 312,307 -> 308,319 width=8 black
+line 308,319 -> 305,332 width=8 black
+line 305,332 -> 305,340 width=8 black
+line 305,340 -> 313,340 width=8 black
+line 313,340 -> 325,336 width=8 black
+line 325,336 -> 337,332 width=8 black
+line 337,332 -> 345,332 width=7 black
+line 345,332 -> 345,340 width=7 black
+line 345,340 -> 341,352 width=7 black
+line 341,352 -> 337,364 width=7 black
+line 337,364 -> 338,373 width=7 black
+line 338,373 -> 346,373 width=7 black
+line 346,373 -> 358,369 width=7 black
+line 358,369 -> 370,365 width=6 black
+line 370,365 -> 378,365 width=6 black
+line 378,365 -> 378,373 width=6 black
+line 378,373 -> 374,385 width=6 black
+line 374,385 -> 370,397 width=6 black
+line 370,397 -> 370,405 width=6 black
+line 370,405 -> 379,406 width=6 black
+line 379,406 -> 391,402 width=5 black
+line 391,402 -> 403,398 width=5 black
+line 403,398 -> 411,398 width=5 black
+line 411,398 -> 411,406 width=5 black
+line 411,406 -> 407,418 width=5 black
+line 407,418 -> 403,430 width=5 black
+line 403,430 -> 403,438 width=5 black
+line 403,438 -> 412,439 width=4 black
+fill_round 262,273 28x28 black radius=14 corners=15
+fill_round 269,281 6x6 white radius=3 corners=15
+fill_round 277,281 6x6 white radius=3 corners=15
+fill_round 390,275 24x24 white radius=12 corners=15
+fill_round 392,277 20x20 black radius=10 corners=15
+fill_round 138,347 24x24 white radius=12 corners=15
+fill_round 140,349 20x20 black radius=10 corners=15
+fill_round 143,352 14x14 white radius=7 corners=15
 button_hints "Menu\nRoll\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-text_box 24,366 432x56 "PLAYER 1 WINS!" font=title align=centre lines=2 flags=0
-text_box 24,430 432x60 "PLAYER 1 REACHED THE TOP SQUARE IN 11 ROLLS" font=body align=centre lines=3 flags=0
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+text_box 24,331 432x102 "PLAYER 1 WINS!" font=title align=centre lines=2 flags=0
+text_box 24,441 432x120 "PLAYER 1 REACHED THE TOP SQUARE IN 11 ROLLS" font=body align=centre lines=3 flags=0
 button_hints "Menu\nAgain\n\n"
 refresh
 clear
-text_box 0,12 480x28 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
-stroke 24,305 432x48 black width=2 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,367 432x48 light-grey radius=12 corners=15
-stroke 24,367 432x48 black width=3 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: SMALL" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SNAKES & LADDERS" font=title align=centre lines=1 flags=0
+stroke 24,276 432x68 black width=2 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,358 432x68 light-grey radius=12 corners=15
+stroke 24,358 432x68 black width=3 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: SMALL" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 exit 0

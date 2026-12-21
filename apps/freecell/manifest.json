@@ -2,7 +2,7 @@
   "title": "FreeCell",
   "description": "Every card dealt face up; four free cells to work with. A million deals numbered as in Windows FreeCell, with undo.",
   "id": "io.github.hakarune.crossdeck.freecell",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "requires": ["buttons"],
   "tags": ["game", "cards"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/freecell",

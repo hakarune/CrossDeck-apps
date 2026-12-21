@@ -17,7 +17,7 @@ constexpr int kHowToCount = 3;
 constexpr int kMaxStrips = 96;
 // About 24 KB of static storage: enough for several trees at the lower levels
 // and keeps the app inside the default 64 KB block with room for the stack.
-constexpr int kPoolNodes = 1024;
+constexpr int kPoolNodes = static_cast<int>(hexapp::kPoolNodes);
 
 // Zero-initialised static storage, so start-up runs no constructor.
 hb::Node gPool[kPoolNodes];
@@ -263,7 +263,7 @@ void takeComputerTurn(App& a) {
   if (!computerToMove(a)) return;
   // The search runs on a copy, as in CrossRetro.
   const hx::Game snapshot = a.game;
-  const hb::Settings settings = hb::settingsFor(a.level);
+  const hb::Settings settings = hexapp::settingsFor(a.level);
   // No clock is lent: the runtime's clock is in seconds, so the search is
   // bounded by its simulation budget and stays deterministic.
   const int move = a.search.choose(snapshot, settings, a.seed, nullptr);

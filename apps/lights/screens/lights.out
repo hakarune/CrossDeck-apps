@@ -1,498 +1,498 @@
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-fill_round 24,336 432x48 light-grey radius=12 corners=15
-stroke 24,336 432x48 black width=3 radius=12 corners=15
-text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,398 432x48 black width=2 radius=12 corners=15
-text_box 24,398 432x48 "LEVEL: 3 BY 3" font=body align=centre lines=1 flags=1
-stroke 24,460 432x48 black width=2 radius=12 corners=15
-text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+fill_round 24,317 432x68 light-grey radius=12 corners=15
+stroke 24,317 432x68 black width=3 radius=12 corners=15
+text_box 24,317 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,399 432x68 black width=2 radius=12 corners=15
+text_box 24,399 432x68 "LEVEL: 3 BY 3" font=body align=centre lines=1 flags=1
+stroke 24,481 432x68 black width=2 radius=12 corners=15
+text_box 24,481 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "7 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
-fill 29,225 134x134 white
-stroke 29,225 134x134 black width=4 radius=0 corners=0
-bitmap 37,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,225 134x134 white
-stroke 173,225 134x134 black width=4 radius=0 corners=0
-bitmap 181,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,225 134x134 white
-stroke 317,225 134x134 black width=4 radius=0 corners=0
-bitmap 325,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 29,369 134x134 white
-stroke 29,369 134x134 black width=4 radius=0 corners=0
-bitmap 37,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,369 134x134 dark-grey
-fill_round 196,392 88x88 white radius=44 corners=15
-bitmap 207,403 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,369 134x134 white
-stroke 317,369 134x134 black width=4 radius=0 corners=0
-bitmap 325,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 29,513 134x134 dark-grey
-fill_round 52,536 88x88 white radius=44 corners=15
-bitmap 63,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 173,513 134x134 white
-stroke 173,513 134x134 black width=4 radius=0 corners=0
-bitmap 181,521 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,513 134x134 white
-stroke 317,513 134x134 black width=4 radius=0 corners=0
-bitmap 325,521 118x118 80x80 format=1 mode=0 color=black rotation=0
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "7 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
+fill 29,256 134x134 white
+stroke 29,256 134x134 black width=4 radius=0 corners=0
+bitmap 37,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,256 134x134 white
+stroke 173,256 134x134 black width=4 radius=0 corners=0
+bitmap 181,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,256 134x134 white
+stroke 317,256 134x134 black width=4 radius=0 corners=0
+bitmap 325,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 29,400 134x134 white
+stroke 29,400 134x134 black width=4 radius=0 corners=0
+bitmap 37,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,400 134x134 dark-grey
+fill_round 196,423 88x88 white radius=44 corners=15
+bitmap 207,434 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,400 134x134 white
+stroke 317,400 134x134 black width=4 radius=0 corners=0
+bitmap 325,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 29,544 134x134 dark-grey
+fill_round 52,567 88x88 white radius=44 corners=15
+bitmap 63,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 173,544 134x134 white
+stroke 173,544 134x134 black width=4 radius=0 corners=0
+bitmap 181,552 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,544 134x134 white
+stroke 317,544 134x134 black width=4 radius=0 corners=0
+bitmap 325,552 118x118 80x80 format=1 mode=0 color=black rotation=0
 button_hints "Menu\nToggle\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "7 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
-fill 29,225 134x134 white
-stroke 29,225 134x134 black width=4 radius=0 corners=0
-bitmap 37,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,225 134x134 white
-stroke 173,225 134x134 black width=4 radius=0 corners=0
-bitmap 181,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,225 134x134 white
-stroke 317,225 134x134 black width=4 radius=0 corners=0
-bitmap 325,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 29,369 134x134 white
-stroke 29,369 134x134 black width=4 radius=0 corners=0
-bitmap 37,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,369 134x134 white
-stroke 173,369 134x134 black width=4 radius=0 corners=0
-bitmap 181,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,369 134x134 white
-stroke 317,369 134x134 black width=4 radius=0 corners=0
-bitmap 325,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 29,513 134x134 white
-stroke 29,513 134x134 black width=4 radius=0 corners=0
-bitmap 37,521 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,513 134x134 dark-grey
-fill_round 196,536 88x88 white radius=44 corners=15
-bitmap 207,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,513 134x134 dark-grey
-fill_round 340,536 88x88 white radius=44 corners=15
-bitmap 351,547 66x66 80x80 format=1 mode=1 color=black rotation=0
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "7 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
+fill 29,256 134x134 white
+stroke 29,256 134x134 black width=4 radius=0 corners=0
+bitmap 37,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,256 134x134 white
+stroke 173,256 134x134 black width=4 radius=0 corners=0
+bitmap 181,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,256 134x134 white
+stroke 317,256 134x134 black width=4 radius=0 corners=0
+bitmap 325,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 29,400 134x134 white
+stroke 29,400 134x134 black width=4 radius=0 corners=0
+bitmap 37,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,400 134x134 white
+stroke 173,400 134x134 black width=4 radius=0 corners=0
+bitmap 181,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,400 134x134 white
+stroke 317,400 134x134 black width=4 radius=0 corners=0
+bitmap 325,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 29,544 134x134 white
+stroke 29,544 134x134 black width=4 radius=0 corners=0
+bitmap 37,552 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,544 134x134 dark-grey
+fill_round 196,567 88x88 white radius=44 corners=15
+bitmap 207,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,544 134x134 dark-grey
+fill_round 340,567 88x88 white radius=44 corners=15
+bitmap 351,578 66x66 80x80 format=1 mode=1 color=black rotation=0
 button_hints "Menu\nToggle\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "3 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
-fill 29,225 134x134 dark-grey
-fill_round 52,248 88x88 white radius=44 corners=15
-bitmap 63,259 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 173,225 134x134 white
-stroke 173,225 134x134 black width=4 radius=0 corners=0
-bitmap 181,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,225 134x134 white
-stroke 317,225 134x134 black width=4 radius=0 corners=0
-bitmap 325,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 29,369 134x134 dark-grey
-fill_round 52,392 88x88 white radius=44 corners=15
-bitmap 63,403 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 173,369 134x134 dark-grey
-fill_round 196,392 88x88 white radius=44 corners=15
-bitmap 207,403 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,369 134x134 white
-stroke 317,369 134x134 black width=4 radius=0 corners=0
-bitmap 325,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 29,513 134x134 dark-grey
-fill_round 52,536 88x88 white radius=44 corners=15
-bitmap 63,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 173,513 134x134 dark-grey
-fill_round 196,536 88x88 white radius=44 corners=15
-bitmap 207,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,513 134x134 dark-grey
-fill_round 340,536 88x88 white radius=44 corners=15
-bitmap 351,547 66x66 80x80 format=1 mode=1 color=black rotation=0
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "3 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
+fill 29,256 134x134 dark-grey
+fill_round 52,279 88x88 white radius=44 corners=15
+bitmap 63,290 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 173,256 134x134 white
+stroke 173,256 134x134 black width=4 radius=0 corners=0
+bitmap 181,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,256 134x134 white
+stroke 317,256 134x134 black width=4 radius=0 corners=0
+bitmap 325,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 29,400 134x134 dark-grey
+fill_round 52,423 88x88 white radius=44 corners=15
+bitmap 63,434 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 173,400 134x134 dark-grey
+fill_round 196,423 88x88 white radius=44 corners=15
+bitmap 207,434 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,400 134x134 white
+stroke 317,400 134x134 black width=4 radius=0 corners=0
+bitmap 325,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 29,544 134x134 dark-grey
+fill_round 52,567 88x88 white radius=44 corners=15
+bitmap 63,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 173,544 134x134 dark-grey
+fill_round 196,567 88x88 white radius=44 corners=15
+bitmap 207,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,544 134x134 dark-grey
+fill_round 340,567 88x88 white radius=44 corners=15
+bitmap 351,578 66x66 80x80 format=1 mode=1 color=black rotation=0
 button_hints "Menu\nToggle\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-text_box 24,366 432x56 "YOU DID IT!" font=title align=centre lines=2 flags=0
-text_box 24,430 432x60 "ALL LIGHTS OFF IN 3 MOVES" font=body align=centre lines=3 flags=0
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+text_box 24,331 432x102 "YOU DID IT!" font=title align=centre lines=2 flags=0
+text_box 24,441 432x120 "ALL LIGHTS OFF IN 3 MOVES" font=body align=centre lines=3 flags=0
 button_hints "Menu\nAgain\n\n"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "6 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
-fill 29,225 134x134 dark-grey
-fill_round 52,248 88x88 white radius=44 corners=15
-bitmap 63,259 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 173,225 134x134 dark-grey
-fill_round 196,248 88x88 white radius=44 corners=15
-bitmap 207,259 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,225 134x134 white
-stroke 317,225 134x134 black width=4 radius=0 corners=0
-bitmap 325,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 29,369 134x134 white
-stroke 29,369 134x134 black width=4 radius=0 corners=0
-bitmap 37,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,369 134x134 white
-stroke 173,369 134x134 black width=4 radius=0 corners=0
-bitmap 181,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,369 134x134 white
-stroke 317,369 134x134 black width=4 radius=0 corners=0
-bitmap 325,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 29,513 134x134 dark-grey
-fill_round 52,536 88x88 white radius=44 corners=15
-bitmap 63,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 173,513 134x134 white
-stroke 173,513 134x134 black width=4 radius=0 corners=0
-bitmap 181,521 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,513 134x134 white
-stroke 317,513 134x134 black width=4 radius=0 corners=0
-bitmap 325,521 118x118 80x80 format=1 mode=0 color=black rotation=0
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "6 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
+fill 29,256 134x134 dark-grey
+fill_round 52,279 88x88 white radius=44 corners=15
+bitmap 63,290 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 173,256 134x134 dark-grey
+fill_round 196,279 88x88 white radius=44 corners=15
+bitmap 207,290 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,256 134x134 white
+stroke 317,256 134x134 black width=4 radius=0 corners=0
+bitmap 325,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 29,400 134x134 white
+stroke 29,400 134x134 black width=4 radius=0 corners=0
+bitmap 37,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,400 134x134 white
+stroke 173,400 134x134 black width=4 radius=0 corners=0
+bitmap 181,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,400 134x134 white
+stroke 317,400 134x134 black width=4 radius=0 corners=0
+bitmap 325,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 29,544 134x134 dark-grey
+fill_round 52,567 88x88 white radius=44 corners=15
+bitmap 63,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 173,544 134x134 white
+stroke 173,544 134x134 black width=4 radius=0 corners=0
+bitmap 181,552 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,544 134x134 white
+stroke 317,544 134x134 black width=4 radius=0 corners=0
+bitmap 325,552 118x118 80x80 format=1 mode=0 color=black rotation=0
 button_hints "Menu\nToggle\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "6 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
-fill 29,225 134x134 dark-grey
-fill_round 52,248 88x88 white radius=44 corners=15
-bitmap 63,259 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 173,225 134x134 dark-grey
-fill_round 196,248 88x88 white radius=44 corners=15
-bitmap 207,259 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,225 134x134 white
-stroke 317,225 134x134 black width=4 radius=0 corners=0
-bitmap 325,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 29,369 134x134 white
-stroke 29,369 134x134 black width=4 radius=0 corners=0
-bitmap 37,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,369 134x134 white
-stroke 173,369 134x134 black width=4 radius=0 corners=0
-bitmap 181,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,369 134x134 white
-stroke 317,369 134x134 black width=4 radius=0 corners=0
-bitmap 325,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 29,513 134x134 dark-grey
-fill_round 52,536 88x88 white radius=44 corners=15
-bitmap 63,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 173,513 134x134 white
-stroke 173,513 134x134 black width=4 radius=0 corners=0
-bitmap 181,521 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,513 134x134 white
-stroke 317,513 134x134 black width=4 radius=0 corners=0
-bitmap 325,521 118x118 80x80 format=1 mode=0 color=black rotation=0
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "6 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
+fill 29,256 134x134 dark-grey
+fill_round 52,279 88x88 white radius=44 corners=15
+bitmap 63,290 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 173,256 134x134 dark-grey
+fill_round 196,279 88x88 white radius=44 corners=15
+bitmap 207,290 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,256 134x134 white
+stroke 317,256 134x134 black width=4 radius=0 corners=0
+bitmap 325,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 29,400 134x134 white
+stroke 29,400 134x134 black width=4 radius=0 corners=0
+bitmap 37,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,400 134x134 white
+stroke 173,400 134x134 black width=4 radius=0 corners=0
+bitmap 181,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,400 134x134 white
+stroke 317,400 134x134 black width=4 radius=0 corners=0
+bitmap 325,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 29,544 134x134 dark-grey
+fill_round 52,567 88x88 white radius=44 corners=15
+bitmap 63,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 173,544 134x134 white
+stroke 173,544 134x134 black width=4 radius=0 corners=0
+bitmap 181,552 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,544 134x134 white
+stroke 317,544 134x134 black width=4 radius=0 corners=0
+bitmap 325,552 118x118 80x80 format=1 mode=0 color=black rotation=0
 button_hints "Menu\nToggle\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "6 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
-fill 29,225 134x134 white
-stroke 29,225 134x134 black width=4 radius=0 corners=0
-bitmap 37,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,225 134x134 white
-stroke 173,225 134x134 black width=4 radius=0 corners=0
-bitmap 181,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,225 134x134 dark-grey
-fill_round 340,248 88x88 white radius=44 corners=15
-bitmap 351,259 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 29,369 134x134 white
-stroke 29,369 134x134 black width=4 radius=0 corners=0
-bitmap 37,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,369 134x134 dark-grey
-fill_round 196,392 88x88 white radius=44 corners=15
-bitmap 207,403 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,369 134x134 white
-stroke 317,369 134x134 black width=4 radius=0 corners=0
-bitmap 325,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 29,513 134x134 dark-grey
-fill_round 52,536 88x88 white radius=44 corners=15
-bitmap 63,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 173,513 134x134 white
-stroke 173,513 134x134 black width=4 radius=0 corners=0
-bitmap 181,521 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,513 134x134 white
-stroke 317,513 134x134 black width=4 radius=0 corners=0
-bitmap 325,521 118x118 80x80 format=1 mode=0 color=black rotation=0
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "6 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
+fill 29,256 134x134 white
+stroke 29,256 134x134 black width=4 radius=0 corners=0
+bitmap 37,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,256 134x134 white
+stroke 173,256 134x134 black width=4 radius=0 corners=0
+bitmap 181,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,256 134x134 dark-grey
+fill_round 340,279 88x88 white radius=44 corners=15
+bitmap 351,290 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 29,400 134x134 white
+stroke 29,400 134x134 black width=4 radius=0 corners=0
+bitmap 37,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,400 134x134 dark-grey
+fill_round 196,423 88x88 white radius=44 corners=15
+bitmap 207,434 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,400 134x134 white
+stroke 317,400 134x134 black width=4 radius=0 corners=0
+bitmap 325,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 29,544 134x134 dark-grey
+fill_round 52,567 88x88 white radius=44 corners=15
+bitmap 63,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 173,544 134x134 white
+stroke 173,544 134x134 black width=4 radius=0 corners=0
+bitmap 181,552 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,544 134x134 white
+stroke 317,544 134x134 black width=4 radius=0 corners=0
+bitmap 325,552 118x118 80x80 format=1 mode=0 color=black rotation=0
 button_hints "Menu\nToggle\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "6 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
-fill 29,225 134x134 white
-stroke 29,225 134x134 black width=4 radius=0 corners=0
-bitmap 37,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,225 134x134 white
-stroke 173,225 134x134 black width=4 radius=0 corners=0
-bitmap 181,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,225 134x134 dark-grey
-fill_round 340,248 88x88 white radius=44 corners=15
-bitmap 351,259 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 29,369 134x134 white
-stroke 29,369 134x134 black width=4 radius=0 corners=0
-bitmap 37,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,369 134x134 dark-grey
-fill_round 196,392 88x88 white radius=44 corners=15
-bitmap 207,403 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,369 134x134 white
-stroke 317,369 134x134 black width=4 radius=0 corners=0
-bitmap 325,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 29,513 134x134 dark-grey
-fill_round 52,536 88x88 white radius=44 corners=15
-bitmap 63,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 173,513 134x134 white
-stroke 173,513 134x134 black width=4 radius=0 corners=0
-bitmap 181,521 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,513 134x134 white
-stroke 317,513 134x134 black width=4 radius=0 corners=0
-bitmap 325,521 118x118 80x80 format=1 mode=0 color=black rotation=0
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "6 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
+fill 29,256 134x134 white
+stroke 29,256 134x134 black width=4 radius=0 corners=0
+bitmap 37,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,256 134x134 white
+stroke 173,256 134x134 black width=4 radius=0 corners=0
+bitmap 181,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,256 134x134 dark-grey
+fill_round 340,279 88x88 white radius=44 corners=15
+bitmap 351,290 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 29,400 134x134 white
+stroke 29,400 134x134 black width=4 radius=0 corners=0
+bitmap 37,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,400 134x134 dark-grey
+fill_round 196,423 88x88 white radius=44 corners=15
+bitmap 207,434 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,400 134x134 white
+stroke 317,400 134x134 black width=4 radius=0 corners=0
+bitmap 325,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 29,544 134x134 dark-grey
+fill_round 52,567 88x88 white radius=44 corners=15
+bitmap 63,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 173,544 134x134 white
+stroke 173,544 134x134 black width=4 radius=0 corners=0
+bitmap 181,552 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,544 134x134 white
+stroke 317,544 134x134 black width=4 radius=0 corners=0
+bitmap 325,552 118x118 80x80 format=1 mode=0 color=black rotation=0
 button_hints "Menu\nToggle\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "6 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
-fill 29,225 134x134 white
-stroke 29,225 134x134 black width=4 radius=0 corners=0
-bitmap 37,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,225 134x134 white
-stroke 173,225 134x134 black width=4 radius=0 corners=0
-bitmap 181,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,225 134x134 dark-grey
-fill_round 340,248 88x88 white radius=44 corners=15
-bitmap 351,259 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 29,369 134x134 white
-stroke 29,369 134x134 black width=4 radius=0 corners=0
-bitmap 37,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,369 134x134 dark-grey
-fill_round 196,392 88x88 white radius=44 corners=15
-bitmap 207,403 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,369 134x134 white
-stroke 317,369 134x134 black width=4 radius=0 corners=0
-bitmap 325,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 29,513 134x134 dark-grey
-fill_round 52,536 88x88 white radius=44 corners=15
-bitmap 63,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 173,513 134x134 white
-stroke 173,513 134x134 black width=4 radius=0 corners=0
-bitmap 181,521 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,513 134x134 white
-stroke 317,513 134x134 black width=4 radius=0 corners=0
-bitmap 325,521 118x118 80x80 format=1 mode=0 color=black rotation=0
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "6 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
+fill 29,256 134x134 white
+stroke 29,256 134x134 black width=4 radius=0 corners=0
+bitmap 37,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,256 134x134 white
+stroke 173,256 134x134 black width=4 radius=0 corners=0
+bitmap 181,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,256 134x134 dark-grey
+fill_round 340,279 88x88 white radius=44 corners=15
+bitmap 351,290 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 29,400 134x134 white
+stroke 29,400 134x134 black width=4 radius=0 corners=0
+bitmap 37,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,400 134x134 dark-grey
+fill_round 196,423 88x88 white radius=44 corners=15
+bitmap 207,434 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,400 134x134 white
+stroke 317,400 134x134 black width=4 radius=0 corners=0
+bitmap 325,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 29,544 134x134 dark-grey
+fill_round 52,567 88x88 white radius=44 corners=15
+bitmap 63,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 173,544 134x134 white
+stroke 173,544 134x134 black width=4 radius=0 corners=0
+bitmap 181,552 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,544 134x134 white
+stroke 317,544 134x134 black width=4 radius=0 corners=0
+bitmap 325,552 118x118 80x80 format=1 mode=0 color=black rotation=0
 button_hints "Menu\nToggle\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "3 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
-fill 29,225 134x134 white
-stroke 29,225 134x134 black width=4 radius=0 corners=0
-bitmap 37,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,225 134x134 white
-stroke 173,225 134x134 black width=4 radius=0 corners=0
-bitmap 181,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,225 134x134 dark-grey
-fill_round 340,248 88x88 white radius=44 corners=15
-bitmap 351,259 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 29,369 134x134 white
-stroke 29,369 134x134 black width=4 radius=0 corners=0
-bitmap 37,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,369 134x134 dark-grey
-fill_round 196,392 88x88 white radius=44 corners=15
-bitmap 207,403 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,369 134x134 dark-grey
-fill_round 340,392 88x88 white radius=44 corners=15
-bitmap 351,403 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 29,513 134x134 dark-grey
-fill_round 52,536 88x88 white radius=44 corners=15
-bitmap 63,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 173,513 134x134 dark-grey
-fill_round 196,536 88x88 white radius=44 corners=15
-bitmap 207,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,513 134x134 dark-grey
-fill_round 340,536 88x88 white radius=44 corners=15
-bitmap 351,547 66x66 80x80 format=1 mode=1 color=black rotation=0
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "3 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
+fill 29,256 134x134 white
+stroke 29,256 134x134 black width=4 radius=0 corners=0
+bitmap 37,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,256 134x134 white
+stroke 173,256 134x134 black width=4 radius=0 corners=0
+bitmap 181,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,256 134x134 dark-grey
+fill_round 340,279 88x88 white radius=44 corners=15
+bitmap 351,290 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 29,400 134x134 white
+stroke 29,400 134x134 black width=4 radius=0 corners=0
+bitmap 37,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,400 134x134 dark-grey
+fill_round 196,423 88x88 white radius=44 corners=15
+bitmap 207,434 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,400 134x134 dark-grey
+fill_round 340,423 88x88 white radius=44 corners=15
+bitmap 351,434 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 29,544 134x134 dark-grey
+fill_round 52,567 88x88 white radius=44 corners=15
+bitmap 63,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 173,544 134x134 dark-grey
+fill_round 196,567 88x88 white radius=44 corners=15
+bitmap 207,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,544 134x134 dark-grey
+fill_round 340,567 88x88 white radius=44 corners=15
+bitmap 351,578 66x66 80x80 format=1 mode=1 color=black rotation=0
 button_hints "Menu\nToggle\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "3 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
-fill 29,225 134x134 white
-stroke 29,225 134x134 black width=4 radius=0 corners=0
-bitmap 37,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,225 134x134 white
-stroke 173,225 134x134 black width=4 radius=0 corners=0
-bitmap 181,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,225 134x134 dark-grey
-fill_round 340,248 88x88 white radius=44 corners=15
-bitmap 351,259 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 29,369 134x134 white
-stroke 29,369 134x134 black width=4 radius=0 corners=0
-bitmap 37,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,369 134x134 dark-grey
-fill_round 196,392 88x88 white radius=44 corners=15
-bitmap 207,403 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,369 134x134 dark-grey
-fill_round 340,392 88x88 white radius=44 corners=15
-bitmap 351,403 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 29,513 134x134 dark-grey
-fill_round 52,536 88x88 white radius=44 corners=15
-bitmap 63,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 173,513 134x134 dark-grey
-fill_round 196,536 88x88 white radius=44 corners=15
-bitmap 207,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,513 134x134 dark-grey
-fill_round 340,536 88x88 white radius=44 corners=15
-bitmap 351,547 66x66 80x80 format=1 mode=1 color=black rotation=0
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "3 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
+fill 29,256 134x134 white
+stroke 29,256 134x134 black width=4 radius=0 corners=0
+bitmap 37,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,256 134x134 white
+stroke 173,256 134x134 black width=4 radius=0 corners=0
+bitmap 181,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,256 134x134 dark-grey
+fill_round 340,279 88x88 white radius=44 corners=15
+bitmap 351,290 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 29,400 134x134 white
+stroke 29,400 134x134 black width=4 radius=0 corners=0
+bitmap 37,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,400 134x134 dark-grey
+fill_round 196,423 88x88 white radius=44 corners=15
+bitmap 207,434 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,400 134x134 dark-grey
+fill_round 340,423 88x88 white radius=44 corners=15
+bitmap 351,434 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 29,544 134x134 dark-grey
+fill_round 52,567 88x88 white radius=44 corners=15
+bitmap 63,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 173,544 134x134 dark-grey
+fill_round 196,567 88x88 white radius=44 corners=15
+bitmap 207,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,544 134x134 dark-grey
+fill_round 340,567 88x88 white radius=44 corners=15
+bitmap 351,578 66x66 80x80 format=1 mode=1 color=black rotation=0
 button_hints "Menu\nToggle\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "3 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
-fill 29,225 134x134 white
-stroke 29,225 134x134 black width=4 radius=0 corners=0
-bitmap 37,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,225 134x134 white
-stroke 173,225 134x134 black width=4 radius=0 corners=0
-bitmap 181,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,225 134x134 dark-grey
-fill_round 340,248 88x88 white radius=44 corners=15
-bitmap 351,259 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 29,369 134x134 white
-stroke 29,369 134x134 black width=4 radius=0 corners=0
-bitmap 37,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,369 134x134 dark-grey
-fill_round 196,392 88x88 white radius=44 corners=15
-bitmap 207,403 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,369 134x134 dark-grey
-fill_round 340,392 88x88 white radius=44 corners=15
-bitmap 351,403 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 29,513 134x134 dark-grey
-fill_round 52,536 88x88 white radius=44 corners=15
-bitmap 63,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 173,513 134x134 dark-grey
-fill_round 196,536 88x88 white radius=44 corners=15
-bitmap 207,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,513 134x134 dark-grey
-fill_round 340,536 88x88 white radius=44 corners=15
-bitmap 351,547 66x66 80x80 format=1 mode=1 color=black rotation=0
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "3 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
+fill 29,256 134x134 white
+stroke 29,256 134x134 black width=4 radius=0 corners=0
+bitmap 37,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,256 134x134 white
+stroke 173,256 134x134 black width=4 radius=0 corners=0
+bitmap 181,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,256 134x134 dark-grey
+fill_round 340,279 88x88 white radius=44 corners=15
+bitmap 351,290 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 29,400 134x134 white
+stroke 29,400 134x134 black width=4 radius=0 corners=0
+bitmap 37,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,400 134x134 dark-grey
+fill_round 196,423 88x88 white radius=44 corners=15
+bitmap 207,434 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,400 134x134 dark-grey
+fill_round 340,423 88x88 white radius=44 corners=15
+bitmap 351,434 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 29,544 134x134 dark-grey
+fill_round 52,567 88x88 white radius=44 corners=15
+bitmap 63,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 173,544 134x134 dark-grey
+fill_round 196,567 88x88 white radius=44 corners=15
+bitmap 207,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,544 134x134 dark-grey
+fill_round 340,567 88x88 white radius=44 corners=15
+bitmap 351,578 66x66 80x80 format=1 mode=1 color=black rotation=0
 button_hints "Menu\nToggle\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "3 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
-fill 29,225 134x134 dark-grey
-fill_round 52,248 88x88 white radius=44 corners=15
-bitmap 63,259 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 173,225 134x134 dark-grey
-fill_round 196,248 88x88 white radius=44 corners=15
-bitmap 207,259 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,225 134x134 white
-stroke 317,225 134x134 black width=4 radius=0 corners=0
-bitmap 325,233 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 29,369 134x134 white
-stroke 29,369 134x134 black width=4 radius=0 corners=0
-bitmap 37,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 173,369 134x134 white
-stroke 173,369 134x134 black width=4 radius=0 corners=0
-bitmap 181,377 118x118 80x80 format=1 mode=0 color=black rotation=0
-fill 317,369 134x134 dark-grey
-fill_round 340,392 88x88 white radius=44 corners=15
-bitmap 351,403 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 29,513 134x134 dark-grey
-fill_round 52,536 88x88 white radius=44 corners=15
-bitmap 63,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 173,513 134x134 dark-grey
-fill_round 196,536 88x88 white radius=44 corners=15
-bitmap 207,547 66x66 80x80 format=1 mode=1 color=black rotation=0
-fill 317,513 134x134 dark-grey
-fill_round 340,536 88x88 white radius=44 corners=15
-bitmap 351,547 66x66 80x80 format=1 mode=1 color=black rotation=0
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "3 LIGHTS STILL ON" font=body align=centre lines=3 flags=0
+fill 29,256 134x134 dark-grey
+fill_round 52,279 88x88 white radius=44 corners=15
+bitmap 63,290 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 173,256 134x134 dark-grey
+fill_round 196,279 88x88 white radius=44 corners=15
+bitmap 207,290 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,256 134x134 white
+stroke 317,256 134x134 black width=4 radius=0 corners=0
+bitmap 325,264 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 29,400 134x134 white
+stroke 29,400 134x134 black width=4 radius=0 corners=0
+bitmap 37,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 173,400 134x134 white
+stroke 173,400 134x134 black width=4 radius=0 corners=0
+bitmap 181,408 118x118 80x80 format=1 mode=0 color=black rotation=0
+fill 317,400 134x134 dark-grey
+fill_round 340,423 88x88 white radius=44 corners=15
+bitmap 351,434 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 29,544 134x134 dark-grey
+fill_round 52,567 88x88 white radius=44 corners=15
+bitmap 63,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 173,544 134x134 dark-grey
+fill_round 196,567 88x88 white radius=44 corners=15
+bitmap 207,578 66x66 80x80 format=1 mode=1 color=black rotation=0
+fill 317,544 134x134 dark-grey
+fill_round 340,567 88x88 white radius=44 corners=15
+bitmap 351,578 66x66 80x80 format=1 mode=1 color=black rotation=0
 button_hints "Menu\nToggle\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-fill_round 24,336 432x48 light-grey radius=12 corners=15
-stroke 24,336 432x48 black width=3 radius=12 corners=15
-text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,398 432x48 black width=2 radius=12 corners=15
-text_box 24,398 432x48 "LEVEL: 3 BY 3" font=body align=centre lines=1 flags=1
-stroke 24,460 432x48 black width=2 radius=12 corners=15
-text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+fill_round 24,317 432x68 light-grey radius=12 corners=15
+stroke 24,317 432x68 black width=3 radius=12 corners=15
+text_box 24,317 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,399 432x68 black width=2 radius=12 corners=15
+text_box 24,399 432x68 "LEVEL: 3 BY 3" font=body align=centre lines=1 flags=1
+stroke 24,481 432x68 black width=2 radius=12 corners=15
+text_box 24,481 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-stroke 24,336 432x48 black width=2 radius=12 corners=15
-text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,398 432x48 light-grey radius=12 corners=15
-stroke 24,398 432x48 black width=3 radius=12 corners=15
-text_box 24,398 432x48 "LEVEL: 3 BY 3" font=body align=centre lines=1 flags=1
-stroke 24,460 432x48 black width=2 radius=12 corners=15
-text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+stroke 24,317 432x68 black width=2 radius=12 corners=15
+text_box 24,317 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,399 432x68 light-grey radius=12 corners=15
+stroke 24,399 432x68 black width=3 radius=12 corners=15
+text_box 24,399 432x68 "LEVEL: 3 BY 3" font=body align=centre lines=1 flags=1
+stroke 24,481 432x68 black width=2 radius=12 corners=15
+text_box 24,481 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-stroke 24,336 432x48 black width=2 radius=12 corners=15
-text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,398 432x48 black width=2 radius=12 corners=15
-text_box 24,398 432x48 "LEVEL: 3 BY 3" font=body align=centre lines=1 flags=1
-fill_round 24,460 432x48 light-grey radius=12 corners=15
-stroke 24,460 432x48 black width=3 radius=12 corners=15
-text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+stroke 24,317 432x68 black width=2 radius=12 corners=15
+text_box 24,317 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,399 432x68 black width=2 radius=12 corners=15
+text_box 24,399 432x68 "LEVEL: 3 BY 3" font=body align=centre lines=1 flags=1
+fill_round 24,481 432x68 light-grey radius=12 corners=15
+stroke 24,481 432x68 black width=3 radius=12 corners=15
+text_box 24,481 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,72 432x660 "IT IS BEDTIME IN TOWN, BUT SOME WINDOWS STILL HAVE THEIR LIGHTS ON. A SUN MEANS ON, A MOON MEANS OFF." font=body align=centre lines=12 flags=0
+text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,95 432x637 "IT IS BEDTIME IN TOWN, BUT SOME WINDOWS STILL HAVE THEIR LIGHTS ON. A SUN MEANS ON, A MOON MEANS OFF." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "1 / 3" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,72 432x660 "TAP A WINDOW TO SWITCH IT, AND THE WINDOWS ABOVE, BELOW AND BESIDE IT SWITCH TOO." font=body align=centre lines=12 flags=0
+text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,95 432x637 "TAP A WINDOW TO SWITCH IT, AND THE WINDOWS ABOVE, BELOW AND BESIDE IT SWITCH TOO." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "2 / 3" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,72 432x660 "IT IS BEDTIME IN TOWN, BUT SOME WINDOWS STILL HAVE THEIR LIGHTS ON. A SUN MEANS ON, A MOON MEANS OFF." font=body align=centre lines=12 flags=0
+text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,95 432x637 "IT IS BEDTIME IN TOWN, BUT SOME WINDOWS STILL HAVE THEIR LIGHTS ON. A SUN MEANS ON, A MOON MEANS OFF." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "1 / 3" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,72 432x660 "TAP A WINDOW TO SWITCH IT, AND THE WINDOWS ABOVE, BELOW AND BESIDE IT SWITCH TOO." font=body align=centre lines=12 flags=0
+text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,95 432x637 "TAP A WINDOW TO SWITCH IT, AND THE WINDOWS ABOVE, BELOW AND BESIDE IT SWITCH TOO." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "2 / 3" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,72 432x660 "TURN EVERY LIGHT OFF SO THE TOWN CAN SLEEP. THE LEVEL SETS HOW MANY WINDOWS THERE ARE." font=body align=centre lines=12 flags=0
+text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,95 432x637 "TURN EVERY LIGHT OFF SO THE TOWN CAN SLEEP. THE LEVEL SETS HOW MANY WINDOWS THERE ARE." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "3 / 3" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-stroke 24,336 432x48 black width=2 radius=12 corners=15
-text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,398 432x48 black width=2 radius=12 corners=15
-text_box 24,398 432x48 "LEVEL: 3 BY 3" font=body align=centre lines=1 flags=1
-fill_round 24,460 432x48 light-grey radius=12 corners=15
-stroke 24,460 432x48 black width=3 radius=12 corners=15
-text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+stroke 24,317 432x68 black width=2 radius=12 corners=15
+text_box 24,317 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,399 432x68 black width=2 radius=12 corners=15
+text_box 24,399 432x68 "LEVEL: 3 BY 3" font=body align=centre lines=1 flags=1
+fill_round 24,481 432x68 light-grey radius=12 corners=15
+stroke 24,481 432x68 black width=3 radius=12 corners=15
+text_box 24,481 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-stroke 24,336 432x48 black width=2 radius=12 corners=15
-text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,398 432x48 light-grey radius=12 corners=15
-stroke 24,398 432x48 black width=3 radius=12 corners=15
-text_box 24,398 432x48 "LEVEL: 3 BY 3" font=body align=centre lines=1 flags=1
-stroke 24,460 432x48 black width=2 radius=12 corners=15
-text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+stroke 24,317 432x68 black width=2 radius=12 corners=15
+text_box 24,317 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,399 432x68 light-grey radius=12 corners=15
+stroke 24,399 432x68 black width=3 radius=12 corners=15
+text_box 24,399 432x68 "LEVEL: 3 BY 3" font=body align=centre lines=1 flags=1
+stroke 24,481 432x68 black width=2 radius=12 corners=15
+text_box 24,481 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
-stroke 24,336 432x48 black width=2 radius=12 corners=15
-text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,398 432x48 light-grey radius=12 corners=15
-stroke 24,398 432x48 black width=3 radius=12 corners=15
-text_box 24,398 432x48 "LEVEL: 4 BY 4" font=body align=centre lines=1 flags=1
-stroke 24,460 432x48 black width=2 radius=12 corners=15
-text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "NIGHT LIGHTS" font=title align=centre lines=1 flags=0
+stroke 24,317 432x68 black width=2 radius=12 corners=15
+text_box 24,317 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,399 432x68 light-grey radius=12 corners=15
+stroke 24,399 432x68 black width=3 radius=12 corners=15
+text_box 24,399 432x68 "LEVEL: 4 BY 4" font=body align=centre lines=1 flags=1
+stroke 24,481 432x68 black width=2 radius=12 corners=15
+text_box 24,481 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 exit 0

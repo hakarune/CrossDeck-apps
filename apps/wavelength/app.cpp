@@ -519,7 +519,7 @@ class Game {
     passRect = ui::Rect{m, bottomY() - 56, w - 2 * m, 52};
     int barTop = passRect.y - 16;
     ui::Str<128> note;
-    if (abandoned) note.add("THE LAST ROUND WAS ABANDONED. ");
+    if (abandoned) note.add("LAST ROUND ABANDONED. ");
     if (session.scoredRounds > 0) {
       note.add("THIS SESSION: ").add(session.total).add(" PTS IN ").add(session.scoredRounds);
       note.add(session.scoredRounds == 1 ? " ROUND." : " ROUNDS.");
@@ -748,9 +748,15 @@ class Game {
     s.clear();
     s.add(session.total == 1 ? "POINT" : "POINTS").add(" IN ").add(session.scoredRounds);
     s.add(session.scoredRounds == 1 ? " SCORED ROUND" : " SCORED ROUNDS");
-    if (abandonedCount > 0) s.add(". ").add(abandonedCount).add(" ABANDONED");
     ui::text(ui::Rect{m, y, w - 2 * m, lhB + 6}, s.c_str(), DSN_FONT_BODY, DSN_ALIGN_CENTER, 1, DSN_TEXT_BOLD);
-    y += lhB + 12;
+    y += lhB + 6;
+    if (abandonedCount > 0) {
+      s.clear();
+      s.add(abandonedCount).add(" ABANDONED");
+      ui::text(ui::Rect{m, y, w - 2 * m, lhS + 4}, s.c_str(), DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1, 0);
+      y += lhS + 4;
+    }
+    y += 6;
     ui::fill(ui::Rect{m, y, w - 2 * m, 2}, DSN_COLOR_BLACK);
     y += 18;
 

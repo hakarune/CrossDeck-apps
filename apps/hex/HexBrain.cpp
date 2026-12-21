@@ -116,29 +116,27 @@ int centreMost(const hex::Game& game) {
 //
 // Multiplied out, the blend is (rf * raveWins / raveVisits + wins) / (rf +
 // visits), and each child's value is kept as that fraction and compared by
-// cross-multiplying. The S3's FPU has no divide: a float division compiles to
-// a call into the ROM's soft-float __divsf3, and the blend written with
-// divisions made three of those calls per child, for every child of every node
-// a simulation passes through.
+// cross-multiplying. CrossDeck: in whole numbers, not floats. The runtime has
+// no FPU, and this loop is most of a search. The counts are bounded by the
+// simulations of a few searches, so each product fits 32 bits and each
+// comparison 64.
 uint32_t bestChild(const Node* pool, const Node& parent, const float raveFactor) {
+  const uint32_t rf = static_cast<uint32_t>(raveFactor);
   uint32_t best = parent.firstChild;
-  float bestNum = -1.0f;
-  float bestDen = 1.0f;
+  uint32_t bestNum = 0;
+  uint32_t bestDen = 0;  // 0: nothing seen yet
   const Node* child = &pool[parent.firstChild];
   for (uint32_t i = 0; i < parent.childCount; ++i, ++child) {
-    float num = 1.0f;
-    float den = 1.0f;
-    const float visits = static_cast<float>(child->visits);
-    const float wins = static_cast<float>(child->wins);
+    uint32_t num = 1;
+    uint32_t den = 1;
     if (child->raveVisits > 0) {
-      const float raveVisits = static_cast<float>(child->raveVisits);
-      num = raveFactor * static_cast<float>(child->raveWins) + wins * raveVisits;
-      den = raveVisits * (raveFactor + visits);
+      num = rf * child->raveWins + child->wins * child->raveVisits;
+      den = child->raveVisits * (rf + child->visits);
     } else if (child->visits > 0) {
-      num = wins;
-      den = raveFactor + visits;
+      num = child->wins;
+      den = rf + child->visits;
     }
-    if (num * bestDen > bestNum * den) {
+    if (bestDen == 0 || static_cast<uint64_t>(num) * bestDen > static_cast<uint64_t>(bestNum) * den) {
       bestNum = num;
       bestDen = den;
       best = parent.firstChild + i;
@@ -276,13 +274,17 @@ int Search::choose(const hex::Game& game, const Settings& settings, uint32_t& se
   const uint8_t them = hex::other(me);
 
   // A win on the board, or the one cell that stops theirs: no search needed.
-  for (int cell = 0; cell < hex::kCells; ++cell) {
+  // CrossDeck: a chain across the board is kSize stones, so a side with fewer
+  // than kSize - 1 of them cannot win now, and the costly look is skipped.
+  int stones[3] = {0, 0, 0};
+  for (int cell = 0; cell < hex::kCells; ++cell) ++stones[game.at(cell)];
+  for (int cell = 0; stones[me] >= hex::kSize - 1 && cell < hex::kCells; ++cell) {
     if (game.at(cell) == hex::kEmpty && hex::winsImmediately(game, cell, me)) {
       reset();
       return cell;
     }
   }
-  for (int cell = 0; settings.blocks && cell < hex::kCells; ++cell) {
+  for (int cell = 0; settings.blocks && stones[them] >= hex::kSize - 1 && cell < hex::kCells; ++cell) {
     if (game.at(cell) == hex::kEmpty && hex::winsImmediately(game, cell, them)) {
       reset();
       return cell;

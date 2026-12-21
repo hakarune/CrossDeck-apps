@@ -1,688 +1,342 @@
 clear
-text_box 0,12 480x28 "MANCALA" font=title align=centre lines=1 flags=0
-fill_round 24,241 432x48 light-grey radius=12 corners=15
-stroke 24,241 432x48 black width=3 radius=12 corners=15
-text_box 24,241 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
-stroke 24,303 432x48 black width=2 radius=12 corners=15
-text_box 24,303 432x48 "NEW GAME" font=body align=centre lines=1 flags=1
-stroke 24,365 432x48 black width=2 radius=12 corners=15
-text_box 24,365 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-stroke 24,427 432x48 black width=2 radius=12 corners=15
-text_box 24,427 432x48 "FIRST: YOU" font=body align=centre lines=1 flags=1
-stroke 24,489 432x48 black width=2 radius=12 corners=15
-text_box 24,489 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,551 432x48 black width=2 radius=12 corners=15
-text_box 24,551 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "MANCALA" font=title align=centre lines=1 flags=0
+fill_round 24,192 432x68 light-grey radius=12 corners=15
+stroke 24,192 432x68 black width=3 radius=12 corners=15
+text_box 24,192 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,274 432x68 black width=2 radius=12 corners=15
+text_box 24,274 432x68 "NEW GAME" font=body align=centre lines=1 flags=1
+stroke 24,356 432x68 black width=2 radius=12 corners=15
+text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "FIRST: YOU" font=body align=centre lines=1 flags=1
+stroke 24,520 432x68 black width=2 radius=12 corners=15
+text_box 24,520 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,602 432x68 black width=2 radius=12 corners=15
+text_box 24,602 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "MANCALA" font=title align=centre lines=1 flags=0
-text_box 0,48 480x44 "YOUR TURN: TAP A PIT" font=body align=centre lines=2 flags=0
-stroke 12,194 224x76 black width=3 radius=12 corners=15
-text_box 20,200 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,225 14x14 black radius=7 corners=15
-fill_round 146,225 14x14 black radius=7 corners=15
-fill_round 170,225 14x14 black radius=7 corners=15
-fill_round 194,225 14x14 black radius=7 corners=15
-stroke 12,278 224x76 black width=3 radius=12 corners=15
-text_box 20,284 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,309 14x14 black radius=7 corners=15
-fill_round 146,309 14x14 black radius=7 corners=15
-fill_round 170,309 14x14 black radius=7 corners=15
-fill_round 194,309 14x14 black radius=7 corners=15
-stroke 12,362 224x76 black width=3 radius=12 corners=15
-text_box 20,368 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,393 14x14 black radius=7 corners=15
-fill_round 146,393 14x14 black radius=7 corners=15
-fill_round 170,393 14x14 black radius=7 corners=15
-fill_round 194,393 14x14 black radius=7 corners=15
-stroke 12,446 224x76 black width=3 radius=12 corners=15
-text_box 20,452 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,477 14x14 black radius=7 corners=15
-fill_round 146,477 14x14 black radius=7 corners=15
-fill_round 170,477 14x14 black radius=7 corners=15
-fill_round 194,477 14x14 black radius=7 corners=15
-stroke 12,530 224x76 black width=3 radius=12 corners=15
-text_box 20,536 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,561 14x14 black radius=7 corners=15
-fill_round 146,561 14x14 black radius=7 corners=15
-fill_round 170,561 14x14 black radius=7 corners=15
-fill_round 194,561 14x14 black radius=7 corners=15
-stroke 12,614 224x76 black width=3 radius=12 corners=15
-text_box 20,620 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,645 14x14 black radius=7 corners=15
-fill_round 146,645 14x14 black radius=7 corners=15
-fill_round 170,645 14x14 black radius=7 corners=15
-fill_round 194,645 14x14 black radius=7 corners=15
-stroke 12,702 456x86 black width=4 radius=16 corners=15
-text_box 20,708 220x74 "YOU" font=body align=centre lines=1 flags=0
-text_box 240,708 220x74 "0" font=title align=centre lines=1 flags=0
-stroke 244,614 224x76 black width=3 radius=12 corners=15
-text_box 252,620 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,645 14x14 black radius=7 corners=15
-fill_round 378,645 14x14 black radius=7 corners=15
-fill_round 402,645 14x14 black radius=7 corners=15
-fill_round 426,645 14x14 black radius=7 corners=15
-stroke 244,530 224x76 black width=3 radius=12 corners=15
-text_box 252,536 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,561 14x14 black radius=7 corners=15
-fill_round 378,561 14x14 black radius=7 corners=15
-fill_round 402,561 14x14 black radius=7 corners=15
-fill_round 426,561 14x14 black radius=7 corners=15
-stroke 244,446 224x76 black width=3 radius=12 corners=15
-text_box 252,452 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,477 14x14 black radius=7 corners=15
-fill_round 378,477 14x14 black radius=7 corners=15
-fill_round 402,477 14x14 black radius=7 corners=15
-fill_round 426,477 14x14 black radius=7 corners=15
-stroke 244,362 224x76 black width=3 radius=12 corners=15
-text_box 252,368 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,393 14x14 black radius=7 corners=15
-fill_round 378,393 14x14 black radius=7 corners=15
-fill_round 402,393 14x14 black radius=7 corners=15
-fill_round 426,393 14x14 black radius=7 corners=15
-stroke 244,278 224x76 black width=3 radius=12 corners=15
-text_box 252,284 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,309 14x14 black radius=7 corners=15
-fill_round 378,309 14x14 black radius=7 corners=15
-fill_round 402,309 14x14 black radius=7 corners=15
-fill_round 426,309 14x14 black radius=7 corners=15
-stroke 244,194 224x76 black width=3 radius=12 corners=15
-text_box 252,200 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,225 14x14 black radius=7 corners=15
-fill_round 378,225 14x14 black radius=7 corners=15
-fill_round 402,225 14x14 black radius=7 corners=15
-fill_round 426,225 14x14 black radius=7 corners=15
-stroke 12,100 456x86 black width=4 radius=16 corners=15
-text_box 20,106 220x74 "DEVICE" font=body align=centre lines=1 flags=0
-text_box 240,106 220x74 "0" font=title align=centre lines=1 flags=0
+text_box 0,12 480x51 "MANCALA" font=title align=centre lines=1 flags=0
+text_box 0,71 480x84 "YOUR TURN: TAP A PIT" font=body align=centre lines=2 flags=0
+stroke 12,249 224x68 black width=3 radius=12 corners=15
+text_box 20,255 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 122,276 14x14 black radius=7 corners=15
+fill_round 146,276 14x14 black radius=7 corners=15
+fill_round 170,276 14x14 black radius=7 corners=15
+fill_round 194,276 14x14 black radius=7 corners=15
+stroke 12,325 224x68 black width=3 radius=12 corners=15
+text_box 20,331 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 122,352 14x14 black radius=7 corners=15
+fill_round 146,352 14x14 black radius=7 corners=15
+fill_round 170,352 14x14 black radius=7 corners=15
+fill_round 194,352 14x14 black radius=7 corners=15
+stroke 12,401 224x68 black width=3 radius=12 corners=15
+text_box 20,407 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 122,428 14x14 black radius=7 corners=15
+fill_round 146,428 14x14 black radius=7 corners=15
+fill_round 170,428 14x14 black radius=7 corners=15
+fill_round 194,428 14x14 black radius=7 corners=15
+stroke 12,477 224x68 black width=3 radius=12 corners=15
+text_box 20,483 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 122,504 14x14 black radius=7 corners=15
+fill_round 146,504 14x14 black radius=7 corners=15
+fill_round 170,504 14x14 black radius=7 corners=15
+fill_round 194,504 14x14 black radius=7 corners=15
+stroke 12,553 224x68 black width=3 radius=12 corners=15
+text_box 20,559 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 122,580 14x14 black radius=7 corners=15
+fill_round 146,580 14x14 black radius=7 corners=15
+fill_round 170,580 14x14 black radius=7 corners=15
+fill_round 194,580 14x14 black radius=7 corners=15
+stroke 12,629 224x68 black width=3 radius=12 corners=15
+text_box 20,635 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 122,656 14x14 black radius=7 corners=15
+fill_round 146,656 14x14 black radius=7 corners=15
+fill_round 170,656 14x14 black radius=7 corners=15
+fill_round 194,656 14x14 black radius=7 corners=15
+stroke 12,710 456x78 black width=4 radius=16 corners=15
+text_box 20,716 220x66 "YOU" font=body align=centre lines=1 flags=0
+text_box 240,716 220x66 "0" font=title align=centre lines=1 flags=0
+stroke 244,629 224x68 black width=3 radius=12 corners=15
+text_box 252,635 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 354,656 14x14 black radius=7 corners=15
+fill_round 378,656 14x14 black radius=7 corners=15
+fill_round 402,656 14x14 black radius=7 corners=15
+fill_round 426,656 14x14 black radius=7 corners=15
+stroke 244,553 224x68 black width=3 radius=12 corners=15
+text_box 252,559 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 354,580 14x14 black radius=7 corners=15
+fill_round 378,580 14x14 black radius=7 corners=15
+fill_round 402,580 14x14 black radius=7 corners=15
+fill_round 426,580 14x14 black radius=7 corners=15
+stroke 244,477 224x68 black width=3 radius=12 corners=15
+text_box 252,483 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 354,504 14x14 black radius=7 corners=15
+fill_round 378,504 14x14 black radius=7 corners=15
+fill_round 402,504 14x14 black radius=7 corners=15
+fill_round 426,504 14x14 black radius=7 corners=15
+stroke 244,401 224x68 black width=3 radius=12 corners=15
+text_box 252,407 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 354,428 14x14 black radius=7 corners=15
+fill_round 378,428 14x14 black radius=7 corners=15
+fill_round 402,428 14x14 black radius=7 corners=15
+fill_round 426,428 14x14 black radius=7 corners=15
+stroke 244,325 224x68 black width=3 radius=12 corners=15
+text_box 252,331 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 354,352 14x14 black radius=7 corners=15
+fill_round 378,352 14x14 black radius=7 corners=15
+fill_round 402,352 14x14 black radius=7 corners=15
+fill_round 426,352 14x14 black radius=7 corners=15
+stroke 244,249 224x68 black width=3 radius=12 corners=15
+text_box 252,255 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 354,276 14x14 black radius=7 corners=15
+fill_round 378,276 14x14 black radius=7 corners=15
+fill_round 402,276 14x14 black radius=7 corners=15
+fill_round 426,276 14x14 black radius=7 corners=15
+stroke 12,163 456x78 black width=4 radius=16 corners=15
+text_box 20,169 220x66 "DEVICE" font=body align=centre lines=1 flags=0
+text_box 240,169 220x66 "0" font=title align=centre lines=1 flags=0
 button_hints "Menu\nSow\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "MANCALA" font=title align=centre lines=1 flags=0
-text_box 0,48 480x44 "GO AGAIN!" font=body align=centre lines=2 flags=0
-stroke 12,194 224x76 black width=3 radius=12 corners=15
-text_box 20,200 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,225 14x14 black radius=7 corners=15
-fill_round 146,225 14x14 black radius=7 corners=15
-fill_round 170,225 14x14 black radius=7 corners=15
-fill_round 194,225 14x14 black radius=7 corners=15
-stroke 12,278 224x76 black width=3 radius=12 corners=15
-text_box 20,284 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,309 14x14 black radius=7 corners=15
-fill_round 146,309 14x14 black radius=7 corners=15
-fill_round 170,309 14x14 black radius=7 corners=15
-fill_round 194,309 14x14 black radius=7 corners=15
-stroke 12,362 224x76 black width=3 radius=12 corners=15
-text_box 20,368 83x64 "0" font=title align=centre lines=1 flags=0
-stroke 12,446 224x76 black width=3 radius=12 corners=15
-text_box 20,452 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 110,477 14x14 black radius=7 corners=15
-fill_round 134,477 14x14 black radius=7 corners=15
-fill_round 158,477 14x14 black radius=7 corners=15
-fill_round 182,477 14x14 black radius=7 corners=15
-fill_round 206,477 14x14 black radius=7 corners=15
-stroke 12,530 224x76 black width=3 radius=12 corners=15
-text_box 20,536 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 110,561 14x14 black radius=7 corners=15
-fill_round 134,561 14x14 black radius=7 corners=15
-fill_round 158,561 14x14 black radius=7 corners=15
-fill_round 182,561 14x14 black radius=7 corners=15
-fill_round 206,561 14x14 black radius=7 corners=15
-stroke 12,614 224x76 black width=3 radius=12 corners=15
-text_box 20,620 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 110,645 14x14 black radius=7 corners=15
-fill_round 134,645 14x14 black radius=7 corners=15
-fill_round 158,645 14x14 black radius=7 corners=15
-fill_round 182,645 14x14 black radius=7 corners=15
-fill_round 206,645 14x14 black radius=7 corners=15
-stroke 12,702 456x86 black width=4 radius=16 corners=15
-line 20,710 -> 41,710 width=4 black
-line 20,710 -> 20,731 width=4 black
-line 460,710 -> 439,710 width=4 black
-line 460,710 -> 460,731 width=4 black
-line 20,780 -> 41,780 width=4 black
-line 20,780 -> 20,759 width=4 black
-line 460,780 -> 439,780 width=4 black
-line 460,780 -> 460,759 width=4 black
-text_box 20,708 220x74 "YOU" font=body align=centre lines=1 flags=0
-text_box 240,708 220x74 "1" font=title align=centre lines=1 flags=0
-stroke 244,614 224x76 black width=3 radius=12 corners=15
-text_box 252,620 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,645 14x14 black radius=7 corners=15
-fill_round 378,645 14x14 black radius=7 corners=15
-fill_round 402,645 14x14 black radius=7 corners=15
-fill_round 426,645 14x14 black radius=7 corners=15
-stroke 244,530 224x76 black width=3 radius=12 corners=15
-text_box 252,536 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,561 14x14 black radius=7 corners=15
-fill_round 378,561 14x14 black radius=7 corners=15
-fill_round 402,561 14x14 black radius=7 corners=15
-fill_round 426,561 14x14 black radius=7 corners=15
-stroke 244,446 224x76 black width=3 radius=12 corners=15
-text_box 252,452 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,477 14x14 black radius=7 corners=15
-fill_round 378,477 14x14 black radius=7 corners=15
-fill_round 402,477 14x14 black radius=7 corners=15
-fill_round 426,477 14x14 black radius=7 corners=15
-stroke 244,362 224x76 black width=3 radius=12 corners=15
-text_box 252,368 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,393 14x14 black radius=7 corners=15
-fill_round 378,393 14x14 black radius=7 corners=15
-fill_round 402,393 14x14 black radius=7 corners=15
-fill_round 426,393 14x14 black radius=7 corners=15
-stroke 244,278 224x76 black width=3 radius=12 corners=15
-text_box 252,284 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,309 14x14 black radius=7 corners=15
-fill_round 378,309 14x14 black radius=7 corners=15
-fill_round 402,309 14x14 black radius=7 corners=15
-fill_round 426,309 14x14 black radius=7 corners=15
-stroke 244,194 224x76 black width=3 radius=12 corners=15
-text_box 252,200 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,225 14x14 black radius=7 corners=15
-fill_round 378,225 14x14 black radius=7 corners=15
-fill_round 402,225 14x14 black radius=7 corners=15
-fill_round 426,225 14x14 black radius=7 corners=15
-stroke 12,100 456x86 black width=4 radius=16 corners=15
-text_box 20,106 220x74 "DEVICE" font=body align=centre lines=1 flags=0
-text_box 240,106 220x74 "0" font=title align=centre lines=1 flags=0
-button_hints "Menu\nSow\nPrev\nNext"
-refresh
-clear
-text_box 0,12 480x28 "MANCALA" font=title align=centre lines=1 flags=0
-text_box 0,48 480x44 "DEVICE MOVED. YOUR TURN: TAP A PIT" font=body align=centre lines=2 flags=0
-stroke 12,194 224x76 black width=3 radius=12 corners=15
-text_box 20,200 83x64 "1" font=title align=centre lines=1 flags=0
-fill_round 158,225 14x14 black radius=7 corners=15
-stroke 12,278 224x76 black width=3 radius=12 corners=15
-line 20,286 -> 39,286 width=4 black
-line 20,286 -> 20,305 width=4 black
-line 228,286 -> 209,286 width=4 black
-line 228,286 -> 228,305 width=4 black
-line 20,346 -> 39,346 width=4 black
-line 20,346 -> 20,327 width=4 black
-line 228,346 -> 209,346 width=4 black
-line 228,346 -> 228,327 width=4 black
-text_box 20,284 83x64 "6" font=title align=centre lines=1 flags=0
-fill_round 110,297 14x14 black radius=7 corners=15
-fill_round 134,297 14x14 black radius=7 corners=15
-fill_round 158,297 14x14 black radius=7 corners=15
-fill_round 182,297 14x14 black radius=7 corners=15
-fill_round 206,297 14x14 black radius=7 corners=15
-fill_round 158,321 14x14 black radius=7 corners=15
-stroke 12,362 224x76 black width=3 radius=12 corners=15
-text_box 20,368 83x64 "1" font=title align=centre lines=1 flags=0
-fill_round 158,393 14x14 black radius=7 corners=15
-stroke 12,446 224x76 black width=3 radius=12 corners=15
-text_box 20,452 83x64 "6" font=title align=centre lines=1 flags=0
-fill_round 110,465 14x14 black radius=7 corners=15
-fill_round 134,465 14x14 black radius=7 corners=15
-fill_round 158,465 14x14 black radius=7 corners=15
-fill_round 182,465 14x14 black radius=7 corners=15
-fill_round 206,465 14x14 black radius=7 corners=15
-fill_round 158,489 14x14 black radius=7 corners=15
-stroke 12,530 224x76 black width=3 radius=12 corners=15
-text_box 20,536 83x64 "6" font=title align=centre lines=1 flags=0
-fill_round 110,549 14x14 black radius=7 corners=15
-fill_round 134,549 14x14 black radius=7 corners=15
-fill_round 158,549 14x14 black radius=7 corners=15
-fill_round 182,549 14x14 black radius=7 corners=15
-fill_round 206,549 14x14 black radius=7 corners=15
-fill_round 158,573 14x14 black radius=7 corners=15
-stroke 12,614 224x76 black width=3 radius=12 corners=15
-text_box 20,620 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 110,645 14x14 black radius=7 corners=15
-fill_round 134,645 14x14 black radius=7 corners=15
-fill_round 158,645 14x14 black radius=7 corners=15
-fill_round 182,645 14x14 black radius=7 corners=15
-fill_round 206,645 14x14 black radius=7 corners=15
-stroke 12,702 456x86 black width=4 radius=16 corners=15
-text_box 20,708 220x74 "YOU" font=body align=centre lines=1 flags=0
-text_box 240,708 220x74 "1" font=title align=centre lines=1 flags=0
-stroke 244,614 224x76 black width=3 radius=12 corners=15
-text_box 252,620 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,645 14x14 black radius=7 corners=15
-fill_round 378,645 14x14 black radius=7 corners=15
-fill_round 402,645 14x14 black radius=7 corners=15
-fill_round 426,645 14x14 black radius=7 corners=15
-stroke 244,530 224x76 black width=3 radius=12 corners=15
-text_box 252,536 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,561 14x14 black radius=7 corners=15
-fill_round 378,561 14x14 black radius=7 corners=15
-fill_round 402,561 14x14 black radius=7 corners=15
-fill_round 426,561 14x14 black radius=7 corners=15
-stroke 244,446 224x76 black width=3 radius=12 corners=15
-text_box 252,452 83x64 "0" font=title align=centre lines=1 flags=0
-stroke 244,362 224x76 black width=3 radius=12 corners=15
-text_box 252,368 83x64 "0" font=title align=centre lines=1 flags=0
-stroke 244,278 224x76 black width=3 radius=12 corners=15
-text_box 252,284 83x64 "6" font=title align=centre lines=1 flags=0
-fill_round 342,297 14x14 black radius=7 corners=15
-fill_round 366,297 14x14 black radius=7 corners=15
-fill_round 390,297 14x14 black radius=7 corners=15
-fill_round 414,297 14x14 black radius=7 corners=15
-fill_round 438,297 14x14 black radius=7 corners=15
-fill_round 390,321 14x14 black radius=7 corners=15
-stroke 244,194 224x76 black width=3 radius=12 corners=15
-text_box 252,200 83x64 "6" font=title align=centre lines=1 flags=0
-fill_round 342,213 14x14 black radius=7 corners=15
-fill_round 366,213 14x14 black radius=7 corners=15
-fill_round 390,213 14x14 black radius=7 corners=15
-fill_round 414,213 14x14 black radius=7 corners=15
-fill_round 438,213 14x14 black radius=7 corners=15
-fill_round 390,237 14x14 black radius=7 corners=15
-stroke 12,100 456x86 black width=4 radius=16 corners=15
-text_box 20,106 220x74 "DEVICE" font=body align=centre lines=1 flags=0
-text_box 240,106 220x74 "2" font=title align=centre lines=1 flags=0
-button_hints "Menu\nSow\nPrev\nNext"
-refresh
-clear
-text_box 0,12 480x28 "MANCALA" font=title align=centre lines=1 flags=0
-fill_round 24,241 432x48 light-grey radius=12 corners=15
-stroke 24,241 432x48 black width=3 radius=12 corners=15
-text_box 24,241 432x48 "CONTINUE" font=body align=centre lines=1 flags=1
-stroke 24,303 432x48 black width=2 radius=12 corners=15
-text_box 24,303 432x48 "NEW GAME" font=body align=centre lines=1 flags=1
-stroke 24,365 432x48 black width=2 radius=12 corners=15
-text_box 24,365 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-stroke 24,427 432x48 black width=2 radius=12 corners=15
-text_box 24,427 432x48 "FIRST: YOU" font=body align=centre lines=1 flags=1
-stroke 24,489 432x48 black width=2 radius=12 corners=15
-text_box 24,489 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,551 432x48 black width=2 radius=12 corners=15
-text_box 24,551 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "MANCALA" font=title align=centre lines=1 flags=0
+fill_round 24,192 432x68 light-grey radius=12 corners=15
+stroke 24,192 432x68 black width=3 radius=12 corners=15
+text_box 24,192 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,274 432x68 black width=2 radius=12 corners=15
+text_box 24,274 432x68 "NEW GAME" font=body align=centre lines=1 flags=1
+stroke 24,356 432x68 black width=2 radius=12 corners=15
+text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "FIRST: YOU" font=body align=centre lines=1 flags=1
+stroke 24,520 432x68 black width=2 radius=12 corners=15
+text_box 24,520 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,602 432x68 black width=2 radius=12 corners=15
+text_box 24,602 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "MANCALA" font=title align=centre lines=1 flags=0
-text_box 0,48 480x44 "PLAYER 1: TAP A PIT" font=body align=centre lines=2 flags=0
-stroke 12,194 224x76 black width=3 radius=12 corners=15
-text_box 20,200 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,225 14x14 black radius=7 corners=15
-fill_round 146,225 14x14 black radius=7 corners=15
-fill_round 170,225 14x14 black radius=7 corners=15
-fill_round 194,225 14x14 black radius=7 corners=15
-stroke 12,278 224x76 black width=3 radius=12 corners=15
-text_box 20,284 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,309 14x14 black radius=7 corners=15
-fill_round 146,309 14x14 black radius=7 corners=15
-fill_round 170,309 14x14 black radius=7 corners=15
-fill_round 194,309 14x14 black radius=7 corners=15
-stroke 12,362 224x76 black width=3 radius=12 corners=15
-text_box 20,368 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,393 14x14 black radius=7 corners=15
-fill_round 146,393 14x14 black radius=7 corners=15
-fill_round 170,393 14x14 black radius=7 corners=15
-fill_round 194,393 14x14 black radius=7 corners=15
-stroke 12,446 224x76 black width=3 radius=12 corners=15
-text_box 20,452 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,477 14x14 black radius=7 corners=15
-fill_round 146,477 14x14 black radius=7 corners=15
-fill_round 170,477 14x14 black radius=7 corners=15
-fill_round 194,477 14x14 black radius=7 corners=15
-stroke 12,530 224x76 black width=3 radius=12 corners=15
-text_box 20,536 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,561 14x14 black radius=7 corners=15
-fill_round 146,561 14x14 black radius=7 corners=15
-fill_round 170,561 14x14 black radius=7 corners=15
-fill_round 194,561 14x14 black radius=7 corners=15
-stroke 12,614 224x76 black width=3 radius=12 corners=15
-text_box 20,620 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,645 14x14 black radius=7 corners=15
-fill_round 146,645 14x14 black radius=7 corners=15
-fill_round 170,645 14x14 black radius=7 corners=15
-fill_round 194,645 14x14 black radius=7 corners=15
-stroke 12,702 456x86 black width=4 radius=16 corners=15
-text_box 20,708 220x74 "PLAYER 1" font=body align=centre lines=1 flags=0
-text_box 240,708 220x74 "0" font=title align=centre lines=1 flags=0
-stroke 244,614 224x76 black width=3 radius=12 corners=15
-text_box 252,620 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,645 14x14 black radius=7 corners=15
-fill_round 378,645 14x14 black radius=7 corners=15
-fill_round 402,645 14x14 black radius=7 corners=15
-fill_round 426,645 14x14 black radius=7 corners=15
-stroke 244,530 224x76 black width=3 radius=12 corners=15
-text_box 252,536 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,561 14x14 black radius=7 corners=15
-fill_round 378,561 14x14 black radius=7 corners=15
-fill_round 402,561 14x14 black radius=7 corners=15
-fill_round 426,561 14x14 black radius=7 corners=15
-stroke 244,446 224x76 black width=3 radius=12 corners=15
-text_box 252,452 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,477 14x14 black radius=7 corners=15
-fill_round 378,477 14x14 black radius=7 corners=15
-fill_round 402,477 14x14 black radius=7 corners=15
-fill_round 426,477 14x14 black radius=7 corners=15
-stroke 244,362 224x76 black width=3 radius=12 corners=15
-text_box 252,368 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,393 14x14 black radius=7 corners=15
-fill_round 378,393 14x14 black radius=7 corners=15
-fill_round 402,393 14x14 black radius=7 corners=15
-fill_round 426,393 14x14 black radius=7 corners=15
-stroke 244,278 224x76 black width=3 radius=12 corners=15
-text_box 252,284 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,309 14x14 black radius=7 corners=15
-fill_round 378,309 14x14 black radius=7 corners=15
-fill_round 402,309 14x14 black radius=7 corners=15
-fill_round 426,309 14x14 black radius=7 corners=15
-stroke 244,194 224x76 black width=3 radius=12 corners=15
-text_box 252,200 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,225 14x14 black radius=7 corners=15
-fill_round 378,225 14x14 black radius=7 corners=15
-fill_round 402,225 14x14 black radius=7 corners=15
-fill_round 426,225 14x14 black radius=7 corners=15
-stroke 12,100 456x86 black width=4 radius=16 corners=15
-text_box 20,106 220x74 "PLAYER 2" font=body align=centre lines=1 flags=0
-text_box 240,106 220x74 "0" font=title align=centre lines=1 flags=0
+text_box 0,12 480x51 "MANCALA" font=title align=centre lines=1 flags=0
+text_box 0,71 480x84 "PLAYER 1: TAP A PIT" font=body align=centre lines=2 flags=0
+stroke 12,249 224x68 black width=3 radius=12 corners=15
+text_box 20,255 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 122,276 14x14 black radius=7 corners=15
+fill_round 146,276 14x14 black radius=7 corners=15
+fill_round 170,276 14x14 black radius=7 corners=15
+fill_round 194,276 14x14 black radius=7 corners=15
+stroke 12,325 224x68 black width=3 radius=12 corners=15
+text_box 20,331 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 122,352 14x14 black radius=7 corners=15
+fill_round 146,352 14x14 black radius=7 corners=15
+fill_round 170,352 14x14 black radius=7 corners=15
+fill_round 194,352 14x14 black radius=7 corners=15
+stroke 12,401 224x68 black width=3 radius=12 corners=15
+text_box 20,407 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 122,428 14x14 black radius=7 corners=15
+fill_round 146,428 14x14 black radius=7 corners=15
+fill_round 170,428 14x14 black radius=7 corners=15
+fill_round 194,428 14x14 black radius=7 corners=15
+stroke 12,477 224x68 black width=3 radius=12 corners=15
+text_box 20,483 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 122,504 14x14 black radius=7 corners=15
+fill_round 146,504 14x14 black radius=7 corners=15
+fill_round 170,504 14x14 black radius=7 corners=15
+fill_round 194,504 14x14 black radius=7 corners=15
+stroke 12,553 224x68 black width=3 radius=12 corners=15
+text_box 20,559 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 122,580 14x14 black radius=7 corners=15
+fill_round 146,580 14x14 black radius=7 corners=15
+fill_round 170,580 14x14 black radius=7 corners=15
+fill_round 194,580 14x14 black radius=7 corners=15
+stroke 12,629 224x68 black width=3 radius=12 corners=15
+text_box 20,635 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 122,656 14x14 black radius=7 corners=15
+fill_round 146,656 14x14 black radius=7 corners=15
+fill_round 170,656 14x14 black radius=7 corners=15
+fill_round 194,656 14x14 black radius=7 corners=15
+stroke 12,710 456x78 black width=4 radius=16 corners=15
+text_box 20,716 220x66 "PLAYER 1" font=body align=centre lines=1 flags=0
+text_box 240,716 220x66 "0" font=title align=centre lines=1 flags=0
+stroke 244,629 224x68 black width=3 radius=12 corners=15
+text_box 252,635 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 354,656 14x14 black radius=7 corners=15
+fill_round 378,656 14x14 black radius=7 corners=15
+fill_round 402,656 14x14 black radius=7 corners=15
+fill_round 426,656 14x14 black radius=7 corners=15
+stroke 244,553 224x68 black width=3 radius=12 corners=15
+text_box 252,559 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 354,580 14x14 black radius=7 corners=15
+fill_round 378,580 14x14 black radius=7 corners=15
+fill_round 402,580 14x14 black radius=7 corners=15
+fill_round 426,580 14x14 black radius=7 corners=15
+stroke 244,477 224x68 black width=3 radius=12 corners=15
+text_box 252,483 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 354,504 14x14 black radius=7 corners=15
+fill_round 378,504 14x14 black radius=7 corners=15
+fill_round 402,504 14x14 black radius=7 corners=15
+fill_round 426,504 14x14 black radius=7 corners=15
+stroke 244,401 224x68 black width=3 radius=12 corners=15
+text_box 252,407 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 354,428 14x14 black radius=7 corners=15
+fill_round 378,428 14x14 black radius=7 corners=15
+fill_round 402,428 14x14 black radius=7 corners=15
+fill_round 426,428 14x14 black radius=7 corners=15
+stroke 244,325 224x68 black width=3 radius=12 corners=15
+text_box 252,331 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 354,352 14x14 black radius=7 corners=15
+fill_round 378,352 14x14 black radius=7 corners=15
+fill_round 402,352 14x14 black radius=7 corners=15
+fill_round 426,352 14x14 black radius=7 corners=15
+stroke 244,249 224x68 black width=3 radius=12 corners=15
+text_box 252,255 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 354,276 14x14 black radius=7 corners=15
+fill_round 378,276 14x14 black radius=7 corners=15
+fill_round 402,276 14x14 black radius=7 corners=15
+fill_round 426,276 14x14 black radius=7 corners=15
+stroke 12,163 456x78 black width=4 radius=16 corners=15
+text_box 20,169 220x66 "PLAYER 2" font=body align=centre lines=1 flags=0
+text_box 240,169 220x66 "0" font=title align=centre lines=1 flags=0
 button_hints "Menu\nSow\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "MANCALA" font=title align=centre lines=1 flags=0
-text_box 0,48 480x44 "PLAYER 2: TAP A PIT" font=body align=centre lines=2 flags=0
-stroke 244,614 224x76 black width=3 radius=12 corners=15
-text_box 252,620 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,645 14x14 black radius=7 corners=15
-fill_round 378,645 14x14 black radius=7 corners=15
-fill_round 402,645 14x14 black radius=7 corners=15
-fill_round 426,645 14x14 black radius=7 corners=15
-stroke 244,530 224x76 black width=3 radius=12 corners=15
-text_box 252,536 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,561 14x14 black radius=7 corners=15
-fill_round 378,561 14x14 black radius=7 corners=15
-fill_round 402,561 14x14 black radius=7 corners=15
-fill_round 426,561 14x14 black radius=7 corners=15
-stroke 244,446 224x76 black width=3 radius=12 corners=15
-text_box 252,452 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,477 14x14 black radius=7 corners=15
-fill_round 378,477 14x14 black radius=7 corners=15
-fill_round 402,477 14x14 black radius=7 corners=15
-fill_round 426,477 14x14 black radius=7 corners=15
-stroke 244,362 224x76 black width=3 radius=12 corners=15
-text_box 252,368 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 354,393 14x14 black radius=7 corners=15
-fill_round 378,393 14x14 black radius=7 corners=15
-fill_round 402,393 14x14 black radius=7 corners=15
-fill_round 426,393 14x14 black radius=7 corners=15
-stroke 244,278 224x76 black width=3 radius=12 corners=15
-text_box 252,284 83x64 "0" font=title align=centre lines=1 flags=0
-stroke 244,194 224x76 black width=3 radius=12 corners=15
-text_box 252,200 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 342,225 14x14 black radius=7 corners=15
-fill_round 366,225 14x14 black radius=7 corners=15
-fill_round 390,225 14x14 black radius=7 corners=15
-fill_round 414,225 14x14 black radius=7 corners=15
-fill_round 438,225 14x14 black radius=7 corners=15
-stroke 12,100 456x86 black width=4 radius=16 corners=15
-text_box 20,106 220x74 "PLAYER 1" font=body align=centre lines=1 flags=0
-text_box 240,106 220x74 "1" font=title align=centre lines=1 flags=0
-stroke 12,194 224x76 black width=3 radius=12 corners=15
-text_box 20,200 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 110,225 14x14 black radius=7 corners=15
-fill_round 134,225 14x14 black radius=7 corners=15
-fill_round 158,225 14x14 black radius=7 corners=15
-fill_round 182,225 14x14 black radius=7 corners=15
-fill_round 206,225 14x14 black radius=7 corners=15
-stroke 12,278 224x76 black width=3 radius=12 corners=15
-line 20,286 -> 39,286 width=4 black
-line 20,286 -> 20,305 width=4 black
-line 228,286 -> 209,286 width=4 black
-line 228,286 -> 228,305 width=4 black
-line 20,346 -> 39,346 width=4 black
-line 20,346 -> 20,327 width=4 black
-line 228,346 -> 209,346 width=4 black
-line 228,346 -> 228,327 width=4 black
-text_box 20,284 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 110,309 14x14 black radius=7 corners=15
-fill_round 134,309 14x14 black radius=7 corners=15
-fill_round 158,309 14x14 black radius=7 corners=15
-fill_round 182,309 14x14 black radius=7 corners=15
-fill_round 206,309 14x14 black radius=7 corners=15
-stroke 12,362 224x76 black width=3 radius=12 corners=15
-text_box 20,368 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,393 14x14 black radius=7 corners=15
-fill_round 146,393 14x14 black radius=7 corners=15
-fill_round 170,393 14x14 black radius=7 corners=15
-fill_round 194,393 14x14 black radius=7 corners=15
-stroke 12,446 224x76 black width=3 radius=12 corners=15
-text_box 20,452 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,477 14x14 black radius=7 corners=15
-fill_round 146,477 14x14 black radius=7 corners=15
-fill_round 170,477 14x14 black radius=7 corners=15
-fill_round 194,477 14x14 black radius=7 corners=15
-stroke 12,530 224x76 black width=3 radius=12 corners=15
-text_box 20,536 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,561 14x14 black radius=7 corners=15
-fill_round 146,561 14x14 black radius=7 corners=15
-fill_round 170,561 14x14 black radius=7 corners=15
-fill_round 194,561 14x14 black radius=7 corners=15
-stroke 12,614 224x76 black width=3 radius=12 corners=15
-text_box 20,620 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,645 14x14 black radius=7 corners=15
-fill_round 146,645 14x14 black radius=7 corners=15
-fill_round 170,645 14x14 black radius=7 corners=15
-fill_round 194,645 14x14 black radius=7 corners=15
-stroke 12,702 456x86 black width=4 radius=16 corners=15
-text_box 20,708 220x74 "PLAYER 2" font=body align=centre lines=1 flags=0
-text_box 240,708 220x74 "0" font=title align=centre lines=1 flags=0
+text_box 0,12 480x51 "MANCALA" font=title align=centre lines=1 flags=0
+text_box 0,71 480x84 "PLAYER 2: TAP A PIT" font=body align=centre lines=2 flags=0
+stroke 244,629 224x68 black width=3 radius=12 corners=15
+text_box 252,635 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 354,656 14x14 black radius=7 corners=15
+fill_round 378,656 14x14 black radius=7 corners=15
+fill_round 402,656 14x14 black radius=7 corners=15
+fill_round 426,656 14x14 black radius=7 corners=15
+stroke 244,553 224x68 black width=3 radius=12 corners=15
+text_box 252,559 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 354,580 14x14 black radius=7 corners=15
+fill_round 378,580 14x14 black radius=7 corners=15
+fill_round 402,580 14x14 black radius=7 corners=15
+fill_round 426,580 14x14 black radius=7 corners=15
+stroke 244,477 224x68 black width=3 radius=12 corners=15
+text_box 252,483 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 354,504 14x14 black radius=7 corners=15
+fill_round 378,504 14x14 black radius=7 corners=15
+fill_round 402,504 14x14 black radius=7 corners=15
+fill_round 426,504 14x14 black radius=7 corners=15
+stroke 244,401 224x68 black width=3 radius=12 corners=15
+text_box 252,407 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 354,428 14x14 black radius=7 corners=15
+fill_round 378,428 14x14 black radius=7 corners=15
+fill_round 402,428 14x14 black radius=7 corners=15
+fill_round 426,428 14x14 black radius=7 corners=15
+stroke 244,325 224x68 black width=3 radius=12 corners=15
+text_box 252,331 83x56 "0" font=title align=centre lines=1 flags=0
+stroke 244,249 224x68 black width=3 radius=12 corners=15
+text_box 252,255 83x56 "5" font=title align=centre lines=1 flags=0
+fill_round 342,276 14x14 black radius=7 corners=15
+fill_round 366,276 14x14 black radius=7 corners=15
+fill_round 390,276 14x14 black radius=7 corners=15
+fill_round 414,276 14x14 black radius=7 corners=15
+fill_round 438,276 14x14 black radius=7 corners=15
+stroke 12,163 456x78 black width=4 radius=16 corners=15
+text_box 20,169 220x66 "PLAYER 1" font=body align=centre lines=1 flags=0
+text_box 240,169 220x66 "1" font=title align=centre lines=1 flags=0
+stroke 12,249 224x68 black width=3 radius=12 corners=15
+text_box 20,255 83x56 "5" font=title align=centre lines=1 flags=0
+fill_round 110,276 14x14 black radius=7 corners=15
+fill_round 134,276 14x14 black radius=7 corners=15
+fill_round 158,276 14x14 black radius=7 corners=15
+fill_round 182,276 14x14 black radius=7 corners=15
+fill_round 206,276 14x14 black radius=7 corners=15
+stroke 12,325 224x68 black width=3 radius=12 corners=15
+line 20,333 -> 37,333 width=4 black
+line 20,333 -> 20,350 width=4 black
+line 228,333 -> 211,333 width=4 black
+line 228,333 -> 228,350 width=4 black
+line 20,385 -> 37,385 width=4 black
+line 20,385 -> 20,368 width=4 black
+line 228,385 -> 211,385 width=4 black
+line 228,385 -> 228,368 width=4 black
+text_box 20,331 83x56 "5" font=title align=centre lines=1 flags=0
+fill_round 110,352 14x14 black radius=7 corners=15
+fill_round 134,352 14x14 black radius=7 corners=15
+fill_round 158,352 14x14 black radius=7 corners=15
+fill_round 182,352 14x14 black radius=7 corners=15
+fill_round 206,352 14x14 black radius=7 corners=15
+stroke 12,401 224x68 black width=3 radius=12 corners=15
+text_box 20,407 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 122,428 14x14 black radius=7 corners=15
+fill_round 146,428 14x14 black radius=7 corners=15
+fill_round 170,428 14x14 black radius=7 corners=15
+fill_round 194,428 14x14 black radius=7 corners=15
+stroke 12,477 224x68 black width=3 radius=12 corners=15
+text_box 20,483 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 122,504 14x14 black radius=7 corners=15
+fill_round 146,504 14x14 black radius=7 corners=15
+fill_round 170,504 14x14 black radius=7 corners=15
+fill_round 194,504 14x14 black radius=7 corners=15
+stroke 12,553 224x68 black width=3 radius=12 corners=15
+text_box 20,559 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 122,580 14x14 black radius=7 corners=15
+fill_round 146,580 14x14 black radius=7 corners=15
+fill_round 170,580 14x14 black radius=7 corners=15
+fill_round 194,580 14x14 black radius=7 corners=15
+stroke 12,629 224x68 black width=3 radius=12 corners=15
+text_box 20,635 83x56 "4" font=title align=centre lines=1 flags=0
+fill_round 122,656 14x14 black radius=7 corners=15
+fill_round 146,656 14x14 black radius=7 corners=15
+fill_round 170,656 14x14 black radius=7 corners=15
+fill_round 194,656 14x14 black radius=7 corners=15
+stroke 12,710 456x78 black width=4 radius=16 corners=15
+text_box 20,716 220x66 "PLAYER 2" font=body align=centre lines=1 flags=0
+text_box 240,716 220x66 "0" font=title align=centre lines=1 flags=0
 button_hints "Menu\nSow\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "MANCALA" font=title align=centre lines=1 flags=0
-text_box 0,48 480x44 "PLAYER 1: TAP A PIT" font=body align=centre lines=2 flags=0
-stroke 12,194 224x76 black width=3 radius=12 corners=15
-text_box 20,200 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,225 14x14 black radius=7 corners=15
-fill_round 146,225 14x14 black radius=7 corners=15
-fill_round 170,225 14x14 black radius=7 corners=15
-fill_round 194,225 14x14 black radius=7 corners=15
-stroke 12,278 224x76 black width=3 radius=12 corners=15
-text_box 20,284 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,309 14x14 black radius=7 corners=15
-fill_round 146,309 14x14 black radius=7 corners=15
-fill_round 170,309 14x14 black radius=7 corners=15
-fill_round 194,309 14x14 black radius=7 corners=15
-stroke 12,362 224x76 black width=3 radius=12 corners=15
-text_box 20,368 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,393 14x14 black radius=7 corners=15
-fill_round 146,393 14x14 black radius=7 corners=15
-fill_round 170,393 14x14 black radius=7 corners=15
-fill_round 194,393 14x14 black radius=7 corners=15
-stroke 12,446 224x76 black width=3 radius=12 corners=15
-text_box 20,452 83x64 "4" font=title align=centre lines=1 flags=0
-fill_round 122,477 14x14 black radius=7 corners=15
-fill_round 146,477 14x14 black radius=7 corners=15
-fill_round 170,477 14x14 black radius=7 corners=15
-fill_round 194,477 14x14 black radius=7 corners=15
-stroke 12,530 224x76 black width=3 radius=12 corners=15
-text_box 20,536 83x64 "0" font=title align=centre lines=1 flags=0
-stroke 12,614 224x76 black width=3 radius=12 corners=15
-text_box 20,620 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 110,645 14x14 black radius=7 corners=15
-fill_round 134,645 14x14 black radius=7 corners=15
-fill_round 158,645 14x14 black radius=7 corners=15
-fill_round 182,645 14x14 black radius=7 corners=15
-fill_round 206,645 14x14 black radius=7 corners=15
-stroke 12,702 456x86 black width=4 radius=16 corners=15
-text_box 20,708 220x74 "PLAYER 1" font=body align=centre lines=1 flags=0
-text_box 240,708 220x74 "1" font=title align=centre lines=1 flags=0
-stroke 244,614 224x76 black width=3 radius=12 corners=15
-text_box 252,620 83x64 "0" font=title align=centre lines=1 flags=0
-stroke 244,530 224x76 black width=3 radius=12 corners=15
-text_box 252,536 83x64 "6" font=title align=centre lines=1 flags=0
-fill_round 342,549 14x14 black radius=7 corners=15
-fill_round 366,549 14x14 black radius=7 corners=15
-fill_round 390,549 14x14 black radius=7 corners=15
-fill_round 414,549 14x14 black radius=7 corners=15
-fill_round 438,549 14x14 black radius=7 corners=15
-fill_round 390,573 14x14 black radius=7 corners=15
-stroke 244,446 224x76 black width=3 radius=12 corners=15
-text_box 252,452 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 342,477 14x14 black radius=7 corners=15
-fill_round 366,477 14x14 black radius=7 corners=15
-fill_round 390,477 14x14 black radius=7 corners=15
-fill_round 414,477 14x14 black radius=7 corners=15
-fill_round 438,477 14x14 black radius=7 corners=15
-stroke 244,362 224x76 black width=3 radius=12 corners=15
-text_box 252,368 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 342,393 14x14 black radius=7 corners=15
-fill_round 366,393 14x14 black radius=7 corners=15
-fill_round 390,393 14x14 black radius=7 corners=15
-fill_round 414,393 14x14 black radius=7 corners=15
-fill_round 438,393 14x14 black radius=7 corners=15
-stroke 244,278 224x76 black width=3 radius=12 corners=15
-text_box 252,284 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 342,309 14x14 black radius=7 corners=15
-fill_round 366,309 14x14 black radius=7 corners=15
-fill_round 390,309 14x14 black radius=7 corners=15
-fill_round 414,309 14x14 black radius=7 corners=15
-fill_round 438,309 14x14 black radius=7 corners=15
-stroke 244,194 224x76 black width=3 radius=12 corners=15
-line 252,202 -> 271,202 width=4 black
-line 252,202 -> 252,221 width=4 black
-line 460,202 -> 441,202 width=4 black
-line 460,202 -> 460,221 width=4 black
-line 252,262 -> 271,262 width=4 black
-line 252,262 -> 252,243 width=4 black
-line 460,262 -> 441,262 width=4 black
-line 460,262 -> 460,243 width=4 black
-text_box 252,200 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 342,225 14x14 black radius=7 corners=15
-fill_round 366,225 14x14 black radius=7 corners=15
-fill_round 390,225 14x14 black radius=7 corners=15
-fill_round 414,225 14x14 black radius=7 corners=15
-fill_round 438,225 14x14 black radius=7 corners=15
-stroke 12,100 456x86 black width=4 radius=16 corners=15
-text_box 20,106 220x74 "PLAYER 2" font=body align=centre lines=1 flags=0
-text_box 240,106 220x74 "0" font=title align=centre lines=1 flags=0
-button_hints "Menu\nSow\nPrev\nNext"
-refresh
-clear
-text_box 0,12 480x28 "MANCALA" font=title align=centre lines=1 flags=0
-text_box 0,48 480x44 "P1 TOOK 7. PLAYER 2 TO MOVE" font=body align=centre lines=2 flags=0
-stroke 244,614 224x76 black width=3 radius=12 corners=15
-text_box 252,620 83x64 "0" font=title align=centre lines=1 flags=0
-stroke 244,530 224x76 black width=3 radius=12 corners=15
-text_box 252,536 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 342,561 14x14 black radius=7 corners=15
-fill_round 366,561 14x14 black radius=7 corners=15
-fill_round 390,561 14x14 black radius=7 corners=15
-fill_round 414,561 14x14 black radius=7 corners=15
-fill_round 438,561 14x14 black radius=7 corners=15
-stroke 244,446 224x76 black width=3 radius=12 corners=15
-text_box 252,452 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 342,477 14x14 black radius=7 corners=15
-fill_round 366,477 14x14 black radius=7 corners=15
-fill_round 390,477 14x14 black radius=7 corners=15
-fill_round 414,477 14x14 black radius=7 corners=15
-fill_round 438,477 14x14 black radius=7 corners=15
-stroke 244,362 224x76 black width=3 radius=12 corners=15
-text_box 252,368 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 342,393 14x14 black radius=7 corners=15
-fill_round 366,393 14x14 black radius=7 corners=15
-fill_round 390,393 14x14 black radius=7 corners=15
-fill_round 414,393 14x14 black radius=7 corners=15
-fill_round 438,393 14x14 black radius=7 corners=15
-stroke 244,278 224x76 black width=3 radius=12 corners=15
-line 252,286 -> 271,286 width=4 black
-line 252,286 -> 252,305 width=4 black
-line 460,286 -> 441,286 width=4 black
-line 460,286 -> 460,305 width=4 black
-line 252,346 -> 271,346 width=4 black
-line 252,346 -> 252,327 width=4 black
-line 460,346 -> 441,346 width=4 black
-line 460,346 -> 460,327 width=4 black
-text_box 252,284 83x64 "0" font=title align=centre lines=1 flags=0
-stroke 244,194 224x76 black width=3 radius=12 corners=15
-text_box 252,200 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 342,225 14x14 black radius=7 corners=15
-fill_round 366,225 14x14 black radius=7 corners=15
-fill_round 390,225 14x14 black radius=7 corners=15
-fill_round 414,225 14x14 black radius=7 corners=15
-fill_round 438,225 14x14 black radius=7 corners=15
-stroke 12,100 456x86 black width=4 radius=16 corners=15
-text_box 20,106 220x74 "PLAYER 1" font=body align=centre lines=1 flags=0
-text_box 240,106 220x74 "8" font=title align=centre lines=1 flags=0
-stroke 12,194 224x76 black width=3 radius=12 corners=15
-text_box 20,200 83x64 "0" font=title align=centre lines=1 flags=0
-stroke 12,278 224x76 black width=3 radius=12 corners=15
-text_box 20,284 83x64 "0" font=title align=centre lines=1 flags=0
-stroke 12,362 224x76 black width=3 radius=12 corners=15
-text_box 20,368 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 110,393 14x14 black radius=7 corners=15
-fill_round 134,393 14x14 black radius=7 corners=15
-fill_round 158,393 14x14 black radius=7 corners=15
-fill_round 182,393 14x14 black radius=7 corners=15
-fill_round 206,393 14x14 black radius=7 corners=15
-stroke 12,446 224x76 black width=3 radius=12 corners=15
-text_box 20,452 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 110,477 14x14 black radius=7 corners=15
-fill_round 134,477 14x14 black radius=7 corners=15
-fill_round 158,477 14x14 black radius=7 corners=15
-fill_round 182,477 14x14 black radius=7 corners=15
-fill_round 206,477 14x14 black radius=7 corners=15
-stroke 12,530 224x76 black width=3 radius=12 corners=15
-text_box 20,536 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 110,561 14x14 black radius=7 corners=15
-fill_round 134,561 14x14 black radius=7 corners=15
-fill_round 158,561 14x14 black radius=7 corners=15
-fill_round 182,561 14x14 black radius=7 corners=15
-fill_round 206,561 14x14 black radius=7 corners=15
-stroke 12,614 224x76 black width=3 radius=12 corners=15
-text_box 20,620 83x64 "5" font=title align=centre lines=1 flags=0
-fill_round 110,645 14x14 black radius=7 corners=15
-fill_round 134,645 14x14 black radius=7 corners=15
-fill_round 158,645 14x14 black radius=7 corners=15
-fill_round 182,645 14x14 black radius=7 corners=15
-fill_round 206,645 14x14 black radius=7 corners=15
-stroke 12,702 456x86 black width=4 radius=16 corners=15
-text_box 20,708 220x74 "PLAYER 2" font=body align=centre lines=1 flags=0
-text_box 240,708 220x74 "0" font=title align=centre lines=1 flags=0
-button_hints "Menu\nSow\nPrev\nNext"
-refresh
-clear
-text_box 0,12 480x28 "MANCALA" font=title align=centre lines=1 flags=0
-stroke 24,241 432x48 black width=2 radius=12 corners=15
-text_box 24,241 432x48 "CONTINUE" font=body align=centre lines=1 flags=1
-stroke 24,303 432x48 black width=2 radius=12 corners=15
-text_box 24,303 432x48 "NEW GAME" font=body align=centre lines=1 flags=1
-fill_round 24,365 432x48 light-grey radius=12 corners=15
-stroke 24,365 432x48 black width=3 radius=12 corners=15
-text_box 24,365 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-stroke 24,427 432x48 black width=2 radius=12 corners=15
-text_box 24,427 432x48 "FIRST: YOU" font=body align=centre lines=1 flags=1
-stroke 24,489 432x48 black width=2 radius=12 corners=15
-text_box 24,489 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,551 432x48 black width=2 radius=12 corners=15
-text_box 24,551 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "MANCALA" font=title align=centre lines=1 flags=0
+stroke 24,192 432x68 black width=2 radius=12 corners=15
+text_box 24,192 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
+stroke 24,274 432x68 black width=2 radius=12 corners=15
+text_box 24,274 432x68 "NEW GAME" font=body align=centre lines=1 flags=1
+fill_round 24,356 432x68 light-grey radius=12 corners=15
+stroke 24,356 432x68 black width=3 radius=12 corners=15
+text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "FIRST: YOU" font=body align=centre lines=1 flags=1
+stroke 24,520 432x68 black width=2 radius=12 corners=15
+text_box 24,520 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,602 432x68 black width=2 radius=12 corners=15
+text_box 24,602 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,64 432x674 "EACH SIDE HAS SIX PITS AND A STORE. YOUR PITS ARE THE ONES NEAREST YOU, AND YOUR STORE IS AT THE END OF THEM. TAP ONE OF YOUR PITS. ITS SEEDS ARE SOWN ONE AT A TIME INTO THE NEXT PITS, GOING ROUND THE BOARD: INTO YOUR STORE, BUT NEVER INTO THE OTHER ONE. THE NUMBER IN A PIT IS HOW MANY SEEDS IT HAS, AND SMALL SEEDS ARE SHOWN AS DOTS UP TO FIFTEEN." font=body align=centre lines=12 flags=0
-text_box 0,752 480x14 "1 / 2" font=small align=centre lines=1 flags=0
-button_hints "Menu\nNext\nBack\nNext"
+text_box 0,12 480x51 "MANCALA" font=title align=centre lines=1 flags=0
+stroke 24,192 432x68 black width=2 radius=12 corners=15
+text_box 24,192 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
+stroke 24,274 432x68 black width=2 radius=12 corners=15
+text_box 24,274 432x68 "NEW GAME" font=body align=centre lines=1 flags=1
+stroke 24,356 432x68 black width=2 radius=12 corners=15
+text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "FIRST: YOU" font=body align=centre lines=1 flags=1
+fill_round 24,520 432x68 light-grey radius=12 corners=15
+stroke 24,520 432x68 black width=3 radius=12 corners=15
+text_box 24,520 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
+stroke 24,602 432x68 black width=2 radius=12 corners=15
+text_box 24,602 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,64 432x674 "IF YOUR LAST SEED LANDS IN YOUR STORE, YOU GO AGAIN. IF IT LANDS IN AN EMPTY PIT OF YOURS, YOU TAKE IT AND EVERY SEED IN THE PIT ACROSS, INTO YOUR STORE. WHEN ONE SIDE HAS NO SEEDS LEFT, THE GAME ENDS AND THE OTHER SIDE KEEPS ITS OWN. THE MOST SEEDS IN A STORE WINS. WITH THE BUTTONS: PREV AND NEXT PICK A PIT, SELECT SOWS." font=body align=centre lines=12 flags=0
-text_box 0,752 480x14 "2 / 2" font=small align=centre lines=1 flags=0
-button_hints "Menu\nNext\nBack\nNext"
-refresh
-clear
-text_box 0,12 480x28 "MANCALA" font=title align=centre lines=1 flags=0
-stroke 24,241 432x48 black width=2 radius=12 corners=15
-text_box 24,241 432x48 "CONTINUE" font=body align=centre lines=1 flags=1
-stroke 24,303 432x48 black width=2 radius=12 corners=15
-text_box 24,303 432x48 "NEW GAME" font=body align=centre lines=1 flags=1
-stroke 24,365 432x48 black width=2 radius=12 corners=15
-text_box 24,365 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-stroke 24,427 432x48 black width=2 radius=12 corners=15
-text_box 24,427 432x48 "FIRST: YOU" font=body align=centre lines=1 flags=1
-stroke 24,489 432x48 black width=2 radius=12 corners=15
-text_box 24,489 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-fill_round 24,551 432x48 light-grey radius=12 corners=15
-stroke 24,551 432x48 black width=3 radius=12 corners=15
-text_box 24,551 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "MANCALA" font=title align=centre lines=1 flags=0
+stroke 24,192 432x68 black width=2 radius=12 corners=15
+text_box 24,192 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
+stroke 24,274 432x68 black width=2 radius=12 corners=15
+text_box 24,274 432x68 "NEW GAME" font=body align=centre lines=1 flags=1
+stroke 24,356 432x68 black width=2 radius=12 corners=15
+text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "FIRST: YOU" font=body align=centre lines=1 flags=1
+stroke 24,520 432x68 black width=2 radius=12 corners=15
+text_box 24,520 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
+fill_round 24,602 432x68 light-grey radius=12 corners=15
+stroke 24,602 432x68 black width=3 radius=12 corners=15
+text_box 24,602 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 exit 0

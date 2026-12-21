@@ -1,143 +1,143 @@
 clear
-text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
-fill_round 24,305 432x48 light-grey radius=12 corners=15
-stroke 24,305 432x48 black width=3 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,367 432x48 black width=2 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+fill_round 24,276 432x68 light-grey radius=12 corners=15
+stroke 24,276 432x68 black width=3 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
-stroke 24,305 432x48 black width=2 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,367 432x48 light-grey radius=12 corners=15
-stroke 24,367 432x48 black width=3 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+stroke 24,276 432x68 black width=2 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,358 432x68 light-grey radius=12 corners=15
+stroke 24,358 432x68 black width=3 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 1 (DARK): 0   PLAYER 2 (LIGHT): 0" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 1'S TURN" font=body align=centre lines=1 flags=3
-fill_round 37,233 16x16 black radius=8 corners=15
-fill_round 167,233 16x16 black radius=8 corners=15
-fill_round 297,233 16x16 black radius=8 corners=15
-fill_round 427,233 16x16 black radius=8 corners=15
-fill_round 37,363 16x16 black radius=8 corners=15
-fill_round 167,363 16x16 black radius=8 corners=15
-fill_round 297,363 16x16 black radius=8 corners=15
-fill_round 427,363 16x16 black radius=8 corners=15
-fill_round 37,493 16x16 black radius=8 corners=15
-fill_round 167,493 16x16 black radius=8 corners=15
-fill_round 297,493 16x16 black radius=8 corners=15
-fill_round 427,493 16x16 black radius=8 corners=15
-fill_round 37,623 16x16 black radius=8 corners=15
-fill_round 167,623 16x16 black radius=8 corners=15
-fill_round 297,623 16x16 black radius=8 corners=15
-fill_round 427,623 16x16 black radius=8 corners=15
+text_box 0,12 480x51 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 1 (DARK): 0   PLAYER 2 (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 1'S TURN" font=small align=centre lines=1 flags=3
+fill_round 37,264 16x16 black radius=8 corners=15
+fill_round 167,264 16x16 black radius=8 corners=15
+fill_round 297,264 16x16 black radius=8 corners=15
+fill_round 427,264 16x16 black radius=8 corners=15
+fill_round 37,394 16x16 black radius=8 corners=15
+fill_round 167,394 16x16 black radius=8 corners=15
+fill_round 297,394 16x16 black radius=8 corners=15
+fill_round 427,394 16x16 black radius=8 corners=15
+fill_round 37,524 16x16 black radius=8 corners=15
+fill_round 167,524 16x16 black radius=8 corners=15
+fill_round 297,524 16x16 black radius=8 corners=15
+fill_round 427,524 16x16 black radius=8 corners=15
+fill_round 37,654 16x16 black radius=8 corners=15
+fill_round 167,654 16x16 black radius=8 corners=15
+fill_round 297,654 16x16 black radius=8 corners=15
+fill_round 427,654 16x16 black radius=8 corners=15
 button_hints "Menu\nDraw\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 1 (DARK): 0   PLAYER 2 (LIGHT): 0" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 1'S TURN" font=body align=centre lines=1 flags=3
-fill_round 37,233 16x16 black radius=8 corners=15
-fill_round 167,233 16x16 black radius=8 corners=15
-fill_round 297,233 16x16 black radius=8 corners=15
-fill_round 427,233 16x16 black radius=8 corners=15
-fill_round 37,363 16x16 black radius=8 corners=15
-fill_round 167,363 16x16 black radius=8 corners=15
-fill_round 297,363 16x16 black radius=8 corners=15
-fill_round 427,363 16x16 black radius=8 corners=15
-fill_round 37,493 16x16 black radius=8 corners=15
-fill_round 167,493 16x16 black radius=8 corners=15
-fill_round 297,493 16x16 black radius=8 corners=15
-fill_round 427,493 16x16 black radius=8 corners=15
-fill_round 37,623 16x16 black radius=8 corners=15
-fill_round 167,623 16x16 black radius=8 corners=15
-fill_round 297,623 16x16 black radius=8 corners=15
-fill_round 427,623 16x16 black radius=8 corners=15
+text_box 0,12 480x51 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 1 (DARK): 0   PLAYER 2 (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 1'S TURN" font=small align=centre lines=1 flags=3
+fill_round 37,264 16x16 black radius=8 corners=15
+fill_round 167,264 16x16 black radius=8 corners=15
+fill_round 297,264 16x16 black radius=8 corners=15
+fill_round 427,264 16x16 black radius=8 corners=15
+fill_round 37,394 16x16 black radius=8 corners=15
+fill_round 167,394 16x16 black radius=8 corners=15
+fill_round 297,394 16x16 black radius=8 corners=15
+fill_round 427,394 16x16 black radius=8 corners=15
+fill_round 37,524 16x16 black radius=8 corners=15
+fill_round 167,524 16x16 black radius=8 corners=15
+fill_round 297,524 16x16 black radius=8 corners=15
+fill_round 427,524 16x16 black radius=8 corners=15
+fill_round 37,654 16x16 black radius=8 corners=15
+fill_round 167,654 16x16 black radius=8 corners=15
+fill_round 297,654 16x16 black radius=8 corners=15
+fill_round 427,654 16x16 black radius=8 corners=15
 button_hints "Menu\nDraw\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 1 (DARK): 0   PLAYER 2 (LIGHT): 0" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 1'S TURN" font=body align=centre lines=1 flags=3
-fill_round 37,233 16x16 black radius=8 corners=15
-fill_round 167,233 16x16 black radius=8 corners=15
-fill_round 297,233 16x16 black radius=8 corners=15
-fill_round 427,233 16x16 black radius=8 corners=15
-fill_round 37,363 16x16 black radius=8 corners=15
-fill_round 167,363 16x16 black radius=8 corners=15
-fill_round 297,363 16x16 black radius=8 corners=15
-fill_round 427,363 16x16 black radius=8 corners=15
-fill_round 37,493 16x16 black radius=8 corners=15
-fill_round 167,493 16x16 black radius=8 corners=15
-fill_round 297,493 16x16 black radius=8 corners=15
-fill_round 427,493 16x16 black radius=8 corners=15
-fill_round 37,623 16x16 black radius=8 corners=15
-fill_round 167,623 16x16 black radius=8 corners=15
-fill_round 297,623 16x16 black radius=8 corners=15
-fill_round 427,623 16x16 black radius=8 corners=15
+text_box 0,12 480x51 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 1 (DARK): 0   PLAYER 2 (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 1'S TURN" font=small align=centre lines=1 flags=3
+fill_round 37,264 16x16 black radius=8 corners=15
+fill_round 167,264 16x16 black radius=8 corners=15
+fill_round 297,264 16x16 black radius=8 corners=15
+fill_round 427,264 16x16 black radius=8 corners=15
+fill_round 37,394 16x16 black radius=8 corners=15
+fill_round 167,394 16x16 black radius=8 corners=15
+fill_round 297,394 16x16 black radius=8 corners=15
+fill_round 427,394 16x16 black radius=8 corners=15
+fill_round 37,524 16x16 black radius=8 corners=15
+fill_round 167,524 16x16 black radius=8 corners=15
+fill_round 297,524 16x16 black radius=8 corners=15
+fill_round 427,524 16x16 black radius=8 corners=15
+fill_round 37,654 16x16 black radius=8 corners=15
+fill_round 167,654 16x16 black radius=8 corners=15
+fill_round 297,654 16x16 black radius=8 corners=15
+fill_round 427,654 16x16 black radius=8 corners=15
 button_hints "Menu\nDraw\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 1 (DARK): 0   PLAYER 2 (LIGHT): 0" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 2'S TURN" font=body align=centre lines=1 flags=3
-fill 305,237 130x8 black
-fill_round 37,233 16x16 black radius=8 corners=15
-fill_round 167,233 16x16 black radius=8 corners=15
-fill_round 297,233 16x16 black radius=8 corners=15
-fill_round 427,233 16x16 black radius=8 corners=15
-fill_round 37,363 16x16 black radius=8 corners=15
-fill_round 167,363 16x16 black radius=8 corners=15
-fill_round 297,363 16x16 black radius=8 corners=15
-fill_round 427,363 16x16 black radius=8 corners=15
-fill_round 37,493 16x16 black radius=8 corners=15
-fill_round 167,493 16x16 black radius=8 corners=15
-fill_round 297,493 16x16 black radius=8 corners=15
-fill_round 427,493 16x16 black radius=8 corners=15
-fill_round 37,623 16x16 black radius=8 corners=15
-fill_round 167,623 16x16 black radius=8 corners=15
-fill_round 297,623 16x16 black radius=8 corners=15
-fill_round 427,623 16x16 black radius=8 corners=15
+text_box 0,12 480x51 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 1 (DARK): 0   PLAYER 2 (LIGHT): 0" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 2'S TURN" font=small align=centre lines=1 flags=3
+fill 305,268 130x8 black
+fill_round 37,264 16x16 black radius=8 corners=15
+fill_round 167,264 16x16 black radius=8 corners=15
+fill_round 297,264 16x16 black radius=8 corners=15
+fill_round 427,264 16x16 black radius=8 corners=15
+fill_round 37,394 16x16 black radius=8 corners=15
+fill_round 167,394 16x16 black radius=8 corners=15
+fill_round 297,394 16x16 black radius=8 corners=15
+fill_round 427,394 16x16 black radius=8 corners=15
+fill_round 37,524 16x16 black radius=8 corners=15
+fill_round 167,524 16x16 black radius=8 corners=15
+fill_round 297,524 16x16 black radius=8 corners=15
+fill_round 427,524 16x16 black radius=8 corners=15
+fill_round 37,654 16x16 black radius=8 corners=15
+fill_round 167,654 16x16 black radius=8 corners=15
+fill_round 297,654 16x16 black radius=8 corners=15
+fill_round 427,654 16x16 black radius=8 corners=15
 button_hints "Menu\nDraw\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "DOTS & BOXES" font=title align=centre lines=1 flags=0
-stroke 24,305 432x48 black width=2 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,367 432x48 light-grey radius=12 corners=15
-stroke 24,367 432x48 black width=3 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "DOTS & BOXES" font=title align=centre lines=1 flags=0
+stroke 24,276 432x68 black width=2 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,358 432x68 light-grey radius=12 corners=15
+stroke 24,358 432x68 black width=3 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 exit 0

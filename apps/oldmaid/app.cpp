@@ -217,9 +217,10 @@ void statusLine(ui::Str<96>& out) {
   const int me = viewSeat();
   if (game.lastSeat == oldmaid::kNone) {
     if (st().mode == kids::Mode::Device) {
-      out.add("TAP ONE OF THE DEVICE'S CARDS TO TAKE IT.");
+      out.add(ui::say("TAP ONE OF THE DEVICE'S CARDS TO TAKE IT.", "PICK ONE OF THE DEVICE'S CARDS TO TAKE."));
     } else {
-      out.add(kidsdeck::seatName(game.turn)).add(" GOES FIRST. TAP ONE OF THEIR CARDS.");
+      out.add(kidsdeck::seatName(game.turn)).add(kidsdeck::isYou(game.turn) ? " GO FIRST. " : " GOES FIRST. ")
+          .add(ui::say("TAP ONE OF THEIR CARDS.", "PICK ONE OF THEIR CARDS."));
     }
     return;
   }

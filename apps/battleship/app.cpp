@@ -246,7 +246,7 @@ void shotPhrase(App& a, const int shooter, char* out, const unsigned cap) {
     }
   } else {
     if (sank >= 0) {
-      s.add("THE DEVICE SANK YOUR ").add(bs::shipName(sank));
+      s.add("THEY SANK YOUR ").add(bs::shipName(sank));
     } else {
       s.add("DEVICE ").add(hit ? "HIT AT " : "MISSED AT ").add(where);
     }
@@ -288,9 +288,9 @@ void startNew(App& a, const Mode m) {
   bs::randomFleet(a.myFleet, a.seed);
   a.screen = Screen::Place;
   if (m == Mode::Pass) {
-    setReport(a, "PLAYER 1: TAP A SHIP TO MOVE IT");
+    setReport(a, ui::say("PLAYER 1: TAP A SHIP TO MOVE IT", "PLAYER 1: PICK A SHIP TO MOVE"));
   } else {
-    setReport(a, "TAP A SHIP TO MOVE IT");
+    setReport(a, ui::say("TAP A SHIP TO MOVE IT", "PICK A SHIP TO MOVE IT"));
   }
 }
 
@@ -346,12 +346,12 @@ void chooseMenu(App& a, const int row) {
 void shuffleFleet(App& a) {
   bs::randomFleet(a.myFleet, a.seed);
   a.selectedShip = -1;
-  setPlaceReport(a, "TAP A SHIP TO MOVE IT");
+  setPlaceReport(a, ui::say("TAP A SHIP TO MOVE IT", "PICK A SHIP TO MOVE IT"));
 }
 
 void selectShip(App& a, const int shipIndex) {
   a.selectedShip = shipIndex;
-  setPlaceReport(a, "TAP A CELL, OR THE SHIP TO TURN");
+  setPlaceReport(a, ui::say("TAP A CELL, OR THE SHIP TO TURN", "PICK A CELL, OR THE SHIP TO TURN"));
 }
 
 void rotateSelected(App& a) {
@@ -386,7 +386,7 @@ void moveSelected(App& a, const int cell) {
     return;
   }
   a.myFleet.ships[a.selectedShip] = candidate;
-  setPlaceReport(a, "TAP A CELL, OR IT AGAIN TO TURN");
+  setPlaceReport(a, ui::say("TAP A CELL, OR IT AGAIN TO TURN", "PICK A CELL, OR IT AGAIN TO TURN"));
 }
 
 void handlePlaceTap(App& a, const int cell) {
@@ -400,7 +400,7 @@ void handlePlaceTap(App& a, const int cell) {
     return;
   }
   if (a.selectedShip < 0) {
-    setPlaceReport(a, "TAP A SHIP TO MOVE IT");
+    setPlaceReport(a, ui::say("TAP A SHIP TO MOVE IT", "PICK A SHIP TO MOVE IT"));
     return;
   }
   moveSelected(a, cell);
@@ -431,7 +431,7 @@ void commitFleet(App& a) {
       a.selectedShip = -1;
       a.placeCursor = 0;
       bs::randomFleet(a.myFleet, a.seed);
-      setReport(a, "PLAYER 2: TAP A SHIP TO MOVE IT");
+      setReport(a, ui::say("PLAYER 2: TAP A SHIP TO MOVE IT", "PLAYER 2: PICK A SHIP TO MOVE"));
     }
   } else {
     if (!bs::place(a.game, 1, a.myFleet)) {
@@ -794,7 +794,7 @@ void drawPlay(App& a) {
     capsule.add("FIRE AT ").add(where);
     actionable = true;
   } else if (a.mode == Mode::Pass) {
-    capsule.add(viewSide == 0 ? "P1: TAP A TARGET" : "P2: TAP A TARGET");
+    capsule.add(viewSide == 0 ? "P1: PICK A TARGET" : "P2: PICK A TARGET");
   } else {
     capsule.add(buttonsOnly() ? "PICK A TARGET" : "TAP A TARGET");
   }

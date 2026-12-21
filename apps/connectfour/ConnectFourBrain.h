@@ -155,7 +155,11 @@ inline int chooseColumn(const Game& game) {
     if (!canDrop(game, column)) continue;
     Game next = game;
     drop(next, column);
-    const int score = -negamax(next, other(side), kDepth - 1, -kWinScore * 2, kWinScore * 2);
+    // CrossDeck: a column that cannot reach the best score so far is dropped as
+    // soon as that is known. One that ties it is still scored exactly, so the
+    // choice is the same as a full search of every column makes.
+    const int floor = bestColumn == kNoColumn ? -kWinScore * 2 : bestScore - 1;
+    const int score = -negamax(next, other(side), kDepth - 1, -kWinScore * 2, -floor);
     const bool better =
         bestColumn == kNoColumn || score > bestScore ||
         (score == bestScore && kLinesThrough[column] > kLinesThrough[bestColumn]) ||

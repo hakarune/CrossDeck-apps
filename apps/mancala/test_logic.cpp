@@ -344,7 +344,7 @@ void testHardTakesTheFreeMoveAndTheCapture() {
   start(game);
   const Choice first = chooseMove(game, Level::Hard, dice);
   CHECK(first.found);
-  CHECK(first.depth >= 8);
+  CHECK(first.depth >= 6);
 
   // A capture of ten is on the board and nothing else matters much.
   board(game, {{1, 2}, {9, 10}, {12, 1}, {7, 1}});

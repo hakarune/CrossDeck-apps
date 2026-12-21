@@ -11,6 +11,7 @@ hatched box (the runner does not print their pixels). Needs Pillow.
 import argparse
 import re
 import sys
+from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -29,17 +30,43 @@ def screens(lines):
             current = []
 
 
-def font_for(name):
-    size = {"small": 13, "body": 18, "title": 24}.get(name, 18)
-    for candidate in ("DejaVuSans.ttf", "arial.ttf"):
+# The reader's fonts, at its sizes: line height, then a file and size to draw it.
+FONT_DIR = Path(__file__).resolve().parents[2] / "CrossDeck/lib/EpdFont/builtinFonts/source"
+FONTS = {
+    "small": (25, "NotoSans/NotoSans-{}.ttf", 21),
+    "body": (40, "NotoSans/NotoSans-{}.ttf", 29),
+    "title": (51, "NotoSans/NotoSans-{}.ttf", 37),
+}
+
+
+def font_for(name, bold=False):
+    _, file, size = FONTS.get(name, FONTS["body"])
+    style = "Bold" if bold else "Regular"
+    for candidate in (FONT_DIR / file.format(style), "DejaVuSans.ttf", "arial.ttf"):
         try:
-            return ImageFont.truetype(candidate, size)
+            return ImageFont.truetype(str(candidate), size)
         except OSError:
             continue
     return ImageFont.load_default()
 
 
-def draw(screen, size):
+def wrap(d, text, width, font):
+    """Breaks text at spaces the way the reader does."""
+    lines = []
+    for paragraph in text.split("\\n"):
+        line = ""
+        for word in paragraph.split(" "):
+            longer = f"{line} {word}" if line else word
+            if line and d.textlength(longer, font=font) > width:
+                lines.append(line)
+                line = word
+            else:
+                line = longer
+        lines.append(line)
+    return lines
+
+
+def draw(screen, size, buttons=False):
     img = Image.new("L", size, 255)
     d = ImageDraw.Draw(img)
     for line in screen:
@@ -61,6 +88,9 @@ def draw(screen, size):
         elif word == "line":
             n = list(map(int, re.findall(NUM, line)[:5]))
             d.line([n[0], n[1], n[2], n[3]], fill=0, width=n[4] if len(n) > 4 else 1)
+        elif word == "triangle":
+            n = list(map(int, re.findall(NUM, line)[:6]))
+            d.polygon([(n[0], n[1]), (n[2], n[3]), (n[4], n[5])], fill=0)
         elif word == "bitmap" and m:
             x, y, w, h = map(int, m.groups())
             for k in range(0, w + h, 6):
@@ -69,21 +99,27 @@ def draw(screen, size):
         elif word == "text_box" and m:
             x, y, w, h = map(int, m.groups())
             text = re.search(r'"(.*)"', line).group(1)
-            font = font_for(re.search(r"font=(\w+)", line).group(1))
+            name = re.search(r"font=(\w+)", line).group(1)
             align = re.search(r"align=(\w+)", line).group(1)
             flags = int(re.search(r"flags=(\d+)", line).group(1))
-            fill = 255 if flags & 2 else 0
-            tw = d.textlength(text, font=font)
-            tx = x if align == "left" else x + w - tw if align == "right" else x + (w - tw) / 2
-            bbox = font.getbbox("Ag")
-            ty = y + (h - (bbox[3] - bbox[1])) / 2 - bbox[1]
-            d.text((tx, ty), text, font=font, fill=fill)
-        elif word == "button_hints":
+            most = int(re.search(r"lines=(\d+)", line).group(1))
+            font = font_for(name, flags & 1)
+            height = FONTS[name][0]
+            if flags & 2:
+                d.rectangle([x, y, x + w - 1, y + h - 1], fill=0)
+            rows = wrap(d, text, w, font)[: max(1, min(most, h // height))]
+            top = y + max(0, (h - height * len(rows)) // 2)
+            for row in rows:
+                tw = d.textlength(row, font=font)
+                tx = x if align == "left" else x + w - tw if align == "right" else x + (w - tw) / 2
+                d.text((tx, top + height * 0.78), row, font=font, fill=255 if flags & 2 else 0, anchor="ls")
+                top += height
+        elif word == "button_hints" and buttons:
             labels = re.search(r'"(.*)"', line).group(1).split("\\n")
-            band = 28
+            band = 40
             d.rectangle([0, size[1] - band, size[0], size[1]], fill=230)
             for i, label in enumerate(labels):
-                d.text((10 + i * size[0] / 4, size[1] - band + 6), label, font=font_for("small"), fill=0)
+                d.text((10 + i * size[0] / 4, size[1] - band + 8), label, font=font_for("small"), fill=0)
     return img
 
 
@@ -93,6 +129,7 @@ def main():
     parser.add_argument("png")
     parser.add_argument("--screen", type=int, default=-1, help="which refresh, counting from 0; default the last")
     parser.add_argument("--size", default="480x800")
+    parser.add_argument("--buttons", action="store_true", help="the output of a DECK_TOUCH=0 run: draw its hint bar")
     args = parser.parse_args()
     lines = open(args.output, encoding="utf-8").read().splitlines()
     all_screens = list(screens(lines))
@@ -100,7 +137,7 @@ def main():
         print("no screens in the output")
         return 1
     w, h = map(int, args.size.split("x"))
-    draw(all_screens[args.screen], (w, h)).save(args.png)
+    draw(all_screens[args.screen], (w, h), args.buttons).save(args.png)
     print(f"{args.png}: screen {args.screen % len(all_screens)} of {len(all_screens)}")
     return 0
 

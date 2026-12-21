@@ -12,6 +12,9 @@ namespace {
 
 const char* const kGoodNames[jp::kGoodCount] = {"DIAMOND", "GOLD", "SILVER", "CLOTH", "SPICE", "LEATHER"};
 
+// The same, short enough for the narrow boxes of the market and your hand.
+const char* const kShortNames[jp::kGoodCount] = {"DIAM", "GOLD", "SILV", "CLTH", "SPIC", "LTHR"};
+
 const char* const kHowTo[] = {
     "THE RICHER TRADER TAKES A SEAL OF EXCELLENCE. TWO SEALS WIN THE GAME, SO A MATCH IS TWO OR THREE ROUNDS.",
     "ON YOUR TURN, TAKE CARDS FROM THE MARKET OR SELL FROM YOUR HAND. TAP CARDS TO PICK THEM AND TAP THE BUTTON AT "
@@ -299,8 +302,10 @@ void drawMarketCard(const ui::Rect& box, const uint8_t card, const bool selected
       ui::frame(box, DSN_COLOR_BLACK, selected ? 3 : 2, 6);
     }
     const int lh = ui::lineHeight(DSN_FONT_SMALL);
-    ui::text(ui::Rect{box.x + 2, box.y + (box.h - lh) / 2, box.w - 4, lh}, cardName(card), DSN_FONT_SMALL,
-             DSN_ALIGN_CENTER, 1, selected ? DSN_TEXT_BOLD : 0);
+    const char* name = cardName(card);
+    if (card != jp::kCamel && !ui::textFits(name, box.w - 4, 1, DSN_FONT_SMALL, DSN_TEXT_BOLD)) name = kShortNames[card];
+    ui::text(ui::Rect{box.x + 2, box.y + (box.h - lh) / 2, box.w - 4, lh}, name, DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1,
+             selected ? DSN_TEXT_BOLD : 0);
   }
   if (cursor) ui::frame(ui::Rect{box.x - 3, box.y - 3, box.w + 6, box.h + 6}, DSN_COLOR_DARK_GRAY, 2, 8);
 }
@@ -323,7 +328,7 @@ void drawHandCounter(const ui::Rect& box, const int good, const int held, const 
   const int block = lhB + 4 + lhS;
   const int top = box.y + (box.h - block) / 2;
   ui::text(ui::Rect{box.x, top, box.w, lhB}, count.c_str(), DSN_FONT_BODY, DSN_ALIGN_CENTER, 1, DSN_TEXT_BOLD);
-  ui::text(ui::Rect{box.x + 1, top + lhB + 4, box.w - 2, lhS}, kGoodNames[good], DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1,
+  ui::text(ui::Rect{box.x + 1, top + lhB + 4, box.w - 2, lhS}, kShortNames[good], DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1,
            0);
   if (cursor) ui::frame(ui::Rect{box.x - 3, box.y - 3, box.w + 6, box.h + 6}, DSN_COLOR_DARK_GRAY, 2, 8);
 }
@@ -347,7 +352,7 @@ void drawPile(const ui::Rect& box, const int good) {
     value.add("-");
   }
   ui::text(ui::Rect{box.x, box.y + 3, box.w, lhB}, value.c_str(), DSN_FONT_BODY, DSN_ALIGN_CENTER, 1, DSN_TEXT_BOLD);
-  ui::text(ui::Rect{box.x + 1, box.y + 3 + lhB + 1, box.w - 2, lhS}, kGoodNames[good], DSN_FONT_SMALL,
+  ui::text(ui::Rect{box.x + 1, box.y + 3 + lhB + 1, box.w - 2, lhS}, kShortNames[good], DSN_FONT_SMALL,
            DSN_ALIGN_CENTER, 1, 0);
 
   const int totalPips = jp::kPileDepth[good];
@@ -406,7 +411,7 @@ void drawTheirSide(const ui::Rect& box, const int them) {
   ui::fill(box, DSN_COLOR_WHITE);
   ui::frame(box, DSN_COLOR_DARK_GRAY, 1, 6);
   ui::Str<48> label;
-  label.add(them == 0 ? "YOU" : "DEVICE").add(" ").add(game.handSize(them)).add(" CARDS ").add(game.herd[them]);
+  label.add(them == 0 ? "YOU" : "DEVICE").add(" ").add(game.handSize(them)).add(" + ").add(game.herd[them]);
   label.add(game.herd[them] == 1 ? " CAMEL" : " CAMELS");
   ui::text(ui::Rect{box.x + 4, box.y + (box.h - lhS) / 2, box.w - 8, lhS}, label.c_str(), DSN_FONT_SMALL,
            DSN_ALIGN_CENTER, 1, 0);
@@ -465,8 +470,10 @@ void layoutBoard(App& a, const ui::Rect& area) {
   y += handH + gap;
 
   const ui::Rect bottomBand{area.x, y, area.w, bottomH};
-  a.boxes.herd = cellIn(bottomBand, 2, 0, 12);
-  a.boxes.theirs = cellIn(bottomBand, 2, 1, 12);
+  a.boxes.herd = ui::Rect{bottomBand.x, bottomBand.y, bottomBand.w * 42 / 100, bottomBand.h};
+  // Their half says more, so it is the wider one.
+  a.boxes.theirs = ui::Rect{bottomBand.x + bottomBand.w * 42 / 100 + 10, bottomBand.y,
+                            bottomBand.w - bottomBand.w * 42 / 100 - 10, bottomBand.h};
   y += bottomH + gap;
 
   a.boxes.commit = ui::Rect{area.x, y, area.w, commitH};
@@ -779,7 +786,8 @@ void statusLine(ui::Str<96>& out) {
     return;
   }
   if (!game.hasLastMove()) {
-    out.add("ROUND ").add(static_cast<int>(game.round)).add(". ").add(playerName(game.turn)).add(" GOES FIRST.");
+    out.add("ROUND ").add(static_cast<int>(game.round)).add(". ").add(playerName(game.turn));
+    out.add(st().mode != kids::Mode::Pass && game.turn == 0 ? " GO FIRST." : " GOES FIRST.");
     return;
   }
   out.add(playerName(game.lastMover()));

@@ -648,7 +648,7 @@ void statusText(const App& a, ui::Str<96>& out) {
   const yz::Card& mine = a.game.card[0];
   if (a.game.rollsUsed == 0) {
     if (a.lastMover == 1) {
-      out.add("DEVICE TOOK ").add(categoryName(a.lastCategory)).add(" FOR ").add(a.lastScore).add(". YOUR TURN.");
+      out.add("THEIR ").add(categoryName(a.lastCategory)).add(": ").add(a.lastScore).add(". YOUR TURN.");
     } else {
       out.add("YOUR TURN. ROLL THE DICE.");
     }
@@ -766,7 +766,7 @@ void drawCard(App& a) {
   const int bonusY = a.tableTop + yz::kUpperEnd * a.rowH;
   ui::fill(ui::Rect{a.margin, bonusY, w - 2 * a.margin, 1}, DSN_COLOR_BLACK);
   const int bonusTextY = bonusY + (a.rowH - lhS) / 2;
-  ui::text(ui::Rect{a.margin, bonusTextY, 160, lhS}, "BONUS", DSN_FONT_SMALL, DSN_ALIGN_LEFT, 1, 0);
+  ui::text(ui::Rect{a.margin, bonusTextY, 160, lhS}, "BONUS NEEDS", DSN_FONT_SMALL, DSN_ALIGN_LEFT, 1, 0);
   for (int column = 0; column < 2; ++column) {
     const yz::Card& card = column == 0 ? yours : theirs;
     const int colRight = column == 0 ? a.youRight : a.themRight;
@@ -774,9 +774,9 @@ void drawCard(App& a) {
     if (yz::bonusEarned(card) > 0) {
       cell.add("+").add(yz::kUpperBonus);
     } else if (yz::upperBonusStillPossible(card)) {
-      cell.add(yz::upperShortfall(card)).add(" MORE");
+      cell.add(yz::upperShortfall(card));
     } else {
-      cell.add("GONE");
+      cell.add("-");
     }
     ui::text(ui::Rect{colRight - 90, bonusTextY, 90, lhS}, cell.c_str(), DSN_FONT_SMALL, DSN_ALIGN_RIGHT, 1, 0);
   }

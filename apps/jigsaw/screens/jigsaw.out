@@ -1,341 +1,129 @@
 clear
-text_box 0,12 480x28 "JIGSAW" font=title align=centre lines=1 flags=0
-fill_round 24,336 432x48 light-grey radius=12 corners=15
-stroke 24,336 432x48 black width=3 radius=12 corners=15
-text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,398 432x48 black width=2 radius=12 corners=15
-text_box 24,398 432x48 "LEVEL: 6 PIECES" font=body align=centre lines=1 flags=1
-stroke 24,460 432x48 black width=2 radius=12 corners=15
-text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "JIGSAW" font=title align=centre lines=1 flags=0
+fill_round 24,317 432x68 light-grey radius=12 corners=15
+stroke 24,317 432x68 black width=3 radius=12 corners=15
+text_box 24,317 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,399 432x68 black width=2 radius=12 corners=15
+text_box 24,399 432x68 "LEVEL: 6 PIECES" font=body align=centre lines=1 flags=1
+stroke 24,481 432x68 black width=2 radius=12 corners=15
+text_box 24,481 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "JIGSAW" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PICTURE 1 OF 12" font=body align=centre lines=3 flags=0
-bitmap 50,194 380x380 380x380 format=1 mode=0 color=black rotation=0
-stroke 47,191 386x386 black width=2 radius=0 corners=0
-fill 24,648 44x44 light-grey
-stroke 24,648 44x44 black width=2 radius=10 corners=15
-text_box 24,648 44x44 "<" font=title align=centre lines=1 flags=1
-fill 412,648 44x44 light-grey
-stroke 412,648 44x44 black width=2 radius=10 corners=15
-text_box 412,648 44x44 ">" font=title align=centre lines=1 flags=1
-text_box 76,648 328x44 "THE COW" font=body align=centre lines=1 flags=1
-fill 110,700 260x44 light-grey
-stroke 110,700 260x44 black width=2 radius=10 corners=15
-text_box 110,700 260x44 "PLAY WITH THIS ONE" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "JIGSAW" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PICTURE 1 OF 12" font=body align=centre lines=3 flags=0
+bitmap 101,277 277x277 277x277 format=1 mode=0 color=black rotation=0
+stroke 98,274 283x283 black width=2 radius=0 corners=0
+fill 24,628 44x44 light-grey
+stroke 24,628 44x44 black width=2 radius=10 corners=15
+text_box 24,625 44x51 "<" font=title align=centre lines=1 flags=1
+fill 412,628 44x44 light-grey
+stroke 412,628 44x44 black width=2 radius=10 corners=15
+text_box 412,625 44x51 ">" font=title align=centre lines=1 flags=1
+text_box 76,628 328x44 "THE COW" font=body align=centre lines=1 flags=1
+fill 110,680 260x44 light-grey
+stroke 110,680 260x44 black width=2 radius=10 corners=15
+text_box 110,680 260x44 "PLAY WITH THIS ONE" font=small align=centre lines=1 flags=1
 button_hints "Menu\nSelect\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "JIGSAW" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PICTURE 2 OF 12" font=body align=centre lines=3 flags=0
-bitmap 50,194 380x380 380x380 format=1 mode=0 color=black rotation=0
-stroke 47,191 386x386 black width=2 radius=0 corners=0
-fill 24,648 44x44 light-grey
-stroke 24,648 44x44 black width=2 radius=10 corners=15
-text_box 24,648 44x44 "<" font=title align=centre lines=1 flags=1
-fill 412,648 44x44 light-grey
-stroke 412,648 44x44 black width=2 radius=10 corners=15
-text_box 412,648 44x44 ">" font=title align=centre lines=1 flags=1
-text_box 76,648 328x44 "THE PIG" font=body align=centre lines=1 flags=1
-fill 110,700 260x44 light-grey
-stroke 110,700 260x44 black width=2 radius=10 corners=15
-text_box 110,700 260x44 "PLAY WITH THIS ONE" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "JIGSAW" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PICTURE 2 OF 12" font=body align=centre lines=3 flags=0
+bitmap 101,277 277x277 277x277 format=1 mode=0 color=black rotation=0
+stroke 98,274 283x283 black width=2 radius=0 corners=0
+fill 24,628 44x44 light-grey
+stroke 24,628 44x44 black width=2 radius=10 corners=15
+text_box 24,625 44x51 "<" font=title align=centre lines=1 flags=1
+fill 412,628 44x44 light-grey
+stroke 412,628 44x44 black width=2 radius=10 corners=15
+text_box 412,625 44x51 ">" font=title align=centre lines=1 flags=1
+text_box 76,628 328x44 "THE PIG" font=body align=centre lines=1 flags=1
+fill 110,680 260x44 light-grey
+stroke 110,680 260x44 black width=2 radius=10 corners=15
+text_box 110,680 260x44 "PLAY WITH THIS ONE" font=small align=centre lines=1 flags=1
 button_hints "Menu\nSelect\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "JIGSAW" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PICTURE 1 OF 12" font=body align=centre lines=3 flags=0
-bitmap 50,194 380x380 380x380 format=1 mode=0 color=black rotation=0
-stroke 47,191 386x386 black width=2 radius=0 corners=0
-fill 24,648 44x44 light-grey
-stroke 24,648 44x44 black width=2 radius=10 corners=15
-text_box 24,648 44x44 "<" font=title align=centre lines=1 flags=1
-fill 412,648 44x44 light-grey
-stroke 412,648 44x44 black width=2 radius=10 corners=15
-text_box 412,648 44x44 ">" font=title align=centre lines=1 flags=1
-text_box 76,648 328x44 "THE COW" font=body align=centre lines=1 flags=1
-fill 110,700 260x44 light-grey
-stroke 110,700 260x44 black width=2 radius=10 corners=15
-text_box 110,700 260x44 "PLAY WITH THIS ONE" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "JIGSAW" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PICTURE 1 OF 12" font=body align=centre lines=3 flags=0
+bitmap 101,277 277x277 277x277 format=1 mode=0 color=black rotation=0
+stroke 98,274 283x283 black width=2 radius=0 corners=0
+fill 24,628 44x44 light-grey
+stroke 24,628 44x44 black width=2 radius=10 corners=15
+text_box 24,625 44x51 "<" font=title align=centre lines=1 flags=1
+fill 412,628 44x44 light-grey
+stroke 412,628 44x44 black width=2 radius=10 corners=15
+text_box 412,625 44x51 ">" font=title align=centre lines=1 flags=1
+text_box 76,628 328x44 "THE COW" font=body align=centre lines=1 flags=1
+fill 110,680 260x44 light-grey
+stroke 110,680 260x44 black width=2 radius=10 corners=15
+text_box 110,680 260x44 "PLAY WITH THIS ONE" font=small align=centre lines=1 flags=1
 button_hints "Menu\nSelect\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "JIGSAW" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP A PIECE - 0 OF 6 PLACED" font=body align=centre lines=3 flags=0
-bitmap 50,128 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,144 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,160 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,176 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,192 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,208 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,224 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,240 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,256 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,272 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,288 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,304 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,320 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,336 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,352 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,368 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,384 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,400 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,416 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,432 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,448 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,464 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,480 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,496 380x12 380x12 format=1 mode=0 color=black rotation=0
-stroke 47,125 386x386 black width=2 radius=0 corners=0
-bitmap 38,564 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,580 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,596 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,612 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,628 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,644 111x1 111x1 format=1 mode=0 color=black rotation=0
-bitmap 184,564 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,580 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,596 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,612 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,628 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,644 111x1 111x1 format=1 mode=0 color=black rotation=0
-bitmap 330,564 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,580 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,596 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,612 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,628 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,644 112x1 112x1 format=1 mode=0 color=black rotation=0
-bitmap 38,659 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,675 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,691 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,707 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,723 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,739 112x1 112x1 format=1 mode=0 color=black rotation=0
-bitmap 195,659 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,675 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,691 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,707 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,723 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,739 90x1 90x1 format=1 mode=0 color=black rotation=0
-bitmap 341,659 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,675 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,691 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,707 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,723 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,739 90x1 90x1 format=1 mode=0 color=black rotation=0
+text_box 0,12 480x51 "JIGSAW" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP A PIECE - 0 OF 6 PLACED" font=body align=centre lines=3 flags=0
+bitmap 101,211 277x277 277x277 format=1 mode=0 color=black rotation=0
+stroke 98,208 283x283 black width=2 radius=0 corners=0
+bitmap 38,544 111x81 111x81 format=1 mode=0 color=black rotation=0
+bitmap 184,544 111x81 111x81 format=1 mode=0 color=black rotation=0
+bitmap 330,544 112x81 112x81 format=1 mode=0 color=black rotation=0
+bitmap 38,639 112x81 112x81 format=1 mode=0 color=black rotation=0
+bitmap 195,639 90x81 90x81 format=1 mode=0 color=black rotation=0
+bitmap 340,639 91x81 91x81 format=1 mode=0 color=black rotation=0
 button_hints "Menu\nSelect\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "JIGSAW" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP WHERE IT GOES - 0 OF 6 PLACED" font=body align=centre lines=3 flags=0
-bitmap 50,128 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,144 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,160 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,176 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,192 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,208 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,224 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,240 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,256 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,272 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,288 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,304 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,320 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,336 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,352 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,368 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,384 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,400 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,416 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,432 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,448 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,464 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,480 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,496 380x12 380x12 format=1 mode=0 color=black rotation=0
-stroke 47,125 386x386 black width=2 radius=0 corners=0
-bitmap 38,564 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,580 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,596 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,612 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,628 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,644 111x1 111x1 format=1 mode=0 color=black rotation=0
-stroke 24,560 140x89 black width=4 radius=10 corners=15
-bitmap 184,564 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,580 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,596 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,612 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,628 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,644 111x1 111x1 format=1 mode=0 color=black rotation=0
-bitmap 330,564 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,580 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,596 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,612 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,628 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,644 112x1 112x1 format=1 mode=0 color=black rotation=0
-bitmap 38,659 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,675 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,691 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,707 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,723 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,739 112x1 112x1 format=1 mode=0 color=black rotation=0
-bitmap 195,659 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,675 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,691 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,707 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,723 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,739 90x1 90x1 format=1 mode=0 color=black rotation=0
-bitmap 341,659 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,675 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,691 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,707 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,723 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,739 90x1 90x1 format=1 mode=0 color=black rotation=0
+text_box 0,12 480x51 "JIGSAW" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP WHERE IT GOES - 0 OF 6 PLACED" font=body align=centre lines=3 flags=0
+bitmap 101,211 277x277 277x277 format=1 mode=0 color=black rotation=0
+stroke 98,208 283x283 black width=2 radius=0 corners=0
+bitmap 38,544 111x81 111x81 format=1 mode=0 color=black rotation=0
+stroke 24,540 140x89 black width=4 radius=10 corners=15
+bitmap 184,544 111x81 111x81 format=1 mode=0 color=black rotation=0
+bitmap 330,544 112x81 112x81 format=1 mode=0 color=black rotation=0
+bitmap 38,639 112x81 112x81 format=1 mode=0 color=black rotation=0
+bitmap 195,639 90x81 90x81 format=1 mode=0 color=black rotation=0
+bitmap 340,639 91x81 91x81 format=1 mode=0 color=black rotation=0
 button_hints "Menu\nSelect\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "JIGSAW" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP WHERE IT GOES - 0 OF 6 PLACED" font=body align=centre lines=3 flags=0
-bitmap 50,128 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,144 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,160 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,176 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,192 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,208 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,224 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,240 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,256 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,272 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,288 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,304 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,320 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,336 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,352 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,368 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,384 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,400 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,416 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,432 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,448 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,464 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,480 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,496 380x12 380x12 format=1 mode=0 color=black rotation=0
-stroke 47,125 386x386 black width=2 radius=0 corners=0
-bitmap 38,564 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,580 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,596 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,612 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,628 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,644 111x1 111x1 format=1 mode=0 color=black rotation=0
-stroke 24,560 140x89 black width=4 radius=10 corners=15
-bitmap 184,564 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,580 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,596 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,612 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,628 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,644 111x1 111x1 format=1 mode=0 color=black rotation=0
-bitmap 330,564 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,580 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,596 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,612 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,628 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,644 112x1 112x1 format=1 mode=0 color=black rotation=0
-bitmap 38,659 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,675 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,691 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,707 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,723 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,739 112x1 112x1 format=1 mode=0 color=black rotation=0
-bitmap 195,659 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,675 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,691 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,707 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,723 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,739 90x1 90x1 format=1 mode=0 color=black rotation=0
-bitmap 341,659 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,675 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,691 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,707 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,723 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,739 90x1 90x1 format=1 mode=0 color=black rotation=0
+text_box 0,12 480x51 "JIGSAW" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP WHERE IT GOES - 0 OF 6 PLACED" font=body align=centre lines=3 flags=0
+bitmap 101,211 277x277 277x277 format=1 mode=0 color=black rotation=0
+stroke 98,208 283x283 black width=2 radius=0 corners=0
+bitmap 38,544 111x81 111x81 format=1 mode=0 color=black rotation=0
+stroke 24,540 140x89 black width=4 radius=10 corners=15
+bitmap 184,544 111x81 111x81 format=1 mode=0 color=black rotation=0
+bitmap 330,544 112x81 112x81 format=1 mode=0 color=black rotation=0
+bitmap 38,639 112x81 112x81 format=1 mode=0 color=black rotation=0
+bitmap 195,639 90x81 90x81 format=1 mode=0 color=black rotation=0
+bitmap 340,639 91x81 91x81 format=1 mode=0 color=black rotation=0
 button_hints "Menu\nSelect\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "JIGSAW" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "NOT THERE, TRY AGAIN - 0 OF 6 PLACED" font=body align=centre lines=3 flags=0
-bitmap 50,128 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,144 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,160 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,176 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,192 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,208 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,224 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,240 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,256 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,272 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,288 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,304 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,320 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,336 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,352 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,368 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,384 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,400 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,416 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,432 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,448 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,464 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,480 380x16 380x16 format=1 mode=0 color=black rotation=0
-bitmap 50,496 380x12 380x12 format=1 mode=0 color=black rotation=0
-stroke 47,125 386x386 black width=2 radius=0 corners=0
-bitmap 38,564 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,580 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,596 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,612 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,628 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 38,644 111x1 111x1 format=1 mode=0 color=black rotation=0
-stroke 24,560 140x89 black width=4 radius=10 corners=15
-bitmap 184,564 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,580 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,596 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,612 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,628 111x16 111x16 format=1 mode=0 color=black rotation=0
-bitmap 184,644 111x1 111x1 format=1 mode=0 color=black rotation=0
-bitmap 330,564 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,580 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,596 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,612 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,628 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 330,644 112x1 112x1 format=1 mode=0 color=black rotation=0
-bitmap 38,659 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,675 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,691 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,707 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,723 112x16 112x16 format=1 mode=0 color=black rotation=0
-bitmap 38,739 112x1 112x1 format=1 mode=0 color=black rotation=0
-bitmap 195,659 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,675 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,691 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,707 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,723 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 195,739 90x1 90x1 format=1 mode=0 color=black rotation=0
-bitmap 341,659 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,675 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,691 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,707 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,723 90x16 90x16 format=1 mode=0 color=black rotation=0
-bitmap 341,739 90x1 90x1 format=1 mode=0 color=black rotation=0
+text_box 0,12 480x51 "JIGSAW" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "NOT THERE, TRY AGAIN - 0 OF 6 PLACED" font=body align=centre lines=3 flags=0
+bitmap 101,211 277x277 277x277 format=1 mode=0 color=black rotation=0
+stroke 98,208 283x283 black width=2 radius=0 corners=0
+bitmap 38,544 111x81 111x81 format=1 mode=0 color=black rotation=0
+stroke 24,540 140x89 black width=4 radius=10 corners=15
+bitmap 184,544 111x81 111x81 format=1 mode=0 color=black rotation=0
+bitmap 330,544 112x81 112x81 format=1 mode=0 color=black rotation=0
+bitmap 38,639 112x81 112x81 format=1 mode=0 color=black rotation=0
+bitmap 195,639 90x81 90x81 format=1 mode=0 color=black rotation=0
+bitmap 340,639 91x81 91x81 format=1 mode=0 color=black rotation=0
 button_hints "Menu\nSelect\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "JIGSAW" font=title align=centre lines=1 flags=0
-fill_round 24,336 432x48 light-grey radius=12 corners=15
-stroke 24,336 432x48 black width=3 radius=12 corners=15
-text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,398 432x48 black width=2 radius=12 corners=15
-text_box 24,398 432x48 "LEVEL: 6 PIECES" font=body align=centre lines=1 flags=1
-stroke 24,460 432x48 black width=2 radius=12 corners=15
-text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "JIGSAW" font=title align=centre lines=1 flags=0
+fill_round 24,317 432x68 light-grey radius=12 corners=15
+stroke 24,317 432x68 black width=3 radius=12 corners=15
+text_box 24,317 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,399 432x68 black width=2 radius=12 corners=15
+text_box 24,399 432x68 "LEVEL: 6 PIECES" font=body align=centre lines=1 flags=1
+stroke 24,481 432x68 black width=2 radius=12 corners=15
+text_box 24,481 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 exit 0

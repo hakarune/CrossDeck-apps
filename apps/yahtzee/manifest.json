@@ -2,7 +2,7 @@
   "title": "Yahtzee",
   "description": "Roll five dice, keep what you want and fill thirteen scoring boxes. The device keeps its own card and plays the exact one-step opponent.",
   "id": "io.github.hakarune.crossdeck.yahtzee",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "requires": ["buttons"],
   "tags": ["game", "dice"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/yahtzee",

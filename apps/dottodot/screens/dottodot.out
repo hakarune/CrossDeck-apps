@@ -1,443 +1,392 @@
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-fill_round 24,336 432x48 light-grey radius=12 corners=15
-stroke 24,336 432x48 black width=3 radius=12 corners=15
-text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,398 432x48 black width=2 radius=12 corners=15
-text_box 24,398 432x48 "LEVEL: 10 DOTS" font=body align=centre lines=1 flags=1
-stroke 24,460 432x48 black width=2 radius=12 corners=15
-text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+fill_round 24,317 432x68 light-grey radius=12 corners=15
+stroke 24,317 432x68 black width=3 radius=12 corners=15
+text_box 24,317 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,399 432x68 black width=2 radius=12 corners=15
+text_box 24,399 432x68 "LEVEL: 10 DOTS" font=body align=centre lines=1 flags=1
+stroke 24,481 432x68 black width=2 radius=12 corners=15
+text_box 24,481 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP DOT NUMBER 1" font=body align=centre lines=3 flags=0
-stroke 208,223 28x28 black width=4 radius=14 corners=15
-fill_round 216,231 12x12 black radius=6 corners=15
-text_box 176,201 30x20 "1" font=small align=right lines=1 flags=0
-fill_round 324,283 12x12 black radius=6 corners=15
-text_box 346,253 30x20 "2" font=small align=left lines=1 flags=0
-fill_round 333,401 12x12 black radius=6 corners=15
-text_box 355,371 30x20 "3" font=small align=left lines=1 flags=0
-fill_round 367,451 12x12 black radius=6 corners=15
-text_box 389,473 30x20 "4" font=small align=left lines=1 flags=0
-fill_round 320,550 12x12 black radius=6 corners=15
-text_box 342,572 30x20 "5" font=small align=left lines=1 flags=0
-fill_round 234,587 12x12 black radius=6 corners=15
-text_box 256,609 30x20 "6" font=small align=left lines=1 flags=0
-fill_round 141,570 12x12 black radius=6 corners=15
-text_box 101,592 30x20 "7" font=small align=right lines=1 flags=0
-fill_round 100,475 12x12 black radius=6 corners=15
-text_box 60,497 30x20 "8" font=small align=right lines=1 flags=0
-fill_round 102,419 12x12 black radius=6 corners=15
-text_box 62,389 30x20 "9" font=small align=right lines=1 flags=0
-fill_round 117,302 12x12 black radius=6 corners=15
-text_box 77,272 30x20 "10" font=small align=right lines=1 flags=0
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP DOT NUMBER 1" font=body align=centre lines=3 flags=0
+stroke 208,254 28x28 black width=4 radius=14 corners=15
+fill_round 216,262 12x12 black radius=6 corners=15
+fill_round 324,314 12x12 black radius=6 corners=15
+fill_round 333,432 12x12 black radius=6 corners=15
+fill_round 367,482 12x12 black radius=6 corners=15
+fill_round 320,581 12x12 black radius=6 corners=15
+fill_round 234,618 12x12 black radius=6 corners=15
+fill_round 141,601 12x12 black radius=6 corners=15
+fill_round 100,506 12x12 black radius=6 corners=15
+fill_round 102,450 12x12 black radius=6 corners=15
+fill_round 117,333 12x12 black radius=6 corners=15
+text_box 191,233 14x25 "1" font=small align=centre lines=1 flags=1
+text_box 340,292 14x25 "2" font=small align=centre lines=1 flags=0
+text_box 349,410 14x25 "3" font=small align=centre lines=1 flags=0
+text_box 383,491 14x25 "4" font=small align=centre lines=1 flags=0
+text_box 336,590 14x25 "5" font=small align=centre lines=1 flags=0
+text_box 250,627 14x25 "6" font=small align=centre lines=1 flags=0
+text_box 123,610 14x25 "7" font=small align=centre lines=1 flags=0
+text_box 82,515 14x25 "8" font=small align=centre lines=1 flags=0
+text_box 84,428 14x25 "9" font=small align=centre lines=1 flags=0
+text_box 87,311 26x25 "10" font=small align=centre lines=1 flags=0
 button_hints "Menu\nJoin\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP DOT NUMBER 2" font=body align=centre lines=3 flags=0
-fill_round 217,232 10x10 black radius=5 corners=15
-text_box 176,201 30x20 "1" font=small align=right lines=1 flags=0
-stroke 316,275 28x28 black width=4 radius=14 corners=15
-fill_round 324,283 12x12 black radius=6 corners=15
-text_box 346,253 30x20 "2" font=small align=left lines=1 flags=0
-fill_round 333,401 12x12 black radius=6 corners=15
-text_box 355,371 30x20 "3" font=small align=left lines=1 flags=0
-fill_round 367,451 12x12 black radius=6 corners=15
-text_box 389,473 30x20 "4" font=small align=left lines=1 flags=0
-fill_round 320,550 12x12 black radius=6 corners=15
-text_box 342,572 30x20 "5" font=small align=left lines=1 flags=0
-fill_round 234,587 12x12 black radius=6 corners=15
-text_box 256,609 30x20 "6" font=small align=left lines=1 flags=0
-fill_round 141,570 12x12 black radius=6 corners=15
-text_box 101,592 30x20 "7" font=small align=right lines=1 flags=0
-fill_round 100,475 12x12 black radius=6 corners=15
-text_box 60,497 30x20 "8" font=small align=right lines=1 flags=0
-fill_round 102,419 12x12 black radius=6 corners=15
-text_box 62,389 30x20 "9" font=small align=right lines=1 flags=0
-fill_round 117,302 12x12 black radius=6 corners=15
-text_box 77,272 30x20 "10" font=small align=right lines=1 flags=0
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP DOT NUMBER 2" font=body align=centre lines=3 flags=0
+fill_round 217,263 10x10 black radius=5 corners=15
+stroke 316,306 28x28 black width=4 radius=14 corners=15
+fill_round 324,314 12x12 black radius=6 corners=15
+fill_round 333,432 12x12 black radius=6 corners=15
+fill_round 367,482 12x12 black radius=6 corners=15
+fill_round 320,581 12x12 black radius=6 corners=15
+fill_round 234,618 12x12 black radius=6 corners=15
+fill_round 141,601 12x12 black radius=6 corners=15
+fill_round 100,506 12x12 black radius=6 corners=15
+fill_round 102,450 12x12 black radius=6 corners=15
+fill_round 117,333 12x12 black radius=6 corners=15
+text_box 347,285 14x25 "2" font=small align=centre lines=1 flags=1
+text_box 349,410 14x25 "3" font=small align=centre lines=1 flags=0
+text_box 383,491 14x25 "4" font=small align=centre lines=1 flags=0
+text_box 336,590 14x25 "5" font=small align=centre lines=1 flags=0
+text_box 250,627 14x25 "6" font=small align=centre lines=1 flags=0
+text_box 123,610 14x25 "7" font=small align=centre lines=1 flags=0
+text_box 82,515 14x25 "8" font=small align=centre lines=1 flags=0
+text_box 84,428 14x25 "9" font=small align=centre lines=1 flags=0
+text_box 87,311 26x25 "10" font=small align=centre lines=1 flags=0
 button_hints "Menu\nJoin\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP DOT NUMBER 3" font=body align=centre lines=3 flags=0
-line 222,237 -> 330,289 width=4 black
-fill_round 217,232 10x10 black radius=5 corners=15
-text_box 176,201 30x20 "1" font=small align=right lines=1 flags=0
-fill_round 325,284 10x10 black radius=5 corners=15
-text_box 346,253 30x20 "2" font=small align=left lines=1 flags=0
-stroke 325,393 28x28 black width=4 radius=14 corners=15
-fill_round 333,401 12x12 black radius=6 corners=15
-text_box 355,371 30x20 "3" font=small align=left lines=1 flags=0
-fill_round 367,451 12x12 black radius=6 corners=15
-text_box 389,473 30x20 "4" font=small align=left lines=1 flags=0
-fill_round 320,550 12x12 black radius=6 corners=15
-text_box 342,572 30x20 "5" font=small align=left lines=1 flags=0
-fill_round 234,587 12x12 black radius=6 corners=15
-text_box 256,609 30x20 "6" font=small align=left lines=1 flags=0
-fill_round 141,570 12x12 black radius=6 corners=15
-text_box 101,592 30x20 "7" font=small align=right lines=1 flags=0
-fill_round 100,475 12x12 black radius=6 corners=15
-text_box 60,497 30x20 "8" font=small align=right lines=1 flags=0
-fill_round 102,419 12x12 black radius=6 corners=15
-text_box 62,389 30x20 "9" font=small align=right lines=1 flags=0
-fill_round 117,302 12x12 black radius=6 corners=15
-text_box 77,272 30x20 "10" font=small align=right lines=1 flags=0
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP DOT NUMBER 3" font=body align=centre lines=3 flags=0
+line 222,268 -> 330,320 width=4 black
+fill_round 217,263 10x10 black radius=5 corners=15
+fill_round 325,315 10x10 black radius=5 corners=15
+stroke 325,424 28x28 black width=4 radius=14 corners=15
+fill_round 333,432 12x12 black radius=6 corners=15
+fill_round 367,482 12x12 black radius=6 corners=15
+fill_round 320,581 12x12 black radius=6 corners=15
+fill_round 234,618 12x12 black radius=6 corners=15
+fill_round 141,601 12x12 black radius=6 corners=15
+fill_round 100,506 12x12 black radius=6 corners=15
+fill_round 102,450 12x12 black radius=6 corners=15
+fill_round 117,333 12x12 black radius=6 corners=15
+text_box 356,403 14x25 "3" font=small align=centre lines=1 flags=1
+text_box 383,491 14x25 "4" font=small align=centre lines=1 flags=0
+text_box 336,590 14x25 "5" font=small align=centre lines=1 flags=0
+text_box 250,627 14x25 "6" font=small align=centre lines=1 flags=0
+text_box 123,610 14x25 "7" font=small align=centre lines=1 flags=0
+text_box 82,515 14x25 "8" font=small align=centre lines=1 flags=0
+text_box 84,428 14x25 "9" font=small align=centre lines=1 flags=0
+text_box 87,311 26x25 "10" font=small align=centre lines=1 flags=0
 button_hints "Menu\nJoin\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP DOT NUMBER 4" font=body align=centre lines=3 flags=0
-line 222,237 -> 330,289 width=4 black
-line 330,289 -> 339,407 width=4 black
-fill_round 217,232 10x10 black radius=5 corners=15
-text_box 176,201 30x20 "1" font=small align=right lines=1 flags=0
-fill_round 325,284 10x10 black radius=5 corners=15
-text_box 346,253 30x20 "2" font=small align=left lines=1 flags=0
-fill_round 334,402 10x10 black radius=5 corners=15
-text_box 355,371 30x20 "3" font=small align=left lines=1 flags=0
-stroke 359,443 28x28 black width=4 radius=14 corners=15
-fill_round 367,451 12x12 black radius=6 corners=15
-text_box 389,473 30x20 "4" font=small align=left lines=1 flags=0
-fill_round 320,550 12x12 black radius=6 corners=15
-text_box 342,572 30x20 "5" font=small align=left lines=1 flags=0
-fill_round 234,587 12x12 black radius=6 corners=15
-text_box 256,609 30x20 "6" font=small align=left lines=1 flags=0
-fill_round 141,570 12x12 black radius=6 corners=15
-text_box 101,592 30x20 "7" font=small align=right lines=1 flags=0
-fill_round 100,475 12x12 black radius=6 corners=15
-text_box 60,497 30x20 "8" font=small align=right lines=1 flags=0
-fill_round 102,419 12x12 black radius=6 corners=15
-text_box 62,389 30x20 "9" font=small align=right lines=1 flags=0
-fill_round 117,302 12x12 black radius=6 corners=15
-text_box 77,272 30x20 "10" font=small align=right lines=1 flags=0
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP DOT NUMBER 4" font=body align=centre lines=3 flags=0
+line 222,268 -> 330,320 width=4 black
+line 330,320 -> 339,438 width=4 black
+fill_round 217,263 10x10 black radius=5 corners=15
+fill_round 325,315 10x10 black radius=5 corners=15
+fill_round 334,433 10x10 black radius=5 corners=15
+stroke 359,474 28x28 black width=4 radius=14 corners=15
+fill_round 367,482 12x12 black radius=6 corners=15
+fill_round 320,581 12x12 black radius=6 corners=15
+fill_round 234,618 12x12 black radius=6 corners=15
+fill_round 141,601 12x12 black radius=6 corners=15
+fill_round 100,506 12x12 black radius=6 corners=15
+fill_round 102,450 12x12 black radius=6 corners=15
+fill_round 117,333 12x12 black radius=6 corners=15
+text_box 390,498 14x25 "4" font=small align=centre lines=1 flags=1
+text_box 336,590 14x25 "5" font=small align=centre lines=1 flags=0
+text_box 250,627 14x25 "6" font=small align=centre lines=1 flags=0
+text_box 123,610 14x25 "7" font=small align=centre lines=1 flags=0
+text_box 82,515 14x25 "8" font=small align=centre lines=1 flags=0
+text_box 84,428 14x25 "9" font=small align=centre lines=1 flags=0
+text_box 87,311 26x25 "10" font=small align=centre lines=1 flags=0
 button_hints "Menu\nJoin\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP DOT NUMBER 5" font=body align=centre lines=3 flags=0
-line 222,237 -> 330,289 width=4 black
-line 330,289 -> 339,407 width=4 black
-line 339,407 -> 373,457 width=4 black
-fill_round 217,232 10x10 black radius=5 corners=15
-text_box 176,201 30x20 "1" font=small align=right lines=1 flags=0
-fill_round 325,284 10x10 black radius=5 corners=15
-text_box 346,253 30x20 "2" font=small align=left lines=1 flags=0
-fill_round 334,402 10x10 black radius=5 corners=15
-text_box 355,371 30x20 "3" font=small align=left lines=1 flags=0
-fill_round 368,452 10x10 black radius=5 corners=15
-text_box 389,473 30x20 "4" font=small align=left lines=1 flags=0
-stroke 312,542 28x28 black width=4 radius=14 corners=15
-fill_round 320,550 12x12 black radius=6 corners=15
-text_box 342,572 30x20 "5" font=small align=left lines=1 flags=0
-fill_round 234,587 12x12 black radius=6 corners=15
-text_box 256,609 30x20 "6" font=small align=left lines=1 flags=0
-fill_round 141,570 12x12 black radius=6 corners=15
-text_box 101,592 30x20 "7" font=small align=right lines=1 flags=0
-fill_round 100,475 12x12 black radius=6 corners=15
-text_box 60,497 30x20 "8" font=small align=right lines=1 flags=0
-fill_round 102,419 12x12 black radius=6 corners=15
-text_box 62,389 30x20 "9" font=small align=right lines=1 flags=0
-fill_round 117,302 12x12 black radius=6 corners=15
-text_box 77,272 30x20 "10" font=small align=right lines=1 flags=0
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP DOT NUMBER 5" font=body align=centre lines=3 flags=0
+line 222,268 -> 330,320 width=4 black
+line 330,320 -> 339,438 width=4 black
+line 339,438 -> 373,488 width=4 black
+fill_round 217,263 10x10 black radius=5 corners=15
+fill_round 325,315 10x10 black radius=5 corners=15
+fill_round 334,433 10x10 black radius=5 corners=15
+fill_round 368,483 10x10 black radius=5 corners=15
+stroke 312,573 28x28 black width=4 radius=14 corners=15
+fill_round 320,581 12x12 black radius=6 corners=15
+fill_round 234,618 12x12 black radius=6 corners=15
+fill_round 141,601 12x12 black radius=6 corners=15
+fill_round 100,506 12x12 black radius=6 corners=15
+fill_round 102,450 12x12 black radius=6 corners=15
+fill_round 117,333 12x12 black radius=6 corners=15
+text_box 343,597 14x25 "5" font=small align=centre lines=1 flags=1
+text_box 250,627 14x25 "6" font=small align=centre lines=1 flags=0
+text_box 123,610 14x25 "7" font=small align=centre lines=1 flags=0
+text_box 82,515 14x25 "8" font=small align=centre lines=1 flags=0
+text_box 84,428 14x25 "9" font=small align=centre lines=1 flags=0
+text_box 87,311 26x25 "10" font=small align=centre lines=1 flags=0
 button_hints "Menu\nJoin\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP DOT NUMBER 6" font=body align=centre lines=3 flags=0
-line 222,237 -> 330,289 width=4 black
-line 330,289 -> 339,407 width=4 black
-line 339,407 -> 373,457 width=4 black
-line 373,457 -> 326,556 width=4 black
-fill_round 217,232 10x10 black radius=5 corners=15
-text_box 176,201 30x20 "1" font=small align=right lines=1 flags=0
-fill_round 325,284 10x10 black radius=5 corners=15
-text_box 346,253 30x20 "2" font=small align=left lines=1 flags=0
-fill_round 334,402 10x10 black radius=5 corners=15
-text_box 355,371 30x20 "3" font=small align=left lines=1 flags=0
-fill_round 368,452 10x10 black radius=5 corners=15
-text_box 389,473 30x20 "4" font=small align=left lines=1 flags=0
-fill_round 321,551 10x10 black radius=5 corners=15
-text_box 342,572 30x20 "5" font=small align=left lines=1 flags=0
-stroke 226,579 28x28 black width=4 radius=14 corners=15
-fill_round 234,587 12x12 black radius=6 corners=15
-text_box 256,609 30x20 "6" font=small align=left lines=1 flags=0
-fill_round 141,570 12x12 black radius=6 corners=15
-text_box 101,592 30x20 "7" font=small align=right lines=1 flags=0
-fill_round 100,475 12x12 black radius=6 corners=15
-text_box 60,497 30x20 "8" font=small align=right lines=1 flags=0
-fill_round 102,419 12x12 black radius=6 corners=15
-text_box 62,389 30x20 "9" font=small align=right lines=1 flags=0
-fill_round 117,302 12x12 black radius=6 corners=15
-text_box 77,272 30x20 "10" font=small align=right lines=1 flags=0
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP DOT NUMBER 6" font=body align=centre lines=3 flags=0
+line 222,268 -> 330,320 width=4 black
+line 330,320 -> 339,438 width=4 black
+line 339,438 -> 373,488 width=4 black
+line 373,488 -> 326,587 width=4 black
+fill_round 217,263 10x10 black radius=5 corners=15
+fill_round 325,315 10x10 black radius=5 corners=15
+fill_round 334,433 10x10 black radius=5 corners=15
+fill_round 368,483 10x10 black radius=5 corners=15
+fill_round 321,582 10x10 black radius=5 corners=15
+stroke 226,610 28x28 black width=4 radius=14 corners=15
+fill_round 234,618 12x12 black radius=6 corners=15
+fill_round 141,601 12x12 black radius=6 corners=15
+fill_round 100,506 12x12 black radius=6 corners=15
+fill_round 102,450 12x12 black radius=6 corners=15
+fill_round 117,333 12x12 black radius=6 corners=15
+text_box 257,634 14x25 "6" font=small align=centre lines=1 flags=1
+text_box 123,610 14x25 "7" font=small align=centre lines=1 flags=0
+text_box 82,515 14x25 "8" font=small align=centre lines=1 flags=0
+text_box 84,428 14x25 "9" font=small align=centre lines=1 flags=0
+text_box 87,311 26x25 "10" font=small align=centre lines=1 flags=0
 button_hints "Menu\nJoin\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP DOT NUMBER 7" font=body align=centre lines=3 flags=0
-line 222,237 -> 330,289 width=4 black
-line 330,289 -> 339,407 width=4 black
-line 339,407 -> 373,457 width=4 black
-line 373,457 -> 326,556 width=4 black
-line 326,556 -> 240,593 width=4 black
-fill_round 217,232 10x10 black radius=5 corners=15
-text_box 176,201 30x20 "1" font=small align=right lines=1 flags=0
-fill_round 325,284 10x10 black radius=5 corners=15
-text_box 346,253 30x20 "2" font=small align=left lines=1 flags=0
-fill_round 334,402 10x10 black radius=5 corners=15
-text_box 355,371 30x20 "3" font=small align=left lines=1 flags=0
-fill_round 368,452 10x10 black radius=5 corners=15
-text_box 389,473 30x20 "4" font=small align=left lines=1 flags=0
-fill_round 321,551 10x10 black radius=5 corners=15
-text_box 342,572 30x20 "5" font=small align=left lines=1 flags=0
-fill_round 235,588 10x10 black radius=5 corners=15
-text_box 256,609 30x20 "6" font=small align=left lines=1 flags=0
-stroke 133,562 28x28 black width=4 radius=14 corners=15
-fill_round 141,570 12x12 black radius=6 corners=15
-text_box 101,592 30x20 "7" font=small align=right lines=1 flags=0
-fill_round 100,475 12x12 black radius=6 corners=15
-text_box 60,497 30x20 "8" font=small align=right lines=1 flags=0
-fill_round 102,419 12x12 black radius=6 corners=15
-text_box 62,389 30x20 "9" font=small align=right lines=1 flags=0
-fill_round 117,302 12x12 black radius=6 corners=15
-text_box 77,272 30x20 "10" font=small align=right lines=1 flags=0
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP DOT NUMBER 7" font=body align=centre lines=3 flags=0
+line 222,268 -> 330,320 width=4 black
+line 330,320 -> 339,438 width=4 black
+line 339,438 -> 373,488 width=4 black
+line 373,488 -> 326,587 width=4 black
+line 326,587 -> 240,624 width=4 black
+fill_round 217,263 10x10 black radius=5 corners=15
+fill_round 325,315 10x10 black radius=5 corners=15
+fill_round 334,433 10x10 black radius=5 corners=15
+fill_round 368,483 10x10 black radius=5 corners=15
+fill_round 321,582 10x10 black radius=5 corners=15
+fill_round 235,619 10x10 black radius=5 corners=15
+stroke 133,593 28x28 black width=4 radius=14 corners=15
+fill_round 141,601 12x12 black radius=6 corners=15
+fill_round 100,506 12x12 black radius=6 corners=15
+fill_round 102,450 12x12 black radius=6 corners=15
+fill_round 117,333 12x12 black radius=6 corners=15
+text_box 116,617 14x25 "7" font=small align=centre lines=1 flags=1
+text_box 82,515 14x25 "8" font=small align=centre lines=1 flags=0
+text_box 84,428 14x25 "9" font=small align=centre lines=1 flags=0
+text_box 87,311 26x25 "10" font=small align=centre lines=1 flags=0
 button_hints "Menu\nJoin\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP DOT NUMBER 8" font=body align=centre lines=3 flags=0
-line 222,237 -> 330,289 width=4 black
-line 330,289 -> 339,407 width=4 black
-line 339,407 -> 373,457 width=4 black
-line 373,457 -> 326,556 width=4 black
-line 326,556 -> 240,593 width=4 black
-line 240,593 -> 147,576 width=4 black
-fill_round 217,232 10x10 black radius=5 corners=15
-text_box 176,201 30x20 "1" font=small align=right lines=1 flags=0
-fill_round 325,284 10x10 black radius=5 corners=15
-text_box 346,253 30x20 "2" font=small align=left lines=1 flags=0
-fill_round 334,402 10x10 black radius=5 corners=15
-text_box 355,371 30x20 "3" font=small align=left lines=1 flags=0
-fill_round 368,452 10x10 black radius=5 corners=15
-text_box 389,473 30x20 "4" font=small align=left lines=1 flags=0
-fill_round 321,551 10x10 black radius=5 corners=15
-text_box 342,572 30x20 "5" font=small align=left lines=1 flags=0
-fill_round 235,588 10x10 black radius=5 corners=15
-text_box 256,609 30x20 "6" font=small align=left lines=1 flags=0
-fill_round 142,571 10x10 black radius=5 corners=15
-text_box 101,592 30x20 "7" font=small align=right lines=1 flags=0
-stroke 92,467 28x28 black width=4 radius=14 corners=15
-fill_round 100,475 12x12 black radius=6 corners=15
-text_box 60,497 30x20 "8" font=small align=right lines=1 flags=0
-fill_round 102,419 12x12 black radius=6 corners=15
-text_box 62,389 30x20 "9" font=small align=right lines=1 flags=0
-fill_round 117,302 12x12 black radius=6 corners=15
-text_box 77,272 30x20 "10" font=small align=right lines=1 flags=0
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP DOT NUMBER 8" font=body align=centre lines=3 flags=0
+line 222,268 -> 330,320 width=4 black
+line 330,320 -> 339,438 width=4 black
+line 339,438 -> 373,488 width=4 black
+line 373,488 -> 326,587 width=4 black
+line 326,587 -> 240,624 width=4 black
+line 240,624 -> 147,607 width=4 black
+fill_round 217,263 10x10 black radius=5 corners=15
+fill_round 325,315 10x10 black radius=5 corners=15
+fill_round 334,433 10x10 black radius=5 corners=15
+fill_round 368,483 10x10 black radius=5 corners=15
+fill_round 321,582 10x10 black radius=5 corners=15
+fill_round 235,619 10x10 black radius=5 corners=15
+fill_round 142,602 10x10 black radius=5 corners=15
+stroke 92,498 28x28 black width=4 radius=14 corners=15
+fill_round 100,506 12x12 black radius=6 corners=15
+fill_round 102,450 12x12 black radius=6 corners=15
+fill_round 117,333 12x12 black radius=6 corners=15
+text_box 75,522 14x25 "8" font=small align=centre lines=1 flags=1
+text_box 84,428 14x25 "9" font=small align=centre lines=1 flags=0
+text_box 87,311 26x25 "10" font=small align=centre lines=1 flags=0
 button_hints "Menu\nJoin\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP DOT NUMBER 9" font=body align=centre lines=3 flags=0
-line 222,237 -> 330,289 width=4 black
-line 330,289 -> 339,407 width=4 black
-line 339,407 -> 373,457 width=4 black
-line 373,457 -> 326,556 width=4 black
-line 326,556 -> 240,593 width=4 black
-line 240,593 -> 147,576 width=4 black
-line 147,576 -> 106,481 width=4 black
-fill_round 217,232 10x10 black radius=5 corners=15
-text_box 176,201 30x20 "1" font=small align=right lines=1 flags=0
-fill_round 325,284 10x10 black radius=5 corners=15
-text_box 346,253 30x20 "2" font=small align=left lines=1 flags=0
-fill_round 334,402 10x10 black radius=5 corners=15
-text_box 355,371 30x20 "3" font=small align=left lines=1 flags=0
-fill_round 368,452 10x10 black radius=5 corners=15
-text_box 389,473 30x20 "4" font=small align=left lines=1 flags=0
-fill_round 321,551 10x10 black radius=5 corners=15
-text_box 342,572 30x20 "5" font=small align=left lines=1 flags=0
-fill_round 235,588 10x10 black radius=5 corners=15
-text_box 256,609 30x20 "6" font=small align=left lines=1 flags=0
-fill_round 142,571 10x10 black radius=5 corners=15
-text_box 101,592 30x20 "7" font=small align=right lines=1 flags=0
-fill_round 101,476 10x10 black radius=5 corners=15
-text_box 60,497 30x20 "8" font=small align=right lines=1 flags=0
-stroke 94,411 28x28 black width=4 radius=14 corners=15
-fill_round 102,419 12x12 black radius=6 corners=15
-text_box 62,389 30x20 "9" font=small align=right lines=1 flags=0
-fill_round 117,302 12x12 black radius=6 corners=15
-text_box 77,272 30x20 "10" font=small align=right lines=1 flags=0
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP DOT NUMBER 9" font=body align=centre lines=3 flags=0
+line 222,268 -> 330,320 width=4 black
+line 330,320 -> 339,438 width=4 black
+line 339,438 -> 373,488 width=4 black
+line 373,488 -> 326,587 width=4 black
+line 326,587 -> 240,624 width=4 black
+line 240,624 -> 147,607 width=4 black
+line 147,607 -> 106,512 width=4 black
+fill_round 217,263 10x10 black radius=5 corners=15
+fill_round 325,315 10x10 black radius=5 corners=15
+fill_round 334,433 10x10 black radius=5 corners=15
+fill_round 368,483 10x10 black radius=5 corners=15
+fill_round 321,582 10x10 black radius=5 corners=15
+fill_round 235,619 10x10 black radius=5 corners=15
+fill_round 142,602 10x10 black radius=5 corners=15
+fill_round 101,507 10x10 black radius=5 corners=15
+stroke 94,442 28x28 black width=4 radius=14 corners=15
+fill_round 102,450 12x12 black radius=6 corners=15
+fill_round 117,333 12x12 black radius=6 corners=15
+text_box 77,421 14x25 "9" font=small align=centre lines=1 flags=1
+text_box 87,311 26x25 "10" font=small align=centre lines=1 flags=0
 button_hints "Menu\nJoin\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP DOT NUMBER 10" font=body align=centre lines=3 flags=0
-line 222,237 -> 330,289 width=4 black
-line 330,289 -> 339,407 width=4 black
-line 339,407 -> 373,457 width=4 black
-line 373,457 -> 326,556 width=4 black
-line 326,556 -> 240,593 width=4 black
-line 240,593 -> 147,576 width=4 black
-line 147,576 -> 106,481 width=4 black
-line 106,481 -> 108,425 width=4 black
-fill_round 217,232 10x10 black radius=5 corners=15
-text_box 176,201 30x20 "1" font=small align=right lines=1 flags=0
-fill_round 325,284 10x10 black radius=5 corners=15
-text_box 346,253 30x20 "2" font=small align=left lines=1 flags=0
-fill_round 334,402 10x10 black radius=5 corners=15
-text_box 355,371 30x20 "3" font=small align=left lines=1 flags=0
-fill_round 368,452 10x10 black radius=5 corners=15
-text_box 389,473 30x20 "4" font=small align=left lines=1 flags=0
-fill_round 321,551 10x10 black radius=5 corners=15
-text_box 342,572 30x20 "5" font=small align=left lines=1 flags=0
-fill_round 235,588 10x10 black radius=5 corners=15
-text_box 256,609 30x20 "6" font=small align=left lines=1 flags=0
-fill_round 142,571 10x10 black radius=5 corners=15
-text_box 101,592 30x20 "7" font=small align=right lines=1 flags=0
-fill_round 101,476 10x10 black radius=5 corners=15
-text_box 60,497 30x20 "8" font=small align=right lines=1 flags=0
-fill_round 103,420 10x10 black radius=5 corners=15
-text_box 62,389 30x20 "9" font=small align=right lines=1 flags=0
-stroke 109,294 28x28 black width=4 radius=14 corners=15
-fill_round 117,302 12x12 black radius=6 corners=15
-text_box 77,272 30x20 "10" font=small align=right lines=1 flags=0
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP DOT NUMBER 10" font=body align=centre lines=3 flags=0
+line 222,268 -> 330,320 width=4 black
+line 330,320 -> 339,438 width=4 black
+line 339,438 -> 373,488 width=4 black
+line 373,488 -> 326,587 width=4 black
+line 326,587 -> 240,624 width=4 black
+line 240,624 -> 147,607 width=4 black
+line 147,607 -> 106,512 width=4 black
+line 106,512 -> 108,456 width=4 black
+fill_round 217,263 10x10 black radius=5 corners=15
+fill_round 325,315 10x10 black radius=5 corners=15
+fill_round 334,433 10x10 black radius=5 corners=15
+fill_round 368,483 10x10 black radius=5 corners=15
+fill_round 321,582 10x10 black radius=5 corners=15
+fill_round 235,619 10x10 black radius=5 corners=15
+fill_round 142,602 10x10 black radius=5 corners=15
+fill_round 101,507 10x10 black radius=5 corners=15
+fill_round 103,451 10x10 black radius=5 corners=15
+stroke 109,325 28x28 black width=4 radius=14 corners=15
+fill_round 117,333 12x12 black radius=6 corners=15
+text_box 80,304 26x25 "10" font=small align=centre lines=1 flags=1
 button_hints "Menu\nJoin\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-text_box 24,366 432x56 "YOU DID IT!" font=title align=centre lines=2 flags=0
-text_box 24,430 432x60 "IT'S A PENGUIN!" font=body align=centre lines=3 flags=0
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+text_box 24,331 432x102 "YOU DID IT!" font=title align=centre lines=2 flags=0
+text_box 24,441 432x120 "IT'S A PENGUIN!" font=body align=centre lines=3 flags=0
 button_hints "Menu\nAgain\n\n"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-fill_round 24,336 432x48 light-grey radius=12 corners=15
-stroke 24,336 432x48 black width=3 radius=12 corners=15
-text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,398 432x48 black width=2 radius=12 corners=15
-text_box 24,398 432x48 "LEVEL: 10 DOTS" font=body align=centre lines=1 flags=1
-stroke 24,460 432x48 black width=2 radius=12 corners=15
-text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+fill_round 24,317 432x68 light-grey radius=12 corners=15
+stroke 24,317 432x68 black width=3 radius=12 corners=15
+text_box 24,317 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,399 432x68 black width=2 radius=12 corners=15
+text_box 24,399 432x68 "LEVEL: 10 DOTS" font=body align=centre lines=1 flags=1
+stroke 24,481 432x68 black width=2 radius=12 corners=15
+text_box 24,481 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP DOT NUMBER 1" font=body align=centre lines=3 flags=0
-stroke 87,275 28x28 black width=4 radius=14 corners=15
-fill_round 95,283 12x12 black radius=6 corners=15
-text_box 55,253 30x20 "1" font=small align=right lines=1 flags=0
-fill_round 210,315 12x12 black radius=6 corners=15
-text_box 170,285 30x20 "2" font=small align=right lines=1 flags=0
-fill_round 344,369 12x12 black radius=6 corners=15
-text_box 366,339 30x20 "3" font=small align=left lines=1 flags=0
-fill_round 411,455 12x12 black radius=6 corners=15
-text_box 371,477 30x20 "4" font=small align=right lines=1 flags=0
-fill_round 372,518 12x12 black radius=6 corners=15
-text_box 394,540 30x20 "5" font=small align=left lines=1 flags=0
-fill_round 387,546 12x12 black radius=6 corners=15
-text_box 409,568 30x20 "6" font=small align=left lines=1 flags=0
-fill_round 281,574 12x12 black radius=6 corners=15
-text_box 303,596 30x20 "7" font=small align=left lines=1 flags=0
-fill_round 113,568 12x12 black radius=6 corners=15
-text_box 73,590 30x20 "8" font=small align=right lines=1 flags=0
-fill_round 130,503 12x12 black radius=6 corners=15
-text_box 90,525 30x20 "9" font=small align=right lines=1 flags=0
-fill_round 65,376 12x12 black radius=6 corners=15
-text_box 25,346 30x20 "10" font=small align=right lines=1 flags=0
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP DOT NUMBER 1" font=body align=centre lines=3 flags=0
+stroke 87,306 28x28 black width=4 radius=14 corners=15
+fill_round 95,314 12x12 black radius=6 corners=15
+fill_round 210,346 12x12 black radius=6 corners=15
+fill_round 344,400 12x12 black radius=6 corners=15
+fill_round 411,486 12x12 black radius=6 corners=15
+fill_round 372,549 12x12 black radius=6 corners=15
+fill_round 387,577 12x12 black radius=6 corners=15
+fill_round 281,605 12x12 black radius=6 corners=15
+fill_round 113,599 12x12 black radius=6 corners=15
+fill_round 130,534 12x12 black radius=6 corners=15
+fill_round 65,407 12x12 black radius=6 corners=15
+text_box 70,285 14x25 "1" font=small align=centre lines=1 flags=1
+text_box 192,324 14x25 "2" font=small align=centre lines=1 flags=0
+text_box 360,378 14x25 "3" font=small align=centre lines=1 flags=0
+text_box 427,495 14x25 "4" font=small align=centre lines=1 flags=0
+text_box 388,543 14x25 "5" font=small align=centre lines=1 flags=0
+text_box 403,586 14x25 "6" font=small align=centre lines=1 flags=0
+text_box 297,614 14x25 "7" font=small align=centre lines=1 flags=0
+text_box 95,608 14x25 "8" font=small align=centre lines=1 flags=0
+text_box 112,543 14x25 "9" font=small align=centre lines=1 flags=0
+text_box 35,385 26x25 "10" font=small align=centre lines=1 flags=0
 button_hints "Menu\nJoin\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP DOT NUMBER 2" font=body align=centre lines=3 flags=0
-fill_round 96,284 10x10 black radius=5 corners=15
-text_box 55,253 30x20 "1" font=small align=right lines=1 flags=0
-stroke 202,307 28x28 black width=4 radius=14 corners=15
-fill_round 210,315 12x12 black radius=6 corners=15
-text_box 170,285 30x20 "2" font=small align=right lines=1 flags=0
-fill_round 344,369 12x12 black radius=6 corners=15
-text_box 366,339 30x20 "3" font=small align=left lines=1 flags=0
-fill_round 411,455 12x12 black radius=6 corners=15
-text_box 371,477 30x20 "4" font=small align=right lines=1 flags=0
-fill_round 372,518 12x12 black radius=6 corners=15
-text_box 394,540 30x20 "5" font=small align=left lines=1 flags=0
-fill_round 387,546 12x12 black radius=6 corners=15
-text_box 409,568 30x20 "6" font=small align=left lines=1 flags=0
-fill_round 281,574 12x12 black radius=6 corners=15
-text_box 303,596 30x20 "7" font=small align=left lines=1 flags=0
-fill_round 113,568 12x12 black radius=6 corners=15
-text_box 73,590 30x20 "8" font=small align=right lines=1 flags=0
-fill_round 130,503 12x12 black radius=6 corners=15
-text_box 90,525 30x20 "9" font=small align=right lines=1 flags=0
-fill_round 65,376 12x12 black radius=6 corners=15
-text_box 25,346 30x20 "10" font=small align=right lines=1 flags=0
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP DOT NUMBER 2" font=body align=centre lines=3 flags=0
+fill_round 96,315 10x10 black radius=5 corners=15
+stroke 202,338 28x28 black width=4 radius=14 corners=15
+fill_round 210,346 12x12 black radius=6 corners=15
+fill_round 344,400 12x12 black radius=6 corners=15
+fill_round 411,486 12x12 black radius=6 corners=15
+fill_round 372,549 12x12 black radius=6 corners=15
+fill_round 387,577 12x12 black radius=6 corners=15
+fill_round 281,605 12x12 black radius=6 corners=15
+fill_round 113,599 12x12 black radius=6 corners=15
+fill_round 130,534 12x12 black radius=6 corners=15
+fill_round 65,407 12x12 black radius=6 corners=15
+text_box 185,317 14x25 "2" font=small align=centre lines=1 flags=1
+text_box 360,378 14x25 "3" font=small align=centre lines=1 flags=0
+text_box 427,495 14x25 "4" font=small align=centre lines=1 flags=0
+text_box 388,543 14x25 "5" font=small align=centre lines=1 flags=0
+text_box 403,586 14x25 "6" font=small align=centre lines=1 flags=0
+text_box 297,614 14x25 "7" font=small align=centre lines=1 flags=0
+text_box 95,608 14x25 "8" font=small align=centre lines=1 flags=0
+text_box 112,543 14x25 "9" font=small align=centre lines=1 flags=0
+text_box 35,385 26x25 "10" font=small align=centre lines=1 flags=0
 button_hints "Menu\nJoin\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP DOT NUMBER 3" font=body align=centre lines=3 flags=0
-line 101,289 -> 216,321 width=4 black
-fill_round 96,284 10x10 black radius=5 corners=15
-text_box 55,253 30x20 "1" font=small align=right lines=1 flags=0
-fill_round 211,316 10x10 black radius=5 corners=15
-text_box 170,285 30x20 "2" font=small align=right lines=1 flags=0
-stroke 336,361 28x28 black width=4 radius=14 corners=15
-fill_round 344,369 12x12 black radius=6 corners=15
-text_box 366,339 30x20 "3" font=small align=left lines=1 flags=0
-fill_round 411,455 12x12 black radius=6 corners=15
-text_box 371,477 30x20 "4" font=small align=right lines=1 flags=0
-fill_round 372,518 12x12 black radius=6 corners=15
-text_box 394,540 30x20 "5" font=small align=left lines=1 flags=0
-fill_round 387,546 12x12 black radius=6 corners=15
-text_box 409,568 30x20 "6" font=small align=left lines=1 flags=0
-fill_round 281,574 12x12 black radius=6 corners=15
-text_box 303,596 30x20 "7" font=small align=left lines=1 flags=0
-fill_round 113,568 12x12 black radius=6 corners=15
-text_box 73,590 30x20 "8" font=small align=right lines=1 flags=0
-fill_round 130,503 12x12 black radius=6 corners=15
-text_box 90,525 30x20 "9" font=small align=right lines=1 flags=0
-fill_round 65,376 12x12 black radius=6 corners=15
-text_box 25,346 30x20 "10" font=small align=right lines=1 flags=0
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP DOT NUMBER 3" font=body align=centre lines=3 flags=0
+line 101,320 -> 216,352 width=4 black
+fill_round 96,315 10x10 black radius=5 corners=15
+fill_round 211,347 10x10 black radius=5 corners=15
+stroke 336,392 28x28 black width=4 radius=14 corners=15
+fill_round 344,400 12x12 black radius=6 corners=15
+fill_round 411,486 12x12 black radius=6 corners=15
+fill_round 372,549 12x12 black radius=6 corners=15
+fill_round 387,577 12x12 black radius=6 corners=15
+fill_round 281,605 12x12 black radius=6 corners=15
+fill_round 113,599 12x12 black radius=6 corners=15
+fill_round 130,534 12x12 black radius=6 corners=15
+fill_round 65,407 12x12 black radius=6 corners=15
+text_box 367,371 14x25 "3" font=small align=centre lines=1 flags=1
+text_box 427,495 14x25 "4" font=small align=centre lines=1 flags=0
+text_box 388,543 14x25 "5" font=small align=centre lines=1 flags=0
+text_box 403,586 14x25 "6" font=small align=centre lines=1 flags=0
+text_box 297,614 14x25 "7" font=small align=centre lines=1 flags=0
+text_box 95,608 14x25 "8" font=small align=centre lines=1 flags=0
+text_box 112,543 14x25 "9" font=small align=centre lines=1 flags=0
+text_box 35,385 26x25 "10" font=small align=centre lines=1 flags=0
 button_hints "Menu\nJoin\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "TAP DOT NUMBER 4" font=body align=centre lines=3 flags=0
-line 101,289 -> 216,321 width=4 black
-line 216,321 -> 350,375 width=4 black
-fill_round 96,284 10x10 black radius=5 corners=15
-text_box 55,253 30x20 "1" font=small align=right lines=1 flags=0
-fill_round 211,316 10x10 black radius=5 corners=15
-text_box 170,285 30x20 "2" font=small align=right lines=1 flags=0
-fill_round 345,370 10x10 black radius=5 corners=15
-text_box 366,339 30x20 "3" font=small align=left lines=1 flags=0
-stroke 403,447 28x28 black width=4 radius=14 corners=15
-fill_round 411,455 12x12 black radius=6 corners=15
-text_box 371,477 30x20 "4" font=small align=right lines=1 flags=0
-fill_round 372,518 12x12 black radius=6 corners=15
-text_box 394,540 30x20 "5" font=small align=left lines=1 flags=0
-fill_round 387,546 12x12 black radius=6 corners=15
-text_box 409,568 30x20 "6" font=small align=left lines=1 flags=0
-fill_round 281,574 12x12 black radius=6 corners=15
-text_box 303,596 30x20 "7" font=small align=left lines=1 flags=0
-fill_round 113,568 12x12 black radius=6 corners=15
-text_box 73,590 30x20 "8" font=small align=right lines=1 flags=0
-fill_round 130,503 12x12 black radius=6 corners=15
-text_box 90,525 30x20 "9" font=small align=right lines=1 flags=0
-fill_round 65,376 12x12 black radius=6 corners=15
-text_box 25,346 30x20 "10" font=small align=right lines=1 flags=0
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "TAP DOT NUMBER 4" font=body align=centre lines=3 flags=0
+line 101,320 -> 216,352 width=4 black
+line 216,352 -> 350,406 width=4 black
+fill_round 96,315 10x10 black radius=5 corners=15
+fill_round 211,347 10x10 black radius=5 corners=15
+fill_round 345,401 10x10 black radius=5 corners=15
+stroke 403,478 28x28 black width=4 radius=14 corners=15
+fill_round 411,486 12x12 black radius=6 corners=15
+fill_round 372,549 12x12 black radius=6 corners=15
+fill_round 387,577 12x12 black radius=6 corners=15
+fill_round 281,605 12x12 black radius=6 corners=15
+fill_round 113,599 12x12 black radius=6 corners=15
+fill_round 130,534 12x12 black radius=6 corners=15
+fill_round 65,407 12x12 black radius=6 corners=15
+text_box 434,502 14x25 "4" font=small align=centre lines=1 flags=1
+text_box 388,543 14x25 "5" font=small align=centre lines=1 flags=0
+text_box 403,586 14x25 "6" font=small align=centre lines=1 flags=0
+text_box 297,614 14x25 "7" font=small align=centre lines=1 flags=0
+text_box 95,608 14x25 "8" font=small align=centre lines=1 flags=0
+text_box 112,543 14x25 "9" font=small align=centre lines=1 flags=0
+text_box 35,385 26x25 "10" font=small align=centre lines=1 flags=0
 button_hints "Menu\nJoin\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "DOT TO DOT" font=title align=centre lines=1 flags=0
-fill_round 24,336 432x48 light-grey radius=12 corners=15
-stroke 24,336 432x48 black width=3 radius=12 corners=15
-text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,398 432x48 black width=2 radius=12 corners=15
-text_box 24,398 432x48 "LEVEL: 10 DOTS" font=body align=centre lines=1 flags=1
-stroke 24,460 432x48 black width=2 radius=12 corners=15
-text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
+fill_round 24,317 432x68 light-grey radius=12 corners=15
+stroke 24,317 432x68 black width=3 radius=12 corners=15
+text_box 24,317 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,399 432x68 black width=2 radius=12 corners=15
+text_box 24,399 432x68 "LEVEL: 10 DOTS" font=body align=centre lines=1 flags=1
+stroke 24,481 432x68 black width=2 radius=12 corners=15
+text_box 24,481 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 exit 0

@@ -2,7 +2,7 @@
   "title": "Knucklebones",
   "description": "Roll a die and drop it into one of your three columns. Matching dice multiply and wreck the other side's facing column. Against the device or a friend.",
   "id": "io.github.hakarune.crossdeck.knucklebones",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "requires": ["buttons"],
   "tags": ["game", "board"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/knucklebones",

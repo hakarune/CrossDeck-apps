@@ -870,9 +870,10 @@ void testEveryLevelTakesTheWinAndBlocksTheLoss() {
 }
 
 // One whole game between two settings, each side with its own tree.
-uint8_t playOneGame(const hexbrain::Settings& black, const hexbrain::Settings& white, uint32_t seed) {
-  Brain blackBrain;
-  Brain whiteBrain;
+uint8_t playOneGame(const hexbrain::Settings& black, const hexbrain::Settings& white, uint32_t seed,
+                    const uint32_t nodes = 200000) {
+  Brain blackBrain(nodes);
+  Brain whiteBrain(nodes);
   hex::Game game;
   hex::reset(game);
   int guard = 0;
@@ -917,6 +918,24 @@ void testTheLevelsBeatEachOtherInOrder() {
     }
     check(strongWins > 5, pairing.name, __LINE__);
     std::printf("  %s: %d of 8\n", pairing.name, strongWins);
+  }
+}
+
+// CrossDeck: the levels as the app plays them, in the tree it has room for.
+void testTheAppsLevelsKeepTheirOrder() {
+  const hex::Level levels[] = {hex::Level::Easy, hex::Level::Normal, hex::Level::Hard};
+  for (int pair = 0; pair < 2; ++pair) {
+    const hexbrain::Settings weak = hexapp::settingsFor(levels[pair]);
+    const hexbrain::Settings strong = hexapp::settingsFor(levels[pair + 1]);
+    int strongWins = 0;
+    for (int i = 0; i < 20; ++i) {
+      const bool strongIsBlack = (i % 2) == 0;
+      const uint8_t won = playOneGame(strongIsBlack ? strong : weak, strongIsBlack ? weak : strong,
+                                      77u + static_cast<uint32_t>(i) * 7919u, hexapp::kPoolNodes);
+      if (won == (strongIsBlack ? hex::kBlack : hex::kWhite)) ++strongWins;
+    }
+    std::printf("  in the app: level %d beats level %d in %d of 20\n", pair + 1, pair, strongWins);
+    CHECK(strongWins >= 13);
   }
 }
 
@@ -1042,6 +1061,7 @@ int main() {
   testAPlayoutAlwaysFillsTheBoardAndNamesAWinner();
   testTheSelectionIsTheRaveBlendWithoutADivision();
   testTheLevelsBeatEachOtherInOrder();
+  testTheAppsLevelsKeepTheirOrder();
 
   testBackLeavesTheAppOnlyFromTheFrontDoor();
 

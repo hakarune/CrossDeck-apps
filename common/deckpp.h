@@ -23,8 +23,60 @@ inline int lineHeight(const uint8_t font) { return dsn_line_height(font); }
 
 inline uint32_t len(const char* s) { return static_cast<uint32_t>(deck_strlen(s)); }
 
-inline void text(const Rect& r, const char* s, const uint8_t font = DSN_FONT_BODY,
-                 const uint8_t align = DSN_ALIGN_CENTER, const uint8_t lines = 1, const uint8_t flags = 0) {
+inline int textWidth(const char* s, const unsigned n, const uint8_t font, const uint8_t flags) {
+  return static_cast<int>(dsn_measure_text(s, n, font, flags) >> 16);
+}
+
+// Whether s fits a box w wide in at most `lines` lines, broken at spaces as
+// the reader breaks them.
+inline bool textFits(const char* s, const int w, const int lines, const uint8_t font, const uint8_t flags) {
+  if (lines == 1) return textWidth(s, len(s), font, flags) <= w;
+  const int space = textWidth("n n", 3, font, flags) - 2 * textWidth("n", 1, font, flags);
+  int used = 1;
+  int x = 0;
+  while (*s != '\0') {
+    if (*s == '\n') {
+      ++used;
+      x = 0;
+      ++s;
+      continue;
+    }
+    if (*s == ' ') {
+      ++s;
+      continue;
+    }
+    unsigned n = 0;
+    while (s[n] != '\0' && s[n] != ' ' && s[n] != '\n') ++n;
+    const int word = textWidth(s, n, font, flags);
+    if (word > w) return false;
+    if (x > 0 && x + space + word > w) {
+      ++used;
+      x = 0;
+    }
+    x += (x > 0 ? space : 0) + word;
+    s += n;
+  }
+  return used <= lines;
+}
+
+// Text in a box. The reader draws nothing at all in a box shorter than one
+// line and cuts what does not fit, so the font steps down until the text
+// fits, and a box a little short of a line grows to it around its middle.
+inline void text(Rect r, const char* s, uint8_t font = DSN_FONT_BODY, const uint8_t align = DSN_ALIGN_CENTER,
+                 const uint8_t lines = 1, const uint8_t flags = 0) {
+  if ((flags & (DSN_TEXT_ROTATE_CW | DSN_TEXT_ROTATE_CCW)) == 0) {
+    for (; font > DSN_FONT_SMALL; --font) {
+      const int line = lineHeight(font);
+      if (line > r.h + r.h / 4) continue;
+      const int room = r.h / line;
+      if (textFits(s, r.w, room < 1 ? 1 : room < lines ? room : lines, font, flags)) break;
+    }
+    const int line = lineHeight(font);
+    if (r.h < line) {
+      r.y -= (line - r.h) / 2;
+      r.h = line;
+    }
+  }
   dsn_text_box(static_cast<int16_t>(r.x), static_cast<int16_t>(r.y), static_cast<int16_t>(r.w),
                static_cast<int16_t>(r.h), s, len(s), font, align, lines, flags);
 }
@@ -60,6 +112,9 @@ inline bool hasTouch() {
   if (dsn_device(&dev, static_cast<uint32_t>(sizeof dev)) > 0) return dev.has_touch != 0;
   return false;
 }
+
+// What to do, said the way this reader is used.
+inline const char* say(const char* touch, const char* buttons) { return hasTouch() ? touch : buttons; }
 
 // Fixed-size text builder: everything past the capacity is dropped.
 template <unsigned N>

@@ -1,134 +1,134 @@
 clear
-text_box 0,12 480x28 "Tic Tac Toe" font=title align=centre lines=1 flags=0
-fill 28,356 424x44 light-grey
-stroke 28,356 424x44 black width=2 radius=0 corners=0
-text_box 28,368 424x20 "Play vs Device" font=body align=centre lines=1 flags=0
-stroke 28,412 424x44 dark-grey width=1 radius=0 corners=0
-text_box 28,424 424x20 "Two Players" font=body align=centre lines=1 flags=0
+text_box 0,12 480x51 "Tic Tac Toe" font=title align=centre lines=1 flags=0
+fill 28,336 424x64 light-grey
+stroke 28,336 424x64 black width=2 radius=0 corners=0
+text_box 28,348 424x40 "Play vs Device" font=body align=centre lines=1 flags=0
+stroke 28,412 424x64 dark-grey width=1 radius=0 corners=0
+text_box 28,424 424x40 "Two Players" font=body align=centre lines=1 flags=0
 button_hints "Back\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "Tic Tac Toe" font=title align=centre lines=1 flags=0
-stroke 28,356 424x44 dark-grey width=1 radius=0 corners=0
-text_box 28,368 424x20 "Play vs Device" font=body align=centre lines=1 flags=0
-fill 28,412 424x44 light-grey
-stroke 28,412 424x44 black width=2 radius=0 corners=0
-text_box 28,424 424x20 "Two Players" font=body align=centre lines=1 flags=0
+text_box 0,12 480x51 "Tic Tac Toe" font=title align=centre lines=1 flags=0
+stroke 28,336 424x64 dark-grey width=1 radius=0 corners=0
+text_box 28,348 424x40 "Play vs Device" font=body align=centre lines=1 flags=0
+fill 28,412 424x64 light-grey
+stroke 28,412 424x64 black width=2 radius=0 corners=0
+text_box 28,424 424x40 "Two Players" font=body align=centre lines=1 flags=0
 button_hints "Back\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "Tic Tac Toe" font=title align=centre lines=1 flags=0
-stroke 28,60 141x141 dark-grey width=1 radius=0 corners=0
-stroke 169,60 141x141 dark-grey width=1 radius=0 corners=0
-stroke 310,60 141x141 dark-grey width=1 radius=0 corners=0
-stroke 28,201 141x141 dark-grey width=1 radius=0 corners=0
-stroke 169,201 141x141 dark-grey width=1 radius=0 corners=0
-stroke 310,201 141x141 dark-grey width=1 radius=0 corners=0
-stroke 28,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 169,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 310,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 171,203 137x137 black width=2 radius=0 corners=0
-text_box 0,491 480x20 "X to play" font=body align=centre lines=1 flags=0
+text_box 0,12 480x51 "Tic Tac Toe" font=title align=centre lines=1 flags=0
+stroke 28,83 141x141 dark-grey width=1 radius=0 corners=0
+stroke 169,83 141x141 dark-grey width=1 radius=0 corners=0
+stroke 310,83 141x141 dark-grey width=1 radius=0 corners=0
+stroke 28,224 141x141 dark-grey width=1 radius=0 corners=0
+stroke 169,224 141x141 dark-grey width=1 radius=0 corners=0
+stroke 310,224 141x141 dark-grey width=1 radius=0 corners=0
+stroke 28,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 169,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 310,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 171,226 137x137 black width=2 radius=0 corners=0
+text_box 0,514 480x40 "X to play" font=body align=centre lines=1 flags=0
 button_hints "Back\nPlace\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "Tic Tac Toe" font=title align=centre lines=1 flags=0
-stroke 28,60 141x141 dark-grey width=1 radius=0 corners=0
-text_box 28,116 141x28 "X" font=title align=centre lines=1 flags=0
-stroke 169,60 141x141 dark-grey width=1 radius=0 corners=0
-stroke 310,60 141x141 dark-grey width=1 radius=0 corners=0
-stroke 28,201 141x141 dark-grey width=1 radius=0 corners=0
-stroke 169,201 141x141 dark-grey width=1 radius=0 corners=0
-stroke 310,201 141x141 dark-grey width=1 radius=0 corners=0
-stroke 28,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 169,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 310,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 30,62 137x137 black width=2 radius=0 corners=0
-text_box 0,491 480x20 "O to play" font=body align=centre lines=1 flags=0
+text_box 0,12 480x51 "Tic Tac Toe" font=title align=centre lines=1 flags=0
+stroke 28,83 141x141 dark-grey width=1 radius=0 corners=0
+text_box 28,128 141x51 "X" font=title align=centre lines=1 flags=0
+stroke 169,83 141x141 dark-grey width=1 radius=0 corners=0
+stroke 310,83 141x141 dark-grey width=1 radius=0 corners=0
+stroke 28,224 141x141 dark-grey width=1 radius=0 corners=0
+stroke 169,224 141x141 dark-grey width=1 radius=0 corners=0
+stroke 310,224 141x141 dark-grey width=1 radius=0 corners=0
+stroke 28,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 169,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 310,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 30,85 137x137 black width=2 radius=0 corners=0
+text_box 0,514 480x40 "O to play" font=body align=centre lines=1 flags=0
 button_hints "Back\nPlace\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "Tic Tac Toe" font=title align=centre lines=1 flags=0
-stroke 28,60 141x141 dark-grey width=1 radius=0 corners=0
-text_box 28,116 141x28 "X" font=title align=centre lines=1 flags=0
-stroke 169,60 141x141 dark-grey width=1 radius=0 corners=0
-stroke 310,60 141x141 dark-grey width=1 radius=0 corners=0
-stroke 28,201 141x141 dark-grey width=1 radius=0 corners=0
-text_box 28,257 141x28 "O" font=title align=centre lines=1 flags=0
-stroke 169,201 141x141 dark-grey width=1 radius=0 corners=0
-stroke 310,201 141x141 dark-grey width=1 radius=0 corners=0
-stroke 28,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 169,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 310,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 30,203 137x137 black width=2 radius=0 corners=0
-text_box 0,491 480x20 "X to play" font=body align=centre lines=1 flags=0
+text_box 0,12 480x51 "Tic Tac Toe" font=title align=centre lines=1 flags=0
+stroke 28,83 141x141 dark-grey width=1 radius=0 corners=0
+text_box 28,128 141x51 "X" font=title align=centre lines=1 flags=0
+stroke 169,83 141x141 dark-grey width=1 radius=0 corners=0
+stroke 310,83 141x141 dark-grey width=1 radius=0 corners=0
+stroke 28,224 141x141 dark-grey width=1 radius=0 corners=0
+text_box 28,269 141x51 "O" font=title align=centre lines=1 flags=0
+stroke 169,224 141x141 dark-grey width=1 radius=0 corners=0
+stroke 310,224 141x141 dark-grey width=1 radius=0 corners=0
+stroke 28,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 169,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 310,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 30,226 137x137 black width=2 radius=0 corners=0
+text_box 0,514 480x40 "X to play" font=body align=centre lines=1 flags=0
 button_hints "Back\nPlace\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "Tic Tac Toe" font=title align=centre lines=1 flags=0
-stroke 28,60 141x141 dark-grey width=1 radius=0 corners=0
-text_box 28,116 141x28 "X" font=title align=centre lines=1 flags=0
-stroke 169,60 141x141 dark-grey width=1 radius=0 corners=0
-text_box 169,116 141x28 "X" font=title align=centre lines=1 flags=0
-stroke 310,60 141x141 dark-grey width=1 radius=0 corners=0
-stroke 28,201 141x141 dark-grey width=1 radius=0 corners=0
-text_box 28,257 141x28 "O" font=title align=centre lines=1 flags=0
-stroke 169,201 141x141 dark-grey width=1 radius=0 corners=0
-stroke 310,201 141x141 dark-grey width=1 radius=0 corners=0
-stroke 28,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 169,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 310,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 171,62 137x137 black width=2 radius=0 corners=0
-text_box 0,491 480x20 "O to play" font=body align=centre lines=1 flags=0
+text_box 0,12 480x51 "Tic Tac Toe" font=title align=centre lines=1 flags=0
+stroke 28,83 141x141 dark-grey width=1 radius=0 corners=0
+text_box 28,128 141x51 "X" font=title align=centre lines=1 flags=0
+stroke 169,83 141x141 dark-grey width=1 radius=0 corners=0
+text_box 169,128 141x51 "X" font=title align=centre lines=1 flags=0
+stroke 310,83 141x141 dark-grey width=1 radius=0 corners=0
+stroke 28,224 141x141 dark-grey width=1 radius=0 corners=0
+text_box 28,269 141x51 "O" font=title align=centre lines=1 flags=0
+stroke 169,224 141x141 dark-grey width=1 radius=0 corners=0
+stroke 310,224 141x141 dark-grey width=1 radius=0 corners=0
+stroke 28,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 169,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 310,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 171,85 137x137 black width=2 radius=0 corners=0
+text_box 0,514 480x40 "O to play" font=body align=centre lines=1 flags=0
 button_hints "Back\nPlace\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "Tic Tac Toe" font=title align=centre lines=1 flags=0
-stroke 28,60 141x141 dark-grey width=1 radius=0 corners=0
-text_box 28,116 141x28 "X" font=title align=centre lines=1 flags=0
-stroke 169,60 141x141 dark-grey width=1 radius=0 corners=0
-text_box 169,116 141x28 "X" font=title align=centre lines=1 flags=0
-stroke 310,60 141x141 dark-grey width=1 radius=0 corners=0
-stroke 28,201 141x141 dark-grey width=1 radius=0 corners=0
-text_box 28,257 141x28 "O" font=title align=centre lines=1 flags=0
-stroke 169,201 141x141 dark-grey width=1 radius=0 corners=0
-text_box 169,257 141x28 "O" font=title align=centre lines=1 flags=0
-stroke 310,201 141x141 dark-grey width=1 radius=0 corners=0
-stroke 28,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 169,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 310,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 171,203 137x137 black width=2 radius=0 corners=0
-text_box 0,491 480x20 "X to play" font=body align=centre lines=1 flags=0
+text_box 0,12 480x51 "Tic Tac Toe" font=title align=centre lines=1 flags=0
+stroke 28,83 141x141 dark-grey width=1 radius=0 corners=0
+text_box 28,128 141x51 "X" font=title align=centre lines=1 flags=0
+stroke 169,83 141x141 dark-grey width=1 radius=0 corners=0
+text_box 169,128 141x51 "X" font=title align=centre lines=1 flags=0
+stroke 310,83 141x141 dark-grey width=1 radius=0 corners=0
+stroke 28,224 141x141 dark-grey width=1 radius=0 corners=0
+text_box 28,269 141x51 "O" font=title align=centre lines=1 flags=0
+stroke 169,224 141x141 dark-grey width=1 radius=0 corners=0
+text_box 169,269 141x51 "O" font=title align=centre lines=1 flags=0
+stroke 310,224 141x141 dark-grey width=1 radius=0 corners=0
+stroke 28,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 169,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 310,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 171,226 137x137 black width=2 radius=0 corners=0
+text_box 0,514 480x40 "X to play" font=body align=centre lines=1 flags=0
 button_hints "Back\nPlace\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "Tic Tac Toe" font=title align=centre lines=1 flags=0
-stroke 28,60 141x141 dark-grey width=1 radius=0 corners=0
-text_box 28,116 141x28 "X" font=title align=centre lines=1 flags=0
-stroke 169,60 141x141 dark-grey width=1 radius=0 corners=0
-text_box 169,116 141x28 "X" font=title align=centre lines=1 flags=0
-stroke 310,60 141x141 dark-grey width=1 radius=0 corners=0
-text_box 310,116 141x28 "X" font=title align=centre lines=1 flags=0
-stroke 28,201 141x141 dark-grey width=1 radius=0 corners=0
-text_box 28,257 141x28 "O" font=title align=centre lines=1 flags=0
-stroke 169,201 141x141 dark-grey width=1 radius=0 corners=0
-text_box 169,257 141x28 "O" font=title align=centre lines=1 flags=0
-stroke 310,201 141x141 dark-grey width=1 radius=0 corners=0
-stroke 28,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 169,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 310,342 141x141 dark-grey width=1 radius=0 corners=0
-stroke 312,62 137x137 black width=2 radius=0 corners=0
-text_box 0,491 480x20 "X wins" font=body align=centre lines=1 flags=0
-text_box 0,515 480x20 "Confirm: new game" font=body align=centre lines=1 flags=0
+text_box 0,12 480x51 "Tic Tac Toe" font=title align=centre lines=1 flags=0
+stroke 28,83 141x141 dark-grey width=1 radius=0 corners=0
+text_box 28,128 141x51 "X" font=title align=centre lines=1 flags=0
+stroke 169,83 141x141 dark-grey width=1 radius=0 corners=0
+text_box 169,128 141x51 "X" font=title align=centre lines=1 flags=0
+stroke 310,83 141x141 dark-grey width=1 radius=0 corners=0
+text_box 310,128 141x51 "X" font=title align=centre lines=1 flags=0
+stroke 28,224 141x141 dark-grey width=1 radius=0 corners=0
+text_box 28,269 141x51 "O" font=title align=centre lines=1 flags=0
+stroke 169,224 141x141 dark-grey width=1 radius=0 corners=0
+text_box 169,269 141x51 "O" font=title align=centre lines=1 flags=0
+stroke 310,224 141x141 dark-grey width=1 radius=0 corners=0
+stroke 28,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 169,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 310,365 141x141 dark-grey width=1 radius=0 corners=0
+stroke 312,85 137x137 black width=2 radius=0 corners=0
+text_box 0,514 480x40 "X wins" font=body align=centre lines=1 flags=0
+text_box 0,558 480x40 "Confirm: new game" font=body align=centre lines=1 flags=0
 button_hints "Back\nPlace\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "Tic Tac Toe" font=title align=centre lines=1 flags=0
-stroke 28,356 424x44 dark-grey width=1 radius=0 corners=0
-text_box 28,368 424x20 "Play vs Device" font=body align=centre lines=1 flags=0
-fill 28,412 424x44 light-grey
-stroke 28,412 424x44 black width=2 radius=0 corners=0
-text_box 28,424 424x20 "Two Players" font=body align=centre lines=1 flags=0
+text_box 0,12 480x51 "Tic Tac Toe" font=title align=centre lines=1 flags=0
+stroke 28,336 424x64 dark-grey width=1 radius=0 corners=0
+text_box 28,348 424x40 "Play vs Device" font=body align=centre lines=1 flags=0
+fill 28,412 424x64 light-grey
+stroke 28,412 424x64 black width=2 radius=0 corners=0
+text_box 28,424 424x40 "Two Players" font=body align=centre lines=1 flags=0
 button_hints "Back\nSelect\nUp\nDown"
 refresh
 exit 0

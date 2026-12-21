@@ -51,6 +51,9 @@ inline State& state() {
   return s;
 }
 
+// Whether a seat is spoken to as YOU, so its verb takes no S.
+inline bool isYou(const int seat) { return state().mode != kids::Mode::Pass && seat == 0; }
+
 inline const char* seatName(const int seat) {
   const State& s = state();
   if (s.mode == kids::Mode::Device) return seat == 0 ? "YOU" : "THE DEVICE";

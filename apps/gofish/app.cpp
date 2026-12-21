@@ -70,8 +70,9 @@ void drawFace(const ui::Rect& c, const int card) {
   ui::fill(c, DSN_COLOR_WHITE);
   const int frame = c.w >= 70 ? 3 : 2;
   ui::frame(c, DSN_COLOR_BLACK, frame, 0);
-  const bool named = c.w >= 96 && c.h >= 120;
-  const int nameH = named ? 20 : 0;
+  const int line = ui::lineHeight(DSN_FONT_SMALL);
+  const bool named = c.h >= 120 && ui::textFits(kidsart::cardLabel(card), c.w - 4, 1, DSN_FONT_SMALL, 0);
+  const int nameH = named ? line : 0;
   const int pad = frame + 3;
   const ui::Rect art{c.x + pad, c.y + pad, c.w - pad * 2, c.h - pad * 2 - nameH};
   ui::picture(fitPicture(art, kidsart::kCardSide, kidsart::kCardSide), kidsart::cardBits(card),
@@ -246,7 +247,7 @@ bool onKey(const uint32_t type) {
 
 void statusLine(ui::Str<96>& out) {
   if (game.lastRank == gofish::kNone) {
-    out.add(kidsdeck::seatName(game.turn)).add(" GOES FIRST.");
+    out.add(kidsdeck::seatName(game.turn)).add(kidsdeck::isYou(game.turn) ? " GO FIRST." : " GOES FIRST.");
     return;
   }
   const int asker = game.lastSeat;

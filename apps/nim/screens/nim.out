@@ -1,76 +1,68 @@
 clear
-text_box 0,12 480x28 "NIM" font=title align=centre lines=1 flags=0
-fill_round 24,305 432x48 light-grey radius=12 corners=15
-stroke 24,305 432x48 black width=3 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,367 432x48 black width=2 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "NIM" font=title align=centre lines=1 flags=0
+fill_round 24,276 432x68 light-grey radius=12 corners=15
+stroke 24,276 432x68 black width=3 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "NIM" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "3 APPLES LEFT" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
-bitmap 26,203 55x55 80x80 format=1 mode=1 color=black rotation=0
-fill 87,230 12x3 black
-bitmap 26,408 55x55 80x80 format=1 mode=1 color=black rotation=0
-fill 87,435 12x3 black
-bitmap 26,613 55x55 80x80 format=1 mode=1 color=black rotation=0
-fill 87,640 12x3 black
+text_box 0,12 480x51 "NIM" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "3 APPLES LEFT" font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "YOUR TURN" font=body align=centre lines=1 flags=3
+bitmap 26,269 55x55 80x80 format=1 mode=1 color=black rotation=0
+fill 87,296 12x3 black
+bitmap 26,440 55x55 80x80 format=1 mode=1 color=black rotation=0
+fill 87,467 12x3 black
+bitmap 26,611 55x55 80x80 format=1 mode=1 color=black rotation=0
+fill 87,638 12x3 black
 button_hints "Menu\nTake\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "NIM" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "YOU TOOK 1 FROM ROW 1. THE DEVICE TOOK 1 FROM ROW 2. 1 LEFT." font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
-fill 26,230 12x3 black
-fill 26,435 12x3 black
-bitmap 26,613 55x55 80x80 format=1 mode=1 color=black rotation=0
-fill 87,640 12x3 black
+text_box 0,12 480x51 "NIM" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "YOU TOOK 1 FROM ROW 3. THE DEVICE TOOK 1 FROM ROW 1. 1 LEFT." font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 26,296 12x3 black
+bitmap 26,440 55x55 80x80 format=1 mode=1 color=black rotation=0
+fill 87,467 12x3 black
+fill 26,638 12x3 black
 button_hints "Menu\nTake\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "NIM" font=title align=centre lines=1 flags=0
-text_box 24,366 432x56 "YOU WIN!" font=title align=centre lines=2 flags=0
-text_box 24,430 432x60 "YOU TOOK THE LAST APPLE" font=body align=centre lines=3 flags=0
+text_box 0,12 480x51 "NIM" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "YOU TOOK 1 FROM ROW 3. THE DEVICE TOOK 1 FROM ROW 1. 1 LEFT." font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 26,296 12x3 black
+bitmap 26,440 55x55 80x80 format=1 mode=1 color=black rotation=0
+fill 87,467 12x3 black
+fill 26,638 12x3 black
+button_hints "Menu\nTake\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x51 "NIM" font=title align=centre lines=1 flags=0
+text_box 24,331 432x102 "YOU WIN!" font=title align=centre lines=2 flags=0
+text_box 24,441 432x120 "YOU TOOK THE LAST APPLE" font=body align=centre lines=3 flags=0
 button_hints "Menu\nAgain\n\n"
 refresh
 clear
-text_box 0,12 480x28 "NIM" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "9 APPLES LEFT" font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
-bitmap 26,203 55x55 80x80 format=1 mode=1 color=black rotation=0
-bitmap 87,203 55x55 80x80 format=1 mode=1 color=black rotation=0
-fill 148,230 12x3 black
-bitmap 26,408 55x55 80x80 format=1 mode=1 color=black rotation=0
-bitmap 87,408 55x55 80x80 format=1 mode=1 color=black rotation=0
-bitmap 148,408 55x55 80x80 format=1 mode=1 color=black rotation=0
-bitmap 209,408 55x55 80x80 format=1 mode=1 color=black rotation=0
-fill 270,435 12x3 black
-bitmap 26,613 55x55 80x80 format=1 mode=1 color=black rotation=0
-bitmap 87,613 55x55 80x80 format=1 mode=1 color=black rotation=0
-bitmap 148,613 55x55 80x80 format=1 mode=1 color=black rotation=0
-fill 209,640 12x3 black
-button_hints "Menu\nTake\nPrev\nNext"
-refresh
-clear
-text_box 0,12 480x28 "NIM" font=title align=centre lines=1 flags=0
-fill_round 24,305 432x48 light-grey radius=12 corners=15
-stroke 24,305 432x48 black width=3 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,367 432x48 black width=2 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "NIM" font=title align=centre lines=1 flags=0
+fill_round 24,276 432x68 light-grey radius=12 corners=15
+stroke 24,276 432x68 black width=3 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 exit 0

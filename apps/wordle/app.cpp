@@ -60,7 +60,7 @@ const char kRow1[] = "ASDFGHJKL";
 const char kRow2[] = "ZXCVBNM";
 
 const char* const kHowTo[3] = {
-    "SIX GUESSES FOR ONE WORD. TYPE A FIVE-LETTER WORD AND PRESS ENTER. EACH LETTER IS THEN MARKED.",
+    "SIX GUESSES FOR ONE WORD. TYPE A FIVE-LETTER WORD AND PRESS OK. EACH LETTER IS THEN MARKED.",
     "THE MARKS: RIGHT LETTER IN THE RIGHT PLACE IS BLACK. RIGHT LETTER IN THE WRONG PLACE HAS A HEAVY "
     "BORDER AND A DOT. NOT IN THE WORD IS GREY.",
     "TAP A KEY, OR USE PREV AND NEXT TO PICK A KEY AND SELECT TO PRESS IT. A NEW WORD EVERY DAY; PAST "
@@ -562,11 +562,11 @@ void drawKey(const int slot) {
     const bool enabled = game.typed() == wl::kLetters && !game.over();
     if (enabled) {
       roundRect(box, DSN_COLOR_BLACK, 6);
-      ui::text(box, "ENTER", DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1, DSN_TEXT_BOLD | DSN_TEXT_INVERTED);
+      ui::text(box, "OK", DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1, DSN_TEXT_BOLD | DSN_TEXT_INVERTED);
     } else {
       roundRect(box, DSN_COLOR_LIGHT_GRAY, 6);
       ui::frame(box, DSN_COLOR_BLACK, 1, 4);
-      ui::text(box, "ENTER", DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1, 0);
+      ui::text(box, "OK", DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1, 0);
     }
   } else if (key == '\b') {
     ui::frame(box, DSN_COLOR_BLACK, 2, 4);

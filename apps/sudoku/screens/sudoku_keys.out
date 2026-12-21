@@ -1,1920 +1,1920 @@
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-fill_round 24,334 432x48 light-grey radius=12 corners=15
-stroke 24,334 432x48 black width=3 radius=12 corners=15
-text_box 24,334 432x48 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-stroke 24,396 432x48 black width=2 radius=12 corners=15
-text_box 24,396 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,458 432x48 black width=2 radius=12 corners=15
-text_box 24,458 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,520 432x28 "" font=small align=centre lines=1 flags=0
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+fill_round 24,315 432x68 light-grey radius=12 corners=15
+stroke 24,315 432x68 black width=3 radius=12 corners=15
+text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+stroke 24,397 432x68 black width=2 radius=12 corners=15
+text_box 24,397 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,479 432x68 black width=2 radius=12 corners=15
+text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,561 432x48 "" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,334 432x48 black width=2 radius=12 corners=15
-text_box 24,334 432x48 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,396 432x48 light-grey radius=12 corners=15
-stroke 24,396 432x48 black width=3 radius=12 corners=15
-text_box 24,396 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,458 432x48 black width=2 radius=12 corners=15
-text_box 24,458 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,520 432x28 "" font=small align=centre lines=1 flags=0
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+stroke 24,315 432x68 black width=2 radius=12 corners=15
+text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,397 432x68 light-grey radius=12 corners=15
+stroke 24,397 432x68 black width=3 radius=12 corners=15
+text_box 24,397 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,479 432x68 black width=2 radius=12 corners=15
+text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,561 432x48 "" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,334 432x48 black width=2 radius=12 corners=15
-text_box 24,334 432x48 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,396 432x48 light-grey radius=12 corners=15
-stroke 24,396 432x48 black width=3 radius=12 corners=15
-text_box 24,396 432x48 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
-stroke 24,458 432x48 black width=2 radius=12 corners=15
-text_box 24,458 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,520 432x28 "" font=small align=centre lines=1 flags=0
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+stroke 24,315 432x68 black width=2 radius=12 corners=15
+text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,397 432x68 light-grey radius=12 corners=15
+stroke 24,397 432x68 black width=3 radius=12 corners=15
+text_box 24,397 432x68 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
+stroke 24,479 432x68 black width=2 radius=12 corners=15
+text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,561 432x48 "" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,334 432x48 black width=2 radius=12 corners=15
-text_box 24,334 432x48 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,396 432x48 light-grey radius=12 corners=15
-stroke 24,396 432x48 black width=3 radius=12 corners=15
-text_box 24,396 432x48 "LEVEL: HARD" font=body align=centre lines=1 flags=1
-stroke 24,458 432x48 black width=2 radius=12 corners=15
-text_box 24,458 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,520 432x28 "" font=small align=centre lines=1 flags=0
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+stroke 24,315 432x68 black width=2 radius=12 corners=15
+text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,397 432x68 light-grey radius=12 corners=15
+stroke 24,397 432x68 black width=3 radius=12 corners=15
+text_box 24,397 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
+stroke 24,479 432x68 black width=2 radius=12 corners=15
+text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,561 432x48 "" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,334 432x48 black width=2 radius=12 corners=15
-text_box 24,334 432x48 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,396 432x48 light-grey radius=12 corners=15
-stroke 24,396 432x48 black width=3 radius=12 corners=15
-text_box 24,396 432x48 "LEVEL: EXPERT" font=body align=centre lines=1 flags=1
-stroke 24,458 432x48 black width=2 radius=12 corners=15
-text_box 24,458 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,520 432x28 "" font=small align=centre lines=1 flags=0
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+stroke 24,315 432x68 black width=2 radius=12 corners=15
+text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,397 432x68 light-grey radius=12 corners=15
+stroke 24,397 432x68 black width=3 radius=12 corners=15
+text_box 24,397 432x68 "LEVEL: EXPERT" font=body align=centre lines=1 flags=1
+stroke 24,479 432x68 black width=2 radius=12 corners=15
+text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,561 432x48 "" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,334 432x48 black width=2 radius=12 corners=15
-text_box 24,334 432x48 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,396 432x48 light-grey radius=12 corners=15
-stroke 24,396 432x48 black width=3 radius=12 corners=15
-text_box 24,396 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,458 432x48 black width=2 radius=12 corners=15
-text_box 24,458 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,520 432x28 "" font=small align=centre lines=1 flags=0
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+stroke 24,315 432x68 black width=2 radius=12 corners=15
+text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,397 432x68 light-grey radius=12 corners=15
+stroke 24,397 432x68 black width=3 radius=12 corners=15
+text_box 24,397 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,479 432x68 black width=2 radius=12 corners=15
+text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,561 432x48 "" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-fill_round 24,334 432x48 light-grey radius=12 corners=15
-stroke 24,334 432x48 black width=3 radius=12 corners=15
-text_box 24,334 432x48 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-stroke 24,396 432x48 black width=2 radius=12 corners=15
-text_box 24,396 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,458 432x48 black width=2 radius=12 corners=15
-text_box 24,458 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,520 432x28 "" font=small align=centre lines=1 flags=0
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+fill_round 24,315 432x68 light-grey radius=12 corners=15
+stroke 24,315 432x68 black width=3 radius=12 corners=15
+text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+stroke 24,397 432x68 black width=2 radius=12 corners=15
+text_box 24,397 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,479 432x68 black width=2 radius=12 corners=15
+text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,561 432x48 "" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-fill 117,132 46x46 light-grey
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-fill 317,382 46x46 light-grey
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-fill_round 17,542 46x44 black radius=8 corners=15
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=2
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=0
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=0
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-fill_round 169,596 142x44 light-grey radius=10 corners=15
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+fill 117,175 46x46 light-grey
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+fill 317,425 46x46 light-grey
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+fill_round 17,585 46x64 black radius=8 corners=15
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=2
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=0
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=0
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+fill_round 169,659 142x64 light-grey radius=10 corners=15
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-fill 117,132 46x46 light-grey
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-fill 317,382 46x46 light-grey
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-fill_round 17,542 46x44 black radius=8 corners=15
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=2
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=0
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=0
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-fill_round 169,596 142x44 light-grey radius=10 corners=15
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+fill 117,175 46x46 light-grey
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+fill 317,425 46x46 light-grey
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+fill_round 17,585 46x64 black radius=8 corners=15
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=2
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=0
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=0
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+fill_round 169,659 142x64 light-grey radius=10 corners=15
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-fill 117,132 46x46 light-grey
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-fill 317,382 46x46 light-grey
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-fill_round 17,542 46x44 black radius=8 corners=15
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=2
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=0
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=0
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-fill_round 169,596 142x44 light-grey radius=10 corners=15
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+fill 117,175 46x46 light-grey
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+fill 317,425 46x46 light-grey
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+fill_round 17,585 46x64 black radius=8 corners=15
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=2
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=0
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=0
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+fill_round 169,659 142x64 light-grey radius=10 corners=15
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-fill 217,132 46x46 light-grey
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 17,182 46x46 light-grey
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-fill 167,282 46x46 light-grey
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-fill 317,432 46x46 light-grey
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-fill 267,482 46x46 light-grey
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-fill_round 167,542 46x44 black radius=8 corners=15
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=2
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=0
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-fill_round 169,596 142x44 light-grey radius=10 corners=15
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+fill 217,175 46x46 light-grey
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 17,225 46x46 light-grey
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+fill 167,325 46x46 light-grey
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+fill 317,475 46x46 light-grey
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+fill 267,525 46x46 light-grey
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+fill_round 167,585 46x64 black radius=8 corners=15
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=2
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=0
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+fill_round 169,659 142x64 light-grey radius=10 corners=15
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-fill 217,132 46x46 light-grey
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 17,182 46x46 light-grey
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-fill 167,282 46x46 light-grey
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-fill 317,432 46x46 light-grey
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-fill 267,482 46x46 light-grey
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-fill_round 167,542 46x44 black radius=8 corners=15
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=2
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=0
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-fill_round 169,596 142x44 light-grey radius=10 corners=15
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+fill 217,175 46x46 light-grey
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 17,225 46x46 light-grey
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+fill 167,325 46x46 light-grey
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+fill 317,475 46x46 light-grey
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+fill 267,525 46x46 light-grey
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+fill_round 167,585 46x64 black radius=8 corners=15
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=2
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=0
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+fill_round 169,659 142x64 light-grey radius=10 corners=15
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-fill 217,132 46x46 light-grey
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 17,182 46x46 light-grey
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-fill 167,282 46x46 light-grey
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-fill 317,432 46x46 light-grey
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-fill 267,482 46x46 light-grey
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-fill_round 167,542 46x44 black radius=8 corners=15
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=2
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=0
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-fill_round 169,596 142x44 light-grey radius=10 corners=15
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+fill 217,175 46x46 light-grey
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 17,225 46x46 light-grey
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+fill 167,325 46x46 light-grey
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+fill 317,475 46x46 light-grey
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+fill 267,525 46x46 light-grey
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+fill_round 167,585 46x64 black radius=8 corners=15
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=2
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=0
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+fill_round 169,659 142x64 light-grey radius=10 corners=15
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-fill 217,132 46x46 light-grey
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 17,182 46x46 light-grey
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-fill 167,282 46x46 light-grey
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-fill 317,432 46x46 light-grey
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-fill 267,482 46x46 light-grey
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-fill_round 167,542 46x44 black radius=8 corners=15
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=2
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=0
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-fill_round 169,596 142x44 light-grey radius=10 corners=15
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+fill 217,175 46x46 light-grey
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 17,225 46x46 light-grey
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+fill 167,325 46x46 light-grey
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+fill 317,475 46x46 light-grey
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+fill 267,525 46x46 light-grey
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+fill_round 167,585 46x64 black radius=8 corners=15
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=2
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=0
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+fill_round 169,659 142x64 light-grey radius=10 corners=15
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-fill 217,132 46x46 light-grey
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 17,182 46x46 light-grey
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-fill 167,282 46x46 light-grey
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-fill 317,432 46x46 light-grey
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-fill 267,482 46x46 light-grey
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-fill_round 167,542 46x44 black radius=8 corners=15
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=2
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=0
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-fill_round 169,596 142x44 light-grey radius=10 corners=15
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+fill 217,175 46x46 light-grey
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 17,225 46x46 light-grey
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+fill 167,325 46x46 light-grey
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+fill 317,475 46x46 light-grey
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+fill 267,525 46x46 light-grey
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+fill_round 167,585 46x64 black radius=8 corners=15
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=2
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=0
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+fill_round 169,659 142x64 light-grey radius=10 corners=15
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-fill 217,132 46x46 light-grey
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 17,182 46x46 light-grey
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-fill 167,282 46x46 light-grey
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-fill 317,432 46x46 light-grey
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-fill 267,482 46x46 light-grey
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-fill_round 167,542 46x44 black radius=8 corners=15
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=2
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=0
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-fill_round 169,596 142x44 light-grey radius=10 corners=15
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+fill 217,175 46x46 light-grey
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 17,225 46x46 light-grey
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+fill 167,325 46x46 light-grey
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+fill 317,475 46x46 light-grey
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+fill 267,525 46x46 light-grey
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+fill_round 167,585 46x64 black radius=8 corners=15
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=2
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=0
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+fill_round 169,659 142x64 light-grey radius=10 corners=15
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-fill 217,132 46x46 light-grey
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 17,182 46x46 light-grey
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-fill 167,282 46x46 light-grey
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-fill 317,432 46x46 light-grey
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-fill 267,482 46x46 light-grey
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-fill_round 167,542 46x44 black radius=8 corners=15
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=2
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=0
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-fill_round 169,596 142x44 light-grey radius=10 corners=15
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+fill 217,175 46x46 light-grey
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 17,225 46x46 light-grey
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+fill 167,325 46x46 light-grey
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+fill 317,475 46x46 light-grey
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+fill 267,525 46x46 light-grey
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+fill_round 167,585 46x64 black radius=8 corners=15
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=2
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=0
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+fill_round 169,659 142x64 light-grey radius=10 corners=15
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-fill 217,132 46x46 light-grey
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 17,182 46x46 light-grey
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-fill 167,282 46x46 light-grey
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-fill 317,432 46x46 light-grey
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-fill 267,482 46x46 light-grey
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-fill_round 167,542 46x44 black radius=8 corners=15
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=2
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=0
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-fill_round 169,596 142x44 light-grey radius=10 corners=15
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+fill 217,175 46x46 light-grey
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 17,225 46x46 light-grey
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+fill 167,325 46x46 light-grey
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+fill 317,475 46x46 light-grey
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+fill 267,525 46x46 light-grey
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+fill_round 167,585 46x64 black radius=8 corners=15
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=2
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=0
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+fill_round 169,659 142x64 light-grey radius=10 corners=15
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-fill 217,132 46x46 light-grey
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 17,182 46x46 light-grey
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-fill 167,282 46x46 light-grey
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-fill 317,432 46x46 light-grey
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-fill 267,482 46x46 light-grey
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-fill_round 167,542 46x44 black radius=8 corners=15
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=2
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=0
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-fill_round 169,596 142x44 light-grey radius=10 corners=15
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+fill 217,175 46x46 light-grey
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 17,225 46x46 light-grey
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+fill 167,325 46x46 light-grey
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+fill 317,475 46x46 light-grey
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+fill 267,525 46x46 light-grey
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+fill_round 167,585 46x64 black radius=8 corners=15
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=2
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=0
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+fill_round 169,659 142x64 light-grey radius=10 corners=15
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-fill 217,132 46x46 light-grey
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 17,182 46x46 light-grey
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-fill 167,282 46x46 light-grey
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-fill 317,432 46x46 light-grey
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-fill 267,482 46x46 light-grey
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-fill_round 167,542 46x44 black radius=8 corners=15
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=2
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=0
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-fill_round 169,596 142x44 light-grey radius=10 corners=15
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   51 LEFT" font=body align=centre lines=1 flags=0
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+fill 217,175 46x46 light-grey
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 17,225 46x46 light-grey
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+fill 167,325 46x46 light-grey
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+fill 317,475 46x46 light-grey
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+fill 267,525 46x46 light-grey
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+fill_round 167,585 46x64 black radius=8 corners=15
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=2
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=0
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+fill_round 169,659 142x64 light-grey radius=10 corners=15
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   50 LEFT" font=body align=centre lines=1 flags=0
-fill 65,80 50x50 black
-text_box 65,80 50x50 "4" font=title align=centre lines=1 flags=2
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-fill 217,132 46x46 light-grey
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 15,180 50x50 black
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=3
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-fill 167,282 46x46 light-grey
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-fill 317,432 46x46 light-grey
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-fill 267,482 46x46 light-grey
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-fill_round 167,542 46x44 black radius=8 corners=15
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=2
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=0
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   50 LEFT" font=body align=centre lines=1 flags=0
+fill 65,123 50x50 black
+text_box 65,123 50x51 "4" font=title align=centre lines=1 flags=2
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+fill 217,175 46x46 light-grey
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 15,223 50x50 black
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=3
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+fill 167,325 46x46 light-grey
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+fill 317,475 46x46 light-grey
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+fill 267,525 46x46 light-grey
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+fill_round 167,585 46x64 black radius=8 corners=15
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=2
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=0
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   50 LEFT" font=body align=centre lines=1 flags=0
-fill 65,80 50x50 black
-text_box 65,80 50x50 "4" font=title align=centre lines=1 flags=2
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-fill 217,132 46x46 light-grey
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 15,180 50x50 black
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=3
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-fill 167,282 46x46 light-grey
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-fill 317,432 46x46 light-grey
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-fill 267,482 46x46 light-grey
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-fill_round 167,542 46x44 black radius=8 corners=15
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=2
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=0
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   50 LEFT" font=body align=centre lines=1 flags=0
+fill 65,123 50x50 black
+text_box 65,123 50x51 "4" font=title align=centre lines=1 flags=2
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+fill 217,175 46x46 light-grey
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 15,223 50x50 black
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=3
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+fill 167,325 46x46 light-grey
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+fill 317,475 46x46 light-grey
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+fill 267,525 46x46 light-grey
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+fill_round 167,585 46x64 black radius=8 corners=15
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=2
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=0
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   50 LEFT" font=body align=centre lines=1 flags=0
-fill 65,80 50x50 black
-text_box 65,80 50x50 "4" font=title align=centre lines=1 flags=2
-fill 167,82 46x46 light-grey
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-fill 67,132 46x46 light-grey
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 15,180 50x50 black
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=3
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-fill 117,232 46x46 light-grey
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-fill 317,332 46x46 light-grey
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-fill 17,432 46x46 light-grey
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=0
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-fill_round 417,542 46x44 black radius=8 corners=15
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=2
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   50 LEFT" font=body align=centre lines=1 flags=0
+fill 65,123 50x50 black
+text_box 65,123 50x51 "4" font=title align=centre lines=1 flags=2
+fill 167,125 46x46 light-grey
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+fill 67,175 46x46 light-grey
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 15,223 50x50 black
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=3
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+fill 117,275 46x46 light-grey
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+fill 317,375 46x46 light-grey
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+fill 17,475 46x46 light-grey
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=0
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+fill_round 417,585 46x64 black radius=8 corners=15
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=2
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   50 LEFT" font=body align=centre lines=1 flags=0
-fill 65,80 50x50 black
-text_box 65,80 50x50 "4" font=title align=centre lines=1 flags=2
-fill 167,82 46x46 light-grey
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-fill 67,132 46x46 light-grey
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 15,180 50x50 black
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=3
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-fill 117,232 46x46 light-grey
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-fill 317,332 46x46 light-grey
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-fill 17,432 46x46 light-grey
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=0
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-fill_round 417,542 46x44 black radius=8 corners=15
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=2
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   50 LEFT" font=body align=centre lines=1 flags=0
+fill 65,123 50x50 black
+text_box 65,123 50x51 "4" font=title align=centre lines=1 flags=2
+fill 167,125 46x46 light-grey
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+fill 67,175 46x46 light-grey
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 15,223 50x50 black
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=3
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+fill 117,275 46x46 light-grey
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+fill 317,375 46x46 light-grey
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+fill 17,475 46x46 light-grey
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=0
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+fill_round 417,585 46x64 black radius=8 corners=15
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=2
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   50 LEFT" font=body align=centre lines=1 flags=0
-fill 65,80 50x50 black
-text_box 65,80 50x50 "4" font=title align=centre lines=1 flags=2
-fill 167,82 46x46 light-grey
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-fill 67,132 46x46 light-grey
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 15,180 50x50 black
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=3
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-fill 117,232 46x46 light-grey
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-fill 317,332 46x46 light-grey
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-fill 17,432 46x46 light-grey
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=0
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-fill_round 417,542 46x44 black radius=8 corners=15
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=2
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   50 LEFT" font=body align=centre lines=1 flags=0
+fill 65,123 50x50 black
+text_box 65,123 50x51 "4" font=title align=centre lines=1 flags=2
+fill 167,125 46x46 light-grey
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+fill 67,175 46x46 light-grey
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 15,223 50x50 black
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=3
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+fill 117,275 46x46 light-grey
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+fill 317,375 46x46 light-grey
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+fill 17,475 46x46 light-grey
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=0
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+fill_round 417,585 46x64 black radius=8 corners=15
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=2
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   49 LEFT" font=body align=centre lines=1 flags=0
-fill 65,80 50x50 black
-text_box 65,80 50x50 "4" font=title align=centre lines=1 flags=2
-fill 167,82 46x46 light-grey
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-fill 65,130 50x50 black
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=3
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 15,180 50x50 black
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=3
-fill 65,180 50x50 black
-text_box 65,180 50x50 "9" font=title align=centre lines=1 flags=2
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-fill 117,232 46x46 light-grey
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-fill 317,332 46x46 light-grey
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-fill 17,432 46x46 light-grey
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=0
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-fill_round 417,542 46x44 black radius=8 corners=15
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=2
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   49 LEFT" font=body align=centre lines=1 flags=0
+fill 65,123 50x50 black
+text_box 65,123 50x51 "4" font=title align=centre lines=1 flags=2
+fill 167,125 46x46 light-grey
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+fill 65,173 50x50 black
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=3
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 15,223 50x50 black
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=3
+fill 65,223 50x50 black
+text_box 65,223 50x51 "9" font=title align=centre lines=1 flags=2
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+fill 117,275 46x46 light-grey
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+fill 317,375 46x46 light-grey
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+fill 17,475 46x46 light-grey
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=0
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+fill_round 417,585 46x64 black radius=8 corners=15
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=2
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-text_box 0,48 480x24 "EASY   50 LEFT" font=body align=centre lines=1 flags=0
-fill 65,80 50x50 black
-text_box 65,80 50x50 "4" font=title align=centre lines=1 flags=2
-fill 167,82 46x46 light-grey
-text_box 165,80 50x50 "9" font=title align=centre lines=1 flags=1
-fill 67,132 46x46 light-grey
-text_box 65,130 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 115,130 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 215,130 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,130 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 415,130 50x50 "6" font=title align=centre lines=1 flags=1
-fill 15,180 50x50 black
-text_box 15,180 50x50 "4" font=title align=centre lines=1 flags=3
-text_box 115,180 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 215,180 50x50 "6" font=title align=centre lines=1 flags=1
-fill 117,232 46x46 light-grey
-text_box 115,230 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,230 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,230 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 415,230 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 115,280 50x50 "8" font=title align=centre lines=1 flags=1
-text_box 165,280 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 265,280 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,280 50x50 "6" font=title align=centre lines=1 flags=1
-text_box 15,330 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 115,330 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 265,330 50x50 "3" font=title align=centre lines=1 flags=1
-fill 317,332 46x46 light-grey
-text_box 315,330 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 215,380 50x50 "7" font=title align=centre lines=1 flags=1
-text_box 315,380 50x50 "1" font=title align=centre lines=1 flags=1
-text_box 415,380 50x50 "2" font=title align=centre lines=1 flags=1
-fill 17,432 46x46 light-grey
-text_box 15,430 50x50 "9" font=title align=centre lines=1 flags=1
-text_box 165,430 50x50 "3" font=title align=centre lines=1 flags=1
-text_box 215,430 50x50 "2" font=title align=centre lines=1 flags=1
-text_box 315,430 50x50 "4" font=title align=centre lines=1 flags=1
-text_box 365,430 50x50 "5" font=title align=centre lines=1 flags=1
-text_box 265,480 50x50 "4" font=title align=centre lines=1 flags=1
-fill 14,80 3x450 black
-fill 15,79 450x3 black
-fill 65,80 1x450 black
-fill 15,130 450x1 black
-fill 115,80 1x450 black
-fill 15,180 450x1 black
-fill 164,80 3x450 black
-fill 15,229 450x3 black
-fill 215,80 1x450 black
-fill 15,280 450x1 black
-fill 265,80 1x450 black
-fill 15,330 450x1 black
-fill 314,80 3x450 black
-fill 15,379 450x3 black
-fill 365,80 1x450 black
-fill 15,430 450x1 black
-fill 415,80 1x450 black
-fill 15,480 450x1 black
-fill 464,80 3x450 black
-fill 15,529 450x3 black
-stroke 17,542 46x44 black width=2 radius=8 corners=15
-text_box 17,542 46x44 "1" font=title align=centre lines=1 flags=0
-stroke 67,542 46x44 black width=2 radius=8 corners=15
-text_box 67,542 46x44 "2" font=title align=centre lines=1 flags=0
-stroke 117,542 46x44 black width=2 radius=8 corners=15
-text_box 117,542 46x44 "3" font=title align=centre lines=1 flags=0
-stroke 167,542 46x44 black width=2 radius=8 corners=15
-text_box 167,542 46x44 "4" font=title align=centre lines=1 flags=0
-stroke 217,542 46x44 black width=2 radius=8 corners=15
-text_box 217,542 46x44 "5" font=title align=centre lines=1 flags=0
-stroke 267,542 46x44 black width=2 radius=8 corners=15
-text_box 267,542 46x44 "6" font=title align=centre lines=1 flags=0
-stroke 317,542 46x44 black width=2 radius=8 corners=15
-text_box 317,542 46x44 "7" font=title align=centre lines=1 flags=0
-stroke 367,542 46x44 black width=2 radius=8 corners=15
-text_box 367,542 46x44 "8" font=title align=centre lines=1 flags=0
-fill_round 417,542 46x44 black radius=8 corners=15
-stroke 417,542 46x44 black width=2 radius=8 corners=15
-text_box 417,542 46x44 "9" font=title align=centre lines=1 flags=2
-stroke 19,596 142x44 black width=2 radius=10 corners=15
-text_box 19,596 142x44 "PENCIL" font=body align=centre lines=1 flags=1
-stroke 169,596 142x44 black width=2 radius=10 corners=15
-text_box 169,596 142x44 "UNDO" font=body align=centre lines=1 flags=1
-stroke 319,596 142x44 black width=2 radius=10 corners=15
-text_box 319,596 142x44 "HINT" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+text_box 0,71 480x44 "EASY   50 LEFT" font=body align=centre lines=1 flags=0
+fill 65,123 50x50 black
+text_box 65,123 50x51 "4" font=title align=centre lines=1 flags=2
+fill 167,125 46x46 light-grey
+text_box 165,123 50x51 "9" font=title align=centre lines=1 flags=1
+fill 67,175 46x46 light-grey
+text_box 65,173 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 115,173 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 215,173 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,173 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 415,173 50x51 "6" font=title align=centre lines=1 flags=1
+fill 15,223 50x50 black
+text_box 15,223 50x51 "4" font=title align=centre lines=1 flags=3
+text_box 115,223 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 215,223 50x51 "6" font=title align=centre lines=1 flags=1
+fill 117,275 46x46 light-grey
+text_box 115,273 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,273 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,273 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 415,273 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 115,323 50x51 "8" font=title align=centre lines=1 flags=1
+text_box 165,323 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 265,323 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,323 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 15,373 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 115,373 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 265,373 50x51 "3" font=title align=centre lines=1 flags=1
+fill 317,375 46x46 light-grey
+text_box 315,373 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 215,423 50x51 "7" font=title align=centre lines=1 flags=1
+text_box 315,423 50x51 "1" font=title align=centre lines=1 flags=1
+text_box 415,423 50x51 "2" font=title align=centre lines=1 flags=1
+fill 17,475 46x46 light-grey
+text_box 15,473 50x51 "9" font=title align=centre lines=1 flags=1
+text_box 165,473 50x51 "3" font=title align=centre lines=1 flags=1
+text_box 215,473 50x51 "2" font=title align=centre lines=1 flags=1
+text_box 315,473 50x51 "4" font=title align=centre lines=1 flags=1
+text_box 365,473 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 265,523 50x51 "4" font=title align=centre lines=1 flags=1
+fill 14,123 3x450 black
+fill 15,122 450x3 black
+fill 65,123 1x450 black
+fill 15,173 450x1 black
+fill 115,123 1x450 black
+fill 15,223 450x1 black
+fill 164,123 3x450 black
+fill 15,272 450x3 black
+fill 215,123 1x450 black
+fill 15,323 450x1 black
+fill 265,123 1x450 black
+fill 15,373 450x1 black
+fill 314,123 3x450 black
+fill 15,422 450x3 black
+fill 365,123 1x450 black
+fill 15,473 450x1 black
+fill 415,123 1x450 black
+fill 15,523 450x1 black
+fill 464,123 3x450 black
+fill 15,572 450x3 black
+stroke 17,585 46x64 black width=2 radius=8 corners=15
+text_box 17,585 46x64 "1" font=title align=centre lines=1 flags=0
+stroke 67,585 46x64 black width=2 radius=8 corners=15
+text_box 67,585 46x64 "2" font=title align=centre lines=1 flags=0
+stroke 117,585 46x64 black width=2 radius=8 corners=15
+text_box 117,585 46x64 "3" font=title align=centre lines=1 flags=0
+stroke 167,585 46x64 black width=2 radius=8 corners=15
+text_box 167,585 46x64 "4" font=title align=centre lines=1 flags=0
+stroke 217,585 46x64 black width=2 radius=8 corners=15
+text_box 217,585 46x64 "5" font=title align=centre lines=1 flags=0
+stroke 267,585 46x64 black width=2 radius=8 corners=15
+text_box 267,585 46x64 "6" font=title align=centre lines=1 flags=0
+stroke 317,585 46x64 black width=2 radius=8 corners=15
+text_box 317,585 46x64 "7" font=title align=centre lines=1 flags=0
+stroke 367,585 46x64 black width=2 radius=8 corners=15
+text_box 367,585 46x64 "8" font=title align=centre lines=1 flags=0
+fill_round 417,585 46x64 black radius=8 corners=15
+stroke 417,585 46x64 black width=2 radius=8 corners=15
+text_box 417,585 46x64 "9" font=title align=centre lines=1 flags=2
+stroke 19,659 142x64 black width=2 radius=10 corners=15
+text_box 19,659 142x64 "PENCIL" font=body align=centre lines=1 flags=1
+stroke 169,659 142x64 black width=2 radius=10 corners=15
+text_box 169,659 142x64 "UNDO" font=body align=centre lines=1 flags=1
+stroke 319,659 142x64 black width=2 radius=10 corners=15
+text_box 319,659 142x64 "HINT" font=body align=centre lines=1 flags=1
 button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-fill_round 24,334 432x48 light-grey radius=12 corners=15
-stroke 24,334 432x48 black width=3 radius=12 corners=15
-text_box 24,334 432x48 "CONTINUE" font=body align=centre lines=1 flags=1
-stroke 24,396 432x48 black width=2 radius=12 corners=15
-text_box 24,396 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,458 432x48 black width=2 radius=12 corners=15
-text_box 24,458 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,520 432x28 "50 CELLS LEFT" font=small align=centre lines=1 flags=0
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+fill_round 24,315 432x68 light-grey radius=12 corners=15
+stroke 24,315 432x68 black width=3 radius=12 corners=15
+text_box 24,315 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
+stroke 24,397 432x68 black width=2 radius=12 corners=15
+text_box 24,397 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,479 432x68 black width=2 radius=12 corners=15
+text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,561 432x48 "50 CELLS LEFT" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,334 432x48 black width=2 radius=12 corners=15
-text_box 24,334 432x48 "CONTINUE" font=body align=centre lines=1 flags=1
-fill_round 24,396 432x48 light-grey radius=12 corners=15
-stroke 24,396 432x48 black width=3 radius=12 corners=15
-text_box 24,396 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,458 432x48 black width=2 radius=12 corners=15
-text_box 24,458 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,520 432x28 "50 CELLS LEFT" font=small align=centre lines=1 flags=0
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+stroke 24,315 432x68 black width=2 radius=12 corners=15
+text_box 24,315 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
+fill_round 24,397 432x68 light-grey radius=12 corners=15
+stroke 24,397 432x68 black width=3 radius=12 corners=15
+text_box 24,397 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,479 432x68 black width=2 radius=12 corners=15
+text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,561 432x48 "50 CELLS LEFT" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,334 432x48 black width=2 radius=12 corners=15
-text_box 24,334 432x48 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,396 432x48 light-grey radius=12 corners=15
-stroke 24,396 432x48 black width=3 radius=12 corners=15
-text_box 24,396 432x48 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
-stroke 24,458 432x48 black width=2 radius=12 corners=15
-text_box 24,458 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,520 432x28 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+stroke 24,315 432x68 black width=2 radius=12 corners=15
+text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,397 432x68 light-grey radius=12 corners=15
+stroke 24,397 432x68 black width=3 radius=12 corners=15
+text_box 24,397 432x68 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
+stroke 24,479 432x68 black width=2 radius=12 corners=15
+text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,561 432x48 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,334 432x48 black width=2 radius=12 corners=15
-text_box 24,334 432x48 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,396 432x48 light-grey radius=12 corners=15
-stroke 24,396 432x48 black width=3 radius=12 corners=15
-text_box 24,396 432x48 "LEVEL: HARD" font=body align=centre lines=1 flags=1
-stroke 24,458 432x48 black width=2 radius=12 corners=15
-text_box 24,458 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,520 432x28 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+stroke 24,315 432x68 black width=2 radius=12 corners=15
+text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,397 432x68 light-grey radius=12 corners=15
+stroke 24,397 432x68 black width=3 radius=12 corners=15
+text_box 24,397 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
+stroke 24,479 432x68 black width=2 radius=12 corners=15
+text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,561 432x48 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,334 432x48 black width=2 radius=12 corners=15
-text_box 24,334 432x48 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,396 432x48 light-grey radius=12 corners=15
-stroke 24,396 432x48 black width=3 radius=12 corners=15
-text_box 24,396 432x48 "LEVEL: EXPERT" font=body align=centre lines=1 flags=1
-stroke 24,458 432x48 black width=2 radius=12 corners=15
-text_box 24,458 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,520 432x28 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+stroke 24,315 432x68 black width=2 radius=12 corners=15
+text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,397 432x68 light-grey radius=12 corners=15
+stroke 24,397 432x68 black width=3 radius=12 corners=15
+text_box 24,397 432x68 "LEVEL: EXPERT" font=body align=centre lines=1 flags=1
+stroke 24,479 432x68 black width=2 radius=12 corners=15
+text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,561 432x48 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,334 432x48 black width=2 radius=12 corners=15
-text_box 24,334 432x48 "CONTINUE" font=body align=centre lines=1 flags=1
-fill_round 24,396 432x48 light-grey radius=12 corners=15
-stroke 24,396 432x48 black width=3 radius=12 corners=15
-text_box 24,396 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,458 432x48 black width=2 radius=12 corners=15
-text_box 24,458 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,520 432x28 "50 CELLS LEFT" font=small align=centre lines=1 flags=0
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+stroke 24,315 432x68 black width=2 radius=12 corners=15
+text_box 24,315 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
+fill_round 24,397 432x68 light-grey radius=12 corners=15
+stroke 24,397 432x68 black width=3 radius=12 corners=15
+text_box 24,397 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,479 432x68 black width=2 radius=12 corners=15
+text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,561 432x48 "50 CELLS LEFT" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,334 432x48 black width=2 radius=12 corners=15
-text_box 24,334 432x48 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,396 432x48 light-grey radius=12 corners=15
-stroke 24,396 432x48 black width=3 radius=12 corners=15
-text_box 24,396 432x48 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
-stroke 24,458 432x48 black width=2 radius=12 corners=15
-text_box 24,458 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,520 432x28 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+stroke 24,315 432x68 black width=2 radius=12 corners=15
+text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,397 432x68 light-grey radius=12 corners=15
+stroke 24,397 432x68 black width=3 radius=12 corners=15
+text_box 24,397 432x68 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
+stroke 24,479 432x68 black width=2 radius=12 corners=15
+text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,561 432x48 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,334 432x48 black width=2 radius=12 corners=15
-text_box 24,334 432x48 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,396 432x48 light-grey radius=12 corners=15
-stroke 24,396 432x48 black width=3 radius=12 corners=15
-text_box 24,396 432x48 "LEVEL: HARD" font=body align=centre lines=1 flags=1
-stroke 24,458 432x48 black width=2 radius=12 corners=15
-text_box 24,458 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,520 432x28 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
+text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
+stroke 24,315 432x68 black width=2 radius=12 corners=15
+text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,397 432x68 light-grey radius=12 corners=15
+stroke 24,397 432x68 black width=3 radius=12 corners=15
+text_box 24,397 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
+stroke 24,479 432x68 black width=2 radius=12 corners=15
+text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,561 432x48 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh

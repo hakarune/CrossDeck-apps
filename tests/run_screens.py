@@ -3,10 +3,19 @@
 
 import argparse
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
 from pathlib import Path
+
+
+def prepare(screens, card, env):
+    """An app's own test card (screens/card) and clock (screens/time.txt, Unix time)."""
+    if (screens / "card").is_dir():
+        shutil.copytree(screens / "card", card, dirs_exist_ok=True)
+    if (screens / "time.txt").is_file():
+        env["DECK_TIME"] = (screens / "time.txt").read_text(encoding="utf-8").strip()
 
 
 def main():
@@ -49,6 +58,7 @@ def main():
             # A fresh card per trace: saved files never leak between runs or onto the real disk.
             with tempfile.TemporaryDirectory() as card:
                 env["DECK_FS_ROOT"] = card
+                prepare(screens, card, env)
                 result = subprocess.run([str(runner), str(binary)], input=in_path.read_text(encoding="utf-8"),
                                         capture_output=True, text=True, env=env)
             actual = result.stdout.replace("\r\n", "\n")

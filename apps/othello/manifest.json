@@ -2,7 +2,7 @@
   "title": "Othello",
   "description": "Reversi on the eight by eight board against the device at three strengths, or two players passing it between them.",
   "id": "io.github.hakarune.crossdeck.othello",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "requires": ["buttons"],
   "tags": ["game", "board"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/othello",

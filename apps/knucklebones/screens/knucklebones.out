@@ -1,608 +1,526 @@
 clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-fill_round 24,305 432x48 light-grey radius=12 corners=15
-stroke 24,305 432x48 black width=3 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,367 432x48 black width=2 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
+fill_round 24,276 432x68 light-grey radius=12 corners=15
+stroke 24,276 432x68 black width=3 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "YOU ROLLED 1." font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x20 "THEIR GRID" font=body align=centre lines=1 flags=1
-text_box 24,474 432x20 "YOUR GRID" font=body align=centre lines=1 flags=1
-fill 130,152 69x69 white
-stroke 130,152 69x69 black width=2 radius=0 corners=0
-fill 130,227 69x69 white
-stroke 130,227 69x69 black width=2 radius=0 corners=0
-fill 130,302 69x69 white
-stroke 130,302 69x69 black width=2 radius=0 corners=0
-fill 205,152 69x69 white
-stroke 205,152 69x69 black width=2 radius=0 corners=0
-fill 205,227 69x69 white
-stroke 205,227 69x69 black width=2 radius=0 corners=0
-fill 205,302 69x69 white
-stroke 205,302 69x69 black width=2 radius=0 corners=0
-fill 280,152 69x69 white
-stroke 280,152 69x69 black width=2 radius=0 corners=0
-fill 280,227 69x69 white
-stroke 280,227 69x69 black width=2 radius=0 corners=0
-fill 280,302 69x69 white
-stroke 280,302 69x69 black width=2 radius=0 corners=0
-fill 130,648 69x69 white
-stroke 130,648 69x69 black width=2 radius=0 corners=0
-fill 130,573 69x69 white
-stroke 130,573 69x69 black width=2 radius=0 corners=0
-fill 130,498 69x69 white
-stroke 130,498 69x69 black width=2 radius=0 corners=0
-fill 205,648 69x69 white
-stroke 205,648 69x69 black width=2 radius=0 corners=0
-fill 205,573 69x69 white
-stroke 205,573 69x69 black width=2 radius=0 corners=0
-fill 205,498 69x69 white
-stroke 205,498 69x69 black width=2 radius=0 corners=0
-fill 280,648 69x69 white
-stroke 280,648 69x69 black width=2 radius=0 corners=0
-fill 280,573 69x69 white
-stroke 280,573 69x69 black width=2 radius=0 corners=0
-fill 280,498 69x69 white
-stroke 280,498 69x69 black width=2 radius=0 corners=0
-fill 205,401 69x69 white
-stroke 205,401 69x69 black width=4 radius=0 corners=0
-fill_round 235,431 8x8 black radius=4 corners=15
-text_box 24,412 173x14 "THE DEVICE" font=small align=left lines=1 flags=0
-text_box 282,412 174x14 "YOU" font=small align=right lines=1 flags=0
-text_box 24,430 173x28 "0" font=title align=left lines=1 flags=0
-text_box 282,430 174x28 "0" font=title align=right lines=1 flags=0
-stroke 127,495 75x225 black width=3 radius=0 corners=0
+text_box 0,12 480x51 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "YOU ROLLED 1." font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,211 432x40 "THEIR GRID" font=body align=centre lines=1 flags=1
+text_box 24,493 432x40 "YOUR GRID" font=body align=centre lines=1 flags=1
+fill 169,255 43x43 white
+stroke 169,255 43x43 black width=2 radius=0 corners=0
+fill 169,304 43x43 white
+stroke 169,304 43x43 black width=2 radius=0 corners=0
+fill 169,353 43x43 white
+stroke 169,353 43x43 black width=2 radius=0 corners=0
+fill 218,255 43x43 white
+stroke 218,255 43x43 black width=2 radius=0 corners=0
+fill 218,304 43x43 white
+stroke 218,304 43x43 black width=2 radius=0 corners=0
+fill 218,353 43x43 white
+stroke 218,353 43x43 black width=2 radius=0 corners=0
+fill 267,255 43x43 white
+stroke 267,255 43x43 black width=2 radius=0 corners=0
+fill 267,304 43x43 white
+stroke 267,304 43x43 black width=2 radius=0 corners=0
+fill 267,353 43x43 white
+stroke 267,353 43x43 black width=2 radius=0 corners=0
+fill 169,635 43x43 white
+stroke 169,635 43x43 black width=2 radius=0 corners=0
+fill 169,586 43x43 white
+stroke 169,586 43x43 black width=2 radius=0 corners=0
+fill 169,537 43x43 white
+stroke 169,537 43x43 black width=2 radius=0 corners=0
+fill 218,635 43x43 white
+stroke 218,635 43x43 black width=2 radius=0 corners=0
+fill 218,586 43x43 white
+stroke 218,586 43x43 black width=2 radius=0 corners=0
+fill 218,537 43x43 white
+stroke 218,537 43x43 black width=2 radius=0 corners=0
+fill 267,635 43x43 white
+stroke 267,635 43x43 black width=2 radius=0 corners=0
+fill 267,586 43x43 white
+stroke 267,586 43x43 black width=2 radius=0 corners=0
+fill 267,537 43x43 white
+stroke 267,537 43x43 black width=2 radius=0 corners=0
+fill 218,446 43x43 white
+stroke 218,446 43x43 black width=4 radius=0 corners=0
+fill_round 236,464 5x5 black radius=2 corners=15
+text_box 24,428 186x25 "THE DEVICE" font=small align=left lines=1 flags=0
+text_box 269,428 187x25 "YOU" font=small align=right lines=1 flags=0
+text_box 24,457 186x51 "0" font=title align=left lines=1 flags=0
+text_box 269,457 187x51 "0" font=title align=right lines=1 flags=0
+stroke 166,534 49x147 black width=3 radius=0 corners=0
 button_hints "Menu\nPlace\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "THE DEVICE PLACED 1 IN COLUMN 1. YOU ROLLED 5." font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x20 "THEIR GRID" font=body align=centre lines=1 flags=1
-text_box 24,474 432x20 "YOUR GRID" font=body align=centre lines=1 flags=1
-fill 130,152 69x69 white
-stroke 130,152 69x69 black width=2 radius=0 corners=0
-fill_round 160,182 8x8 black radius=4 corners=15
-fill 130,227 69x69 white
-stroke 130,227 69x69 black width=2 radius=0 corners=0
-fill 130,302 69x69 white
-stroke 130,302 69x69 black width=2 radius=0 corners=0
-text_box 130,375 69x22 "1" font=body align=centre lines=1 flags=0
-fill 205,152 69x69 white
-stroke 205,152 69x69 black width=2 radius=0 corners=0
-fill 205,227 69x69 white
-stroke 205,227 69x69 black width=2 radius=0 corners=0
-fill 205,302 69x69 white
-stroke 205,302 69x69 black width=2 radius=0 corners=0
-fill 280,152 69x69 white
-stroke 280,152 69x69 black width=2 radius=0 corners=0
-fill 280,227 69x69 white
-stroke 280,227 69x69 black width=2 radius=0 corners=0
-fill 280,302 69x69 white
-stroke 280,302 69x69 black width=2 radius=0 corners=0
-fill 130,648 69x69 white
-stroke 130,648 69x69 black width=2 radius=0 corners=0
-fill 130,573 69x69 white
-stroke 130,573 69x69 black width=2 radius=0 corners=0
-fill 130,498 69x69 white
-stroke 130,498 69x69 black width=2 radius=0 corners=0
-fill 205,648 69x69 white
-stroke 205,648 69x69 black width=2 radius=0 corners=0
-fill 205,573 69x69 white
-stroke 205,573 69x69 black width=2 radius=0 corners=0
-fill 205,498 69x69 white
-stroke 205,498 69x69 black width=2 radius=0 corners=0
-fill 280,648 69x69 white
-stroke 280,648 69x69 black width=2 radius=0 corners=0
-fill 280,573 69x69 white
-stroke 280,573 69x69 black width=2 radius=0 corners=0
-fill 280,498 69x69 white
-stroke 280,498 69x69 black width=2 radius=0 corners=0
-fill 205,401 69x69 white
-stroke 205,401 69x69 black width=4 radius=0 corners=0
-fill_round 218,414 8x8 black radius=4 corners=15
-fill_round 252,414 8x8 black radius=4 corners=15
-fill_round 235,431 8x8 black radius=4 corners=15
-fill_round 218,448 8x8 black radius=4 corners=15
-fill_round 252,448 8x8 black radius=4 corners=15
-text_box 24,412 173x14 "THE DEVICE" font=small align=left lines=1 flags=0
-text_box 282,412 174x14 "YOU" font=small align=right lines=1 flags=0
-text_box 24,430 173x28 "1" font=title align=left lines=1 flags=0
-text_box 282,430 174x28 "0" font=title align=right lines=1 flags=0
-stroke 127,495 75x225 black width=3 radius=0 corners=0
+text_box 0,12 480x51 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "YOU ROLLED 1." font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,211 432x40 "THEIR GRID" font=body align=centre lines=1 flags=1
+text_box 24,493 432x40 "YOUR GRID" font=body align=centre lines=1 flags=1
+fill 169,255 43x43 white
+stroke 169,255 43x43 black width=2 radius=0 corners=0
+fill 169,304 43x43 white
+stroke 169,304 43x43 black width=2 radius=0 corners=0
+fill 169,353 43x43 white
+stroke 169,353 43x43 black width=2 radius=0 corners=0
+fill 218,255 43x43 white
+stroke 218,255 43x43 black width=2 radius=0 corners=0
+fill 218,304 43x43 white
+stroke 218,304 43x43 black width=2 radius=0 corners=0
+fill 218,353 43x43 white
+stroke 218,353 43x43 black width=2 radius=0 corners=0
+fill 267,255 43x43 white
+stroke 267,255 43x43 black width=2 radius=0 corners=0
+fill 267,304 43x43 white
+stroke 267,304 43x43 black width=2 radius=0 corners=0
+fill 267,353 43x43 white
+stroke 267,353 43x43 black width=2 radius=0 corners=0
+fill 169,635 43x43 white
+stroke 169,635 43x43 black width=2 radius=0 corners=0
+fill 169,586 43x43 white
+stroke 169,586 43x43 black width=2 radius=0 corners=0
+fill 169,537 43x43 white
+stroke 169,537 43x43 black width=2 radius=0 corners=0
+fill 218,635 43x43 white
+stroke 218,635 43x43 black width=2 radius=0 corners=0
+fill 218,586 43x43 white
+stroke 218,586 43x43 black width=2 radius=0 corners=0
+fill 218,537 43x43 white
+stroke 218,537 43x43 black width=2 radius=0 corners=0
+fill 267,635 43x43 white
+stroke 267,635 43x43 black width=2 radius=0 corners=0
+fill 267,586 43x43 white
+stroke 267,586 43x43 black width=2 radius=0 corners=0
+fill 267,537 43x43 white
+stroke 267,537 43x43 black width=2 radius=0 corners=0
+fill 218,446 43x43 white
+stroke 218,446 43x43 black width=4 radius=0 corners=0
+fill_round 236,464 5x5 black radius=2 corners=15
+text_box 24,428 186x25 "THE DEVICE" font=small align=left lines=1 flags=0
+text_box 269,428 187x25 "YOU" font=small align=right lines=1 flags=0
+text_box 24,457 186x51 "0" font=title align=left lines=1 flags=0
+text_box 269,457 187x51 "0" font=title align=right lines=1 flags=0
+stroke 215,534 49x147 black width=3 radius=0 corners=0
 button_hints "Menu\nPlace\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "THE DEVICE PLACED 1 IN COLUMN 1. YOU ROLLED 5." font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x20 "THEIR GRID" font=body align=centre lines=1 flags=1
-text_box 24,474 432x20 "YOUR GRID" font=body align=centre lines=1 flags=1
-fill 130,152 69x69 white
-stroke 130,152 69x69 black width=2 radius=0 corners=0
-fill_round 160,182 8x8 black radius=4 corners=15
-fill 130,227 69x69 white
-stroke 130,227 69x69 black width=2 radius=0 corners=0
-fill 130,302 69x69 white
-stroke 130,302 69x69 black width=2 radius=0 corners=0
-text_box 130,375 69x22 "1" font=body align=centre lines=1 flags=0
-fill 205,152 69x69 white
-stroke 205,152 69x69 black width=2 radius=0 corners=0
-fill 205,227 69x69 white
-stroke 205,227 69x69 black width=2 radius=0 corners=0
-fill 205,302 69x69 white
-stroke 205,302 69x69 black width=2 radius=0 corners=0
-fill 280,152 69x69 white
-stroke 280,152 69x69 black width=2 radius=0 corners=0
-fill 280,227 69x69 white
-stroke 280,227 69x69 black width=2 radius=0 corners=0
-fill 280,302 69x69 white
-stroke 280,302 69x69 black width=2 radius=0 corners=0
-fill 130,648 69x69 white
-stroke 130,648 69x69 black width=2 radius=0 corners=0
-fill 130,573 69x69 white
-stroke 130,573 69x69 black width=2 radius=0 corners=0
-fill 130,498 69x69 white
-stroke 130,498 69x69 black width=2 radius=0 corners=0
-fill 205,648 69x69 white
-stroke 205,648 69x69 black width=2 radius=0 corners=0
-fill 205,573 69x69 white
-stroke 205,573 69x69 black width=2 radius=0 corners=0
-fill 205,498 69x69 white
-stroke 205,498 69x69 black width=2 radius=0 corners=0
-fill 280,648 69x69 white
-stroke 280,648 69x69 black width=2 radius=0 corners=0
-fill 280,573 69x69 white
-stroke 280,573 69x69 black width=2 radius=0 corners=0
-fill 280,498 69x69 white
-stroke 280,498 69x69 black width=2 radius=0 corners=0
-fill 205,401 69x69 white
-stroke 205,401 69x69 black width=4 radius=0 corners=0
-fill_round 218,414 8x8 black radius=4 corners=15
-fill_round 252,414 8x8 black radius=4 corners=15
-fill_round 235,431 8x8 black radius=4 corners=15
-fill_round 218,448 8x8 black radius=4 corners=15
-fill_round 252,448 8x8 black radius=4 corners=15
-text_box 24,412 173x14 "THE DEVICE" font=small align=left lines=1 flags=0
-text_box 282,412 174x14 "YOU" font=small align=right lines=1 flags=0
-text_box 24,430 173x28 "1" font=title align=left lines=1 flags=0
-text_box 282,430 174x28 "0" font=title align=right lines=1 flags=0
-stroke 202,495 75x225 black width=3 radius=0 corners=0
+text_box 0,12 480x51 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "THE DEVICE PLACED 1 IN COLUMN 1. YOU ROLLED 5." font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,211 432x40 "THEIR GRID" font=body align=centre lines=1 flags=1
+text_box 24,493 432x40 "YOUR GRID" font=body align=centre lines=1 flags=1
+fill 169,255 43x43 white
+stroke 169,255 43x43 black width=2 radius=0 corners=0
+fill_round 187,273 5x5 black radius=2 corners=15
+fill 169,304 43x43 white
+stroke 169,304 43x43 black width=2 radius=0 corners=0
+fill 169,353 43x43 white
+stroke 169,353 43x43 black width=2 radius=0 corners=0
+text_box 169,400 43x42 "1" font=body align=centre lines=1 flags=0
+fill 218,255 43x43 white
+stroke 218,255 43x43 black width=2 radius=0 corners=0
+fill 218,304 43x43 white
+stroke 218,304 43x43 black width=2 radius=0 corners=0
+fill 218,353 43x43 white
+stroke 218,353 43x43 black width=2 radius=0 corners=0
+fill 267,255 43x43 white
+stroke 267,255 43x43 black width=2 radius=0 corners=0
+fill 267,304 43x43 white
+stroke 267,304 43x43 black width=2 radius=0 corners=0
+fill 267,353 43x43 white
+stroke 267,353 43x43 black width=2 radius=0 corners=0
+fill 169,635 43x43 white
+stroke 169,635 43x43 black width=2 radius=0 corners=0
+fill 169,586 43x43 white
+stroke 169,586 43x43 black width=2 radius=0 corners=0
+fill 169,537 43x43 white
+stroke 169,537 43x43 black width=2 radius=0 corners=0
+fill 218,635 43x43 white
+stroke 218,635 43x43 black width=2 radius=0 corners=0
+fill_round 236,653 5x5 black radius=2 corners=15
+fill 218,586 43x43 white
+stroke 218,586 43x43 black width=2 radius=0 corners=0
+fill 218,537 43x43 white
+stroke 218,537 43x43 black width=2 radius=0 corners=0
+text_box 218,682 43x42 "1" font=body align=centre lines=1 flags=0
+fill 267,635 43x43 white
+stroke 267,635 43x43 black width=2 radius=0 corners=0
+fill 267,586 43x43 white
+stroke 267,586 43x43 black width=2 radius=0 corners=0
+fill 267,537 43x43 white
+stroke 267,537 43x43 black width=2 radius=0 corners=0
+fill 218,446 43x43 white
+stroke 218,446 43x43 black width=4 radius=0 corners=0
+fill_round 226,454 5x5 black radius=2 corners=15
+fill_round 246,454 5x5 black radius=2 corners=15
+fill_round 236,464 5x5 black radius=2 corners=15
+fill_round 226,474 5x5 black radius=2 corners=15
+fill_round 246,474 5x5 black radius=2 corners=15
+text_box 24,428 186x25 "THE DEVICE" font=small align=left lines=1 flags=0
+text_box 269,428 187x25 "YOU" font=small align=right lines=1 flags=0
+text_box 24,457 186x51 "1" font=title align=left lines=1 flags=0
+text_box 269,457 187x51 "1" font=title align=right lines=1 flags=0
+stroke 166,534 49x147 black width=3 radius=0 corners=0
 button_hints "Menu\nPlace\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "THE DEVICE PLACED 1 IN COLUMN 1. YOU ROLLED 2." font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x20 "THEIR GRID" font=body align=centre lines=1 flags=1
-text_box 24,474 432x20 "YOUR GRID" font=body align=centre lines=1 flags=1
-fill 130,152 69x69 black
-fill_round 160,182 8x8 white radius=4 corners=15
-fill 130,227 69x69 black
-fill_round 160,257 8x8 white radius=4 corners=15
-fill 130,302 69x69 white
-stroke 130,302 69x69 black width=2 radius=0 corners=0
-text_box 130,375 69x22 "4" font=body align=centre lines=1 flags=0
-fill 205,152 69x69 white
-stroke 205,152 69x69 black width=2 radius=0 corners=0
-fill 205,227 69x69 white
-stroke 205,227 69x69 black width=2 radius=0 corners=0
-fill 205,302 69x69 white
-stroke 205,302 69x69 black width=2 radius=0 corners=0
-fill 280,152 69x69 white
-stroke 280,152 69x69 black width=2 radius=0 corners=0
-fill 280,227 69x69 white
-stroke 280,227 69x69 black width=2 radius=0 corners=0
-fill 280,302 69x69 white
-stroke 280,302 69x69 black width=2 radius=0 corners=0
-fill 130,648 69x69 white
-stroke 130,648 69x69 black width=2 radius=0 corners=0
-fill 130,573 69x69 white
-stroke 130,573 69x69 black width=2 radius=0 corners=0
-fill 130,498 69x69 white
-stroke 130,498 69x69 black width=2 radius=0 corners=0
-fill 205,648 69x69 white
-stroke 205,648 69x69 black width=2 radius=0 corners=0
-fill_round 218,661 8x8 black radius=4 corners=15
-fill_round 252,661 8x8 black radius=4 corners=15
-fill_round 235,678 8x8 black radius=4 corners=15
-fill_round 218,695 8x8 black radius=4 corners=15
-fill_round 252,695 8x8 black radius=4 corners=15
-fill 205,573 69x69 white
-stroke 205,573 69x69 black width=2 radius=0 corners=0
-fill 205,498 69x69 white
-stroke 205,498 69x69 black width=2 radius=0 corners=0
-text_box 205,721 69x22 "5" font=body align=centre lines=1 flags=0
-fill 280,648 69x69 white
-stroke 280,648 69x69 black width=2 radius=0 corners=0
-fill 280,573 69x69 white
-stroke 280,573 69x69 black width=2 radius=0 corners=0
-fill 280,498 69x69 white
-stroke 280,498 69x69 black width=2 radius=0 corners=0
-fill 205,401 69x69 white
-stroke 205,401 69x69 black width=4 radius=0 corners=0
-fill_round 218,414 8x8 black radius=4 corners=15
-fill_round 252,448 8x8 black radius=4 corners=15
-text_box 24,412 173x14 "THE DEVICE" font=small align=left lines=1 flags=0
-text_box 282,412 174x14 "YOU" font=small align=right lines=1 flags=0
-text_box 24,430 173x28 "4" font=title align=left lines=1 flags=0
-text_box 282,430 174x28 "5" font=title align=right lines=1 flags=0
-stroke 127,495 75x225 black width=3 radius=0 corners=0
+text_box 0,12 480x51 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "THE DEVICE PLACED 1 IN COLUMN 1. YOU ROLLED 5." font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,211 432x40 "THEIR GRID" font=body align=centre lines=1 flags=1
+text_box 24,493 432x40 "YOUR GRID" font=body align=centre lines=1 flags=1
+fill 169,255 43x43 white
+stroke 169,255 43x43 black width=2 radius=0 corners=0
+fill_round 187,273 5x5 black radius=2 corners=15
+fill 169,304 43x43 white
+stroke 169,304 43x43 black width=2 radius=0 corners=0
+fill 169,353 43x43 white
+stroke 169,353 43x43 black width=2 radius=0 corners=0
+text_box 169,400 43x42 "1" font=body align=centre lines=1 flags=0
+fill 218,255 43x43 white
+stroke 218,255 43x43 black width=2 radius=0 corners=0
+fill 218,304 43x43 white
+stroke 218,304 43x43 black width=2 radius=0 corners=0
+fill 218,353 43x43 white
+stroke 218,353 43x43 black width=2 radius=0 corners=0
+fill 267,255 43x43 white
+stroke 267,255 43x43 black width=2 radius=0 corners=0
+fill 267,304 43x43 white
+stroke 267,304 43x43 black width=2 radius=0 corners=0
+fill 267,353 43x43 white
+stroke 267,353 43x43 black width=2 radius=0 corners=0
+fill 169,635 43x43 white
+stroke 169,635 43x43 black width=2 radius=0 corners=0
+fill 169,586 43x43 white
+stroke 169,586 43x43 black width=2 radius=0 corners=0
+fill 169,537 43x43 white
+stroke 169,537 43x43 black width=2 radius=0 corners=0
+fill 218,635 43x43 white
+stroke 218,635 43x43 black width=2 radius=0 corners=0
+fill_round 236,653 5x5 black radius=2 corners=15
+fill 218,586 43x43 white
+stroke 218,586 43x43 black width=2 radius=0 corners=0
+fill 218,537 43x43 white
+stroke 218,537 43x43 black width=2 radius=0 corners=0
+text_box 218,682 43x42 "1" font=body align=centre lines=1 flags=0
+fill 267,635 43x43 white
+stroke 267,635 43x43 black width=2 radius=0 corners=0
+fill 267,586 43x43 white
+stroke 267,586 43x43 black width=2 radius=0 corners=0
+fill 267,537 43x43 white
+stroke 267,537 43x43 black width=2 radius=0 corners=0
+fill 218,446 43x43 white
+stroke 218,446 43x43 black width=4 radius=0 corners=0
+fill_round 226,454 5x5 black radius=2 corners=15
+fill_round 246,454 5x5 black radius=2 corners=15
+fill_round 236,464 5x5 black radius=2 corners=15
+fill_round 226,474 5x5 black radius=2 corners=15
+fill_round 246,474 5x5 black radius=2 corners=15
+text_box 24,428 186x25 "THE DEVICE" font=small align=left lines=1 flags=0
+text_box 269,428 187x25 "YOU" font=small align=right lines=1 flags=0
+text_box 24,457 186x51 "1" font=title align=left lines=1 flags=0
+text_box 269,457 187x51 "1" font=title align=right lines=1 flags=0
+stroke 215,534 49x147 black width=3 radius=0 corners=0
 button_hints "Menu\nPlace\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "THE DEVICE PLACED 1 IN COLUMN 1. YOU ROLLED 2." font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x20 "THEIR GRID" font=body align=centre lines=1 flags=1
-text_box 24,474 432x20 "YOUR GRID" font=body align=centre lines=1 flags=1
-fill 130,152 69x69 black
-fill_round 160,182 8x8 white radius=4 corners=15
-fill 130,227 69x69 black
-fill_round 160,257 8x8 white radius=4 corners=15
-fill 130,302 69x69 white
-stroke 130,302 69x69 black width=2 radius=0 corners=0
-text_box 130,375 69x22 "4" font=body align=centre lines=1 flags=0
-fill 205,152 69x69 white
-stroke 205,152 69x69 black width=2 radius=0 corners=0
-fill 205,227 69x69 white
-stroke 205,227 69x69 black width=2 radius=0 corners=0
-fill 205,302 69x69 white
-stroke 205,302 69x69 black width=2 radius=0 corners=0
-fill 280,152 69x69 white
-stroke 280,152 69x69 black width=2 radius=0 corners=0
-fill 280,227 69x69 white
-stroke 280,227 69x69 black width=2 radius=0 corners=0
-fill 280,302 69x69 white
-stroke 280,302 69x69 black width=2 radius=0 corners=0
-fill 130,648 69x69 white
-stroke 130,648 69x69 black width=2 radius=0 corners=0
-fill 130,573 69x69 white
-stroke 130,573 69x69 black width=2 radius=0 corners=0
-fill 130,498 69x69 white
-stroke 130,498 69x69 black width=2 radius=0 corners=0
-fill 205,648 69x69 white
-stroke 205,648 69x69 black width=2 radius=0 corners=0
-fill_round 218,661 8x8 black radius=4 corners=15
-fill_round 252,661 8x8 black radius=4 corners=15
-fill_round 235,678 8x8 black radius=4 corners=15
-fill_round 218,695 8x8 black radius=4 corners=15
-fill_round 252,695 8x8 black radius=4 corners=15
-fill 205,573 69x69 white
-stroke 205,573 69x69 black width=2 radius=0 corners=0
-fill 205,498 69x69 white
-stroke 205,498 69x69 black width=2 radius=0 corners=0
-text_box 205,721 69x22 "5" font=body align=centre lines=1 flags=0
-fill 280,648 69x69 white
-stroke 280,648 69x69 black width=2 radius=0 corners=0
-fill 280,573 69x69 white
-stroke 280,573 69x69 black width=2 radius=0 corners=0
-fill 280,498 69x69 white
-stroke 280,498 69x69 black width=2 radius=0 corners=0
-fill 205,401 69x69 white
-stroke 205,401 69x69 black width=4 radius=0 corners=0
-fill_round 218,414 8x8 black radius=4 corners=15
-fill_round 252,448 8x8 black radius=4 corners=15
-text_box 24,412 173x14 "THE DEVICE" font=small align=left lines=1 flags=0
-text_box 282,412 174x14 "YOU" font=small align=right lines=1 flags=0
-text_box 24,430 173x28 "4" font=title align=left lines=1 flags=0
-text_box 282,430 174x28 "5" font=title align=right lines=1 flags=0
-stroke 202,495 75x225 black width=3 radius=0 corners=0
+text_box 0,12 480x51 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "THE DEVICE PLACED 1 IN COLUMN 1. YOU ROLLED 2." font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "YOUR TURN" font=body align=centre lines=1 flags=3
+text_box 24,211 432x40 "THEIR GRID" font=body align=centre lines=1 flags=1
+text_box 24,493 432x40 "YOUR GRID" font=body align=centre lines=1 flags=1
+fill 169,255 43x43 black
+fill_round 187,273 5x5 white radius=2 corners=15
+fill 169,304 43x43 black
+fill_round 187,322 5x5 white radius=2 corners=15
+fill 169,353 43x43 white
+stroke 169,353 43x43 black width=2 radius=0 corners=0
+text_box 169,400 43x42 "4" font=body align=centre lines=1 flags=0
+fill 218,255 43x43 white
+stroke 218,255 43x43 black width=2 radius=0 corners=0
+fill 218,304 43x43 white
+stroke 218,304 43x43 black width=2 radius=0 corners=0
+fill 218,353 43x43 white
+stroke 218,353 43x43 black width=2 radius=0 corners=0
+fill 267,255 43x43 white
+stroke 267,255 43x43 black width=2 radius=0 corners=0
+fill 267,304 43x43 white
+stroke 267,304 43x43 black width=2 radius=0 corners=0
+fill 267,353 43x43 white
+stroke 267,353 43x43 black width=2 radius=0 corners=0
+fill 169,635 43x43 white
+stroke 169,635 43x43 black width=2 radius=0 corners=0
+fill 169,586 43x43 white
+stroke 169,586 43x43 black width=2 radius=0 corners=0
+fill 169,537 43x43 white
+stroke 169,537 43x43 black width=2 radius=0 corners=0
+fill 218,635 43x43 white
+stroke 218,635 43x43 black width=2 radius=0 corners=0
+fill_round 236,653 5x5 black radius=2 corners=15
+fill 218,586 43x43 white
+stroke 218,586 43x43 black width=2 radius=0 corners=0
+fill_round 226,594 5x5 black radius=2 corners=15
+fill_round 246,594 5x5 black radius=2 corners=15
+fill_round 236,604 5x5 black radius=2 corners=15
+fill_round 226,614 5x5 black radius=2 corners=15
+fill_round 246,614 5x5 black radius=2 corners=15
+fill 218,537 43x43 white
+stroke 218,537 43x43 black width=2 radius=0 corners=0
+text_box 218,682 43x42 "6" font=body align=centre lines=1 flags=0
+fill 267,635 43x43 white
+stroke 267,635 43x43 black width=2 radius=0 corners=0
+fill 267,586 43x43 white
+stroke 267,586 43x43 black width=2 radius=0 corners=0
+fill 267,537 43x43 white
+stroke 267,537 43x43 black width=2 radius=0 corners=0
+fill 218,446 43x43 white
+stroke 218,446 43x43 black width=4 radius=0 corners=0
+fill_round 226,454 5x5 black radius=2 corners=15
+fill_round 246,474 5x5 black radius=2 corners=15
+text_box 24,428 186x25 "THE DEVICE" font=small align=left lines=1 flags=0
+text_box 269,428 187x25 "YOU" font=small align=right lines=1 flags=0
+text_box 24,457 186x51 "4" font=title align=left lines=1 flags=0
+text_box 269,457 187x51 "6" font=title align=right lines=1 flags=0
+stroke 166,534 49x147 black width=3 radius=0 corners=0
 button_hints "Menu\nPlace\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "THE DEVICE PLACED 3 IN COLUMN 2. YOU ROLLED 6." font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x20 "THEIR GRID" font=body align=centre lines=1 flags=1
-text_box 24,474 432x20 "YOUR GRID" font=body align=centre lines=1 flags=1
-fill 130,152 69x69 black
-fill_round 160,182 8x8 white radius=4 corners=15
-fill 130,227 69x69 black
-fill_round 160,257 8x8 white radius=4 corners=15
-fill 130,302 69x69 white
-stroke 130,302 69x69 black width=2 radius=0 corners=0
-text_box 130,375 69x22 "4" font=body align=centre lines=1 flags=0
-fill 205,152 69x69 white
-stroke 205,152 69x69 black width=2 radius=0 corners=0
-fill_round 218,165 8x8 black radius=4 corners=15
-fill_round 235,182 8x8 black radius=4 corners=15
-fill_round 252,199 8x8 black radius=4 corners=15
-fill 205,227 69x69 white
-stroke 205,227 69x69 black width=2 radius=0 corners=0
-fill 205,302 69x69 white
-stroke 205,302 69x69 black width=2 radius=0 corners=0
-text_box 205,375 69x22 "3" font=body align=centre lines=1 flags=0
-fill 280,152 69x69 white
-stroke 280,152 69x69 black width=2 radius=0 corners=0
-fill 280,227 69x69 white
-stroke 280,227 69x69 black width=2 radius=0 corners=0
-fill 280,302 69x69 white
-stroke 280,302 69x69 black width=2 radius=0 corners=0
-fill 130,648 69x69 white
-stroke 130,648 69x69 black width=2 radius=0 corners=0
-fill 130,573 69x69 white
-stroke 130,573 69x69 black width=2 radius=0 corners=0
-fill 130,498 69x69 white
-stroke 130,498 69x69 black width=2 radius=0 corners=0
-fill 205,648 69x69 white
-stroke 205,648 69x69 black width=2 radius=0 corners=0
-fill_round 218,661 8x8 black radius=4 corners=15
-fill_round 252,661 8x8 black radius=4 corners=15
-fill_round 235,678 8x8 black radius=4 corners=15
-fill_round 218,695 8x8 black radius=4 corners=15
-fill_round 252,695 8x8 black radius=4 corners=15
-fill 205,573 69x69 white
-stroke 205,573 69x69 black width=2 radius=0 corners=0
-fill_round 218,586 8x8 black radius=4 corners=15
-fill_round 252,620 8x8 black radius=4 corners=15
-fill 205,498 69x69 white
-stroke 205,498 69x69 black width=2 radius=0 corners=0
-text_box 205,721 69x22 "7" font=body align=centre lines=1 flags=0
-fill 280,648 69x69 white
-stroke 280,648 69x69 black width=2 radius=0 corners=0
-fill 280,573 69x69 white
-stroke 280,573 69x69 black width=2 radius=0 corners=0
-fill 280,498 69x69 white
-stroke 280,498 69x69 black width=2 radius=0 corners=0
-fill 205,401 69x69 white
-stroke 205,401 69x69 black width=4 radius=0 corners=0
-fill_round 218,414 8x8 black radius=4 corners=15
-fill_round 252,414 8x8 black radius=4 corners=15
-fill_round 218,431 8x8 black radius=4 corners=15
-fill_round 252,431 8x8 black radius=4 corners=15
-fill_round 218,448 8x8 black radius=4 corners=15
-fill_round 252,448 8x8 black radius=4 corners=15
-text_box 24,412 173x14 "THE DEVICE" font=small align=left lines=1 flags=0
-text_box 282,412 174x14 "YOU" font=small align=right lines=1 flags=0
-text_box 24,430 173x28 "7" font=title align=left lines=1 flags=0
-text_box 282,430 174x28 "7" font=title align=right lines=1 flags=0
-stroke 202,495 75x225 black width=3 radius=0 corners=0
-button_hints "Menu\nPlace\nPrev\nNext"
-refresh
-clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-fill_round 24,305 432x48 light-grey radius=12 corners=15
-stroke 24,305 432x48 black width=3 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,367 432x48 black width=2 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
+fill_round 24,276 432x68 light-grey radius=12 corners=15
+stroke 24,276 432x68 black width=3 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-stroke 24,305 432x48 black width=2 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,367 432x48 light-grey radius=12 corners=15
-stroke 24,367 432x48 black width=3 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
+stroke 24,276 432x68 black width=2 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,358 432x68 light-grey radius=12 corners=15
+stroke 24,358 432x68 black width=3 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 1 ROLLED 2." font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 1'S TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x20 "PLAYER 2 GRID" font=body align=centre lines=1 flags=1
-text_box 24,474 432x20 "PLAYER 1 GRID" font=body align=centre lines=1 flags=1
-fill 130,152 69x69 white
-stroke 130,152 69x69 black width=2 radius=0 corners=0
-fill 130,227 69x69 white
-stroke 130,227 69x69 black width=2 radius=0 corners=0
-fill 130,302 69x69 white
-stroke 130,302 69x69 black width=2 radius=0 corners=0
-fill 205,152 69x69 white
-stroke 205,152 69x69 black width=2 radius=0 corners=0
-fill 205,227 69x69 white
-stroke 205,227 69x69 black width=2 radius=0 corners=0
-fill 205,302 69x69 white
-stroke 205,302 69x69 black width=2 radius=0 corners=0
-fill 280,152 69x69 white
-stroke 280,152 69x69 black width=2 radius=0 corners=0
-fill 280,227 69x69 white
-stroke 280,227 69x69 black width=2 radius=0 corners=0
-fill 280,302 69x69 white
-stroke 280,302 69x69 black width=2 radius=0 corners=0
-fill 130,648 69x69 white
-stroke 130,648 69x69 black width=2 radius=0 corners=0
-fill 130,573 69x69 white
-stroke 130,573 69x69 black width=2 radius=0 corners=0
-fill 130,498 69x69 white
-stroke 130,498 69x69 black width=2 radius=0 corners=0
-fill 205,648 69x69 white
-stroke 205,648 69x69 black width=2 radius=0 corners=0
-fill 205,573 69x69 white
-stroke 205,573 69x69 black width=2 radius=0 corners=0
-fill 205,498 69x69 white
-stroke 205,498 69x69 black width=2 radius=0 corners=0
-fill 280,648 69x69 white
-stroke 280,648 69x69 black width=2 radius=0 corners=0
-fill 280,573 69x69 white
-stroke 280,573 69x69 black width=2 radius=0 corners=0
-fill 280,498 69x69 white
-stroke 280,498 69x69 black width=2 radius=0 corners=0
-fill 205,401 69x69 white
-stroke 205,401 69x69 black width=4 radius=0 corners=0
-fill_round 218,414 8x8 black radius=4 corners=15
-fill_round 252,448 8x8 black radius=4 corners=15
-text_box 24,412 173x14 "PLAYER 2" font=small align=left lines=1 flags=0
-text_box 282,412 174x14 "PLAYER 1" font=small align=right lines=1 flags=0
-text_box 24,430 173x28 "0" font=title align=left lines=1 flags=0
-text_box 282,430 174x28 "0" font=title align=right lines=1 flags=0
-stroke 127,495 75x225 black width=3 radius=0 corners=0
+text_box 0,12 480x51 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 1 ROLLED 1." font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 1'S TURN" font=small align=centre lines=1 flags=3
+text_box 24,211 432x40 "PLAYER 2 GRID" font=body align=centre lines=1 flags=1
+text_box 24,493 432x40 "PLAYER 1 GRID" font=body align=centre lines=1 flags=1
+fill 169,255 43x43 white
+stroke 169,255 43x43 black width=2 radius=0 corners=0
+fill 169,304 43x43 white
+stroke 169,304 43x43 black width=2 radius=0 corners=0
+fill 169,353 43x43 white
+stroke 169,353 43x43 black width=2 radius=0 corners=0
+fill 218,255 43x43 white
+stroke 218,255 43x43 black width=2 radius=0 corners=0
+fill 218,304 43x43 white
+stroke 218,304 43x43 black width=2 radius=0 corners=0
+fill 218,353 43x43 white
+stroke 218,353 43x43 black width=2 radius=0 corners=0
+fill 267,255 43x43 white
+stroke 267,255 43x43 black width=2 radius=0 corners=0
+fill 267,304 43x43 white
+stroke 267,304 43x43 black width=2 radius=0 corners=0
+fill 267,353 43x43 white
+stroke 267,353 43x43 black width=2 radius=0 corners=0
+fill 169,635 43x43 white
+stroke 169,635 43x43 black width=2 radius=0 corners=0
+fill 169,586 43x43 white
+stroke 169,586 43x43 black width=2 radius=0 corners=0
+fill 169,537 43x43 white
+stroke 169,537 43x43 black width=2 radius=0 corners=0
+fill 218,635 43x43 white
+stroke 218,635 43x43 black width=2 radius=0 corners=0
+fill 218,586 43x43 white
+stroke 218,586 43x43 black width=2 radius=0 corners=0
+fill 218,537 43x43 white
+stroke 218,537 43x43 black width=2 radius=0 corners=0
+fill 267,635 43x43 white
+stroke 267,635 43x43 black width=2 radius=0 corners=0
+fill 267,586 43x43 white
+stroke 267,586 43x43 black width=2 radius=0 corners=0
+fill 267,537 43x43 white
+stroke 267,537 43x43 black width=2 radius=0 corners=0
+fill 218,446 43x43 white
+stroke 218,446 43x43 black width=4 radius=0 corners=0
+fill_round 236,464 5x5 black radius=2 corners=15
+text_box 24,428 186x25 "PLAYER 2" font=small align=left lines=1 flags=0
+text_box 269,428 187x25 "PLAYER 1" font=small align=right lines=1 flags=0
+text_box 24,457 186x51 "0" font=title align=left lines=1 flags=0
+text_box 269,457 187x51 "0" font=title align=right lines=1 flags=0
+stroke 166,534 49x147 black width=3 radius=0 corners=0
 button_hints "Menu\nPlace\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
+text_box 0,12 480x51 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
+text_box 24,75 432x717 "PASS THE DEVICE TO PLAYER 2" font=title align=centre lines=3 flags=0
 button_hints "Menu\nReady\n\n"
 refresh
 clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-text_box 24,52 432x64 "PLAYER 1 PLACED 2 IN COLUMN 1. PLAYER 2 ROLLED 3." font=body align=centre lines=3 flags=0
-fill_round 120,756 240x36 black radius=18 corners=15
-text_box 120,756 240x36 "PLAYER 2'S TURN" font=body align=centre lines=1 flags=3
-text_box 24,128 432x20 "PLAYER 2 GRID" font=body align=centre lines=1 flags=1
-text_box 24,474 432x20 "PLAYER 1 GRID" font=body align=centre lines=1 flags=1
-fill 130,152 69x69 white
-stroke 130,152 69x69 black width=2 radius=0 corners=0
-fill 130,227 69x69 white
-stroke 130,227 69x69 black width=2 radius=0 corners=0
-fill 130,302 69x69 white
-stroke 130,302 69x69 black width=2 radius=0 corners=0
-fill 205,152 69x69 white
-stroke 205,152 69x69 black width=2 radius=0 corners=0
-fill 205,227 69x69 white
-stroke 205,227 69x69 black width=2 radius=0 corners=0
-fill 205,302 69x69 white
-stroke 205,302 69x69 black width=2 radius=0 corners=0
-fill 280,152 69x69 white
-stroke 280,152 69x69 black width=2 radius=0 corners=0
-fill 280,227 69x69 white
-stroke 280,227 69x69 black width=2 radius=0 corners=0
-fill 280,302 69x69 white
-stroke 280,302 69x69 black width=2 radius=0 corners=0
-fill 130,648 69x69 white
-stroke 130,648 69x69 black width=2 radius=0 corners=0
-fill_round 143,661 8x8 black radius=4 corners=15
-fill_round 177,695 8x8 black radius=4 corners=15
-fill 130,573 69x69 white
-stroke 130,573 69x69 black width=2 radius=0 corners=0
-fill 130,498 69x69 white
-stroke 130,498 69x69 black width=2 radius=0 corners=0
-text_box 130,721 69x22 "2" font=body align=centre lines=1 flags=0
-fill 205,648 69x69 white
-stroke 205,648 69x69 black width=2 radius=0 corners=0
-fill 205,573 69x69 white
-stroke 205,573 69x69 black width=2 radius=0 corners=0
-fill 205,498 69x69 white
-stroke 205,498 69x69 black width=2 radius=0 corners=0
-fill 280,648 69x69 white
-stroke 280,648 69x69 black width=2 radius=0 corners=0
-fill 280,573 69x69 white
-stroke 280,573 69x69 black width=2 radius=0 corners=0
-fill 280,498 69x69 white
-stroke 280,498 69x69 black width=2 radius=0 corners=0
-fill 205,401 69x69 white
-stroke 205,401 69x69 black width=4 radius=0 corners=0
-fill_round 218,414 8x8 black radius=4 corners=15
-fill_round 235,431 8x8 black radius=4 corners=15
-fill_round 252,448 8x8 black radius=4 corners=15
-text_box 24,412 173x14 "PLAYER 2" font=small align=left lines=1 flags=0
-text_box 282,412 174x14 "PLAYER 1" font=small align=right lines=1 flags=0
-text_box 24,430 173x28 "0" font=title align=left lines=1 flags=0
-text_box 282,430 174x28 "2" font=title align=right lines=1 flags=0
-stroke 127,149 75x225 black width=3 radius=0 corners=0
+text_box 0,12 480x51 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
+text_box 24,75 432x124 "PLAYER 1 PLACED 1 IN COLUMN 1. PLAYER 2 ROLLED 2." font=body align=centre lines=3 flags=0
+fill_round 120,736 240x56 black radius=28 corners=15
+text_box 120,736 240x56 "PLAYER 2'S TURN" font=small align=centre lines=1 flags=3
+text_box 24,211 432x40 "PLAYER 2 GRID" font=body align=centre lines=1 flags=1
+text_box 24,493 432x40 "PLAYER 1 GRID" font=body align=centre lines=1 flags=1
+fill 169,255 43x43 white
+stroke 169,255 43x43 black width=2 radius=0 corners=0
+fill 169,304 43x43 white
+stroke 169,304 43x43 black width=2 radius=0 corners=0
+fill 169,353 43x43 white
+stroke 169,353 43x43 black width=2 radius=0 corners=0
+fill 218,255 43x43 white
+stroke 218,255 43x43 black width=2 radius=0 corners=0
+fill 218,304 43x43 white
+stroke 218,304 43x43 black width=2 radius=0 corners=0
+fill 218,353 43x43 white
+stroke 218,353 43x43 black width=2 radius=0 corners=0
+fill 267,255 43x43 white
+stroke 267,255 43x43 black width=2 radius=0 corners=0
+fill 267,304 43x43 white
+stroke 267,304 43x43 black width=2 radius=0 corners=0
+fill 267,353 43x43 white
+stroke 267,353 43x43 black width=2 radius=0 corners=0
+fill 169,635 43x43 white
+stroke 169,635 43x43 black width=2 radius=0 corners=0
+fill_round 187,653 5x5 black radius=2 corners=15
+fill 169,586 43x43 white
+stroke 169,586 43x43 black width=2 radius=0 corners=0
+fill 169,537 43x43 white
+stroke 169,537 43x43 black width=2 radius=0 corners=0
+text_box 169,682 43x42 "1" font=body align=centre lines=1 flags=0
+fill 218,635 43x43 white
+stroke 218,635 43x43 black width=2 radius=0 corners=0
+fill 218,586 43x43 white
+stroke 218,586 43x43 black width=2 radius=0 corners=0
+fill 218,537 43x43 white
+stroke 218,537 43x43 black width=2 radius=0 corners=0
+fill 267,635 43x43 white
+stroke 267,635 43x43 black width=2 radius=0 corners=0
+fill 267,586 43x43 white
+stroke 267,586 43x43 black width=2 radius=0 corners=0
+fill 267,537 43x43 white
+stroke 267,537 43x43 black width=2 radius=0 corners=0
+fill 218,446 43x43 white
+stroke 218,446 43x43 black width=4 radius=0 corners=0
+fill_round 226,454 5x5 black radius=2 corners=15
+fill_round 246,474 5x5 black radius=2 corners=15
+text_box 24,428 186x25 "PLAYER 2" font=small align=left lines=1 flags=0
+text_box 269,428 187x25 "PLAYER 1" font=small align=right lines=1 flags=0
+text_box 24,457 186x51 "0" font=title align=left lines=1 flags=0
+text_box 269,457 187x51 "1" font=title align=right lines=1 flags=0
+stroke 166,252 49x147 black width=3 radius=0 corners=0
 button_hints "Menu\nPlace\nPrev\nNext"
 refresh
 clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-text_box 24,52 432x740 "PASS THE DEVICE TO PLAYER 1" font=title align=centre lines=3 flags=0
-button_hints "Menu\nReady\n\n"
-refresh
-clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-stroke 24,305 432x48 black width=2 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,367 432x48 light-grey radius=12 corners=15
-stroke 24,367 432x48 black width=3 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
+stroke 24,276 432x68 black width=2 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,358 432x68 light-grey radius=12 corners=15
+stroke 24,358 432x68 black width=3 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-stroke 24,305 432x48 black width=2 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,367 432x48 black width=2 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,429 432x48 light-grey radius=12 corners=15
-stroke 24,429 432x48 black width=3 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,491 432x48 black width=2 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
+stroke 24,276 432x68 black width=2 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,440 432x68 light-grey radius=12 corners=15
+stroke 24,440 432x68 black width=3 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,522 432x68 black width=2 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-stroke 24,305 432x48 black width=2 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,367 432x48 black width=2 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-fill_round 24,491 432x48 light-grey radius=12 corners=15
-stroke 24,491 432x48 black width=3 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
+stroke 24,276 432x68 black width=2 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+fill_round 24,522 432x68 light-grey radius=12 corners=15
+stroke 24,522 432x68 black width=3 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,72 432x660 "TWO BOARDS FACING. ROLL A DIE, THEN DROP IT IN ONE OF YOUR THREE COLUMNS." font=body align=centre lines=12 flags=0
+text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,95 432x637 "TWO BOARDS FACING. ROLL A DIE, THEN DROP IT IN ONE OF YOUR THREE COLUMNS." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "1 / 5" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,72 432x660 "MATCHING DICE MULTIPLY. THREE 4s SCORE 36, NOT 12." font=body align=centre lines=12 flags=0
+text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,95 432x637 "MATCHING DICE MULTIPLY. THREE 4s SCORE 36, NOT 12." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "2 / 5" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,72 432x660 "YOUR 5 DESTROYS EVERY 5 IN THEIR FACING COLUMN." font=body align=centre lines=12 flags=0
+text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,95 432x637 "YOUR 5 DESTROYS EVERY 5 IN THEIR FACING COLUMN." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "3 / 5" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,72 432x660 "TAP A COLUMN OF YOUR GRID TO PLACE THE DIE. WITH THE BUTTONS: PREV AND NEXT PICK A COLUMN, SELECT PLACES IT." font=body align=centre lines=12 flags=0
+text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,95 432x637 "TAP A COLUMN OF YOUR GRID TO PLACE THE DIE. WITH THE BUTTONS: PREV AND NEXT PICK A COLUMN, SELECT PLACES IT." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "4 / 5" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
-text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,72 432x660 "THE GAME ENDS THE MOMENT EITHER GRID FILLS. THE HIGHER TOTAL WINS. THE LEVEL SETS HOW OFTEN THE DEVICE PLAYS ITS BEST MOVE." font=body align=centre lines=12 flags=0
+text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,95 432x637 "THE GAME ENDS THE MOMENT EITHER GRID FILLS. THE HIGHER TOTAL WINS. THE LEVEL SETS HOW OFTEN THE DEVICE PLAYS ITS BEST MOVE." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "5 / 5" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
-text_box 0,12 480x28 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
-stroke 24,305 432x48 black width=2 radius=12 corners=15
-text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,367 432x48 black width=2 radius=12 corners=15
-text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
-stroke 24,429 432x48 black width=2 radius=12 corners=15
-text_box 24,429 432x48 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-fill_round 24,491 432x48 light-grey radius=12 corners=15
-stroke 24,491 432x48 black width=3 radius=12 corners=15
-text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 0,12 480x51 "KNUCKLEBONES" font=title align=centre lines=1 flags=0
+stroke 24,276 432x68 black width=2 radius=12 corners=15
+text_box 24,276 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,440 432x68 black width=2 radius=12 corners=15
+text_box 24,440 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+fill_round 24,522 432x68 light-grey radius=12 corners=15
+stroke 24,522 432x68 black width=3 radius=12 corners=15
+text_box 24,522 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 exit 0

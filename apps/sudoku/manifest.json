@@ -2,7 +2,7 @@
   "title": "Sudoku",
   "description": "Classic 9x9 at four levels, each puzzle graded by the hardest technique it needs. Pencil marks, undo, and hints that name the rule, not the digit.",
   "id": "io.github.hakarune.crossdeck.sudoku",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "requires": ["buttons"],
   "tags": ["game", "puzzle"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/sudoku",
