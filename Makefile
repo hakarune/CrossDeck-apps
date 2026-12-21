@@ -18,6 +18,11 @@ CFLAGS = -march=rv32im -mabi=ilp32 -Os -ffreestanding -nostdlib -ffunction-secti
 # C++ apps: no exceptions, no RTTI, and no global constructors (start.S runs none).
 CXXFLAGS = $(CFLAGS) -std=c++17 -fno-exceptions -fno-rtti -fno-threadsafe-statics -fno-use-cxa-atexit
 LDFLAGS = -T $(SDK)/app.ld -Wl,--gc-sections -Wl,--build-id=none -Wl,--no-warn-rwx-segments
+# libgcc for the helpers the compiler calls itself, such as 64-bit shifts. The
+# toolchain has no plain rv32im build of it, and its default one uses compressed
+# instructions the runtime does not run, so take the uncompressed rv32i one.
+LIBGCC ?= $(shell $(RISCV_GCC) -march=rv32i_zicsr_zifencei -mabi=ilp32 -print-libgcc-file-name)
+LDLIBS = $(LIBGCC)
 HOST_CFLAGS = -std=c11 -O2 -Wall -Wextra
 HOST_CXXFLAGS = -std=c++17 -O2 -Wall -Wextra -Icommon
 
@@ -38,10 +43,10 @@ build/%/app.bin: $$(wildcard apps/%/*.c apps/%/*.cpp apps/%/*.h) $(SDK_DEPS) $(C
 	@if [ -f apps/$*/app.cpp ]; then \
 	  echo "$(RISCV_GXX) apps/$*/app.cpp"; \
 	  $(RISCV_GXX) $(CXXFLAGS) $(LDFLAGS) $(SDK)/start.S common/libc.cpp \
-	    $(filter-out apps/$*/test_logic.cpp,$(wildcard apps/$*/*.cpp)) -o build/$*/app.elf || exit 1; \
+	    $(filter-out apps/$*/test_logic.cpp,$(wildcard apps/$*/*.cpp)) $(LDLIBS) -o build/$*/app.elf || exit 1; \
 	else \
 	  echo "$(RISCV_GCC) apps/$*/app.c"; \
-	  $(RISCV_GCC) $(CFLAGS) $(LDFLAGS) $(SDK)/start.S apps/$*/app.c -o build/$*/app.elf || exit 1; \
+	  $(RISCV_GCC) $(CFLAGS) $(LDFLAGS) $(SDK)/start.S apps/$*/app.c $(LDLIBS) -o build/$*/app.elf || exit 1; \
 	fi
 	$(RISCV_OBJCOPY) -O binary build/$*/app.elf build/$*/app.bin
 
