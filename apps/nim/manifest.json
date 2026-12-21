@@ -1,0 +1,10 @@
+{
+  "title": "Nim",
+  "description": "Who takes the last apple? Take as many as you like from one row. Three levels; on Hard the device knows the secret.",
+  "id": "io.github.hakarune.crossdeck.nim",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "kids"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/nim",
+  "deck": {"min_runtime": "1.0"}
+}
