@@ -5,6 +5,7 @@ import argparse
 import os
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 
@@ -45,8 +46,11 @@ def main():
             env = dict(os.environ)
             env["DECK_SCREEN"] = "480x800"
             env["DECK_RANDOM_SEED"] = "12648430"
-            result = subprocess.run([str(runner), str(binary)], input=in_path.read_text(encoding="utf-8"),
-                                    capture_output=True, text=True, env=env)
+            # A fresh card per trace: saved files never leak between runs or onto the real disk.
+            with tempfile.TemporaryDirectory() as card:
+                env["DECK_FS_ROOT"] = card
+                result = subprocess.run([str(runner), str(binary)], input=in_path.read_text(encoding="utf-8"),
+                                        capture_output=True, text=True, env=env)
             actual = result.stdout.replace("\r\n", "\n")
             expected = out_path.read_text(encoding="utf-8").replace("\r\n", "\n")
             ran += 1

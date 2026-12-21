@@ -8,26 +8,51 @@ PYTHON ?= python3
 
 TOOLCHAIN_DIR ?= $(shell echo $$HOME)/.platformio/packages/toolchain-riscv32-esp/bin
 RISCV_GCC ?= $(shell command -v riscv32-esp-elf-gcc 2>/dev/null || echo $(TOOLCHAIN_DIR)/riscv32-esp-elf-gcc)
+RISCV_GXX ?= $(shell command -v riscv32-esp-elf-g++ 2>/dev/null || echo $(TOOLCHAIN_DIR)/riscv32-esp-elf-g++)
 RISCV_OBJCOPY ?= $(shell command -v riscv32-esp-elf-objcopy 2>/dev/null || echo $(TOOLCHAIN_DIR)/riscv32-esp-elf-objcopy)
 HOST_CC ?= gcc
+HOST_CXX ?= g++
 
 CFLAGS = -march=rv32im -mabi=ilp32 -Os -ffreestanding -nostdlib -ffunction-sections -fdata-sections \
-         -fno-builtin -Wall -Wextra -I$(SDK)
+         -fno-builtin -Wall -Wextra -I$(SDK) -Icommon
+# C++ apps: no exceptions, no RTTI, and no global constructors (start.S runs none).
+CXXFLAGS = $(CFLAGS) -std=c++17 -fno-exceptions -fno-rtti -fno-threadsafe-statics -fno-use-cxa-atexit
 LDFLAGS = -T $(SDK)/app.ld -Wl,--gc-sections -Wl,--build-id=none -Wl,--no-warn-rwx-segments
 HOST_CFLAGS = -std=c11 -O2 -Wall -Wextra
+HOST_CXXFLAGS = -std=c++17 -O2 -Wall -Wextra -Icommon
 
 APPS := $(notdir $(wildcard apps/*))
 
+.SECONDEXPANSION:
+
 all: $(foreach app,$(APPS),build/$(app)/app.bin)
 
-build/%/app.bin: apps/%/app.c apps/%/logic.h $(SDK)/start.S $(SDK)/app.ld $(SDK)/deck.h $(SDK)/deck_calls.h $(SDK)/deck_types.h $(SDK)/deck_util.h
+SDK_DEPS := $(SDK)/start.S $(SDK)/app.ld $(SDK)/deck.h $(SDK)/deck_calls.h $(SDK)/deck_types.h $(SDK)/deck_util.h
+COMMON := $(wildcard common/*.h common/*.cpp common/*/*.h)
+
+# An app is app.c (C) or app.cpp (C++), with its rules in logic.h and their
+# host test in test_logic.c or test_logic.cpp. A C++ app's other .cpp files are
+# built into both the app and its host test.
+build/%/app.bin: $$(wildcard apps/%/*.c apps/%/*.cpp apps/%/*.h) $(SDK_DEPS) $(COMMON)
 	@mkdir -p build/$*
-	$(RISCV_GCC) $(CFLAGS) $(LDFLAGS) $(SDK)/start.S $< -o build/$*/app.elf
+	@if [ -f apps/$*/app.cpp ]; then \
+	  echo "$(RISCV_GXX) apps/$*/app.cpp"; \
+	  $(RISCV_GXX) $(CXXFLAGS) $(LDFLAGS) $(SDK)/start.S common/libc.cpp \
+	    $(filter-out apps/$*/test_logic.cpp,$(wildcard apps/$*/*.cpp)) -o build/$*/app.elf || exit 1; \
+	else \
+	  echo "$(RISCV_GCC) apps/$*/app.c"; \
+	  $(RISCV_GCC) $(CFLAGS) $(LDFLAGS) $(SDK)/start.S apps/$*/app.c -o build/$*/app.elf || exit 1; \
+	fi
 	$(RISCV_OBJCOPY) -O binary build/$*/app.elf build/$*/app.bin
 
-build/tests/%: apps/%/test_logic.c apps/%/logic.h
+build/tests/%: $$(wildcard apps/%/test_logic.c apps/%/test_logic.cpp apps/%/*.h) $(COMMON)
 	@mkdir -p build/tests
-	$(HOST_CC) $(HOST_CFLAGS) -Iapps/$* $< -o $@
+	@if [ -f apps/$*/test_logic.cpp ]; then \
+	  $(HOST_CXX) $(HOST_CXXFLAGS) -Iapps/$* \
+	    $(filter-out apps/$*/app.cpp,$(wildcard apps/$*/*.cpp)) -o $@ || exit 1; \
+	else \
+	  $(HOST_CC) $(HOST_CFLAGS) -Iapps/$* apps/$*/test_logic.c -o $@ || exit 1; \
+	fi
 
 test-logic: $(foreach app,$(APPS),build/tests/$(app))
 	@for app in $(APPS); do echo "logic $$app"; ./build/tests/$$app || exit 1; done
@@ -38,10 +63,16 @@ test-screens: all
 
 test: test-logic test-screens
 
+# Remakes Sudoku's puzzle bank with its own generator (see apps/sudoku/bank.h).
+sudoku-bank:
+	@mkdir -p build/tools
+	$(HOST_CXX) $(HOST_CXXFLAGS) -Iapps/sudoku tools/sudoku/make_bank.cpp apps/sudoku/SudokuCore.cpp -o build/tools/make_bank
+	./build/tools/make_bank 96 apps/sudoku/bank_data.h
+
 packages: all
 	$(PYTHON) tools/make_catalog.py --build build --out dist
 
 clean:
 	rm -rf build dist
 
-.PHONY: all test test-logic test-screens packages clean
+.PHONY: all test test-logic test-screens packages sudoku-bank clean
