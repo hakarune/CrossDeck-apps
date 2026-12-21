@@ -1,0 +1,10 @@
+{
+  "title": "Mazes",
+  "description": "Help a friendly animal find the way to the star. A new maze every game, in three sizes.",
+  "id": "io.github.hakarune.crossdeck.mazes",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "kids"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mazes",
+  "deck": {"min_runtime": "1.0"}
+}

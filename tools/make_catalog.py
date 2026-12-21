@@ -68,7 +68,7 @@ def main():
     # Roadmap phase 5 order; any other apps follow alphabetically.
     order = ["tictactoe", "nim", "dotsandboxes", "game2048", "minesweeper", "sudoku",
              "solitaire", "freecell", "checkers", "mancala", "chess",
-             "memory", "mazes", "colouring", "jigsaw",
+             "memory", "mazes", "colouring", "dottodot", "lights", "jigsaw",
              "calculator", "pomodoro", "notes", "flashcards", "pet", "quest"]
     names = [n for n in order if n in entries] + sorted(n for n in entries if n not in order)
     catalog["apps"] = [entries[n] for n in names]

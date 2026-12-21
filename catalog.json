@@ -164,6 +164,96 @@
       "sha256": "c1214c627999bec4f216d8c213bcdf8b34f7da5ada8b102051219d80d1aae34d",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/checkers-1.0.0/checkers.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/checkers"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.memory",
+      "title": "Memory",
+      "description": "Turn over two cards at a time to find matching pairs. Remember where the pictures hide and take more pairs than the device or a friend on three table sizes.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "kids"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 20222,
+      "sha256": "2db047aa952439f83799aadc0281f939c4efd56da716941eb18961227274c5e3",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/memory-1.0.0/memory.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/memory"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.mazes",
+      "title": "Mazes",
+      "description": "Help a friendly animal find the way to the star. A new maze every game, in three sizes.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "kids"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 19466,
+      "sha256": "e1a1b0d0868bd1f79db931ba043b3ee249819ff2619fdbb38cefd3b6a83b5f35",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/mazes-1.0.0/mazes.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mazes"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.colouring",
+      "title": "Colouring",
+      "description": "Pick a shade and tap a space in a picture to fill it. Three levels choose pictures with big or small spaces.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "kids"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 19272,
+      "sha256": "266ce17f07e19329f2a5c5ca75835fc3637be19fbbcdc60142ddc2a4920ff04e",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/colouring-1.0.0/colouring.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/colouring"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.dottodot",
+      "title": "Dot to Dot",
+      "description": "Join the numbered dots in order to reveal a hidden animal picture. Three levels with 10, 20 or 40 dots.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "kids"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 18202,
+      "sha256": "eea1a67afd24467727d8941ab6d59a15af6aea0102f3ce5ee42b23b6e568f545",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/dottodot-1.0.0/dottodot.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/dottodot"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.lights",
+      "title": "Night Lights",
+      "description": "A bedtime puzzle: some town windows still have their lights on. Tap a window to switch it and its neighbours; turn every light off so the town can sleep.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "kids"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 6248,
+      "sha256": "a75e3f1b5a362e7817e584af6800e7aa4007d383293a8993477a0a25d2d83f2a",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/lights-1.0.0/lights.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/lights"
     }
   ]
 }

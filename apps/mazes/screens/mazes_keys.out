@@ -1,0 +1,715 @@
+clear
+text_box 0,12 480x28 "MAZES" font=title align=centre lines=1 flags=0
+fill_round 24,336 432x48 light-grey radius=12 corners=15
+stroke 24,336 432x48 black width=3 radius=12 corners=15
+text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,398 432x48 black width=2 radius=12 corners=15
+text_box 24,398 432x48 "LEVEL: SMALL" font=body align=centre lines=1 flags=1
+stroke 24,460 432x48 black width=2 radius=12 corners=15
+text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "MAZES" font=title align=centre lines=1 flags=0
+stroke 24,336 432x48 black width=2 radius=12 corners=15
+text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,398 432x48 light-grey radius=12 corners=15
+stroke 24,398 432x48 black width=3 radius=12 corners=15
+text_box 24,398 432x48 "LEVEL: SMALL" font=body align=centre lines=1 flags=1
+stroke 24,460 432x48 black width=2 radius=12 corners=15
+text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "MAZES" font=title align=centre lines=1 flags=0
+stroke 24,336 432x48 black width=2 radius=12 corners=15
+text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,398 432x48 light-grey radius=12 corners=15
+stroke 24,398 432x48 black width=3 radius=12 corners=15
+text_box 24,398 432x48 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
+stroke 24,460 432x48 black width=2 radius=12 corners=15
+text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "MAZES" font=title align=centre lines=1 flags=0
+fill_round 24,336 432x48 light-grey radius=12 corners=15
+stroke 24,336 432x48 black width=3 radius=12 corners=15
+text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,398 432x48 black width=2 radius=12 corners=15
+text_box 24,398 432x48 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
+stroke 24,460 432x48 black width=2 radius=12 corners=15
+text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "MAZES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "STEPS: 0. TAKE THE CAT TO THE STAR" font=body align=centre lines=3 flags=0
+fill_round 45,160 12x12 black radius=6 corners=15
+fill 22,191 59x5 black
+fill 76,191 59x5 black
+fill 130,191 59x5 black
+fill 184,191 59x5 black
+fill 292,137 5x59 black
+fill 346,191 59x5 black
+fill 454,137 5x59 black
+fill 130,191 5x59 black
+fill 76,245 59x5 black
+fill 238,191 5x59 black
+fill 292,191 5x59 black
+fill 292,245 59x5 black
+fill 400,191 5x59 black
+fill 454,191 5x59 black
+fill 76,245 5x59 black
+fill 184,245 5x59 black
+fill 130,299 59x5 black
+fill 238,245 5x59 black
+fill 292,245 5x59 black
+fill 292,299 59x5 black
+fill 400,245 5x59 black
+fill 454,245 5x59 black
+fill 130,299 5x59 black
+fill 76,353 59x5 black
+fill 184,299 5x59 black
+fill 238,299 5x59 black
+fill 238,353 59x5 black
+fill 346,299 5x59 black
+fill 400,299 5x59 black
+fill 346,353 59x5 black
+fill 454,299 5x59 black
+fill 22,407 59x5 black
+fill 76,407 59x5 black
+fill 184,353 5x59 black
+fill 292,353 5x59 black
+fill 238,407 59x5 black
+fill 292,407 59x5 black
+fill 400,353 5x59 black
+fill 454,353 5x59 black
+fill 130,407 5x59 black
+fill 184,407 5x59 black
+fill 184,461 59x5 black
+fill 346,407 5x59 black
+fill 346,461 59x5 black
+fill 454,407 5x59 black
+fill 76,461 5x59 black
+fill 22,515 59x5 black
+fill 130,461 5x59 black
+fill 130,515 59x5 black
+fill 238,461 5x59 black
+fill 292,461 5x59 black
+fill 400,461 5x59 black
+fill 346,515 59x5 black
+fill 454,461 5x59 black
+fill 130,515 5x59 black
+fill 76,569 59x5 black
+fill 238,515 5x59 black
+fill 184,569 59x5 black
+fill 292,515 5x59 black
+fill 346,515 5x59 black
+fill 454,515 5x59 black
+fill 400,569 59x5 black
+fill 130,569 5x59 black
+fill 130,623 59x5 black
+fill 238,569 5x59 black
+fill 292,569 5x59 black
+fill 346,569 5x59 black
+fill 292,623 59x5 black
+fill 400,569 5x59 black
+fill 454,569 5x59 black
+fill 76,623 5x59 black
+fill 184,623 5x59 black
+fill 130,677 59x5 black
+fill 238,623 5x59 black
+fill 238,677 59x5 black
+fill 292,677 59x5 black
+fill 400,623 5x59 black
+fill 346,677 59x5 black
+fill 454,623 5x59 black
+fill 76,677 5x59 black
+fill 22,731 59x5 black
+fill 76,731 59x5 black
+fill 130,731 59x5 black
+fill 184,731 59x5 black
+fill 238,731 59x5 black
+fill 292,731 59x5 black
+fill 346,731 59x5 black
+fill 454,677 5x59 black
+fill 400,731 59x5 black
+fill 22,137 437x5 black
+fill 22,137 5x599 black
+bitmap 408,685 42x42 80x80 format=1 mode=1 color=black rotation=0
+fill 30,145 42x42 white
+bitmap 30,145 42x42 80x80 format=1 mode=1 color=black rotation=0
+button_hints "Menu\nWalk\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "MAZES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "STEPS: 0. TAKE THE CAT TO THE STAR" font=body align=centre lines=3 flags=0
+fill_round 45,160 12x12 black radius=6 corners=15
+fill 22,191 59x5 black
+fill 76,191 59x5 black
+fill 130,191 59x5 black
+fill 184,191 59x5 black
+fill 292,137 5x59 black
+fill 346,191 59x5 black
+fill 454,137 5x59 black
+fill 130,191 5x59 black
+fill 76,245 59x5 black
+fill 238,191 5x59 black
+fill 292,191 5x59 black
+fill 292,245 59x5 black
+fill 400,191 5x59 black
+fill 454,191 5x59 black
+fill 76,245 5x59 black
+fill 184,245 5x59 black
+fill 130,299 59x5 black
+fill 238,245 5x59 black
+fill 292,245 5x59 black
+fill 292,299 59x5 black
+fill 400,245 5x59 black
+fill 454,245 5x59 black
+fill 130,299 5x59 black
+fill 76,353 59x5 black
+fill 184,299 5x59 black
+fill 238,299 5x59 black
+fill 238,353 59x5 black
+fill 346,299 5x59 black
+fill 400,299 5x59 black
+fill 346,353 59x5 black
+fill 454,299 5x59 black
+fill 22,407 59x5 black
+fill 76,407 59x5 black
+fill 184,353 5x59 black
+fill 292,353 5x59 black
+fill 238,407 59x5 black
+fill 292,407 59x5 black
+fill 400,353 5x59 black
+fill 454,353 5x59 black
+fill 130,407 5x59 black
+fill 184,407 5x59 black
+fill 184,461 59x5 black
+fill 346,407 5x59 black
+fill 346,461 59x5 black
+fill 454,407 5x59 black
+fill 76,461 5x59 black
+fill 22,515 59x5 black
+fill 130,461 5x59 black
+fill 130,515 59x5 black
+fill 238,461 5x59 black
+fill 292,461 5x59 black
+fill 400,461 5x59 black
+fill 346,515 59x5 black
+fill 454,461 5x59 black
+fill 130,515 5x59 black
+fill 76,569 59x5 black
+fill 238,515 5x59 black
+fill 184,569 59x5 black
+fill 292,515 5x59 black
+fill 346,515 5x59 black
+fill 454,515 5x59 black
+fill 400,569 59x5 black
+fill 130,569 5x59 black
+fill 130,623 59x5 black
+fill 238,569 5x59 black
+fill 292,569 5x59 black
+fill 346,569 5x59 black
+fill 292,623 59x5 black
+fill 400,569 5x59 black
+fill 454,569 5x59 black
+fill 76,623 5x59 black
+fill 184,623 5x59 black
+fill 130,677 59x5 black
+fill 238,623 5x59 black
+fill 238,677 59x5 black
+fill 292,677 59x5 black
+fill 400,623 5x59 black
+fill 346,677 59x5 black
+fill 454,623 5x59 black
+fill 76,677 5x59 black
+fill 22,731 59x5 black
+fill 76,731 59x5 black
+fill 130,731 59x5 black
+fill 184,731 59x5 black
+fill 238,731 59x5 black
+fill 292,731 59x5 black
+fill 346,731 59x5 black
+fill 454,677 5x59 black
+fill 400,731 59x5 black
+fill 22,137 437x5 black
+fill 22,137 5x599 black
+bitmap 408,685 42x42 80x80 format=1 mode=1 color=black rotation=0
+fill 30,145 42x42 white
+bitmap 30,145 42x42 80x80 format=1 mode=1 color=black rotation=0
+button_hints "Menu\nWalk\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "MAZES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "STEPS: 2. TAKE THE CAT TO THE STAR" font=body align=centre lines=3 flags=0
+fill_round 45,160 12x12 black radius=6 corners=15
+fill 22,191 59x5 black
+fill_round 99,160 12x12 black radius=6 corners=15
+fill 76,191 59x5 black
+fill_round 153,160 12x12 black radius=6 corners=15
+fill 130,191 59x5 black
+fill 184,191 59x5 black
+fill 292,137 5x59 black
+fill 346,191 59x5 black
+fill 454,137 5x59 black
+fill 130,191 5x59 black
+fill 76,245 59x5 black
+fill 238,191 5x59 black
+fill 292,191 5x59 black
+fill 292,245 59x5 black
+fill 400,191 5x59 black
+fill 454,191 5x59 black
+fill 76,245 5x59 black
+fill 184,245 5x59 black
+fill 130,299 59x5 black
+fill 238,245 5x59 black
+fill 292,245 5x59 black
+fill 292,299 59x5 black
+fill 400,245 5x59 black
+fill 454,245 5x59 black
+fill 130,299 5x59 black
+fill 76,353 59x5 black
+fill 184,299 5x59 black
+fill 238,299 5x59 black
+fill 238,353 59x5 black
+fill 346,299 5x59 black
+fill 400,299 5x59 black
+fill 346,353 59x5 black
+fill 454,299 5x59 black
+fill 22,407 59x5 black
+fill 76,407 59x5 black
+fill 184,353 5x59 black
+fill 292,353 5x59 black
+fill 238,407 59x5 black
+fill 292,407 59x5 black
+fill 400,353 5x59 black
+fill 454,353 5x59 black
+fill 130,407 5x59 black
+fill 184,407 5x59 black
+fill 184,461 59x5 black
+fill 346,407 5x59 black
+fill 346,461 59x5 black
+fill 454,407 5x59 black
+fill 76,461 5x59 black
+fill 22,515 59x5 black
+fill 130,461 5x59 black
+fill 130,515 59x5 black
+fill 238,461 5x59 black
+fill 292,461 5x59 black
+fill 400,461 5x59 black
+fill 346,515 59x5 black
+fill 454,461 5x59 black
+fill 130,515 5x59 black
+fill 76,569 59x5 black
+fill 238,515 5x59 black
+fill 184,569 59x5 black
+fill 292,515 5x59 black
+fill 346,515 5x59 black
+fill 454,515 5x59 black
+fill 400,569 59x5 black
+fill 130,569 5x59 black
+fill 130,623 59x5 black
+fill 238,569 5x59 black
+fill 292,569 5x59 black
+fill 346,569 5x59 black
+fill 292,623 59x5 black
+fill 400,569 5x59 black
+fill 454,569 5x59 black
+fill 76,623 5x59 black
+fill 184,623 5x59 black
+fill 130,677 59x5 black
+fill 238,623 5x59 black
+fill 238,677 59x5 black
+fill 292,677 59x5 black
+fill 400,623 5x59 black
+fill 346,677 59x5 black
+fill 454,623 5x59 black
+fill 76,677 5x59 black
+fill 22,731 59x5 black
+fill 76,731 59x5 black
+fill 130,731 59x5 black
+fill 184,731 59x5 black
+fill 238,731 59x5 black
+fill 292,731 59x5 black
+fill 346,731 59x5 black
+fill 454,677 5x59 black
+fill 400,731 59x5 black
+fill 22,137 437x5 black
+fill 22,137 5x599 black
+bitmap 408,685 42x42 80x80 format=1 mode=1 color=black rotation=0
+fill 138,145 42x42 white
+bitmap 138,145 42x42 80x80 format=1 mode=1 color=black rotation=0
+button_hints "Menu\nWalk\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "MAZES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "STEPS: 2. TAKE THE CAT TO THE STAR" font=body align=centre lines=3 flags=0
+fill_round 45,160 12x12 black radius=6 corners=15
+fill 22,191 59x5 black
+fill_round 99,160 12x12 black radius=6 corners=15
+fill 76,191 59x5 black
+fill_round 153,160 12x12 black radius=6 corners=15
+fill 130,191 59x5 black
+fill 184,191 59x5 black
+fill 292,137 5x59 black
+fill 346,191 59x5 black
+fill 454,137 5x59 black
+fill 130,191 5x59 black
+fill 76,245 59x5 black
+fill 238,191 5x59 black
+fill 292,191 5x59 black
+fill 292,245 59x5 black
+fill 400,191 5x59 black
+fill 454,191 5x59 black
+fill 76,245 5x59 black
+fill 184,245 5x59 black
+fill 130,299 59x5 black
+fill 238,245 5x59 black
+fill 292,245 5x59 black
+fill 292,299 59x5 black
+fill 400,245 5x59 black
+fill 454,245 5x59 black
+fill 130,299 5x59 black
+fill 76,353 59x5 black
+fill 184,299 5x59 black
+fill 238,299 5x59 black
+fill 238,353 59x5 black
+fill 346,299 5x59 black
+fill 400,299 5x59 black
+fill 346,353 59x5 black
+fill 454,299 5x59 black
+fill 22,407 59x5 black
+fill 76,407 59x5 black
+fill 184,353 5x59 black
+fill 292,353 5x59 black
+fill 238,407 59x5 black
+fill 292,407 59x5 black
+fill 400,353 5x59 black
+fill 454,353 5x59 black
+fill 130,407 5x59 black
+fill 184,407 5x59 black
+fill 184,461 59x5 black
+fill 346,407 5x59 black
+fill 346,461 59x5 black
+fill 454,407 5x59 black
+fill 76,461 5x59 black
+fill 22,515 59x5 black
+fill 130,461 5x59 black
+fill 130,515 59x5 black
+fill 238,461 5x59 black
+fill 292,461 5x59 black
+fill 400,461 5x59 black
+fill 346,515 59x5 black
+fill 454,461 5x59 black
+fill 130,515 5x59 black
+fill 76,569 59x5 black
+fill 238,515 5x59 black
+fill 184,569 59x5 black
+fill 292,515 5x59 black
+fill 346,515 5x59 black
+fill 454,515 5x59 black
+fill 400,569 59x5 black
+fill 130,569 5x59 black
+fill 130,623 59x5 black
+fill 238,569 5x59 black
+fill 292,569 5x59 black
+fill 346,569 5x59 black
+fill 292,623 59x5 black
+fill 400,569 5x59 black
+fill 454,569 5x59 black
+fill 76,623 5x59 black
+fill 184,623 5x59 black
+fill 130,677 59x5 black
+fill 238,623 5x59 black
+fill 238,677 59x5 black
+fill 292,677 59x5 black
+fill 400,623 5x59 black
+fill 346,677 59x5 black
+fill 454,623 5x59 black
+fill 76,677 5x59 black
+fill 22,731 59x5 black
+fill 76,731 59x5 black
+fill 130,731 59x5 black
+fill 184,731 59x5 black
+fill 238,731 59x5 black
+fill 292,731 59x5 black
+fill 346,731 59x5 black
+fill 454,677 5x59 black
+fill 400,731 59x5 black
+fill 22,137 437x5 black
+fill 22,137 5x599 black
+bitmap 408,685 42x42 80x80 format=1 mode=1 color=black rotation=0
+fill 138,145 42x42 white
+bitmap 138,145 42x42 80x80 format=1 mode=1 color=black rotation=0
+button_hints "Menu\nWalk\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "MAZES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "STEPS: 2. TAKE THE CAT TO THE STAR" font=body align=centre lines=3 flags=0
+fill_round 45,160 12x12 black radius=6 corners=15
+fill 22,191 59x5 black
+fill_round 99,160 12x12 black radius=6 corners=15
+fill 76,191 59x5 black
+fill_round 153,160 12x12 black radius=6 corners=15
+fill 130,191 59x5 black
+fill 184,191 59x5 black
+fill 292,137 5x59 black
+fill 346,191 59x5 black
+fill 454,137 5x59 black
+fill 130,191 5x59 black
+fill 76,245 59x5 black
+fill 238,191 5x59 black
+fill 292,191 5x59 black
+fill 292,245 59x5 black
+fill 400,191 5x59 black
+fill 454,191 5x59 black
+fill 76,245 5x59 black
+fill 184,245 5x59 black
+fill 130,299 59x5 black
+fill 238,245 5x59 black
+fill 292,245 5x59 black
+fill 292,299 59x5 black
+fill 400,245 5x59 black
+fill 454,245 5x59 black
+fill 130,299 5x59 black
+fill 76,353 59x5 black
+fill 184,299 5x59 black
+fill 238,299 5x59 black
+fill 238,353 59x5 black
+fill 346,299 5x59 black
+fill 400,299 5x59 black
+fill 346,353 59x5 black
+fill 454,299 5x59 black
+fill 22,407 59x5 black
+fill 76,407 59x5 black
+fill 184,353 5x59 black
+fill 292,353 5x59 black
+fill 238,407 59x5 black
+fill 292,407 59x5 black
+fill 400,353 5x59 black
+fill 454,353 5x59 black
+fill 130,407 5x59 black
+fill 184,407 5x59 black
+fill 184,461 59x5 black
+fill 346,407 5x59 black
+fill 346,461 59x5 black
+fill 454,407 5x59 black
+fill 76,461 5x59 black
+fill 22,515 59x5 black
+fill 130,461 5x59 black
+fill 130,515 59x5 black
+fill 238,461 5x59 black
+fill 292,461 5x59 black
+fill 400,461 5x59 black
+fill 346,515 59x5 black
+fill 454,461 5x59 black
+fill 130,515 5x59 black
+fill 76,569 59x5 black
+fill 238,515 5x59 black
+fill 184,569 59x5 black
+fill 292,515 5x59 black
+fill 346,515 5x59 black
+fill 454,515 5x59 black
+fill 400,569 59x5 black
+fill 130,569 5x59 black
+fill 130,623 59x5 black
+fill 238,569 5x59 black
+fill 292,569 5x59 black
+fill 346,569 5x59 black
+fill 292,623 59x5 black
+fill 400,569 5x59 black
+fill 454,569 5x59 black
+fill 76,623 5x59 black
+fill 184,623 5x59 black
+fill 130,677 59x5 black
+fill 238,623 5x59 black
+fill 238,677 59x5 black
+fill 292,677 59x5 black
+fill 400,623 5x59 black
+fill 346,677 59x5 black
+fill 454,623 5x59 black
+fill 76,677 5x59 black
+fill 22,731 59x5 black
+fill 76,731 59x5 black
+fill 130,731 59x5 black
+fill 184,731 59x5 black
+fill 238,731 59x5 black
+fill 292,731 59x5 black
+fill 346,731 59x5 black
+fill 454,677 5x59 black
+fill 400,731 59x5 black
+fill 22,137 437x5 black
+fill 22,137 5x599 black
+bitmap 408,685 42x42 80x80 format=1 mode=1 color=black rotation=0
+fill 138,145 42x42 white
+bitmap 138,145 42x42 80x80 format=1 mode=1 color=black rotation=0
+button_hints "Menu\nWalk\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "MAZES" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "STEPS: 3. TAKE THE CAT TO THE STAR" font=body align=centre lines=3 flags=0
+fill_round 45,160 12x12 black radius=6 corners=15
+fill 22,191 59x5 black
+fill_round 99,160 12x12 black radius=6 corners=15
+fill 76,191 59x5 black
+fill_round 153,160 12x12 black radius=6 corners=15
+fill 130,191 59x5 black
+fill 184,191 59x5 black
+fill 292,137 5x59 black
+fill 346,191 59x5 black
+fill 454,137 5x59 black
+fill 130,191 5x59 black
+fill 76,245 59x5 black
+fill 238,191 5x59 black
+fill 292,191 5x59 black
+fill 292,245 59x5 black
+fill 400,191 5x59 black
+fill 454,191 5x59 black
+fill 76,245 5x59 black
+fill 184,245 5x59 black
+fill 130,299 59x5 black
+fill 238,245 5x59 black
+fill 292,245 5x59 black
+fill 292,299 59x5 black
+fill 400,245 5x59 black
+fill 454,245 5x59 black
+fill 130,299 5x59 black
+fill 76,353 59x5 black
+fill 184,299 5x59 black
+fill 238,299 5x59 black
+fill 238,353 59x5 black
+fill 346,299 5x59 black
+fill 400,299 5x59 black
+fill 346,353 59x5 black
+fill 454,299 5x59 black
+fill 22,407 59x5 black
+fill 76,407 59x5 black
+fill 184,353 5x59 black
+fill 292,353 5x59 black
+fill 238,407 59x5 black
+fill 292,407 59x5 black
+fill 400,353 5x59 black
+fill 454,353 5x59 black
+fill 130,407 5x59 black
+fill 184,407 5x59 black
+fill 184,461 59x5 black
+fill 346,407 5x59 black
+fill 346,461 59x5 black
+fill 454,407 5x59 black
+fill 76,461 5x59 black
+fill 22,515 59x5 black
+fill 130,461 5x59 black
+fill 130,515 59x5 black
+fill 238,461 5x59 black
+fill 292,461 5x59 black
+fill 400,461 5x59 black
+fill 346,515 59x5 black
+fill 454,461 5x59 black
+fill 130,515 5x59 black
+fill 76,569 59x5 black
+fill 238,515 5x59 black
+fill 184,569 59x5 black
+fill 292,515 5x59 black
+fill 346,515 5x59 black
+fill 454,515 5x59 black
+fill 400,569 59x5 black
+fill 130,569 5x59 black
+fill 130,623 59x5 black
+fill 238,569 5x59 black
+fill 292,569 5x59 black
+fill 346,569 5x59 black
+fill 292,623 59x5 black
+fill 400,569 5x59 black
+fill 454,569 5x59 black
+fill 76,623 5x59 black
+fill 184,623 5x59 black
+fill 130,677 59x5 black
+fill 238,623 5x59 black
+fill 238,677 59x5 black
+fill 292,677 59x5 black
+fill 400,623 5x59 black
+fill 346,677 59x5 black
+fill 454,623 5x59 black
+fill 76,677 5x59 black
+fill 22,731 59x5 black
+fill 76,731 59x5 black
+fill 130,731 59x5 black
+fill 184,731 59x5 black
+fill 238,731 59x5 black
+fill 292,731 59x5 black
+fill 346,731 59x5 black
+fill 454,677 5x59 black
+fill 400,731 59x5 black
+fill 22,137 437x5 black
+fill 22,137 5x599 black
+bitmap 408,685 42x42 80x80 format=1 mode=1 color=black rotation=0
+fill 84,145 42x42 white
+bitmap 84,145 42x42 80x80 format=1 mode=1 color=black rotation=0
+button_hints "Menu\nWalk\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "MAZES" font=title align=centre lines=1 flags=0
+fill_round 24,336 432x48 light-grey radius=12 corners=15
+stroke 24,336 432x48 black width=3 radius=12 corners=15
+text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,398 432x48 black width=2 radius=12 corners=15
+text_box 24,398 432x48 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
+stroke 24,460 432x48 black width=2 radius=12 corners=15
+text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "MAZES" font=title align=centre lines=1 flags=0
+stroke 24,336 432x48 black width=2 radius=12 corners=15
+text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,398 432x48 light-grey radius=12 corners=15
+stroke 24,398 432x48 black width=3 radius=12 corners=15
+text_box 24,398 432x48 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
+stroke 24,460 432x48 black width=2 radius=12 corners=15
+text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "MAZES" font=title align=centre lines=1 flags=0
+stroke 24,336 432x48 black width=2 radius=12 corners=15
+text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,398 432x48 black width=2 radius=12 corners=15
+text_box 24,398 432x48 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
+fill_round 24,460 432x48 light-grey radius=12 corners=15
+stroke 24,460 432x48 black width=3 radius=12 corners=15
+text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,72 432x660 "HELP YOUR FRIEND FIND THE WAY FROM THE TOP CORNER TO THE STAR AT THE BOTTOM." font=body align=centre lines=12 flags=0
+text_box 0,742 480x40 "1 / 3" font=small align=centre lines=1 flags=0
+button_hints "Menu\nNext\nBack\nNext"
+refresh
+clear
+text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,72 432x660 "TAP A SQUARE IN A STRAIGHT LINE FROM YOUR FRIEND, WITH NO WALL IN THE WAY, AND THEY WALK THERE. WITH THE BUTTONS: PREV AND NEXT PICK A SQUARE, SELECT WALKS THERE." font=body align=centre lines=12 flags=0
+text_box 0,742 480x40 "2 / 3" font=small align=centre lines=1 flags=0
+button_hints "Menu\nNext\nBack\nNext"
+refresh
+clear
+text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,72 432x660 "THE DOTS SHOW WHERE YOU HAVE BEEN. EVERY MAZE IS NEW, AND THE LEVEL SETS HOW BIG IT IS." font=body align=centre lines=12 flags=0
+text_box 0,742 480x40 "3 / 3" font=small align=centre lines=1 flags=0
+button_hints "Menu\nNext\nBack\nNext"
+refresh
+clear
+text_box 0,12 480x28 "MAZES" font=title align=centre lines=1 flags=0
+stroke 24,336 432x48 black width=2 radius=12 corners=15
+text_box 24,336 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,398 432x48 black width=2 radius=12 corners=15
+text_box 24,398 432x48 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
+fill_round 24,460 432x48 light-grey radius=12 corners=15
+stroke 24,460 432x48 black width=3 radius=12 corners=15
+text_box 24,460 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+exit 0

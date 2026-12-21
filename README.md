@@ -76,12 +76,21 @@ test and a desktop-runner screen trace. Ported so far:
   up by themselves.
 - **Checkers** (`apps/checkers`): against the device at three strengths, or
   pass and play.
+- **Memory** (`apps/memory`): 6, 8 or 15 pairs; the device remembers more at
+  each level; against the device or pass and play.
+- **Mazes** (`apps/mazes`): walk the animal to the star, on three sizes.
+- **Colouring** (`apps/colouring`): choose a shade and fill spaces in big or
+  small pictures.
+- **Dot to Dot** (`apps/dottodot`): join 10, 20 or 40 dots to reveal the
+  picture's name.
+- **Night Lights** (`apps/lights`): switch windows and their neighbours off,
+  on 3 by 3 to 5 by 5 grids.
 
 Still to port from CrossRetro:
-Mancala, Chess, Memory, Mazes, Colouring, Jigsaw,
-Calculator, Pomodoro, Notes, Flashcards, PET and Reading Quest, plus the other
-CrossRetro shelf apps (Connect Four, Hangman, and so on). The emulators (Game
-Boy, Apple II) and the Z-machine stay out of the runtime. `catalog.json` lists
+Mancala, Chess, Jigsaw, Calculator, Pomodoro, Notes, Flashcards, PET and
+Reading Quest, plus the other CrossRetro shelf apps (Connect Four, Hangman,
+and so on). The emulators (Game Boy, Apple II) and the Z-machine stay out of
+the runtime. `catalog.json` lists
 only the apps that are built here; its release URLs point at GitHub releases
 that the owner creates (the local package zips are in `dist/` after
 `make packages`).

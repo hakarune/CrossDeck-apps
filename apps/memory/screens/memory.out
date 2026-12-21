@@ -1,0 +1,430 @@
+clear
+text_box 0,12 480x28 "MEMORY" font=title align=centre lines=1 flags=0
+fill_round 24,305 432x48 light-grey radius=12 corners=15
+stroke 24,305 432x48 black width=3 radius=12 corners=15
+text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,367 432x48 black width=2 radius=12 corners=15
+text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,429 432x48 black width=2 radius=12 corners=15
+text_box 24,429 432x48 "LEVEL: 6 PAIRS" font=body align=centre lines=1 flags=1
+stroke 24,491 432x48 black width=2 radius=12 corners=15
+text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "MEMORY" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU: 0   THE DEVICE: 0. YOUR TURN" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 136x145 white
+bitmap 45,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,128 136x145 black width=3 radius=0 corners=0
+fill 172,128 136x145 white
+bitmap 193,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,128 136x145 black width=3 radius=0 corners=0
+fill 320,128 136x145 white
+bitmap 341,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,128 136x145 black width=3 radius=0 corners=0
+fill 24,285 136x145 white
+bitmap 45,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,285 136x145 black width=3 radius=0 corners=0
+fill 172,285 136x145 white
+bitmap 193,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,285 136x145 black width=3 radius=0 corners=0
+fill 320,285 136x145 white
+bitmap 341,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,285 136x145 black width=3 radius=0 corners=0
+fill 24,442 136x145 white
+bitmap 45,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,442 136x145 black width=3 radius=0 corners=0
+fill 172,442 136x145 white
+bitmap 193,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,442 136x145 black width=3 radius=0 corners=0
+fill 320,442 136x145 white
+bitmap 341,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,442 136x145 black width=3 radius=0 corners=0
+fill 24,599 136x145 white
+bitmap 45,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,599 136x145 black width=3 radius=0 corners=0
+fill 172,599 136x145 white
+bitmap 193,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,599 136x145 black width=3 radius=0 corners=0
+fill 320,599 136x145 white
+bitmap 341,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,599 136x145 black width=3 radius=0 corners=0
+button_hints "Menu\nTurn\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "MEMORY" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU: 0   THE DEVICE: 0. YOUR TURN" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 136x145 white
+stroke 24,128 136x145 black width=3 radius=0 corners=0
+bitmap 34,134 115x115 80x80 format=1 mode=1 color=black rotation=0
+text_box 24,249 136x18 "KOALA" font=small align=centre lines=1 flags=0
+stroke 20,124 144x153 black width=3 radius=0 corners=0
+fill 172,128 136x145 white
+bitmap 193,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,128 136x145 black width=3 radius=0 corners=0
+fill 320,128 136x145 white
+bitmap 341,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,128 136x145 black width=3 radius=0 corners=0
+fill 24,285 136x145 white
+bitmap 45,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,285 136x145 black width=3 radius=0 corners=0
+fill 172,285 136x145 white
+bitmap 193,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,285 136x145 black width=3 radius=0 corners=0
+fill 320,285 136x145 white
+bitmap 341,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,285 136x145 black width=3 radius=0 corners=0
+fill 24,442 136x145 white
+bitmap 45,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,442 136x145 black width=3 radius=0 corners=0
+fill 172,442 136x145 white
+bitmap 193,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,442 136x145 black width=3 radius=0 corners=0
+fill 320,442 136x145 white
+bitmap 341,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,442 136x145 black width=3 radius=0 corners=0
+fill 24,599 136x145 white
+bitmap 45,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,599 136x145 black width=3 radius=0 corners=0
+fill 172,599 136x145 white
+bitmap 193,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,599 136x145 black width=3 radius=0 corners=0
+fill 320,599 136x145 white
+bitmap 341,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,599 136x145 black width=3 radius=0 corners=0
+button_hints "Menu\nTurn\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "MEMORY" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU: 0   THE DEVICE: 0. YOUR TURN" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 136x145 white
+bitmap 45,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,128 136x145 black width=3 radius=0 corners=0
+fill 172,128 136x145 white
+bitmap 193,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,128 136x145 black width=3 radius=0 corners=0
+fill 320,128 136x145 white
+bitmap 341,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,128 136x145 black width=3 radius=0 corners=0
+fill 24,285 136x145 white
+bitmap 45,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,285 136x145 black width=3 radius=0 corners=0
+fill 172,285 136x145 white
+bitmap 193,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,285 136x145 black width=3 radius=0 corners=0
+fill 320,285 136x145 white
+bitmap 341,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,285 136x145 black width=3 radius=0 corners=0
+fill 24,442 136x145 white
+bitmap 45,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,442 136x145 black width=3 radius=0 corners=0
+fill 172,442 136x145 white
+stroke 172,442 136x145 black width=3 radius=0 corners=0
+bitmap 182,448 115x115 80x80 format=1 mode=1 color=black rotation=0
+text_box 172,563 136x18 "COW" font=small align=centre lines=1 flags=0
+fill 320,442 136x145 white
+bitmap 341,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,442 136x145 black width=3 radius=0 corners=0
+fill 24,599 136x145 white
+stroke 24,599 136x145 black width=3 radius=0 corners=0
+bitmap 34,605 115x115 80x80 format=1 mode=1 color=black rotation=0
+text_box 24,720 136x18 "STAR" font=small align=centre lines=1 flags=0
+fill 172,599 136x145 white
+bitmap 193,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,599 136x145 black width=3 radius=0 corners=0
+fill 320,599 136x145 white
+bitmap 341,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,599 136x145 black width=3 radius=0 corners=0
+button_hints "Menu\nTurn\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "MEMORY" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU: 0   THE DEVICE: 0. YOUR TURN" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 136x145 white
+bitmap 45,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,128 136x145 black width=3 radius=0 corners=0
+fill 172,128 136x145 white
+bitmap 193,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,128 136x145 black width=3 radius=0 corners=0
+fill 320,128 136x145 white
+bitmap 341,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,128 136x145 black width=3 radius=0 corners=0
+fill 24,285 136x145 white
+stroke 24,285 136x145 black width=3 radius=0 corners=0
+bitmap 34,291 115x115 80x80 format=1 mode=1 color=black rotation=0
+text_box 24,406 136x18 "BOAT" font=small align=centre lines=1 flags=0
+stroke 20,281 144x153 black width=3 radius=0 corners=0
+fill 172,285 136x145 white
+bitmap 193,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,285 136x145 black width=3 radius=0 corners=0
+fill 320,285 136x145 white
+bitmap 341,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,285 136x145 black width=3 radius=0 corners=0
+fill 24,442 136x145 white
+bitmap 45,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,442 136x145 black width=3 radius=0 corners=0
+fill 172,442 136x145 white
+bitmap 193,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,442 136x145 black width=3 radius=0 corners=0
+fill 320,442 136x145 white
+bitmap 341,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,442 136x145 black width=3 radius=0 corners=0
+fill 24,599 136x145 white
+bitmap 45,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,599 136x145 black width=3 radius=0 corners=0
+fill 172,599 136x145 white
+bitmap 193,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,599 136x145 black width=3 radius=0 corners=0
+fill 320,599 136x145 white
+bitmap 341,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,599 136x145 black width=3 radius=0 corners=0
+button_hints "Menu\nTurn\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "MEMORY" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU: 0   THE DEVICE: 0. YOUR TURN" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 136x145 white
+stroke 24,128 136x145 black width=3 radius=0 corners=0
+bitmap 34,134 115x115 80x80 format=1 mode=1 color=black rotation=0
+text_box 24,249 136x18 "KOALA" font=small align=centre lines=1 flags=0
+fill 172,128 136x145 white
+stroke 172,128 136x145 black width=3 radius=0 corners=0
+bitmap 182,134 115x115 80x80 format=1 mode=1 color=black rotation=0
+text_box 172,249 136x18 "COW" font=small align=centre lines=1 flags=0
+fill 320,128 136x145 white
+bitmap 341,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,128 136x145 black width=3 radius=0 corners=0
+fill 24,285 136x145 white
+bitmap 45,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,285 136x145 black width=3 radius=0 corners=0
+fill 172,285 136x145 white
+bitmap 193,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,285 136x145 black width=3 radius=0 corners=0
+fill 320,285 136x145 white
+bitmap 341,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,285 136x145 black width=3 radius=0 corners=0
+fill 24,442 136x145 white
+bitmap 45,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,442 136x145 black width=3 radius=0 corners=0
+fill 172,442 136x145 white
+bitmap 193,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,442 136x145 black width=3 radius=0 corners=0
+fill 320,442 136x145 white
+bitmap 341,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,442 136x145 black width=3 radius=0 corners=0
+fill 24,599 136x145 white
+bitmap 45,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,599 136x145 black width=3 radius=0 corners=0
+fill 172,599 136x145 white
+bitmap 193,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,599 136x145 black width=3 radius=0 corners=0
+fill 320,599 136x145 white
+bitmap 341,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,599 136x145 black width=3 radius=0 corners=0
+button_hints "Menu\nTurn\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "MEMORY" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU: 0   THE DEVICE: 0. YOUR TURN" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 136x145 white
+stroke 24,128 136x145 black width=3 radius=0 corners=0
+bitmap 34,134 115x115 80x80 format=1 mode=1 color=black rotation=0
+text_box 24,249 136x18 "KOALA" font=small align=centre lines=1 flags=0
+fill 172,128 136x145 white
+stroke 172,128 136x145 black width=3 radius=0 corners=0
+bitmap 182,134 115x115 80x80 format=1 mode=1 color=black rotation=0
+text_box 172,249 136x18 "COW" font=small align=centre lines=1 flags=0
+fill 320,128 136x145 white
+bitmap 341,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,128 136x145 black width=3 radius=0 corners=0
+fill 24,285 136x145 white
+bitmap 45,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,285 136x145 black width=3 radius=0 corners=0
+fill 172,285 136x145 white
+bitmap 193,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,285 136x145 black width=3 radius=0 corners=0
+fill 320,285 136x145 white
+bitmap 341,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,285 136x145 black width=3 radius=0 corners=0
+fill 24,442 136x145 white
+bitmap 45,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,442 136x145 black width=3 radius=0 corners=0
+fill 172,442 136x145 white
+bitmap 193,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,442 136x145 black width=3 radius=0 corners=0
+fill 320,442 136x145 white
+bitmap 341,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,442 136x145 black width=3 radius=0 corners=0
+fill 24,599 136x145 white
+bitmap 45,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,599 136x145 black width=3 radius=0 corners=0
+fill 172,599 136x145 white
+bitmap 193,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,599 136x145 black width=3 radius=0 corners=0
+fill 320,599 136x145 white
+bitmap 341,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,599 136x145 black width=3 radius=0 corners=0
+button_hints "Menu\nTurn\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "MEMORY" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU: 0   THE DEVICE: 0. YOUR TURN" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 136x145 white
+bitmap 45,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,128 136x145 black width=3 radius=0 corners=0
+fill 172,128 136x145 white
+bitmap 193,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,128 136x145 black width=3 radius=0 corners=0
+fill 320,128 136x145 white
+stroke 320,128 136x145 black width=3 radius=0 corners=0
+bitmap 330,134 115x115 80x80 format=1 mode=1 color=black rotation=0
+text_box 320,249 136x18 "APPLE" font=small align=centre lines=1 flags=0
+stroke 316,124 144x153 black width=3 radius=0 corners=0
+fill 24,285 136x145 white
+bitmap 45,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,285 136x145 black width=3 radius=0 corners=0
+fill 172,285 136x145 white
+bitmap 193,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,285 136x145 black width=3 radius=0 corners=0
+fill 320,285 136x145 white
+bitmap 341,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,285 136x145 black width=3 radius=0 corners=0
+fill 24,442 136x145 white
+bitmap 45,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,442 136x145 black width=3 radius=0 corners=0
+fill 172,442 136x145 white
+bitmap 193,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,442 136x145 black width=3 radius=0 corners=0
+fill 320,442 136x145 white
+bitmap 341,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,442 136x145 black width=3 radius=0 corners=0
+fill 24,599 136x145 white
+bitmap 45,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,599 136x145 black width=3 radius=0 corners=0
+fill 172,599 136x145 white
+bitmap 193,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,599 136x145 black width=3 radius=0 corners=0
+fill 320,599 136x145 white
+bitmap 341,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,599 136x145 black width=3 radius=0 corners=0
+button_hints "Menu\nTurn\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "MEMORY" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU: 0   THE DEVICE: 0. YOUR TURN" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 136x145 white
+bitmap 45,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,128 136x145 black width=3 radius=0 corners=0
+fill 172,128 136x145 white
+bitmap 193,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,128 136x145 black width=3 radius=0 corners=0
+fill 320,128 136x145 white
+stroke 320,128 136x145 black width=3 radius=0 corners=0
+bitmap 330,134 115x115 80x80 format=1 mode=1 color=black rotation=0
+text_box 320,249 136x18 "APPLE" font=small align=centre lines=1 flags=0
+stroke 316,124 144x153 black width=3 radius=0 corners=0
+fill 24,285 136x145 white
+bitmap 45,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,285 136x145 black width=3 radius=0 corners=0
+fill 172,285 136x145 white
+bitmap 193,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,285 136x145 black width=3 radius=0 corners=0
+fill 320,285 136x145 white
+bitmap 341,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,285 136x145 black width=3 radius=0 corners=0
+fill 24,442 136x145 white
+bitmap 45,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,442 136x145 black width=3 radius=0 corners=0
+fill 172,442 136x145 white
+bitmap 193,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,442 136x145 black width=3 radius=0 corners=0
+fill 320,442 136x145 white
+bitmap 341,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,442 136x145 black width=3 radius=0 corners=0
+fill 24,599 136x145 white
+bitmap 45,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,599 136x145 black width=3 radius=0 corners=0
+fill 172,599 136x145 white
+bitmap 193,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,599 136x145 black width=3 radius=0 corners=0
+fill 320,599 136x145 white
+bitmap 341,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,599 136x145 black width=3 radius=0 corners=0
+button_hints "Menu\nTurn\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "MEMORY" font=title align=centre lines=1 flags=0
+text_box 24,52 432x64 "YOU: 0   THE DEVICE: 0. YOUR TURN" font=body align=centre lines=3 flags=0
+fill_round 120,756 240x36 black radius=18 corners=15
+text_box 120,756 240x36 "YOUR TURN" font=body align=centre lines=1 flags=3
+fill 24,128 136x145 white
+bitmap 45,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,128 136x145 black width=3 radius=0 corners=0
+fill 172,128 136x145 white
+bitmap 193,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,128 136x145 black width=3 radius=0 corners=0
+fill 320,128 136x145 white
+bitmap 341,133 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,128 136x145 black width=3 radius=0 corners=0
+fill 24,285 136x145 white
+stroke 24,285 136x145 black width=3 radius=0 corners=0
+bitmap 34,291 115x115 80x80 format=1 mode=1 color=black rotation=0
+text_box 24,406 136x18 "BOAT" font=small align=centre lines=1 flags=0
+fill 172,285 136x145 white
+stroke 172,285 136x145 black width=3 radius=0 corners=0
+bitmap 182,291 115x115 80x80 format=1 mode=1 color=black rotation=0
+text_box 172,406 136x18 "KOALA" font=small align=centre lines=1 flags=0
+fill 320,285 136x145 white
+bitmap 341,290 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,285 136x145 black width=3 radius=0 corners=0
+fill 24,442 136x145 white
+bitmap 45,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,442 136x145 black width=3 radius=0 corners=0
+fill 172,442 136x145 white
+bitmap 193,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,442 136x145 black width=3 radius=0 corners=0
+fill 320,442 136x145 white
+bitmap 341,447 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,442 136x145 black width=3 radius=0 corners=0
+fill 24,599 136x145 white
+bitmap 45,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 24,599 136x145 black width=3 radius=0 corners=0
+fill 172,599 136x145 white
+bitmap 193,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 172,599 136x145 black width=3 radius=0 corners=0
+fill 320,599 136x145 white
+bitmap 341,604 93x135 64x92 format=1 mode=1 color=black rotation=0
+stroke 320,599 136x145 black width=3 radius=0 corners=0
+button_hints "Menu\nTurn\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "MEMORY" font=title align=centre lines=1 flags=0
+fill_round 24,305 432x48 light-grey radius=12 corners=15
+stroke 24,305 432x48 black width=3 radius=12 corners=15
+text_box 24,305 432x48 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,367 432x48 black width=2 radius=12 corners=15
+text_box 24,367 432x48 "PASS AND PLAY" font=body align=centre lines=1 flags=1
+stroke 24,429 432x48 black width=2 radius=12 corners=15
+text_box 24,429 432x48 "LEVEL: 6 PAIRS" font=body align=centre lines=1 flags=1
+stroke 24,491 432x48 black width=2 radius=12 corners=15
+text_box 24,491 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+exit 0
