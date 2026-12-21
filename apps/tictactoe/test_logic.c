@@ -46,7 +46,7 @@ int main(void) {
     }
     CHECK(g.outcome == TT_DRAW || g.outcome == TT_O_WINS);
   }
-  /* The AI takes an immediate win when it has one. */
+  /* The computer player takes an immediate win when it has one. */
   tt_start(&g);
   g.cell[0] = TT_O;
   g.cell[1] = TT_O;

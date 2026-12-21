@@ -1,9 +1,33 @@
+# Build output
 build/
 dist/
 __pycache__/
 *.pyc
-.DS_Store
+
+# Editors and operating systems
 .vscode/
 .idea/
-.claude/
+.DS_Store
+
+# Personal overrides
 *.local*
+
+# Private notes, kept out of the public repository
+/private/
+
+# AI and coding-assistant files: local only
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.agents/
+.claude/
+.codex/
+.cursor/
+.cursorrules
+.windsurf/
+.windsurfrules
+.aider*
+.continue/
+.gemini/
+.deepseek/
+.github/copilot-instructions.md
