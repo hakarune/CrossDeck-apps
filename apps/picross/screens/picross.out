@@ -1,0 +1,1335 @@
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+fill_round 24,48 102x56 black radius=12 corners=15
+stroke 24,48 102x56 black width=2 radius=12 corners=15
+text_box 24,54 102x24 "5x5" font=body align=centre lines=1 flags=3
+text_box 24,78 102x18 "0/33" font=small align=centre lines=1 flags=2
+fill_round 134,48 102x56 white radius=12 corners=15
+stroke 134,48 102x56 black width=1 radius=12 corners=15
+text_box 134,54 102x24 "8x8" font=body align=centre lines=1 flags=1
+text_box 134,78 102x18 "0/28" font=small align=centre lines=1 flags=0
+fill_round 244,48 102x56 white radius=12 corners=15
+stroke 244,48 102x56 black width=1 radius=12 corners=15
+text_box 244,54 102x24 "9x9" font=body align=centre lines=1 flags=1
+text_box 244,78 102x18 "0/29" font=small align=centre lines=1 flags=0
+fill_round 354,48 102x56 white radius=12 corners=15
+stroke 354,48 102x56 black width=1 radius=12 corners=15
+text_box 354,54 102x24 "10x10" font=body align=centre lines=1 flags=1
+text_box 354,78 102x18 "0/109" font=small align=centre lines=1 flags=0
+fill_round 24,136 99x99 black radius=8 corners=15
+stroke 24,136 99x99 black width=1 radius=8 corners=15
+text_box 24,136 99x99 "1" font=title align=centre lines=1 flags=2
+fill_round 135,136 99x99 white radius=8 corners=15
+stroke 135,136 99x99 black width=1 radius=8 corners=15
+text_box 135,136 99x99 "2" font=title align=centre lines=1 flags=0
+fill_round 246,136 99x99 white radius=8 corners=15
+stroke 246,136 99x99 black width=1 radius=8 corners=15
+text_box 246,136 99x99 "3" font=title align=centre lines=1 flags=0
+fill_round 357,136 99x99 white radius=8 corners=15
+stroke 357,136 99x99 black width=1 radius=8 corners=15
+text_box 357,136 99x99 "4" font=title align=centre lines=1 flags=0
+fill_round 24,247 99x99 white radius=8 corners=15
+stroke 24,247 99x99 black width=1 radius=8 corners=15
+text_box 24,247 99x99 "5" font=title align=centre lines=1 flags=0
+fill_round 135,247 99x99 white radius=8 corners=15
+stroke 135,247 99x99 black width=1 radius=8 corners=15
+text_box 135,247 99x99 "6" font=title align=centre lines=1 flags=0
+fill_round 246,247 99x99 white radius=8 corners=15
+stroke 246,247 99x99 black width=1 radius=8 corners=15
+text_box 246,247 99x99 "7" font=title align=centre lines=1 flags=0
+fill_round 357,247 99x99 white radius=8 corners=15
+stroke 357,247 99x99 black width=1 radius=8 corners=15
+text_box 357,247 99x99 "8" font=title align=centre lines=1 flags=0
+fill_round 24,358 99x99 white radius=8 corners=15
+stroke 24,358 99x99 black width=1 radius=8 corners=15
+text_box 24,358 99x99 "9" font=title align=centre lines=1 flags=0
+fill_round 135,358 99x99 white radius=8 corners=15
+stroke 135,358 99x99 black width=1 radius=8 corners=15
+text_box 135,358 99x99 "10" font=title align=centre lines=1 flags=0
+fill_round 246,358 99x99 white radius=8 corners=15
+stroke 246,358 99x99 black width=1 radius=8 corners=15
+text_box 246,358 99x99 "11" font=title align=centre lines=1 flags=0
+fill_round 357,358 99x99 white radius=8 corners=15
+stroke 357,358 99x99 black width=1 radius=8 corners=15
+text_box 357,358 99x99 "12" font=title align=centre lines=1 flags=0
+fill_round 24,469 99x99 white radius=8 corners=15
+stroke 24,469 99x99 black width=1 radius=8 corners=15
+text_box 24,469 99x99 "13" font=title align=centre lines=1 flags=0
+fill_round 135,469 99x99 white radius=8 corners=15
+stroke 135,469 99x99 black width=1 radius=8 corners=15
+text_box 135,469 99x99 "14" font=title align=centre lines=1 flags=0
+fill_round 246,469 99x99 white radius=8 corners=15
+stroke 246,469 99x99 black width=1 radius=8 corners=15
+text_box 246,469 99x99 "15" font=title align=centre lines=1 flags=0
+fill_round 357,469 99x99 white radius=8 corners=15
+stroke 357,469 99x99 black width=1 radius=8 corners=15
+text_box 357,469 99x99 "16" font=title align=centre lines=1 flags=0
+fill_round 24,580 99x99 white radius=8 corners=15
+stroke 24,580 99x99 black width=1 radius=8 corners=15
+text_box 24,580 99x99 "17" font=title align=centre lines=1 flags=0
+fill_round 135,580 99x99 white radius=8 corners=15
+stroke 135,580 99x99 black width=1 radius=8 corners=15
+text_box 135,580 99x99 "18" font=title align=centre lines=1 flags=0
+fill_round 246,580 99x99 white radius=8 corners=15
+stroke 246,580 99x99 black width=1 radius=8 corners=15
+text_box 246,580 99x99 "19" font=title align=centre lines=1 flags=0
+fill_round 357,580 99x99 white radius=8 corners=15
+stroke 357,580 99x99 black width=1 radius=8 corners=15
+text_box 357,580 99x99 "20" font=title align=centre lines=1 flags=0
+fill_round 221,718 12x12 black radius=6 corners=15
+stroke 247,718 12x12 black width=1 radius=6 corners=15
+fill_round 24,744 212x48 white radius=24 corners=15
+stroke 24,744 212x48 black width=2 radius=24 corners=15
+text_box 24,744 212x48 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 244,744 212x48 white radius=24 corners=15
+stroke 244,744 212x48 black width=2 radius=24 corners=15
+text_box 244,744 212x48 "HOW TO" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+fill_round 24,48 102x56 white radius=12 corners=15
+stroke 24,48 102x56 black width=1 radius=12 corners=15
+text_box 24,54 102x24 "5x5" font=body align=centre lines=1 flags=1
+text_box 24,78 102x18 "0/33" font=small align=centre lines=1 flags=0
+fill_round 134,48 102x56 white radius=12 corners=15
+stroke 134,48 102x56 black width=1 radius=12 corners=15
+text_box 134,54 102x24 "8x8" font=body align=centre lines=1 flags=1
+text_box 134,78 102x18 "0/28" font=small align=centre lines=1 flags=0
+fill_round 244,48 102x56 white radius=12 corners=15
+stroke 244,48 102x56 black width=1 radius=12 corners=15
+text_box 244,54 102x24 "9x9" font=body align=centre lines=1 flags=1
+text_box 244,78 102x18 "0/29" font=small align=centre lines=1 flags=0
+fill_round 354,48 102x56 black radius=12 corners=15
+stroke 354,48 102x56 black width=2 radius=12 corners=15
+text_box 354,54 102x24 "10x10" font=body align=centre lines=1 flags=3
+text_box 354,78 102x18 "0/109" font=small align=centre lines=1 flags=2
+fill_round 24,136 99x99 black radius=8 corners=15
+stroke 24,136 99x99 black width=1 radius=8 corners=15
+text_box 24,136 99x99 "91" font=title align=centre lines=1 flags=2
+fill_round 135,136 99x99 white radius=8 corners=15
+stroke 135,136 99x99 black width=1 radius=8 corners=15
+text_box 135,136 99x99 "92" font=title align=centre lines=1 flags=0
+fill_round 246,136 99x99 white radius=8 corners=15
+stroke 246,136 99x99 black width=1 radius=8 corners=15
+text_box 246,136 99x99 "93" font=title align=centre lines=1 flags=0
+fill_round 357,136 99x99 white radius=8 corners=15
+stroke 357,136 99x99 black width=1 radius=8 corners=15
+text_box 357,136 99x99 "94" font=title align=centre lines=1 flags=0
+fill_round 24,247 99x99 white radius=8 corners=15
+stroke 24,247 99x99 black width=1 radius=8 corners=15
+text_box 24,247 99x99 "95" font=title align=centre lines=1 flags=0
+fill_round 135,247 99x99 white radius=8 corners=15
+stroke 135,247 99x99 black width=1 radius=8 corners=15
+text_box 135,247 99x99 "96" font=title align=centre lines=1 flags=0
+fill_round 246,247 99x99 white radius=8 corners=15
+stroke 246,247 99x99 black width=1 radius=8 corners=15
+text_box 246,247 99x99 "97" font=title align=centre lines=1 flags=0
+fill_round 357,247 99x99 white radius=8 corners=15
+stroke 357,247 99x99 black width=1 radius=8 corners=15
+text_box 357,247 99x99 "98" font=title align=centre lines=1 flags=0
+fill_round 24,358 99x99 white radius=8 corners=15
+stroke 24,358 99x99 black width=1 radius=8 corners=15
+text_box 24,358 99x99 "99" font=title align=centre lines=1 flags=0
+fill_round 135,358 99x99 white radius=8 corners=15
+stroke 135,358 99x99 black width=1 radius=8 corners=15
+text_box 135,358 99x99 "100" font=title align=centre lines=1 flags=0
+fill_round 246,358 99x99 white radius=8 corners=15
+stroke 246,358 99x99 black width=1 radius=8 corners=15
+text_box 246,358 99x99 "101" font=title align=centre lines=1 flags=0
+fill_round 357,358 99x99 white radius=8 corners=15
+stroke 357,358 99x99 black width=1 radius=8 corners=15
+text_box 357,358 99x99 "102" font=title align=centre lines=1 flags=0
+fill_round 24,469 99x99 white radius=8 corners=15
+stroke 24,469 99x99 black width=1 radius=8 corners=15
+text_box 24,469 99x99 "103" font=title align=centre lines=1 flags=0
+fill_round 135,469 99x99 white radius=8 corners=15
+stroke 135,469 99x99 black width=1 radius=8 corners=15
+text_box 135,469 99x99 "104" font=title align=centre lines=1 flags=0
+fill_round 246,469 99x99 white radius=8 corners=15
+stroke 246,469 99x99 black width=1 radius=8 corners=15
+text_box 246,469 99x99 "105" font=title align=centre lines=1 flags=0
+fill_round 357,469 99x99 white radius=8 corners=15
+stroke 357,469 99x99 black width=1 radius=8 corners=15
+text_box 357,469 99x99 "106" font=title align=centre lines=1 flags=0
+fill_round 24,580 99x99 white radius=8 corners=15
+stroke 24,580 99x99 black width=1 radius=8 corners=15
+text_box 24,580 99x99 "107" font=title align=centre lines=1 flags=0
+fill_round 135,580 99x99 white radius=8 corners=15
+stroke 135,580 99x99 black width=1 radius=8 corners=15
+text_box 135,580 99x99 "108" font=title align=centre lines=1 flags=0
+fill_round 246,580 99x99 white radius=8 corners=15
+stroke 246,580 99x99 black width=1 radius=8 corners=15
+text_box 246,580 99x99 "109" font=title align=centre lines=1 flags=0
+fill_round 357,580 99x99 white radius=8 corners=15
+stroke 357,580 99x99 black width=1 radius=8 corners=15
+text_box 357,580 99x99 "110" font=title align=centre lines=1 flags=0
+fill_round 169,718 12x12 black radius=6 corners=15
+stroke 195,718 12x12 black width=1 radius=6 corners=15
+stroke 221,718 12x12 black width=1 radius=6 corners=15
+stroke 247,718 12x12 black width=1 radius=6 corners=15
+stroke 273,718 12x12 black width=1 radius=6 corners=15
+stroke 299,718 12x12 black width=1 radius=6 corners=15
+fill_round 24,744 212x48 white radius=24 corners=15
+stroke 24,744 212x48 black width=2 radius=24 corners=15
+text_box 24,744 212x48 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 244,744 212x48 white radius=24 corners=15
+stroke 244,744 212x48 black width=2 radius=24 corners=15
+text_box 244,744 212x48 "HOW TO" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+fill_round 24,48 102x56 white radius=12 corners=15
+stroke 24,48 102x56 black width=1 radius=12 corners=15
+text_box 24,54 102x24 "5x5" font=body align=centre lines=1 flags=1
+text_box 24,78 102x18 "0/33" font=small align=centre lines=1 flags=0
+fill_round 134,48 102x56 black radius=12 corners=15
+stroke 134,48 102x56 black width=2 radius=12 corners=15
+text_box 134,54 102x24 "8x8" font=body align=centre lines=1 flags=3
+text_box 134,78 102x18 "0/28" font=small align=centre lines=1 flags=2
+fill_round 244,48 102x56 white radius=12 corners=15
+stroke 244,48 102x56 black width=1 radius=12 corners=15
+text_box 244,54 102x24 "9x9" font=body align=centre lines=1 flags=1
+text_box 244,78 102x18 "0/29" font=small align=centre lines=1 flags=0
+fill_round 354,48 102x56 white radius=12 corners=15
+stroke 354,48 102x56 black width=1 radius=12 corners=15
+text_box 354,54 102x24 "10x10" font=body align=centre lines=1 flags=1
+text_box 354,78 102x18 "0/109" font=small align=centre lines=1 flags=0
+fill_round 24,136 99x99 black radius=8 corners=15
+stroke 24,136 99x99 black width=1 radius=8 corners=15
+text_box 24,136 99x99 "34" font=title align=centre lines=1 flags=2
+fill_round 135,136 99x99 white radius=8 corners=15
+stroke 135,136 99x99 black width=1 radius=8 corners=15
+text_box 135,136 99x99 "35" font=title align=centre lines=1 flags=0
+fill_round 246,136 99x99 white radius=8 corners=15
+stroke 246,136 99x99 black width=1 radius=8 corners=15
+text_box 246,136 99x99 "36" font=title align=centre lines=1 flags=0
+fill_round 357,136 99x99 white radius=8 corners=15
+stroke 357,136 99x99 black width=1 radius=8 corners=15
+text_box 357,136 99x99 "37" font=title align=centre lines=1 flags=0
+fill_round 24,247 99x99 white radius=8 corners=15
+stroke 24,247 99x99 black width=1 radius=8 corners=15
+text_box 24,247 99x99 "38" font=title align=centre lines=1 flags=0
+fill_round 135,247 99x99 white radius=8 corners=15
+stroke 135,247 99x99 black width=1 radius=8 corners=15
+text_box 135,247 99x99 "39" font=title align=centre lines=1 flags=0
+fill_round 246,247 99x99 white radius=8 corners=15
+stroke 246,247 99x99 black width=1 radius=8 corners=15
+text_box 246,247 99x99 "40" font=title align=centre lines=1 flags=0
+fill_round 357,247 99x99 white radius=8 corners=15
+stroke 357,247 99x99 black width=1 radius=8 corners=15
+text_box 357,247 99x99 "41" font=title align=centre lines=1 flags=0
+fill_round 24,358 99x99 white radius=8 corners=15
+stroke 24,358 99x99 black width=1 radius=8 corners=15
+text_box 24,358 99x99 "42" font=title align=centre lines=1 flags=0
+fill_round 135,358 99x99 white radius=8 corners=15
+stroke 135,358 99x99 black width=1 radius=8 corners=15
+text_box 135,358 99x99 "43" font=title align=centre lines=1 flags=0
+fill_round 246,358 99x99 white radius=8 corners=15
+stroke 246,358 99x99 black width=1 radius=8 corners=15
+text_box 246,358 99x99 "44" font=title align=centre lines=1 flags=0
+fill_round 357,358 99x99 white radius=8 corners=15
+stroke 357,358 99x99 black width=1 radius=8 corners=15
+text_box 357,358 99x99 "45" font=title align=centre lines=1 flags=0
+fill_round 24,469 99x99 white radius=8 corners=15
+stroke 24,469 99x99 black width=1 radius=8 corners=15
+text_box 24,469 99x99 "46" font=title align=centre lines=1 flags=0
+fill_round 135,469 99x99 white radius=8 corners=15
+stroke 135,469 99x99 black width=1 radius=8 corners=15
+text_box 135,469 99x99 "47" font=title align=centre lines=1 flags=0
+fill_round 246,469 99x99 white radius=8 corners=15
+stroke 246,469 99x99 black width=1 radius=8 corners=15
+text_box 246,469 99x99 "48" font=title align=centre lines=1 flags=0
+fill_round 357,469 99x99 white radius=8 corners=15
+stroke 357,469 99x99 black width=1 radius=8 corners=15
+text_box 357,469 99x99 "49" font=title align=centre lines=1 flags=0
+fill_round 24,580 99x99 white radius=8 corners=15
+stroke 24,580 99x99 black width=1 radius=8 corners=15
+text_box 24,580 99x99 "50" font=title align=centre lines=1 flags=0
+fill_round 135,580 99x99 white radius=8 corners=15
+stroke 135,580 99x99 black width=1 radius=8 corners=15
+text_box 135,580 99x99 "51" font=title align=centre lines=1 flags=0
+fill_round 246,580 99x99 white radius=8 corners=15
+stroke 246,580 99x99 black width=1 radius=8 corners=15
+text_box 246,580 99x99 "52" font=title align=centre lines=1 flags=0
+fill_round 357,580 99x99 white radius=8 corners=15
+stroke 357,580 99x99 black width=1 radius=8 corners=15
+text_box 357,580 99x99 "53" font=title align=centre lines=1 flags=0
+fill_round 221,718 12x12 black radius=6 corners=15
+stroke 247,718 12x12 black width=1 radius=6 corners=15
+fill_round 24,744 212x48 white radius=24 corners=15
+stroke 24,744 212x48 black width=2 radius=24 corners=15
+text_box 24,744 212x48 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 244,744 212x48 white radius=24 corners=15
+stroke 244,744 212x48 black width=2 radius=24 corners=15
+text_box 244,744 212x48 "HOW TO" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+fill_round 24,48 102x56 black radius=12 corners=15
+stroke 24,48 102x56 black width=2 radius=12 corners=15
+text_box 24,54 102x24 "5x5" font=body align=centre lines=1 flags=3
+text_box 24,78 102x18 "0/33" font=small align=centre lines=1 flags=2
+fill_round 134,48 102x56 white radius=12 corners=15
+stroke 134,48 102x56 black width=1 radius=12 corners=15
+text_box 134,54 102x24 "8x8" font=body align=centre lines=1 flags=1
+text_box 134,78 102x18 "0/28" font=small align=centre lines=1 flags=0
+fill_round 244,48 102x56 white radius=12 corners=15
+stroke 244,48 102x56 black width=1 radius=12 corners=15
+text_box 244,54 102x24 "9x9" font=body align=centre lines=1 flags=1
+text_box 244,78 102x18 "0/29" font=small align=centre lines=1 flags=0
+fill_round 354,48 102x56 white radius=12 corners=15
+stroke 354,48 102x56 black width=1 radius=12 corners=15
+text_box 354,54 102x24 "10x10" font=body align=centre lines=1 flags=1
+text_box 354,78 102x18 "0/109" font=small align=centre lines=1 flags=0
+fill_round 24,136 99x99 black radius=8 corners=15
+stroke 24,136 99x99 black width=1 radius=8 corners=15
+text_box 24,136 99x99 "1" font=title align=centre lines=1 flags=2
+fill_round 135,136 99x99 white radius=8 corners=15
+stroke 135,136 99x99 black width=1 radius=8 corners=15
+text_box 135,136 99x99 "2" font=title align=centre lines=1 flags=0
+fill_round 246,136 99x99 white radius=8 corners=15
+stroke 246,136 99x99 black width=1 radius=8 corners=15
+text_box 246,136 99x99 "3" font=title align=centre lines=1 flags=0
+fill_round 357,136 99x99 white radius=8 corners=15
+stroke 357,136 99x99 black width=1 radius=8 corners=15
+text_box 357,136 99x99 "4" font=title align=centre lines=1 flags=0
+fill_round 24,247 99x99 white radius=8 corners=15
+stroke 24,247 99x99 black width=1 radius=8 corners=15
+text_box 24,247 99x99 "5" font=title align=centre lines=1 flags=0
+fill_round 135,247 99x99 white radius=8 corners=15
+stroke 135,247 99x99 black width=1 radius=8 corners=15
+text_box 135,247 99x99 "6" font=title align=centre lines=1 flags=0
+fill_round 246,247 99x99 white radius=8 corners=15
+stroke 246,247 99x99 black width=1 radius=8 corners=15
+text_box 246,247 99x99 "7" font=title align=centre lines=1 flags=0
+fill_round 357,247 99x99 white radius=8 corners=15
+stroke 357,247 99x99 black width=1 radius=8 corners=15
+text_box 357,247 99x99 "8" font=title align=centre lines=1 flags=0
+fill_round 24,358 99x99 white radius=8 corners=15
+stroke 24,358 99x99 black width=1 radius=8 corners=15
+text_box 24,358 99x99 "9" font=title align=centre lines=1 flags=0
+fill_round 135,358 99x99 white radius=8 corners=15
+stroke 135,358 99x99 black width=1 radius=8 corners=15
+text_box 135,358 99x99 "10" font=title align=centre lines=1 flags=0
+fill_round 246,358 99x99 white radius=8 corners=15
+stroke 246,358 99x99 black width=1 radius=8 corners=15
+text_box 246,358 99x99 "11" font=title align=centre lines=1 flags=0
+fill_round 357,358 99x99 white radius=8 corners=15
+stroke 357,358 99x99 black width=1 radius=8 corners=15
+text_box 357,358 99x99 "12" font=title align=centre lines=1 flags=0
+fill_round 24,469 99x99 white radius=8 corners=15
+stroke 24,469 99x99 black width=1 radius=8 corners=15
+text_box 24,469 99x99 "13" font=title align=centre lines=1 flags=0
+fill_round 135,469 99x99 white radius=8 corners=15
+stroke 135,469 99x99 black width=1 radius=8 corners=15
+text_box 135,469 99x99 "14" font=title align=centre lines=1 flags=0
+fill_round 246,469 99x99 white radius=8 corners=15
+stroke 246,469 99x99 black width=1 radius=8 corners=15
+text_box 246,469 99x99 "15" font=title align=centre lines=1 flags=0
+fill_round 357,469 99x99 white radius=8 corners=15
+stroke 357,469 99x99 black width=1 radius=8 corners=15
+text_box 357,469 99x99 "16" font=title align=centre lines=1 flags=0
+fill_round 24,580 99x99 white radius=8 corners=15
+stroke 24,580 99x99 black width=1 radius=8 corners=15
+text_box 24,580 99x99 "17" font=title align=centre lines=1 flags=0
+fill_round 135,580 99x99 white radius=8 corners=15
+stroke 135,580 99x99 black width=1 radius=8 corners=15
+text_box 135,580 99x99 "18" font=title align=centre lines=1 flags=0
+fill_round 246,580 99x99 white radius=8 corners=15
+stroke 246,580 99x99 black width=1 radius=8 corners=15
+text_box 246,580 99x99 "19" font=title align=centre lines=1 flags=0
+fill_round 357,580 99x99 white radius=8 corners=15
+stroke 357,580 99x99 black width=1 radius=8 corners=15
+text_box 357,580 99x99 "20" font=title align=centre lines=1 flags=0
+fill_round 221,718 12x12 black radius=6 corners=15
+stroke 247,718 12x12 black width=1 radius=6 corners=15
+fill_round 24,744 212x48 white radius=24 corners=15
+stroke 24,744 212x48 black width=2 radius=24 corners=15
+text_box 24,744 212x48 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 244,744 212x48 white radius=24 corners=15
+stroke 244,744 212x48 black width=2 radius=24 corners=15
+text_box 244,744 212x48 "HOW TO" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+text_box 24,48 216x28 "NO MISTAKES" font=body align=left lines=1 flags=0
+text_box 240,48 216x28 "PUZZLE 1" font=small align=right lines=1 flags=0
+fill 113,244 340x340 white
+fill 181,244 1x340 black
+fill 113,312 340x1 black
+fill 249,244 1x340 black
+fill 113,380 340x1 black
+fill 317,244 1x340 black
+fill 113,448 340x1 black
+fill 385,244 1x340 black
+fill 113,516 340x1 black
+stroke 111,242 344x344 black width=3 radius=0 corners=0
+stroke 110,241 74x74 black width=3 radius=0 corners=0
+text_box 113,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 181,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 181,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 249,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 317,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 317,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 385,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 53,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,312 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 27,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 53,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,448 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 79,516 26x68 "3" font=body align=centre lines=1 flags=0
+fill_round 24,744 212x48 black radius=12 corners=15
+stroke 24,744 212x48 black width=2 radius=12 corners=15
+text_box 24,744 212x48 "FILL" font=body align=centre lines=1 flags=3
+fill_round 244,744 212x48 white radius=12 corners=15
+stroke 244,744 212x48 black width=2 radius=12 corners=15
+text_box 244,744 212x48 "CROSS" font=body align=centre lines=1 flags=1
+fill_round 24,692 212x44 white radius=22 corners=15
+stroke 24,692 212x44 black width=2 radius=22 corners=15
+text_box 24,692 212x44 "RESTART" font=body align=centre lines=1 flags=1
+fill_round 244,692 212x44 white radius=22 corners=15
+stroke 244,692 212x44 black width=2 radius=22 corners=15
+text_box 244,692 212x44 "PUZZLES" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+text_box 24,48 216x28 "NO MISTAKES" font=body align=left lines=1 flags=0
+text_box 240,48 216x28 "PUZZLE 1" font=small align=right lines=1 flags=0
+fill 113,244 340x340 white
+fill 181,244 1x340 black
+fill 113,312 340x1 black
+fill 249,244 1x340 black
+fill 113,380 340x1 black
+fill 317,244 1x340 black
+fill 113,448 340x1 black
+fill 385,244 1x340 black
+fill 113,516 340x1 black
+stroke 111,242 344x344 black width=3 radius=0 corners=0
+stroke 178,241 74x74 black width=3 radius=0 corners=0
+text_box 113,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 181,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 181,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 249,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 317,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 317,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 385,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 53,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,312 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 27,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 53,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,448 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 79,516 26x68 "3" font=body align=centre lines=1 flags=0
+fill_round 24,744 212x48 black radius=12 corners=15
+stroke 24,744 212x48 black width=2 radius=12 corners=15
+text_box 24,744 212x48 "FILL" font=body align=centre lines=1 flags=3
+fill_round 244,744 212x48 white radius=12 corners=15
+stroke 244,744 212x48 black width=2 radius=12 corners=15
+text_box 244,744 212x48 "CROSS" font=body align=centre lines=1 flags=1
+fill_round 24,692 212x44 white radius=22 corners=15
+stroke 24,692 212x44 black width=2 radius=22 corners=15
+text_box 24,692 212x44 "RESTART" font=body align=centre lines=1 flags=1
+fill_round 244,692 212x44 white radius=22 corners=15
+stroke 244,692 212x44 black width=2 radius=22 corners=15
+text_box 244,692 212x44 "PUZZLES" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+text_box 24,48 216x28 "NO MISTAKES" font=body align=left lines=1 flags=0
+text_box 240,48 216x28 "PUZZLE 1" font=small align=right lines=1 flags=0
+fill 113,244 340x340 white
+fill 181,244 1x340 black
+fill 113,312 340x1 black
+fill 249,244 1x340 black
+fill 113,380 340x1 black
+fill 317,244 1x340 black
+fill 113,448 340x1 black
+fill 385,244 1x340 black
+fill 113,516 340x1 black
+stroke 111,242 344x344 black width=3 radius=0 corners=0
+stroke 110,241 74x74 black width=3 radius=0 corners=0
+text_box 113,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 181,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 181,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 249,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 317,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 317,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 385,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 53,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,312 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 27,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 53,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,448 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 79,516 26x68 "3" font=body align=centre lines=1 flags=0
+fill_round 24,744 212x48 black radius=12 corners=15
+stroke 24,744 212x48 black width=2 radius=12 corners=15
+text_box 24,744 212x48 "FILL" font=body align=centre lines=1 flags=3
+fill_round 244,744 212x48 white radius=12 corners=15
+stroke 244,744 212x48 black width=2 radius=12 corners=15
+text_box 244,744 212x48 "CROSS" font=body align=centre lines=1 flags=1
+fill_round 24,692 212x44 white radius=22 corners=15
+stroke 24,692 212x44 black width=2 radius=22 corners=15
+text_box 24,692 212x44 "RESTART" font=body align=centre lines=1 flags=1
+fill_round 244,692 212x44 white radius=22 corners=15
+stroke 244,692 212x44 black width=2 radius=22 corners=15
+text_box 244,692 212x44 "PUZZLES" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+text_box 24,48 216x28 "NO MISTAKES" font=body align=left lines=1 flags=0
+text_box 240,48 216x28 "PUZZLE 1" font=small align=right lines=1 flags=0
+fill 113,244 340x340 white
+fill 113,244 68x68 black
+fill 181,244 1x340 black
+fill 113,312 340x1 black
+fill 249,244 1x340 black
+fill 113,380 340x1 black
+fill 317,244 1x340 black
+fill 113,448 340x1 black
+fill 385,244 1x340 black
+fill 113,516 340x1 black
+stroke 111,242 344x344 black width=3 radius=0 corners=0
+stroke 110,241 74x74 black width=3 radius=0 corners=0
+text_box 113,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 181,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 181,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 249,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 317,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 317,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 385,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 53,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,312 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 27,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 53,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,448 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 79,516 26x68 "3" font=body align=centre lines=1 flags=0
+fill_round 24,744 212x48 black radius=12 corners=15
+stroke 24,744 212x48 black width=2 radius=12 corners=15
+text_box 24,744 212x48 "FILL" font=body align=centre lines=1 flags=3
+fill_round 244,744 212x48 white radius=12 corners=15
+stroke 244,744 212x48 black width=2 radius=12 corners=15
+text_box 244,744 212x48 "CROSS" font=body align=centre lines=1 flags=1
+fill_round 24,692 212x44 white radius=22 corners=15
+stroke 24,692 212x44 black width=2 radius=22 corners=15
+text_box 24,692 212x44 "RESTART" font=body align=centre lines=1 flags=1
+fill_round 244,692 212x44 white radius=22 corners=15
+stroke 244,692 212x44 black width=2 radius=22 corners=15
+text_box 244,692 212x44 "PUZZLES" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+text_box 24,48 216x28 "NO MISTAKES" font=body align=left lines=1 flags=0
+text_box 240,48 216x28 "PUZZLE 1" font=small align=right lines=1 flags=0
+fill 113,244 340x340 white
+fill 113,244 68x68 black
+fill 181,244 1x340 black
+fill 113,312 340x1 black
+fill 249,244 1x340 black
+fill 113,380 340x1 black
+fill 317,244 1x340 black
+fill 113,448 340x1 black
+fill 385,244 1x340 black
+fill 113,516 340x1 black
+stroke 111,242 344x344 black width=3 radius=0 corners=0
+stroke 178,241 74x74 black width=3 radius=0 corners=0
+text_box 113,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 181,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 181,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 249,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 317,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 317,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 385,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 53,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,312 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 27,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 53,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,448 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 79,516 26x68 "3" font=body align=centre lines=1 flags=0
+fill_round 24,744 212x48 black radius=12 corners=15
+stroke 24,744 212x48 black width=2 radius=12 corners=15
+text_box 24,744 212x48 "FILL" font=body align=centre lines=1 flags=3
+fill_round 244,744 212x48 white radius=12 corners=15
+stroke 244,744 212x48 black width=2 radius=12 corners=15
+text_box 244,744 212x48 "CROSS" font=body align=centre lines=1 flags=1
+fill_round 24,692 212x44 white radius=22 corners=15
+stroke 24,692 212x44 black width=2 radius=22 corners=15
+text_box 24,692 212x44 "RESTART" font=body align=centre lines=1 flags=1
+fill_round 244,692 212x44 white radius=22 corners=15
+stroke 244,692 212x44 black width=2 radius=22 corners=15
+text_box 244,692 212x44 "PUZZLES" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+text_box 24,48 216x28 "MISTAKES 1" font=body align=left lines=1 flags=0
+text_box 240,48 216x28 "PUZZLE 1" font=small align=right lines=1 flags=0
+fill 113,244 340x340 white
+fill 113,244 68x68 black
+line 215,261 -> 215,295 width=2 black
+line 201,270 -> 229,286 width=2 black
+line 201,286 -> 229,270 width=2 black
+fill 181,244 1x340 black
+fill 113,312 340x1 black
+fill 249,244 1x340 black
+fill 113,380 340x1 black
+fill 317,244 1x340 black
+fill 113,448 340x1 black
+fill 385,244 1x340 black
+fill 113,516 340x1 black
+stroke 111,242 344x344 black width=3 radius=0 corners=0
+stroke 178,241 74x74 black width=3 radius=0 corners=0
+text_box 113,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 181,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 181,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 249,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 317,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 317,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 385,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 53,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,312 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 27,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 53,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,448 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 79,516 26x68 "3" font=body align=centre lines=1 flags=0
+fill_round 24,744 212x48 black radius=12 corners=15
+stroke 24,744 212x48 black width=2 radius=12 corners=15
+text_box 24,744 212x48 "FILL" font=body align=centre lines=1 flags=3
+fill_round 244,744 212x48 white radius=12 corners=15
+stroke 244,744 212x48 black width=2 radius=12 corners=15
+text_box 244,744 212x48 "CROSS" font=body align=centre lines=1 flags=1
+fill_round 24,692 212x44 white radius=22 corners=15
+stroke 24,692 212x44 black width=2 radius=22 corners=15
+text_box 24,692 212x44 "RESTART" font=body align=centre lines=1 flags=1
+fill_round 244,692 212x44 white radius=22 corners=15
+stroke 244,692 212x44 black width=2 radius=22 corners=15
+text_box 244,692 212x44 "PUZZLES" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+text_box 24,48 216x28 "MISTAKES 1" font=body align=left lines=1 flags=0
+text_box 240,48 216x28 "PUZZLE 1" font=small align=right lines=1 flags=0
+fill 113,244 340x340 white
+fill 113,244 68x68 black
+line 215,261 -> 215,295 width=2 black
+line 201,270 -> 229,286 width=2 black
+line 201,286 -> 229,270 width=2 black
+fill 181,244 1x340 black
+fill 113,312 340x1 black
+fill 249,244 1x340 black
+fill 113,380 340x1 black
+fill 317,244 1x340 black
+fill 113,448 340x1 black
+fill 385,244 1x340 black
+fill 113,516 340x1 black
+stroke 111,242 344x344 black width=3 radius=0 corners=0
+stroke 178,241 74x74 black width=3 radius=0 corners=0
+text_box 113,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 181,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 181,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 249,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 317,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 317,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 385,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 53,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,312 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 27,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 53,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,448 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 79,516 26x68 "3" font=body align=centre lines=1 flags=0
+fill_round 24,744 212x48 white radius=12 corners=15
+stroke 24,744 212x48 black width=2 radius=12 corners=15
+text_box 24,744 212x48 "FILL" font=body align=centre lines=1 flags=1
+fill_round 244,744 212x48 black radius=12 corners=15
+stroke 244,744 212x48 black width=2 radius=12 corners=15
+text_box 244,744 212x48 "CROSS" font=body align=centre lines=1 flags=3
+fill_round 24,692 212x44 white radius=22 corners=15
+stroke 24,692 212x44 black width=2 radius=22 corners=15
+text_box 24,692 212x44 "RESTART" font=body align=centre lines=1 flags=1
+fill_round 244,692 212x44 white radius=22 corners=15
+stroke 244,692 212x44 black width=2 radius=22 corners=15
+text_box 244,692 212x44 "PUZZLES" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+text_box 24,48 216x28 "MISTAKES 1" font=body align=left lines=1 flags=0
+text_box 240,48 216x28 "PUZZLE 1" font=small align=right lines=1 flags=0
+fill 113,244 340x340 white
+fill 113,244 68x68 black
+line 215,261 -> 215,295 width=2 black
+line 201,270 -> 229,286 width=2 black
+line 201,286 -> 229,270 width=2 black
+line 130,533 -> 164,567 width=3 black
+line 164,533 -> 130,567 width=3 black
+fill 181,244 1x340 black
+fill 113,312 340x1 black
+fill 249,244 1x340 black
+fill 113,380 340x1 black
+fill 317,244 1x340 black
+fill 113,448 340x1 black
+fill 385,244 1x340 black
+fill 113,516 340x1 black
+stroke 111,242 344x344 black width=3 radius=0 corners=0
+stroke 110,513 74x74 black width=3 radius=0 corners=0
+text_box 113,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 181,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 181,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 249,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 317,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 317,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 385,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 53,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,312 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 27,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 53,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,448 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 79,516 26x68 "3" font=body align=centre lines=1 flags=0
+fill_round 24,744 212x48 white radius=12 corners=15
+stroke 24,744 212x48 black width=2 radius=12 corners=15
+text_box 24,744 212x48 "FILL" font=body align=centre lines=1 flags=1
+fill_round 244,744 212x48 black radius=12 corners=15
+stroke 244,744 212x48 black width=2 radius=12 corners=15
+text_box 244,744 212x48 "CROSS" font=body align=centre lines=1 flags=3
+fill_round 24,692 212x44 white radius=22 corners=15
+stroke 24,692 212x44 black width=2 radius=22 corners=15
+text_box 24,692 212x44 "RESTART" font=body align=centre lines=1 flags=1
+fill_round 244,692 212x44 white radius=22 corners=15
+stroke 244,692 212x44 black width=2 radius=22 corners=15
+text_box 244,692 212x44 "PUZZLES" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+text_box 24,48 216x28 "MISTAKES 1" font=body align=left lines=1 flags=0
+text_box 240,48 216x28 "PUZZLE 1" font=small align=right lines=1 flags=0
+fill 113,244 340x340 white
+fill 113,244 68x68 black
+line 215,261 -> 215,295 width=2 black
+line 201,270 -> 229,286 width=2 black
+line 201,286 -> 229,270 width=2 black
+line 130,533 -> 164,567 width=3 black
+line 164,533 -> 130,567 width=3 black
+fill 181,244 1x340 black
+fill 113,312 340x1 black
+fill 249,244 1x340 black
+fill 113,380 340x1 black
+fill 317,244 1x340 black
+fill 113,448 340x1 black
+fill 385,244 1x340 black
+fill 113,516 340x1 black
+stroke 111,242 344x344 black width=3 radius=0 corners=0
+stroke 110,513 74x74 black width=3 radius=0 corners=0
+text_box 113,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 181,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 181,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 249,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 317,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 317,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 385,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 53,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,312 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 27,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 53,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,448 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 79,516 26x68 "3" font=body align=centre lines=1 flags=0
+fill_round 24,744 212x48 black radius=12 corners=15
+stroke 24,744 212x48 black width=2 radius=12 corners=15
+text_box 24,744 212x48 "FILL" font=body align=centre lines=1 flags=3
+fill_round 244,744 212x48 white radius=12 corners=15
+stroke 244,744 212x48 black width=2 radius=12 corners=15
+text_box 244,744 212x48 "CROSS" font=body align=centre lines=1 flags=1
+fill_round 24,692 212x44 white radius=22 corners=15
+stroke 24,692 212x44 black width=2 radius=22 corners=15
+text_box 24,692 212x44 "RESTART" font=body align=centre lines=1 flags=1
+fill_round 244,692 212x44 white radius=22 corners=15
+stroke 244,692 212x44 black width=2 radius=22 corners=15
+text_box 244,692 212x44 "PUZZLES" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+text_box 24,48 216x28 "MISTAKES 1" font=body align=left lines=1 flags=0
+text_box 240,48 216x28 "PUZZLE 1" font=small align=right lines=1 flags=0
+fill 113,244 340x340 white
+fill 113,244 68x68 black
+line 215,261 -> 215,295 width=2 black
+line 201,270 -> 229,286 width=2 black
+line 201,286 -> 229,270 width=2 black
+line 130,533 -> 164,567 width=3 black
+line 164,533 -> 130,567 width=3 black
+fill 181,244 1x340 black
+fill 113,312 340x1 black
+fill 249,244 1x340 black
+fill 113,380 340x1 black
+fill 317,244 1x340 black
+fill 113,448 340x1 black
+fill 385,244 1x340 black
+fill 113,516 340x1 black
+stroke 111,242 344x344 black width=3 radius=0 corners=0
+stroke 178,513 74x74 black width=3 radius=0 corners=0
+text_box 113,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 181,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 181,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 249,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 317,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 317,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 385,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 53,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,312 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 27,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 53,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,448 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 79,516 26x68 "3" font=body align=centre lines=1 flags=0
+fill_round 24,744 212x48 black radius=12 corners=15
+stroke 24,744 212x48 black width=2 radius=12 corners=15
+text_box 24,744 212x48 "FILL" font=body align=centre lines=1 flags=3
+fill_round 244,744 212x48 white radius=12 corners=15
+stroke 244,744 212x48 black width=2 radius=12 corners=15
+text_box 244,744 212x48 "CROSS" font=body align=centre lines=1 flags=1
+fill_round 24,692 212x44 white radius=22 corners=15
+stroke 24,692 212x44 black width=2 radius=22 corners=15
+text_box 24,692 212x44 "RESTART" font=body align=centre lines=1 flags=1
+fill_round 244,692 212x44 white radius=22 corners=15
+stroke 244,692 212x44 black width=2 radius=22 corners=15
+text_box 244,692 212x44 "PUZZLES" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+text_box 24,48 216x28 "MISTAKES 1" font=body align=left lines=1 flags=0
+text_box 240,48 216x28 "PUZZLE 1" font=small align=right lines=1 flags=0
+fill 113,244 340x340 white
+fill 113,244 68x68 black
+line 215,261 -> 215,295 width=2 black
+line 201,270 -> 229,286 width=2 black
+line 201,286 -> 229,270 width=2 black
+line 130,533 -> 164,567 width=3 black
+line 164,533 -> 130,567 width=3 black
+fill 181,516 68x68 black
+fill 181,244 1x340 black
+fill 113,312 340x1 black
+fill 249,244 1x340 black
+fill 113,380 340x1 black
+fill 317,244 1x340 black
+fill 113,448 340x1 black
+fill 385,244 1x340 black
+fill 113,516 340x1 black
+stroke 111,242 344x344 black width=3 radius=0 corners=0
+stroke 178,513 74x74 black width=3 radius=0 corners=0
+text_box 113,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 181,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 181,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 249,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 317,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 317,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 385,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 53,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,312 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 27,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 53,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,448 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 79,516 26x68 "3" font=body align=centre lines=1 flags=0
+fill_round 24,744 212x48 black radius=12 corners=15
+stroke 24,744 212x48 black width=2 radius=12 corners=15
+text_box 24,744 212x48 "FILL" font=body align=centre lines=1 flags=3
+fill_round 244,744 212x48 white radius=12 corners=15
+stroke 244,744 212x48 black width=2 radius=12 corners=15
+text_box 244,744 212x48 "CROSS" font=body align=centre lines=1 flags=1
+fill_round 24,692 212x44 white radius=22 corners=15
+stroke 24,692 212x44 black width=2 radius=22 corners=15
+text_box 24,692 212x44 "RESTART" font=body align=centre lines=1 flags=1
+fill_round 244,692 212x44 white radius=22 corners=15
+stroke 244,692 212x44 black width=2 radius=22 corners=15
+text_box 244,692 212x44 "PUZZLES" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+fill_round 24,48 102x56 black radius=12 corners=15
+stroke 24,48 102x56 black width=2 radius=12 corners=15
+text_box 24,54 102x24 "5x5" font=body align=centre lines=1 flags=3
+text_box 24,78 102x18 "0/33" font=small align=centre lines=1 flags=2
+fill_round 134,48 102x56 white radius=12 corners=15
+stroke 134,48 102x56 black width=1 radius=12 corners=15
+text_box 134,54 102x24 "8x8" font=body align=centre lines=1 flags=1
+text_box 134,78 102x18 "0/28" font=small align=centre lines=1 flags=0
+fill_round 244,48 102x56 white radius=12 corners=15
+stroke 244,48 102x56 black width=1 radius=12 corners=15
+text_box 244,54 102x24 "9x9" font=body align=centre lines=1 flags=1
+text_box 244,78 102x18 "0/29" font=small align=centre lines=1 flags=0
+fill_round 354,48 102x56 white radius=12 corners=15
+stroke 354,48 102x56 black width=1 radius=12 corners=15
+text_box 354,54 102x24 "10x10" font=body align=centre lines=1 flags=1
+text_box 354,78 102x18 "0/109" font=small align=centre lines=1 flags=0
+fill_round 24,136 99x99 black radius=8 corners=15
+stroke 24,136 99x99 black width=1 radius=8 corners=15
+text_box 24,136 99x99 "1" font=title align=centre lines=1 flags=2
+fill 32,145 2x1 white
+fill 32,146 4x1 white
+fill 32,147 6x1 white
+fill 32,148 8x1 white
+fill 32,149 10x1 white
+fill 32,150 8x1 white
+fill 32,151 6x1 white
+fill 32,152 4x1 white
+fill 32,153 2x1 white
+fill_round 135,136 99x99 white radius=8 corners=15
+stroke 135,136 99x99 black width=1 radius=8 corners=15
+text_box 135,136 99x99 "2" font=title align=centre lines=1 flags=0
+fill_round 246,136 99x99 white radius=8 corners=15
+stroke 246,136 99x99 black width=1 radius=8 corners=15
+text_box 246,136 99x99 "3" font=title align=centre lines=1 flags=0
+fill_round 357,136 99x99 white radius=8 corners=15
+stroke 357,136 99x99 black width=1 radius=8 corners=15
+text_box 357,136 99x99 "4" font=title align=centre lines=1 flags=0
+fill_round 24,247 99x99 white radius=8 corners=15
+stroke 24,247 99x99 black width=1 radius=8 corners=15
+text_box 24,247 99x99 "5" font=title align=centre lines=1 flags=0
+fill_round 135,247 99x99 white radius=8 corners=15
+stroke 135,247 99x99 black width=1 radius=8 corners=15
+text_box 135,247 99x99 "6" font=title align=centre lines=1 flags=0
+fill_round 246,247 99x99 white radius=8 corners=15
+stroke 246,247 99x99 black width=1 radius=8 corners=15
+text_box 246,247 99x99 "7" font=title align=centre lines=1 flags=0
+fill_round 357,247 99x99 white radius=8 corners=15
+stroke 357,247 99x99 black width=1 radius=8 corners=15
+text_box 357,247 99x99 "8" font=title align=centre lines=1 flags=0
+fill_round 24,358 99x99 white radius=8 corners=15
+stroke 24,358 99x99 black width=1 radius=8 corners=15
+text_box 24,358 99x99 "9" font=title align=centre lines=1 flags=0
+fill_round 135,358 99x99 white radius=8 corners=15
+stroke 135,358 99x99 black width=1 radius=8 corners=15
+text_box 135,358 99x99 "10" font=title align=centre lines=1 flags=0
+fill_round 246,358 99x99 white radius=8 corners=15
+stroke 246,358 99x99 black width=1 radius=8 corners=15
+text_box 246,358 99x99 "11" font=title align=centre lines=1 flags=0
+fill_round 357,358 99x99 white radius=8 corners=15
+stroke 357,358 99x99 black width=1 radius=8 corners=15
+text_box 357,358 99x99 "12" font=title align=centre lines=1 flags=0
+fill_round 24,469 99x99 white radius=8 corners=15
+stroke 24,469 99x99 black width=1 radius=8 corners=15
+text_box 24,469 99x99 "13" font=title align=centre lines=1 flags=0
+fill_round 135,469 99x99 white radius=8 corners=15
+stroke 135,469 99x99 black width=1 radius=8 corners=15
+text_box 135,469 99x99 "14" font=title align=centre lines=1 flags=0
+fill_round 246,469 99x99 white radius=8 corners=15
+stroke 246,469 99x99 black width=1 radius=8 corners=15
+text_box 246,469 99x99 "15" font=title align=centre lines=1 flags=0
+fill_round 357,469 99x99 white radius=8 corners=15
+stroke 357,469 99x99 black width=1 radius=8 corners=15
+text_box 357,469 99x99 "16" font=title align=centre lines=1 flags=0
+fill_round 24,580 99x99 white radius=8 corners=15
+stroke 24,580 99x99 black width=1 radius=8 corners=15
+text_box 24,580 99x99 "17" font=title align=centre lines=1 flags=0
+fill_round 135,580 99x99 white radius=8 corners=15
+stroke 135,580 99x99 black width=1 radius=8 corners=15
+text_box 135,580 99x99 "18" font=title align=centre lines=1 flags=0
+fill_round 246,580 99x99 white radius=8 corners=15
+stroke 246,580 99x99 black width=1 radius=8 corners=15
+text_box 246,580 99x99 "19" font=title align=centre lines=1 flags=0
+fill_round 357,580 99x99 white radius=8 corners=15
+stroke 357,580 99x99 black width=1 radius=8 corners=15
+text_box 357,580 99x99 "20" font=title align=centre lines=1 flags=0
+fill_round 221,718 12x12 black radius=6 corners=15
+stroke 247,718 12x12 black width=1 radius=6 corners=15
+fill_round 24,744 212x48 white radius=24 corners=15
+stroke 24,744 212x48 black width=2 radius=24 corners=15
+text_box 24,744 212x48 "RESUME" font=body align=centre lines=1 flags=1
+fill_round 244,744 212x48 white radius=24 corners=15
+stroke 244,744 212x48 black width=2 radius=24 corners=15
+text_box 244,744 212x48 "HOW TO" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+fill_round 24,48 102x56 black radius=12 corners=15
+stroke 24,48 102x56 black width=2 radius=12 corners=15
+text_box 24,54 102x24 "5x5" font=body align=centre lines=1 flags=3
+text_box 24,78 102x18 "0/33" font=small align=centre lines=1 flags=2
+fill_round 134,48 102x56 white radius=12 corners=15
+stroke 134,48 102x56 black width=1 radius=12 corners=15
+text_box 134,54 102x24 "8x8" font=body align=centre lines=1 flags=1
+text_box 134,78 102x18 "0/28" font=small align=centre lines=1 flags=0
+fill_round 244,48 102x56 white radius=12 corners=15
+stroke 244,48 102x56 black width=1 radius=12 corners=15
+text_box 244,54 102x24 "9x9" font=body align=centre lines=1 flags=1
+text_box 244,78 102x18 "0/29" font=small align=centre lines=1 flags=0
+fill_round 354,48 102x56 white radius=12 corners=15
+stroke 354,48 102x56 black width=1 radius=12 corners=15
+text_box 354,54 102x24 "10x10" font=body align=centre lines=1 flags=1
+text_box 354,78 102x18 "0/109" font=small align=centre lines=1 flags=0
+fill_round 24,136 99x99 white radius=8 corners=15
+stroke 24,136 99x99 black width=1 radius=8 corners=15
+text_box 24,136 99x99 "1" font=title align=centre lines=1 flags=0
+fill 32,145 2x1 black
+fill 32,146 4x1 black
+fill 32,147 6x1 black
+fill 32,148 8x1 black
+fill 32,149 10x1 black
+fill 32,150 8x1 black
+fill 32,151 6x1 black
+fill 32,152 4x1 black
+fill 32,153 2x1 black
+fill_round 135,136 99x99 black radius=8 corners=15
+stroke 135,136 99x99 black width=1 radius=8 corners=15
+text_box 135,136 99x99 "2" font=title align=centre lines=1 flags=2
+fill_round 246,136 99x99 white radius=8 corners=15
+stroke 246,136 99x99 black width=1 radius=8 corners=15
+text_box 246,136 99x99 "3" font=title align=centre lines=1 flags=0
+fill_round 357,136 99x99 white radius=8 corners=15
+stroke 357,136 99x99 black width=1 radius=8 corners=15
+text_box 357,136 99x99 "4" font=title align=centre lines=1 flags=0
+fill_round 24,247 99x99 white radius=8 corners=15
+stroke 24,247 99x99 black width=1 radius=8 corners=15
+text_box 24,247 99x99 "5" font=title align=centre lines=1 flags=0
+fill_round 135,247 99x99 white radius=8 corners=15
+stroke 135,247 99x99 black width=1 radius=8 corners=15
+text_box 135,247 99x99 "6" font=title align=centre lines=1 flags=0
+fill_round 246,247 99x99 white radius=8 corners=15
+stroke 246,247 99x99 black width=1 radius=8 corners=15
+text_box 246,247 99x99 "7" font=title align=centre lines=1 flags=0
+fill_round 357,247 99x99 white radius=8 corners=15
+stroke 357,247 99x99 black width=1 radius=8 corners=15
+text_box 357,247 99x99 "8" font=title align=centre lines=1 flags=0
+fill_round 24,358 99x99 white radius=8 corners=15
+stroke 24,358 99x99 black width=1 radius=8 corners=15
+text_box 24,358 99x99 "9" font=title align=centre lines=1 flags=0
+fill_round 135,358 99x99 white radius=8 corners=15
+stroke 135,358 99x99 black width=1 radius=8 corners=15
+text_box 135,358 99x99 "10" font=title align=centre lines=1 flags=0
+fill_round 246,358 99x99 white radius=8 corners=15
+stroke 246,358 99x99 black width=1 radius=8 corners=15
+text_box 246,358 99x99 "11" font=title align=centre lines=1 flags=0
+fill_round 357,358 99x99 white radius=8 corners=15
+stroke 357,358 99x99 black width=1 radius=8 corners=15
+text_box 357,358 99x99 "12" font=title align=centre lines=1 flags=0
+fill_round 24,469 99x99 white radius=8 corners=15
+stroke 24,469 99x99 black width=1 radius=8 corners=15
+text_box 24,469 99x99 "13" font=title align=centre lines=1 flags=0
+fill_round 135,469 99x99 white radius=8 corners=15
+stroke 135,469 99x99 black width=1 radius=8 corners=15
+text_box 135,469 99x99 "14" font=title align=centre lines=1 flags=0
+fill_round 246,469 99x99 white radius=8 corners=15
+stroke 246,469 99x99 black width=1 radius=8 corners=15
+text_box 246,469 99x99 "15" font=title align=centre lines=1 flags=0
+fill_round 357,469 99x99 white radius=8 corners=15
+stroke 357,469 99x99 black width=1 radius=8 corners=15
+text_box 357,469 99x99 "16" font=title align=centre lines=1 flags=0
+fill_round 24,580 99x99 white radius=8 corners=15
+stroke 24,580 99x99 black width=1 radius=8 corners=15
+text_box 24,580 99x99 "17" font=title align=centre lines=1 flags=0
+fill_round 135,580 99x99 white radius=8 corners=15
+stroke 135,580 99x99 black width=1 radius=8 corners=15
+text_box 135,580 99x99 "18" font=title align=centre lines=1 flags=0
+fill_round 246,580 99x99 white radius=8 corners=15
+stroke 246,580 99x99 black width=1 radius=8 corners=15
+text_box 246,580 99x99 "19" font=title align=centre lines=1 flags=0
+fill_round 357,580 99x99 white radius=8 corners=15
+stroke 357,580 99x99 black width=1 radius=8 corners=15
+text_box 357,580 99x99 "20" font=title align=centre lines=1 flags=0
+fill_round 221,718 12x12 black radius=6 corners=15
+stroke 247,718 12x12 black width=1 radius=6 corners=15
+fill_round 24,744 212x48 white radius=24 corners=15
+stroke 24,744 212x48 black width=2 radius=24 corners=15
+text_box 24,744 212x48 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 244,744 212x48 white radius=24 corners=15
+stroke 244,744 212x48 black width=2 radius=24 corners=15
+text_box 244,744 212x48 "HOW TO" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+fill_round 24,48 102x56 black radius=12 corners=15
+stroke 24,48 102x56 black width=2 radius=12 corners=15
+text_box 24,54 102x24 "5x5" font=body align=centre lines=1 flags=3
+text_box 24,78 102x18 "0/33" font=small align=centre lines=1 flags=2
+fill_round 134,48 102x56 white radius=12 corners=15
+stroke 134,48 102x56 black width=1 radius=12 corners=15
+text_box 134,54 102x24 "8x8" font=body align=centre lines=1 flags=1
+text_box 134,78 102x18 "0/28" font=small align=centre lines=1 flags=0
+fill_round 244,48 102x56 white radius=12 corners=15
+stroke 244,48 102x56 black width=1 radius=12 corners=15
+text_box 244,54 102x24 "9x9" font=body align=centre lines=1 flags=1
+text_box 244,78 102x18 "0/29" font=small align=centre lines=1 flags=0
+fill_round 354,48 102x56 white radius=12 corners=15
+stroke 354,48 102x56 black width=1 radius=12 corners=15
+text_box 354,54 102x24 "10x10" font=body align=centre lines=1 flags=1
+text_box 354,78 102x18 "0/109" font=small align=centre lines=1 flags=0
+fill_round 24,136 99x99 black radius=8 corners=15
+stroke 24,136 99x99 black width=1 radius=8 corners=15
+text_box 24,136 99x99 "1" font=title align=centre lines=1 flags=2
+fill 32,145 2x1 white
+fill 32,146 4x1 white
+fill 32,147 6x1 white
+fill 32,148 8x1 white
+fill 32,149 10x1 white
+fill 32,150 8x1 white
+fill 32,151 6x1 white
+fill 32,152 4x1 white
+fill 32,153 2x1 white
+fill_round 135,136 99x99 white radius=8 corners=15
+stroke 135,136 99x99 black width=1 radius=8 corners=15
+text_box 135,136 99x99 "2" font=title align=centre lines=1 flags=0
+fill_round 246,136 99x99 white radius=8 corners=15
+stroke 246,136 99x99 black width=1 radius=8 corners=15
+text_box 246,136 99x99 "3" font=title align=centre lines=1 flags=0
+fill_round 357,136 99x99 white radius=8 corners=15
+stroke 357,136 99x99 black width=1 radius=8 corners=15
+text_box 357,136 99x99 "4" font=title align=centre lines=1 flags=0
+fill_round 24,247 99x99 white radius=8 corners=15
+stroke 24,247 99x99 black width=1 radius=8 corners=15
+text_box 24,247 99x99 "5" font=title align=centre lines=1 flags=0
+fill_round 135,247 99x99 white radius=8 corners=15
+stroke 135,247 99x99 black width=1 radius=8 corners=15
+text_box 135,247 99x99 "6" font=title align=centre lines=1 flags=0
+fill_round 246,247 99x99 white radius=8 corners=15
+stroke 246,247 99x99 black width=1 radius=8 corners=15
+text_box 246,247 99x99 "7" font=title align=centre lines=1 flags=0
+fill_round 357,247 99x99 white radius=8 corners=15
+stroke 357,247 99x99 black width=1 radius=8 corners=15
+text_box 357,247 99x99 "8" font=title align=centre lines=1 flags=0
+fill_round 24,358 99x99 white radius=8 corners=15
+stroke 24,358 99x99 black width=1 radius=8 corners=15
+text_box 24,358 99x99 "9" font=title align=centre lines=1 flags=0
+fill_round 135,358 99x99 white radius=8 corners=15
+stroke 135,358 99x99 black width=1 radius=8 corners=15
+text_box 135,358 99x99 "10" font=title align=centre lines=1 flags=0
+fill_round 246,358 99x99 white radius=8 corners=15
+stroke 246,358 99x99 black width=1 radius=8 corners=15
+text_box 246,358 99x99 "11" font=title align=centre lines=1 flags=0
+fill_round 357,358 99x99 white radius=8 corners=15
+stroke 357,358 99x99 black width=1 radius=8 corners=15
+text_box 357,358 99x99 "12" font=title align=centre lines=1 flags=0
+fill_round 24,469 99x99 white radius=8 corners=15
+stroke 24,469 99x99 black width=1 radius=8 corners=15
+text_box 24,469 99x99 "13" font=title align=centre lines=1 flags=0
+fill_round 135,469 99x99 white radius=8 corners=15
+stroke 135,469 99x99 black width=1 radius=8 corners=15
+text_box 135,469 99x99 "14" font=title align=centre lines=1 flags=0
+fill_round 246,469 99x99 white radius=8 corners=15
+stroke 246,469 99x99 black width=1 radius=8 corners=15
+text_box 246,469 99x99 "15" font=title align=centre lines=1 flags=0
+fill_round 357,469 99x99 white radius=8 corners=15
+stroke 357,469 99x99 black width=1 radius=8 corners=15
+text_box 357,469 99x99 "16" font=title align=centre lines=1 flags=0
+fill_round 24,580 99x99 white radius=8 corners=15
+stroke 24,580 99x99 black width=1 radius=8 corners=15
+text_box 24,580 99x99 "17" font=title align=centre lines=1 flags=0
+fill_round 135,580 99x99 white radius=8 corners=15
+stroke 135,580 99x99 black width=1 radius=8 corners=15
+text_box 135,580 99x99 "18" font=title align=centre lines=1 flags=0
+fill_round 246,580 99x99 white radius=8 corners=15
+stroke 246,580 99x99 black width=1 radius=8 corners=15
+text_box 246,580 99x99 "19" font=title align=centre lines=1 flags=0
+fill_round 357,580 99x99 white radius=8 corners=15
+stroke 357,580 99x99 black width=1 radius=8 corners=15
+text_box 357,580 99x99 "20" font=title align=centre lines=1 flags=0
+fill_round 221,718 12x12 black radius=6 corners=15
+stroke 247,718 12x12 black width=1 radius=6 corners=15
+fill_round 24,744 212x48 white radius=24 corners=15
+stroke 24,744 212x48 black width=2 radius=24 corners=15
+text_box 24,744 212x48 "RESUME" font=body align=centre lines=1 flags=1
+fill_round 244,744 212x48 white radius=24 corners=15
+stroke 244,744 212x48 black width=2 radius=24 corners=15
+text_box 244,744 212x48 "HOW TO" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+text_box 24,48 216x28 "MISTAKES 1" font=body align=left lines=1 flags=0
+text_box 240,48 216x28 "PUZZLE 1" font=small align=right lines=1 flags=0
+fill 113,244 340x340 white
+fill 113,244 68x68 black
+line 215,261 -> 215,295 width=2 black
+line 201,270 -> 229,286 width=2 black
+line 201,286 -> 229,270 width=2 black
+line 130,533 -> 164,567 width=3 black
+line 164,533 -> 130,567 width=3 black
+fill 181,516 68x68 black
+fill 181,244 1x340 black
+fill 113,312 340x1 black
+fill 249,244 1x340 black
+fill 113,380 340x1 black
+fill 317,244 1x340 black
+fill 113,448 340x1 black
+fill 385,244 1x340 black
+fill 113,516 340x1 black
+stroke 111,242 344x344 black width=3 radius=0 corners=0
+stroke 110,241 74x74 black width=3 radius=0 corners=0
+text_box 113,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 181,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 181,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 249,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 317,184 68x26 "1" font=body align=centre lines=1 flags=0
+text_box 317,210 68x26 "2" font=body align=centre lines=1 flags=0
+text_box 385,210 68x26 "4" font=body align=centre lines=1 flags=0
+text_box 53,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,244 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,312 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 27,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 53,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,380 26x68 "1" font=body align=centre lines=1 flags=0
+text_box 79,448 26x68 "5" font=body align=centre lines=1 flags=0
+text_box 79,516 26x68 "3" font=body align=centre lines=1 flags=0
+fill_round 24,744 212x48 black radius=12 corners=15
+stroke 24,744 212x48 black width=2 radius=12 corners=15
+text_box 24,744 212x48 "FILL" font=body align=centre lines=1 flags=3
+fill_round 244,744 212x48 white radius=12 corners=15
+stroke 244,744 212x48 black width=2 radius=12 corners=15
+text_box 244,744 212x48 "CROSS" font=body align=centre lines=1 flags=1
+fill_round 24,692 212x44 white radius=22 corners=15
+stroke 24,692 212x44 black width=2 radius=22 corners=15
+text_box 24,692 212x44 "RESTART" font=body align=centre lines=1 flags=1
+fill_round 244,692 212x44 white radius=22 corners=15
+stroke 244,692 212x44 black width=2 radius=22 corners=15
+text_box 244,692 212x44 "PUZZLES" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "PICROSS" font=title align=centre lines=1 flags=0
+text_box 0,19 468x14 "0/199" font=small align=right lines=1 flags=0
+fill_round 24,48 102x56 black radius=12 corners=15
+stroke 24,48 102x56 black width=2 radius=12 corners=15
+text_box 24,54 102x24 "5x5" font=body align=centre lines=1 flags=3
+text_box 24,78 102x18 "0/33" font=small align=centre lines=1 flags=2
+fill_round 134,48 102x56 white radius=12 corners=15
+stroke 134,48 102x56 black width=1 radius=12 corners=15
+text_box 134,54 102x24 "8x8" font=body align=centre lines=1 flags=1
+text_box 134,78 102x18 "0/28" font=small align=centre lines=1 flags=0
+fill_round 244,48 102x56 white radius=12 corners=15
+stroke 244,48 102x56 black width=1 radius=12 corners=15
+text_box 244,54 102x24 "9x9" font=body align=centre lines=1 flags=1
+text_box 244,78 102x18 "0/29" font=small align=centre lines=1 flags=0
+fill_round 354,48 102x56 white radius=12 corners=15
+stroke 354,48 102x56 black width=1 radius=12 corners=15
+text_box 354,54 102x24 "10x10" font=body align=centre lines=1 flags=1
+text_box 354,78 102x18 "0/109" font=small align=centre lines=1 flags=0
+fill_round 24,136 99x99 black radius=8 corners=15
+stroke 24,136 99x99 black width=1 radius=8 corners=15
+text_box 24,136 99x99 "1" font=title align=centre lines=1 flags=2
+fill 32,145 2x1 white
+fill 32,146 4x1 white
+fill 32,147 6x1 white
+fill 32,148 8x1 white
+fill 32,149 10x1 white
+fill 32,150 8x1 white
+fill 32,151 6x1 white
+fill 32,152 4x1 white
+fill 32,153 2x1 white
+fill_round 135,136 99x99 white radius=8 corners=15
+stroke 135,136 99x99 black width=1 radius=8 corners=15
+text_box 135,136 99x99 "2" font=title align=centre lines=1 flags=0
+fill_round 246,136 99x99 white radius=8 corners=15
+stroke 246,136 99x99 black width=1 radius=8 corners=15
+text_box 246,136 99x99 "3" font=title align=centre lines=1 flags=0
+fill_round 357,136 99x99 white radius=8 corners=15
+stroke 357,136 99x99 black width=1 radius=8 corners=15
+text_box 357,136 99x99 "4" font=title align=centre lines=1 flags=0
+fill_round 24,247 99x99 white radius=8 corners=15
+stroke 24,247 99x99 black width=1 radius=8 corners=15
+text_box 24,247 99x99 "5" font=title align=centre lines=1 flags=0
+fill_round 135,247 99x99 white radius=8 corners=15
+stroke 135,247 99x99 black width=1 radius=8 corners=15
+text_box 135,247 99x99 "6" font=title align=centre lines=1 flags=0
+fill_round 246,247 99x99 white radius=8 corners=15
+stroke 246,247 99x99 black width=1 radius=8 corners=15
+text_box 246,247 99x99 "7" font=title align=centre lines=1 flags=0
+fill_round 357,247 99x99 white radius=8 corners=15
+stroke 357,247 99x99 black width=1 radius=8 corners=15
+text_box 357,247 99x99 "8" font=title align=centre lines=1 flags=0
+fill_round 24,358 99x99 white radius=8 corners=15
+stroke 24,358 99x99 black width=1 radius=8 corners=15
+text_box 24,358 99x99 "9" font=title align=centre lines=1 flags=0
+fill_round 135,358 99x99 white radius=8 corners=15
+stroke 135,358 99x99 black width=1 radius=8 corners=15
+text_box 135,358 99x99 "10" font=title align=centre lines=1 flags=0
+fill_round 246,358 99x99 white radius=8 corners=15
+stroke 246,358 99x99 black width=1 radius=8 corners=15
+text_box 246,358 99x99 "11" font=title align=centre lines=1 flags=0
+fill_round 357,358 99x99 white radius=8 corners=15
+stroke 357,358 99x99 black width=1 radius=8 corners=15
+text_box 357,358 99x99 "12" font=title align=centre lines=1 flags=0
+fill_round 24,469 99x99 white radius=8 corners=15
+stroke 24,469 99x99 black width=1 radius=8 corners=15
+text_box 24,469 99x99 "13" font=title align=centre lines=1 flags=0
+fill_round 135,469 99x99 white radius=8 corners=15
+stroke 135,469 99x99 black width=1 radius=8 corners=15
+text_box 135,469 99x99 "14" font=title align=centre lines=1 flags=0
+fill_round 246,469 99x99 white radius=8 corners=15
+stroke 246,469 99x99 black width=1 radius=8 corners=15
+text_box 246,469 99x99 "15" font=title align=centre lines=1 flags=0
+fill_round 357,469 99x99 white radius=8 corners=15
+stroke 357,469 99x99 black width=1 radius=8 corners=15
+text_box 357,469 99x99 "16" font=title align=centre lines=1 flags=0
+fill_round 24,580 99x99 white radius=8 corners=15
+stroke 24,580 99x99 black width=1 radius=8 corners=15
+text_box 24,580 99x99 "17" font=title align=centre lines=1 flags=0
+fill_round 135,580 99x99 white radius=8 corners=15
+stroke 135,580 99x99 black width=1 radius=8 corners=15
+text_box 135,580 99x99 "18" font=title align=centre lines=1 flags=0
+fill_round 246,580 99x99 white radius=8 corners=15
+stroke 246,580 99x99 black width=1 radius=8 corners=15
+text_box 246,580 99x99 "19" font=title align=centre lines=1 flags=0
+fill_round 357,580 99x99 white radius=8 corners=15
+stroke 357,580 99x99 black width=1 radius=8 corners=15
+text_box 357,580 99x99 "20" font=title align=centre lines=1 flags=0
+fill_round 221,718 12x12 black radius=6 corners=15
+stroke 247,718 12x12 black width=1 radius=6 corners=15
+fill_round 24,744 212x48 white radius=24 corners=15
+stroke 24,744 212x48 black width=2 radius=24 corners=15
+text_box 24,744 212x48 "RESUME" font=body align=centre lines=1 flags=1
+fill_round 244,744 212x48 white radius=24 corners=15
+stroke 244,744 212x48 black width=2 radius=24 corners=15
+text_box 244,744 212x48 "HOW TO" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+exit 0

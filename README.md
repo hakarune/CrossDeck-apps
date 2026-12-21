@@ -104,6 +104,16 @@ test and a desktop-runner screen trace. Ported so far:
   columns, matching values multiply, against the device or two players.
 - **Hangman** (`apps/hangman`): twelve lives and a word from your own lists on
   the card or the built-in list.
+- **Picross** (`apps/picross`): 199 nonogram puzzles with row and column clues,
+  fill and cross marks, and a saved board.
+- **Hex** (`apps/hex`): connect your two sides of the 11 by 11 hex board,
+  against the device at three levels or two players.
+- **Forehead** (`apps/forehead`): hold the device up, guess the word from the
+  table's clues, and pass the phone when the round ends.
+- **Wavelength** (`apps/wavelength`): one player sees the target on a 20-slot
+  spectrum and gives a clue; the table guesses and scores.
+- **Wordle** (`apps/wordle`): six guesses for a daily five-letter word, with
+  an archive, stats and optional word lists on the card.
 
 Still to port from CrossRetro:
 Chess, Calculator, Pomodoro, Notes, Flashcards, PET and Reading Quest, plus

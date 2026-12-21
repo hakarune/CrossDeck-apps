@@ -1,0 +1,469 @@
+clear
+text_box 0,12 480x28 "WAVELENGTH" font=title align=centre lines=1 flags=0
+text_box 24,48 432x18 "NO SESSION RUNNING" font=small align=centre lines=1 flags=0
+text_box 24,68 432x18 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
+fill 24,92 432x2 black
+fill_round 24,393 432x48 light-grey radius=12 corners=15
+stroke 24,393 432x48 black width=3 radius=12 corners=15
+text_box 24,393 432x48 "START" font=body align=centre lines=1 flags=1
+stroke 24,455 432x48 black width=2 radius=12 corners=15
+text_box 24,455 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "PASS LEFT" font=title align=centre lines=1 flags=0
+text_box 24,48 432x26 "PRACTICE ROUND" font=body align=centre lines=1 flags=1
+fill 24,82 432x2 black
+text_box 24,104 432x616 "PASS THE READER TO THE CLUE-GIVER. ONE PLAYER SAYS A CLUE OUT LOUD. THE OTHERS GUESS." font=body align=centre lines=6 flags=0
+fill_round 24,736 432x52 light-grey radius=12 corners=15
+stroke 24,736 432x52 black width=3 radius=12 corners=15
+text_box 24,736 432x52 "START PRACTICE" font=body align=centre lines=1 flags=1
+button_hints "Menu\nStart\n\n"
+refresh
+clear
+text_box 0,12 480x28 "PICK A SPECTRUM" font=title align=centre lines=1 flags=0
+text_box 24,48 432x44 "CLUE-GIVER: CHOOSE ONE SPECTRUM" font=body align=centre lines=2 flags=1
+fill_round 24,177 432x260 light-grey radius=14 corners=15
+stroke 24,177 432x260 black width=4 radius=14 corners=15
+text_box 40,187 400x114 "LONG LIVED" font=body align=centre lines=2 flags=1
+fill 48,307 384x2 dark-grey
+text_box 40,317 400x110 "SHORT LIVED" font=body align=centre lines=2 flags=1
+stroke 24,453 432x260 black width=2 radius=14 corners=15
+text_box 40,463 400x114 "STAR TREK" font=body align=centre lines=2 flags=1
+fill 48,583 384x2 dark-grey
+text_box 40,593 400x110 "STAR WARS" font=body align=centre lines=2 flags=1
+button_hints "Menu\nPick\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "WAVELENGTH" font=title align=centre lines=1 flags=0
+text_box 24,48 432x18 "PRACTICE" font=small align=right lines=1 flags=0
+text_box 24,48 432x18 "CLUE-GIVER ONLY" font=small align=left lines=1 flags=0
+text_box 24,68 432x26 "YOUR TARGET IS SLOT 13 OF 20" font=body align=centre lines=1 flags=1
+text_box 24,98 432x44 "LONG LIVED" font=body align=centre lines=2 flags=1
+text_box 24,680 432x44 "SHORT LIVED" font=body align=centre lines=2 flags=1
+line 56,668 -> 456,668 width=1 dark-grey
+text_box 24,661 28x14 "1" font=small align=right lines=1 flags=0
+line 56,641 -> 456,641 width=1 dark-grey
+line 56,614 -> 456,614 width=1 dark-grey
+line 56,587 -> 456,587 width=1 dark-grey
+line 56,560 -> 456,560 width=1 dark-grey
+text_box 24,553 28x14 "5" font=small align=right lines=1 flags=0
+line 56,533 -> 456,533 width=1 dark-grey
+line 56,506 -> 456,506 width=1 dark-grey
+line 56,479 -> 456,479 width=1 dark-grey
+line 56,452 -> 456,452 width=1 dark-grey
+line 56,425 -> 456,425 width=1 dark-grey
+text_box 24,418 28x14 "10" font=small align=right lines=1 flags=0
+line 56,398 -> 456,398 width=1 dark-grey
+line 56,371 -> 456,371 width=1 dark-grey
+line 56,344 -> 456,344 width=1 dark-grey
+line 56,317 -> 456,317 width=1 dark-grey
+line 56,290 -> 456,290 width=1 dark-grey
+text_box 24,283 28x14 "15" font=small align=right lines=1 flags=0
+line 56,263 -> 456,263 width=1 dark-grey
+line 56,236 -> 456,236 width=1 dark-grey
+line 56,209 -> 456,209 width=1 dark-grey
+line 56,182 -> 456,182 width=1 dark-grey
+line 56,154 -> 456,154 width=1 dark-grey
+text_box 24,147 28x14 "20" font=small align=right lines=1 flags=0
+stroke 54,144 404x534 black width=2 radius=0 corners=0
+stroke 51,333 410x22 black width=3 radius=4 corners=15
+fill_round 24,736 432x52 light-grey radius=12 corners=15
+stroke 24,736 432x52 black width=3 radius=12 corners=15
+text_box 24,736 432x52 "I HAVE A CLUE" font=body align=centre lines=1 flags=1
+button_hints "Pause\nNext\n\n"
+refresh
+clear
+text_box 0,12 480x28 "SAY YOUR CLUE" font=title align=centre lines=1 flags=0
+text_box 24,48 432x18 "PRACTICE" font=small align=right lines=1 flags=0
+text_box 24,48 432x18 "CLUE-GIVER" font=small align=left lines=1 flags=0
+text_box 24,70 432x68 "SAY ONE CLUE OUT LOUD THAT SITS AT YOUR TARGET, THEN PASS THE READER TO THE GUESSERS." font=body align=centre lines=3 flags=1
+text_box 24,146 432x44 "LONG LIVED" font=body align=centre lines=2 flags=1
+text_box 24,198 432x44 "SHORT LIVED" font=body align=centre lines=2 flags=1
+stroke 24,678 432x46 black width=2 radius=12 corners=15
+text_box 24,678 432x46 "TYPE CLUE" font=body align=centre lines=1 flags=1
+fill_round 24,736 432x52 light-grey radius=12 corners=15
+stroke 24,736 432x52 black width=3 radius=12 corners=15
+text_box 24,736 432x52 "START GUESSING" font=body align=centre lines=1 flags=1
+button_hints "Pause\nStart\n\n"
+refresh
+clear
+text_box 0,12 480x28 "WAVELENGTH" font=title align=centre lines=1 flags=0
+text_box 24,48 432x18 "PRACTICE" font=small align=right lines=1 flags=0
+text_box 24,48 432x18 "WHERE DOES THE CLUE SIT?" font=small align=left lines=1 flags=0
+fill_round 24,736 432x52 light-grey radius=12 corners=15
+stroke 24,736 432x52 black width=3 radius=12 corners=15
+text_box 24,736 432x52 "LOCK IN AT 10" font=body align=centre lines=1 flags=1
+text_box 24,68 432x44 "LONG LIVED" font=body align=centre lines=2 flags=1
+text_box 24,680 432x44 "SHORT LIVED" font=body align=centre lines=2 flags=1
+line 56,668 -> 456,668 width=1 dark-grey
+text_box 24,661 28x14 "1" font=small align=right lines=1 flags=0
+line 56,640 -> 456,640 width=1 dark-grey
+line 56,611 -> 456,611 width=1 dark-grey
+line 56,583 -> 456,583 width=1 dark-grey
+line 56,554 -> 456,554 width=1 dark-grey
+text_box 24,547 28x14 "5" font=small align=right lines=1 flags=0
+line 56,525 -> 456,525 width=1 dark-grey
+line 56,497 -> 456,497 width=1 dark-grey
+line 56,468 -> 456,468 width=1 dark-grey
+line 56,439 -> 456,439 width=1 dark-grey
+line 56,411 -> 456,411 width=1 dark-grey
+text_box 24,404 28x14 "10" font=small align=right lines=1 flags=0
+line 56,382 -> 456,382 width=1 dark-grey
+line 56,354 -> 456,354 width=1 dark-grey
+line 56,325 -> 456,325 width=1 dark-grey
+line 56,296 -> 456,296 width=1 dark-grey
+line 56,268 -> 456,268 width=1 dark-grey
+text_box 24,261 28x14 "15" font=small align=right lines=1 flags=0
+line 56,239 -> 456,239 width=1 dark-grey
+line 56,210 -> 456,210 width=1 dark-grey
+line 56,182 -> 456,182 width=1 dark-grey
+line 56,153 -> 456,153 width=1 dark-grey
+line 56,124 -> 456,124 width=1 dark-grey
+text_box 24,117 28x14 "20" font=small align=right lines=1 flags=0
+stroke 54,114 404x564 black width=2 radius=0 corners=0
+fill_round 60,403 392x16 black radius=8 corners=15
+button_hints "Pause\nLock\nLower\nHigher"
+refresh
+clear
+text_box 0,12 480x28 "WAVELENGTH" font=title align=centre lines=1 flags=0
+text_box 24,48 432x18 "PRACTICE" font=small align=right lines=1 flags=0
+text_box 24,48 432x18 "WHERE DOES THE CLUE SIT?" font=small align=left lines=1 flags=0
+fill_round 24,736 432x52 light-grey radius=12 corners=15
+stroke 24,736 432x52 black width=3 radius=12 corners=15
+text_box 24,736 432x52 "LOCK IN AT 11" font=body align=centre lines=1 flags=1
+text_box 24,68 432x44 "LONG LIVED" font=body align=centre lines=2 flags=1
+text_box 24,680 432x44 "SHORT LIVED" font=body align=centre lines=2 flags=1
+line 56,668 -> 456,668 width=1 dark-grey
+text_box 24,661 28x14 "1" font=small align=right lines=1 flags=0
+line 56,640 -> 456,640 width=1 dark-grey
+line 56,611 -> 456,611 width=1 dark-grey
+line 56,583 -> 456,583 width=1 dark-grey
+line 56,554 -> 456,554 width=1 dark-grey
+text_box 24,547 28x14 "5" font=small align=right lines=1 flags=0
+line 56,525 -> 456,525 width=1 dark-grey
+line 56,497 -> 456,497 width=1 dark-grey
+line 56,468 -> 456,468 width=1 dark-grey
+line 56,439 -> 456,439 width=1 dark-grey
+line 56,411 -> 456,411 width=1 dark-grey
+text_box 24,404 28x14 "10" font=small align=right lines=1 flags=0
+line 56,382 -> 456,382 width=1 dark-grey
+line 56,354 -> 456,354 width=1 dark-grey
+line 56,325 -> 456,325 width=1 dark-grey
+line 56,296 -> 456,296 width=1 dark-grey
+line 56,268 -> 456,268 width=1 dark-grey
+text_box 24,261 28x14 "15" font=small align=right lines=1 flags=0
+line 56,239 -> 456,239 width=1 dark-grey
+line 56,210 -> 456,210 width=1 dark-grey
+line 56,182 -> 456,182 width=1 dark-grey
+line 56,153 -> 456,153 width=1 dark-grey
+line 56,124 -> 456,124 width=1 dark-grey
+text_box 24,117 28x14 "20" font=small align=right lines=1 flags=0
+stroke 54,114 404x564 black width=2 radius=0 corners=0
+fill_round 60,374 392x16 black radius=8 corners=15
+button_hints "Pause\nLock\nLower\nHigher"
+refresh
+clear
+text_box 0,12 480x28 "WAVELENGTH" font=title align=centre lines=1 flags=0
+text_box 24,48 432x18 "PRACTICE" font=small align=right lines=1 flags=0
+text_box 24,48 432x18 "WHERE DOES THE CLUE SIT?" font=small align=left lines=1 flags=0
+fill_round 24,736 432x52 light-grey radius=12 corners=15
+stroke 24,736 432x52 black width=3 radius=12 corners=15
+text_box 24,736 432x52 "LOCK IN AT 12" font=body align=centre lines=1 flags=1
+text_box 24,68 432x44 "LONG LIVED" font=body align=centre lines=2 flags=1
+text_box 24,680 432x44 "SHORT LIVED" font=body align=centre lines=2 flags=1
+line 56,668 -> 456,668 width=1 dark-grey
+text_box 24,661 28x14 "1" font=small align=right lines=1 flags=0
+line 56,640 -> 456,640 width=1 dark-grey
+line 56,611 -> 456,611 width=1 dark-grey
+line 56,583 -> 456,583 width=1 dark-grey
+line 56,554 -> 456,554 width=1 dark-grey
+text_box 24,547 28x14 "5" font=small align=right lines=1 flags=0
+line 56,525 -> 456,525 width=1 dark-grey
+line 56,497 -> 456,497 width=1 dark-grey
+line 56,468 -> 456,468 width=1 dark-grey
+line 56,439 -> 456,439 width=1 dark-grey
+line 56,411 -> 456,411 width=1 dark-grey
+text_box 24,404 28x14 "10" font=small align=right lines=1 flags=0
+line 56,382 -> 456,382 width=1 dark-grey
+line 56,354 -> 456,354 width=1 dark-grey
+line 56,325 -> 456,325 width=1 dark-grey
+line 56,296 -> 456,296 width=1 dark-grey
+line 56,268 -> 456,268 width=1 dark-grey
+text_box 24,261 28x14 "15" font=small align=right lines=1 flags=0
+line 56,239 -> 456,239 width=1 dark-grey
+line 56,210 -> 456,210 width=1 dark-grey
+line 56,182 -> 456,182 width=1 dark-grey
+line 56,153 -> 456,153 width=1 dark-grey
+line 56,124 -> 456,124 width=1 dark-grey
+text_box 24,117 28x14 "20" font=small align=right lines=1 flags=0
+stroke 54,114 404x564 black width=2 radius=0 corners=0
+fill_round 60,346 392x16 black radius=8 corners=15
+button_hints "Pause\nLock\nLower\nHigher"
+refresh
+clear
+text_box 0,12 480x28 "WAVELENGTH" font=title align=centre lines=1 flags=0
+text_box 24,48 432x18 "PRACTICE" font=small align=right lines=1 flags=0
+text_box 24,48 432x18 "WHERE DOES THE CLUE SIT?" font=small align=left lines=1 flags=0
+fill_round 24,736 432x52 light-grey radius=12 corners=15
+stroke 24,736 432x52 black width=3 radius=12 corners=15
+text_box 24,736 432x52 "LOCK IN AT 13" font=body align=centre lines=1 flags=1
+text_box 24,68 432x44 "LONG LIVED" font=body align=centre lines=2 flags=1
+text_box 24,680 432x44 "SHORT LIVED" font=body align=centre lines=2 flags=1
+line 56,668 -> 456,668 width=1 dark-grey
+text_box 24,661 28x14 "1" font=small align=right lines=1 flags=0
+line 56,640 -> 456,640 width=1 dark-grey
+line 56,611 -> 456,611 width=1 dark-grey
+line 56,583 -> 456,583 width=1 dark-grey
+line 56,554 -> 456,554 width=1 dark-grey
+text_box 24,547 28x14 "5" font=small align=right lines=1 flags=0
+line 56,525 -> 456,525 width=1 dark-grey
+line 56,497 -> 456,497 width=1 dark-grey
+line 56,468 -> 456,468 width=1 dark-grey
+line 56,439 -> 456,439 width=1 dark-grey
+line 56,411 -> 456,411 width=1 dark-grey
+text_box 24,404 28x14 "10" font=small align=right lines=1 flags=0
+line 56,382 -> 456,382 width=1 dark-grey
+line 56,354 -> 456,354 width=1 dark-grey
+line 56,325 -> 456,325 width=1 dark-grey
+line 56,296 -> 456,296 width=1 dark-grey
+line 56,268 -> 456,268 width=1 dark-grey
+text_box 24,261 28x14 "15" font=small align=right lines=1 flags=0
+line 56,239 -> 456,239 width=1 dark-grey
+line 56,210 -> 456,210 width=1 dark-grey
+line 56,182 -> 456,182 width=1 dark-grey
+line 56,153 -> 456,153 width=1 dark-grey
+line 56,124 -> 456,124 width=1 dark-grey
+text_box 24,117 28x14 "20" font=small align=right lines=1 flags=0
+stroke 54,114 404x564 black width=2 radius=0 corners=0
+fill_round 60,317 392x16 black radius=8 corners=15
+button_hints "Pause\nLock\nLower\nHigher"
+refresh
+clear
+text_box 0,12 480x28 "WAVELENGTH" font=title align=centre lines=1 flags=0
+text_box 24,48 432x18 "PRACTICE" font=small align=right lines=1 flags=0
+text_box 24,48 432x18 "WHERE DOES THE CLUE SIT?" font=small align=left lines=1 flags=0
+fill_round 24,736 432x52 light-grey radius=12 corners=15
+stroke 24,736 432x52 black width=3 radius=12 corners=15
+text_box 24,736 432x52 "LOCK IN AT 12" font=body align=centre lines=1 flags=1
+text_box 24,68 432x44 "LONG LIVED" font=body align=centre lines=2 flags=1
+text_box 24,680 432x44 "SHORT LIVED" font=body align=centre lines=2 flags=1
+line 56,668 -> 456,668 width=1 dark-grey
+text_box 24,661 28x14 "1" font=small align=right lines=1 flags=0
+line 56,640 -> 456,640 width=1 dark-grey
+line 56,611 -> 456,611 width=1 dark-grey
+line 56,583 -> 456,583 width=1 dark-grey
+line 56,554 -> 456,554 width=1 dark-grey
+text_box 24,547 28x14 "5" font=small align=right lines=1 flags=0
+line 56,525 -> 456,525 width=1 dark-grey
+line 56,497 -> 456,497 width=1 dark-grey
+line 56,468 -> 456,468 width=1 dark-grey
+line 56,439 -> 456,439 width=1 dark-grey
+line 56,411 -> 456,411 width=1 dark-grey
+text_box 24,404 28x14 "10" font=small align=right lines=1 flags=0
+line 56,382 -> 456,382 width=1 dark-grey
+line 56,354 -> 456,354 width=1 dark-grey
+line 56,325 -> 456,325 width=1 dark-grey
+line 56,296 -> 456,296 width=1 dark-grey
+line 56,268 -> 456,268 width=1 dark-grey
+text_box 24,261 28x14 "15" font=small align=right lines=1 flags=0
+line 56,239 -> 456,239 width=1 dark-grey
+line 56,210 -> 456,210 width=1 dark-grey
+line 56,182 -> 456,182 width=1 dark-grey
+line 56,153 -> 456,153 width=1 dark-grey
+line 56,124 -> 456,124 width=1 dark-grey
+text_box 24,117 28x14 "20" font=small align=right lines=1 flags=0
+stroke 54,114 404x564 black width=2 radius=0 corners=0
+fill_round 60,346 392x16 black radius=8 corners=15
+button_hints "Pause\nLock\nLower\nHigher"
+refresh
+clear
+text_box 0,12 480x28 "ROUND RESULT" font=title align=centre lines=1 flags=0
+text_box 24,48 432x32 "PRACTICE ROUND" font=title align=centre lines=1 flags=0
+text_box 24,80 432x44 "IT DOES NOT SCORE. GUESS 12, TARGET 13." font=body align=centre lines=2 flags=1
+text_box 24,128 432x18 "TOTAL: 0 PTS IN 0 SCORED ROUNDS" font=small align=centre lines=1 flags=0
+text_box 24,152 432x44 "LONG LIVED" font=body align=centre lines=2 flags=1
+text_box 24,680 432x44 "SHORT LIVED" font=body align=centre lines=2 flags=1
+fill 56,328 400x100 light-grey
+line 56,668 -> 456,668 width=1 dark-grey
+text_box 24,661 28x14 "1" font=small align=right lines=1 flags=0
+line 56,644 -> 456,644 width=1 dark-grey
+line 56,620 -> 456,620 width=1 dark-grey
+line 56,596 -> 456,596 width=1 dark-grey
+line 56,572 -> 456,572 width=1 dark-grey
+text_box 24,565 28x14 "5" font=small align=right lines=1 flags=0
+line 56,547 -> 456,547 width=1 dark-grey
+line 56,523 -> 456,523 width=1 dark-grey
+line 56,499 -> 456,499 width=1 dark-grey
+line 56,475 -> 456,475 width=1 dark-grey
+line 56,451 -> 456,451 width=1 dark-grey
+text_box 24,444 28x14 "10" font=small align=right lines=1 flags=0
+line 56,426 -> 456,426 width=1 dark-grey
+line 56,402 -> 456,402 width=1 dark-grey
+line 56,378 -> 456,378 width=1 dark-grey
+line 56,354 -> 456,354 width=1 dark-grey
+line 56,330 -> 456,330 width=1 dark-grey
+text_box 24,323 28x14 "15" font=small align=right lines=1 flags=0
+line 56,305 -> 456,305 width=1 dark-grey
+line 56,281 -> 456,281 width=1 dark-grey
+line 56,257 -> 456,257 width=1 dark-grey
+line 56,233 -> 456,233 width=1 dark-grey
+line 56,208 -> 456,208 width=1 dark-grey
+text_box 24,201 28x14 "20" font=small align=right lines=1 flags=0
+stroke 54,198 404x480 black width=2 radius=0 corners=0
+fill_round 60,394 392x16 black radius=8 corners=15
+stroke 51,367 410x22 black width=3 radius=4 corners=15
+fill_round 24,736 432x52 light-grey radius=12 corners=15
+stroke 24,736 432x52 black width=3 radius=12 corners=15
+text_box 24,736 432x52 "NEXT ROUND" font=body align=centre lines=1 flags=1
+button_hints "Menu\nNext\n\n"
+refresh
+clear
+text_box 0,12 480x28 "WAVELENGTH" font=title align=centre lines=1 flags=0
+text_box 24,48 432x18 "THIS SESSION: 0 PTS IN 0 ROUNDS" font=small align=centre lines=1 flags=0
+text_box 24,68 432x18 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
+fill 24,92 432x2 black
+fill_round 24,362 432x48 light-grey radius=12 corners=15
+stroke 24,362 432x48 black width=3 radius=12 corners=15
+text_box 24,362 432x48 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+stroke 24,424 432x48 black width=2 radius=12 corners=15
+text_box 24,424 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+stroke 24,486 432x48 black width=2 radius=12 corners=15
+text_box 24,486 432x48 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "WAVELENGTH" font=title align=centre lines=1 flags=0
+text_box 24,48 432x18 "THIS SESSION: 0 PTS IN 0 ROUNDS" font=small align=centre lines=1 flags=0
+text_box 24,68 432x18 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
+fill 24,92 432x2 black
+stroke 24,362 432x48 black width=2 radius=12 corners=15
+text_box 24,362 432x48 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+fill_round 24,424 432x48 light-grey radius=12 corners=15
+stroke 24,424 432x48 black width=3 radius=12 corners=15
+text_box 24,424 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+stroke 24,486 432x48 black width=2 radius=12 corners=15
+text_box 24,486 432x48 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,60 432x676 "ONE PLAYER IS THE CLUE-GIVER. THEY SEE A HIDDEN NUMBER FROM 1 TO 20 ON A SPECTRUM BETWEEN TWO WORDS." font=body align=centre lines=12 flags=0
+text_box 0,748 480x18 "1 / 5" font=small align=centre lines=1 flags=0
+button_hints "Menu\nNext\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,60 432x676 "THE CLUE-GIVER SAYS ONE CLUE OUT LOUD THAT SITS AT THAT NUMBER. THEN PASS THE READER TO THE GUESSERS." font=body align=centre lines=12 flags=0
+text_box 0,748 480x18 "2 / 5" font=small align=centre lines=1 flags=0
+button_hints "Menu\nNext\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "WAVELENGTH" font=title align=centre lines=1 flags=0
+text_box 24,48 432x18 "THIS SESSION: 0 PTS IN 0 ROUNDS" font=small align=centre lines=1 flags=0
+text_box 24,68 432x18 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
+fill 24,92 432x2 black
+stroke 24,362 432x48 black width=2 radius=12 corners=15
+text_box 24,362 432x48 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+fill_round 24,424 432x48 light-grey radius=12 corners=15
+stroke 24,424 432x48 black width=3 radius=12 corners=15
+text_box 24,424 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+stroke 24,486 432x48 black width=2 radius=12 corners=15
+text_box 24,486 432x48 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "WAVELENGTH" font=title align=centre lines=1 flags=0
+text_box 24,48 432x18 "THIS SESSION: 0 PTS IN 0 ROUNDS" font=small align=centre lines=1 flags=0
+text_box 24,68 432x18 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
+fill 24,92 432x2 black
+stroke 24,362 432x48 black width=2 radius=12 corners=15
+text_box 24,362 432x48 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+stroke 24,424 432x48 black width=2 radius=12 corners=15
+text_box 24,424 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,486 432x48 light-grey radius=12 corners=15
+stroke 24,486 432x48 black width=3 radius=12 corners=15
+text_box 24,486 432x48 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "SCORE" font=title align=centre lines=1 flags=0
+text_box 24,48 432x32 "0" font=title align=centre lines=1 flags=0
+text_box 24,80 432x26 "POINTS IN 0 SCORED ROUNDS" font=body align=centre lines=1 flags=1
+fill 24,112 432x2 black
+text_box 24,130 432x44 "ONLY THE PRACTICE ROUND SO FAR. IT DOES NOT SCORE." font=body align=centre lines=2 flags=0
+text_box 24,182 432x18 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
+fill_round 24,676 432x52 light-grey radius=12 corners=15
+stroke 24,676 432x52 black width=3 radius=12 corners=15
+text_box 24,676 432x52 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+stroke 24,740 432x52 black width=2 radius=12 corners=15
+text_box 24,740 432x52 "END THE SESSION" font=body align=centre lines=1 flags=1
+button_hints "Menu\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "WAVELENGTH" font=title align=centre lines=1 flags=0
+text_box 24,48 432x18 "THIS SESSION: 0 PTS IN 0 ROUNDS" font=small align=centre lines=1 flags=0
+text_box 24,68 432x18 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
+fill 24,92 432x2 black
+stroke 24,362 432x48 black width=2 radius=12 corners=15
+text_box 24,362 432x48 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+stroke 24,424 432x48 black width=2 radius=12 corners=15
+text_box 24,424 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,486 432x48 light-grey radius=12 corners=15
+stroke 24,486 432x48 black width=3 radius=12 corners=15
+text_box 24,486 432x48 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "WAVELENGTH" font=title align=centre lines=1 flags=0
+text_box 24,48 432x18 "THIS SESSION: 0 PTS IN 0 ROUNDS" font=small align=centre lines=1 flags=0
+text_box 24,68 432x18 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
+fill 24,92 432x2 black
+stroke 24,362 432x48 black width=2 radius=12 corners=15
+text_box 24,362 432x48 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+fill_round 24,424 432x48 light-grey radius=12 corners=15
+stroke 24,424 432x48 black width=3 radius=12 corners=15
+text_box 24,424 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+stroke 24,486 432x48 black width=2 radius=12 corners=15
+text_box 24,486 432x48 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "WAVELENGTH" font=title align=centre lines=1 flags=0
+text_box 24,48 432x18 "THIS SESSION: 0 PTS IN 0 ROUNDS" font=small align=centre lines=1 flags=0
+text_box 24,68 432x18 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
+fill 24,92 432x2 black
+fill_round 24,362 432x48 light-grey radius=12 corners=15
+stroke 24,362 432x48 black width=3 radius=12 corners=15
+text_box 24,362 432x48 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+stroke 24,424 432x48 black width=2 radius=12 corners=15
+text_box 24,424 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+stroke 24,486 432x48 black width=2 radius=12 corners=15
+text_box 24,486 432x48 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "PASS LEFT" font=title align=centre lines=1 flags=0
+text_box 24,48 432x26 "ROUND 2" font=body align=centre lines=1 flags=1
+fill 24,82 432x2 black
+text_box 24,104 432x616 "PASS THE READER TO THE CLUE-GIVER. ONE PLAYER SAYS A CLUE OUT LOUD. THE OTHERS GUESS." font=body align=centre lines=6 flags=0
+fill_round 24,736 432x52 light-grey radius=12 corners=15
+stroke 24,736 432x52 black width=3 radius=12 corners=15
+text_box 24,736 432x52 "START ROUND 2" font=body align=centre lines=1 flags=1
+button_hints "Menu\nStart\n\n"
+refresh
+clear
+text_box 0,12 480x28 "WAVELENGTH" font=title align=centre lines=1 flags=0
+text_box 24,48 432x18 "THIS SESSION: 0 PTS IN 0 ROUNDS" font=small align=centre lines=1 flags=0
+text_box 24,68 432x18 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
+fill 24,92 432x2 black
+fill_round 24,362 432x48 light-grey radius=12 corners=15
+stroke 24,362 432x48 black width=3 radius=12 corners=15
+text_box 24,362 432x48 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+stroke 24,424 432x48 black width=2 radius=12 corners=15
+text_box 24,424 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+stroke 24,486 432x48 black width=2 radius=12 corners=15
+text_box 24,486 432x48 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+exit 0

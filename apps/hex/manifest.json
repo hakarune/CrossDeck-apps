@@ -1,0 +1,10 @@
+{
+  "title": "Hex",
+  "description": "Join your two edges of an 11 by 11 hexagon board before the device does. Play at three strengths, or two players passing the reader between them.",
+  "id": "io.github.hakarune.crossdeck.hex",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "board"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hex",
+  "deck": {"min_runtime": "1.0"}
+}

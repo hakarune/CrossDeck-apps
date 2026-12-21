@@ -1,0 +1,136 @@
+// Freestanding <string> shim for C++ apps. On a hosted compiler (the host
+// logic tests) the real standard header is used; on the device the runtime has
+// no libstdc++, so this small fixed-capacity std::string supplies the pieces
+// CrossRetro's WordleCore needs. GPL-3.0-or-later.
+#pragma once
+#if !defined(__STDC_HOSTED__) || __STDC_HOSTED__ != 0
+#include_next <string>
+#else
+
+#include <stddef.h>
+
+namespace std {
+
+class string {
+ public:
+  static constexpr size_t npos = static_cast<size_t>(-1);
+  string() { clear(); }
+  string(const char* s) { assign(s, s ? length(s) : 0); }
+  string(const char* s, const size_t n) { assign(s, n); }
+  string(const string& other) { assign(other.data_, other.len_); }
+
+  string& operator=(const string& other) {
+    if (this != &other) assign(other.data_, other.len_);
+    return *this;
+  }
+  string& operator=(const char* s) {
+    assign(s, s ? length(s) : 0);
+    return *this;
+  }
+  string& operator+=(const char c) {
+    if (len_ + 1 < kCap) {
+      data_[len_++] = c;
+      data_[len_] = '\0';
+    }
+    return *this;
+  }
+  string& operator+=(const string& other) { return append(other.data_, other.len_); }
+  string& operator+=(const char* s) { return append(s, s ? length(s) : 0); }
+
+  string& append(const char* s, const size_t n) {
+    for (size_t i = 0; i < n && len_ + 1 < kCap; ++i) data_[len_++] = s[i];
+    data_[len_] = '\0';
+    return *this;
+  }
+  void push_back(const char c) { *this += c; }
+  void clear() {
+    len_ = 0;
+    data_[0] = '\0';
+  }
+  size_t size() const { return len_; }
+  bool empty() const { return len_ == 0; }
+  const char* data() const { return data_; }
+  const char* c_str() const { return data_; }
+  char& operator[](const size_t i) { return data_[i < len_ ? i : len_]; }
+  char operator[](const size_t i) const { return data_[i < len_ ? i : len_]; }
+
+  size_t find(const string& needle, const size_t from = 0) const {
+    return find(needle.data_, needle.len_, from);
+  }
+  size_t find(const char* needle, const size_t from = 0) const {
+    return find(needle, needle ? length(needle) : 0, from);
+  }
+  size_t find(const char needle, const size_t from = 0) const {
+    for (size_t i = from; i < len_; ++i) {
+      if (data_[i] == needle) return i;
+    }
+    return npos;
+  }
+  string substr(size_t pos, size_t count = npos) const {
+    if (pos > len_) pos = len_;
+    if (count > len_ - pos) count = len_ - pos;
+    return string(data_ + pos, count);
+  }
+  void resize(const size_t n, const char fill = '\0') {
+    if (n >= kCap) return;
+    while (len_ < n) data_[len_++] = fill;
+    if (n < len_) len_ = n;
+    data_[len_] = '\0';
+  }
+  string& replace(const size_t pos, const size_t count, const char* text, const size_t textLen) {
+    if (pos > len_) return *this;
+    const size_t remove = count > len_ - pos ? len_ - pos : count;
+    const size_t tail = len_ - pos - remove;
+    char copy[kCap];
+    for (size_t i = 0; i < tail && i < kCap; ++i) copy[i] = data_[pos + remove + i];
+    len_ = pos;
+    append(text, textLen);
+    append(copy, tail);
+    return *this;
+  }
+
+ private:
+  static constexpr size_t kCap = 4096;
+  static size_t length(const char* s) {
+    size_t n = 0;
+    while (s[n] != '\0') ++n;
+    return n;
+  }
+  void assign(const char* s, const size_t n) {
+    len_ = 0;
+    data_[0] = '\0';
+    if (s != nullptr) append(s, n);
+  }
+  size_t find(const char* needle, const size_t n, size_t from) const {
+    if (n == 0) return from <= len_ ? from : npos;
+    if (from > len_) return npos;
+    for (size_t i = from; i + n <= len_; ++i) {
+      size_t j = 0;
+      while (j < n && data_[i + j] == needle[j]) ++j;
+      if (j == n) return i;
+    }
+    return npos;
+  }
+  char data_[kCap] = {};
+  size_t len_ = 0;
+};
+
+inline string operator+(const string& a, const string& b) {
+  string out(a);
+  out += b;
+  return out;
+}
+inline string operator+(const string& a, const char* b) {
+  string out(a);
+  out += b;
+  return out;
+}
+inline string operator+(const char* a, const string& b) {
+  string out(a);
+  out += b;
+  return out;
+}
+
+}  // namespace std
+
+#endif

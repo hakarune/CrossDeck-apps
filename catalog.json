@@ -434,6 +434,96 @@
       "sha256": "99e9f7b67ca23a2880d22b0acc160bf86a6dcc67a73cacbd4208e5e17e322c2b",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/hangman-1.0.0/hangman.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hangman"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.picross",
+      "title": "Picross",
+      "description": "Nonograms in four sizes: read the row and column clues and fill the grid to reveal the hidden picture. Mistakes are counted and progress is kept.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "puzzle"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 13912,
+      "sha256": "5a084acf886706b013ec0e1a22436cce3f4584543912b06d4d4ded426ca72036",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/picross-1.0.0/picross.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/picross"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.hex",
+      "title": "Hex",
+      "description": "Join your two edges of an 11 by 11 hexagon board before the device does. Play at three strengths, or two players passing the reader between them.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "board"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 19857,
+      "sha256": "9fb69ec1998062fbc7a8762d8018ca517d104b4f2d9814cdb4c6e1b61eea07cc",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/hex-1.0.0/hex.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hex"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.forehead",
+      "title": "Forehead",
+      "description": "Hold the device on your forehead and guess the word while everyone else shouts clues. Seventeen categories, four round lengths, and a deck that remembers what it dealt.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "party"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 26045,
+      "sha256": "b454936fc62e43da1f9e3cae03408e42be926548c1bf9854996e50f4a7c0f05b",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/forehead-1.0.0/forehead.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/forehead"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.wavelength",
+      "title": "Wavelength",
+      "description": "Guess where a clue sits on a spectrum between two words. Pass one reader around the table; three or more players share one score.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "party"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 15575,
+      "sha256": "6531610a42aa814005875692b0bb7e3579c441104da3454dd42c4400e56162a9",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/wavelength-1.0.0/wavelength.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/wavelength"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.wordle",
+      "title": "Wordle",
+      "description": "Six guesses for one five-letter word. Each guess marks the letters right place, wrong place or absent, with a keyboard, archive and daily word.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "word"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 16796,
+      "sha256": "8edf4b01f931eab3f6b963056b445ad9314b72ca1cbb00abdaec0b64e5f389ae",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/wordle-1.0.0/wordle.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/wordle"
     }
   ]
 }

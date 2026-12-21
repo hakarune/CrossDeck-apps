@@ -1,0 +1,10 @@
+{
+  "title": "Wavelength",
+  "description": "Guess where a clue sits on a spectrum between two words. Pass one reader around the table; three or more players share one score.",
+  "id": "io.github.hakarune.crossdeck.wavelength",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "party"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/wavelength",
+  "deck": {"min_runtime": "1.0"}
+}

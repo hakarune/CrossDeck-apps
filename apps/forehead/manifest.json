@@ -1,0 +1,10 @@
+{
+  "title": "Forehead",
+  "description": "Hold the device on your forehead and guess the word while everyone else shouts clues. Seventeen categories, four round lengths, and a deck that remembers what it dealt.",
+  "id": "io.github.hakarune.crossdeck.forehead",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "party"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/forehead",
+  "deck": {"min_runtime": "1.0"}
+}
