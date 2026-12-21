@@ -1,0 +1,831 @@
+clear
+text_box 0,12 480x28 "CHECKERS" font=title align=centre lines=1 flags=0
+fill_round 24,303 432x48 light-grey radius=12 corners=15
+stroke 24,303 432x48 black width=3 radius=12 corners=15
+text_box 24,303 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,365 432x48 black width=2 radius=12 corners=15
+text_box 24,365 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,427 432x48 black width=2 radius=12 corners=15
+text_box 24,427 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,489 432x48 black width=2 radius=12 corners=15
+text_box 24,489 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "CHECKERS" font=title align=centre lines=1 flags=0
+stroke 24,303 432x48 black width=2 radius=12 corners=15
+text_box 24,303 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+fill_round 24,365 432x48 light-grey radius=12 corners=15
+stroke 24,365 432x48 black width=3 radius=12 corners=15
+text_box 24,365 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,427 432x48 black width=2 radius=12 corners=15
+text_box 24,427 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,489 432x48 black width=2 radius=12 corners=15
+text_box 24,489 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "CHECKERS" font=title align=centre lines=1 flags=0
+text_box 0,48 480x44 "WHITE TO MOVE" font=body align=centre lines=2 flags=0
+fill 66,100 58x58 light-grey
+fill_round 73,107 44x44 black radius=22 corners=15
+stroke 73,107 44x44 black width=2 radius=22 corners=15
+fill 182,100 58x58 light-grey
+fill_round 189,107 44x44 black radius=22 corners=15
+stroke 189,107 44x44 black width=2 radius=22 corners=15
+fill 298,100 58x58 light-grey
+fill_round 305,107 44x44 black radius=22 corners=15
+stroke 305,107 44x44 black width=2 radius=22 corners=15
+fill 414,100 58x58 light-grey
+fill_round 421,107 44x44 black radius=22 corners=15
+stroke 421,107 44x44 black width=2 radius=22 corners=15
+fill 8,158 58x58 light-grey
+fill_round 15,165 44x44 black radius=22 corners=15
+stroke 15,165 44x44 black width=2 radius=22 corners=15
+fill 124,158 58x58 light-grey
+fill_round 131,165 44x44 black radius=22 corners=15
+stroke 131,165 44x44 black width=2 radius=22 corners=15
+fill 240,158 58x58 light-grey
+fill_round 247,165 44x44 black radius=22 corners=15
+stroke 247,165 44x44 black width=2 radius=22 corners=15
+fill 356,158 58x58 light-grey
+fill_round 363,165 44x44 black radius=22 corners=15
+stroke 363,165 44x44 black width=2 radius=22 corners=15
+fill 66,216 58x58 light-grey
+fill_round 73,223 44x44 black radius=22 corners=15
+stroke 73,223 44x44 black width=2 radius=22 corners=15
+fill 182,216 58x58 light-grey
+fill_round 189,223 44x44 black radius=22 corners=15
+stroke 189,223 44x44 black width=2 radius=22 corners=15
+fill 298,216 58x58 light-grey
+fill_round 305,223 44x44 black radius=22 corners=15
+stroke 305,223 44x44 black width=2 radius=22 corners=15
+fill 414,216 58x58 light-grey
+fill_round 421,223 44x44 black radius=22 corners=15
+stroke 421,223 44x44 black width=2 radius=22 corners=15
+fill 8,274 58x58 light-grey
+fill 124,274 58x58 light-grey
+fill 240,274 58x58 light-grey
+fill 356,274 58x58 light-grey
+fill 66,332 58x58 light-grey
+fill 182,332 58x58 light-grey
+fill 298,332 58x58 light-grey
+fill 414,332 58x58 light-grey
+fill 8,390 58x58 light-grey
+fill_round 15,397 44x44 white radius=22 corners=15
+stroke 15,397 44x44 black width=2 radius=22 corners=15
+fill 124,390 58x58 light-grey
+fill_round 131,397 44x44 white radius=22 corners=15
+stroke 131,397 44x44 black width=2 radius=22 corners=15
+fill 240,390 58x58 light-grey
+fill_round 247,397 44x44 white radius=22 corners=15
+stroke 247,397 44x44 black width=2 radius=22 corners=15
+fill 356,390 58x58 light-grey
+fill_round 363,397 44x44 white radius=22 corners=15
+stroke 363,397 44x44 black width=2 radius=22 corners=15
+fill 66,448 58x58 light-grey
+fill_round 73,455 44x44 white radius=22 corners=15
+stroke 73,455 44x44 black width=2 radius=22 corners=15
+fill 182,448 58x58 light-grey
+fill_round 189,455 44x44 white radius=22 corners=15
+stroke 189,455 44x44 black width=2 radius=22 corners=15
+fill 298,448 58x58 light-grey
+fill_round 305,455 44x44 white radius=22 corners=15
+stroke 305,455 44x44 black width=2 radius=22 corners=15
+fill 414,448 58x58 light-grey
+fill_round 421,455 44x44 white radius=22 corners=15
+stroke 421,455 44x44 black width=2 radius=22 corners=15
+fill 8,506 58x58 light-grey
+fill_round 15,513 44x44 white radius=22 corners=15
+stroke 15,513 44x44 black width=2 radius=22 corners=15
+fill 124,506 58x58 light-grey
+fill_round 131,513 44x44 white radius=22 corners=15
+stroke 131,513 44x44 black width=2 radius=22 corners=15
+fill 240,506 58x58 light-grey
+fill_round 247,513 44x44 white radius=22 corners=15
+stroke 247,513 44x44 black width=2 radius=22 corners=15
+fill 356,506 58x58 light-grey
+fill_round 363,513 44x44 white radius=22 corners=15
+stroke 363,513 44x44 black width=2 radius=22 corners=15
+stroke 8,100 464x464 black width=2 radius=0 corners=0
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "CHECKERS" font=title align=centre lines=1 flags=0
+text_box 0,48 480x44 "WHITE TO MOVE" font=body align=centre lines=2 flags=0
+fill 66,100 58x58 light-grey
+fill_round 73,107 44x44 black radius=22 corners=15
+stroke 73,107 44x44 black width=2 radius=22 corners=15
+fill 182,100 58x58 light-grey
+fill_round 189,107 44x44 black radius=22 corners=15
+stroke 189,107 44x44 black width=2 radius=22 corners=15
+fill 298,100 58x58 light-grey
+fill_round 305,107 44x44 black radius=22 corners=15
+stroke 305,107 44x44 black width=2 radius=22 corners=15
+fill 414,100 58x58 light-grey
+fill_round 421,107 44x44 black radius=22 corners=15
+stroke 421,107 44x44 black width=2 radius=22 corners=15
+fill 8,158 58x58 light-grey
+fill_round 15,165 44x44 black radius=22 corners=15
+stroke 15,165 44x44 black width=2 radius=22 corners=15
+fill 124,158 58x58 light-grey
+fill_round 131,165 44x44 black radius=22 corners=15
+stroke 131,165 44x44 black width=2 radius=22 corners=15
+fill 240,158 58x58 light-grey
+fill_round 247,165 44x44 black radius=22 corners=15
+stroke 247,165 44x44 black width=2 radius=22 corners=15
+fill 356,158 58x58 light-grey
+fill_round 363,165 44x44 black radius=22 corners=15
+stroke 363,165 44x44 black width=2 radius=22 corners=15
+fill 66,216 58x58 light-grey
+fill_round 73,223 44x44 black radius=22 corners=15
+stroke 73,223 44x44 black width=2 radius=22 corners=15
+fill 182,216 58x58 light-grey
+fill_round 189,223 44x44 black radius=22 corners=15
+stroke 189,223 44x44 black width=2 radius=22 corners=15
+fill 298,216 58x58 light-grey
+fill_round 305,223 44x44 black radius=22 corners=15
+stroke 305,223 44x44 black width=2 radius=22 corners=15
+fill 414,216 58x58 light-grey
+fill_round 421,223 44x44 black radius=22 corners=15
+stroke 421,223 44x44 black width=2 radius=22 corners=15
+fill 8,274 58x58 light-grey
+fill 124,274 58x58 light-grey
+fill 240,274 58x58 light-grey
+fill 356,274 58x58 light-grey
+fill 66,332 58x58 light-grey
+fill 182,332 58x58 light-grey
+fill 298,332 58x58 light-grey
+fill 414,332 58x58 light-grey
+fill 8,390 58x58 light-grey
+fill_round 15,397 44x44 white radius=22 corners=15
+stroke 15,397 44x44 black width=2 radius=22 corners=15
+stroke 9,391 56x56 black width=4 radius=0 corners=0
+fill 124,390 58x58 light-grey
+fill_round 131,397 44x44 white radius=22 corners=15
+stroke 131,397 44x44 black width=2 radius=22 corners=15
+fill 240,390 58x58 light-grey
+fill_round 247,397 44x44 white radius=22 corners=15
+stroke 247,397 44x44 black width=2 radius=22 corners=15
+fill 356,390 58x58 light-grey
+fill_round 363,397 44x44 white radius=22 corners=15
+stroke 363,397 44x44 black width=2 radius=22 corners=15
+fill 66,448 58x58 light-grey
+fill_round 73,455 44x44 white radius=22 corners=15
+stroke 73,455 44x44 black width=2 radius=22 corners=15
+fill 182,448 58x58 light-grey
+fill_round 189,455 44x44 white radius=22 corners=15
+stroke 189,455 44x44 black width=2 radius=22 corners=15
+fill 298,448 58x58 light-grey
+fill_round 305,455 44x44 white radius=22 corners=15
+stroke 305,455 44x44 black width=2 radius=22 corners=15
+fill 414,448 58x58 light-grey
+fill_round 421,455 44x44 white radius=22 corners=15
+stroke 421,455 44x44 black width=2 radius=22 corners=15
+fill 8,506 58x58 light-grey
+fill_round 15,513 44x44 white radius=22 corners=15
+stroke 15,513 44x44 black width=2 radius=22 corners=15
+fill 124,506 58x58 light-grey
+fill_round 131,513 44x44 white radius=22 corners=15
+stroke 131,513 44x44 black width=2 radius=22 corners=15
+fill 240,506 58x58 light-grey
+fill_round 247,513 44x44 white radius=22 corners=15
+stroke 247,513 44x44 black width=2 radius=22 corners=15
+fill 356,506 58x58 light-grey
+fill_round 363,513 44x44 white radius=22 corners=15
+stroke 363,513 44x44 black width=2 radius=22 corners=15
+fill_round 88,354 14x14 black radius=7 corners=15
+stroke 8,100 464x464 black width=2 radius=0 corners=0
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "CHECKERS" font=title align=centre lines=1 flags=0
+text_box 0,48 480x44 "BLACK TO MOVE" font=body align=centre lines=2 flags=0
+fill 66,100 58x58 light-grey
+fill_round 73,107 44x44 black radius=22 corners=15
+stroke 73,107 44x44 black width=2 radius=22 corners=15
+fill 182,100 58x58 light-grey
+fill_round 189,107 44x44 black radius=22 corners=15
+stroke 189,107 44x44 black width=2 radius=22 corners=15
+fill 298,100 58x58 light-grey
+fill_round 305,107 44x44 black radius=22 corners=15
+stroke 305,107 44x44 black width=2 radius=22 corners=15
+fill 414,100 58x58 light-grey
+fill_round 421,107 44x44 black radius=22 corners=15
+stroke 421,107 44x44 black width=2 radius=22 corners=15
+fill 8,158 58x58 light-grey
+fill_round 15,165 44x44 black radius=22 corners=15
+stroke 15,165 44x44 black width=2 radius=22 corners=15
+fill 124,158 58x58 light-grey
+fill_round 131,165 44x44 black radius=22 corners=15
+stroke 131,165 44x44 black width=2 radius=22 corners=15
+fill 240,158 58x58 light-grey
+fill_round 247,165 44x44 black radius=22 corners=15
+stroke 247,165 44x44 black width=2 radius=22 corners=15
+fill 356,158 58x58 light-grey
+fill_round 363,165 44x44 black radius=22 corners=15
+stroke 363,165 44x44 black width=2 radius=22 corners=15
+fill 66,216 58x58 light-grey
+fill_round 73,223 44x44 black radius=22 corners=15
+stroke 73,223 44x44 black width=2 radius=22 corners=15
+fill 182,216 58x58 light-grey
+fill_round 189,223 44x44 black radius=22 corners=15
+stroke 189,223 44x44 black width=2 radius=22 corners=15
+fill 298,216 58x58 light-grey
+fill_round 305,223 44x44 black radius=22 corners=15
+stroke 305,223 44x44 black width=2 radius=22 corners=15
+fill 414,216 58x58 light-grey
+fill_round 421,223 44x44 black radius=22 corners=15
+stroke 421,223 44x44 black width=2 radius=22 corners=15
+fill 8,274 58x58 light-grey
+fill 124,274 58x58 light-grey
+fill 240,274 58x58 light-grey
+fill 356,274 58x58 light-grey
+fill 66,332 58x58 light-grey
+stroke 68,334 54x54 dark-grey width=2 radius=0 corners=0
+fill_round 73,339 44x44 white radius=22 corners=15
+stroke 73,339 44x44 black width=2 radius=22 corners=15
+fill 182,332 58x58 light-grey
+fill 298,332 58x58 light-grey
+fill 414,332 58x58 light-grey
+fill 8,390 58x58 light-grey
+stroke 10,392 54x54 dark-grey width=2 radius=0 corners=0
+fill 124,390 58x58 light-grey
+fill_round 131,397 44x44 white radius=22 corners=15
+stroke 131,397 44x44 black width=2 radius=22 corners=15
+fill 240,390 58x58 light-grey
+fill_round 247,397 44x44 white radius=22 corners=15
+stroke 247,397 44x44 black width=2 radius=22 corners=15
+fill 356,390 58x58 light-grey
+fill_round 363,397 44x44 white radius=22 corners=15
+stroke 363,397 44x44 black width=2 radius=22 corners=15
+fill 66,448 58x58 light-grey
+fill_round 73,455 44x44 white radius=22 corners=15
+stroke 73,455 44x44 black width=2 radius=22 corners=15
+fill 182,448 58x58 light-grey
+fill_round 189,455 44x44 white radius=22 corners=15
+stroke 189,455 44x44 black width=2 radius=22 corners=15
+fill 298,448 58x58 light-grey
+fill_round 305,455 44x44 white radius=22 corners=15
+stroke 305,455 44x44 black width=2 radius=22 corners=15
+fill 414,448 58x58 light-grey
+fill_round 421,455 44x44 white radius=22 corners=15
+stroke 421,455 44x44 black width=2 radius=22 corners=15
+fill 8,506 58x58 light-grey
+fill_round 15,513 44x44 white radius=22 corners=15
+stroke 15,513 44x44 black width=2 radius=22 corners=15
+fill 124,506 58x58 light-grey
+fill_round 131,513 44x44 white radius=22 corners=15
+stroke 131,513 44x44 black width=2 radius=22 corners=15
+fill 240,506 58x58 light-grey
+fill_round 247,513 44x44 white radius=22 corners=15
+stroke 247,513 44x44 black width=2 radius=22 corners=15
+fill 356,506 58x58 light-grey
+fill_round 363,513 44x44 white radius=22 corners=15
+stroke 363,513 44x44 black width=2 radius=22 corners=15
+stroke 8,100 464x464 black width=2 radius=0 corners=0
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "CHECKERS" font=title align=centre lines=1 flags=0
+text_box 0,48 480x44 "BLACK TO MOVE" font=body align=centre lines=2 flags=0
+fill 66,100 58x58 light-grey
+fill_round 73,107 44x44 black radius=22 corners=15
+stroke 73,107 44x44 black width=2 radius=22 corners=15
+fill 182,100 58x58 light-grey
+fill_round 189,107 44x44 black radius=22 corners=15
+stroke 189,107 44x44 black width=2 radius=22 corners=15
+fill 298,100 58x58 light-grey
+fill_round 305,107 44x44 black radius=22 corners=15
+stroke 305,107 44x44 black width=2 radius=22 corners=15
+fill 414,100 58x58 light-grey
+fill_round 421,107 44x44 black radius=22 corners=15
+stroke 421,107 44x44 black width=2 radius=22 corners=15
+fill 8,158 58x58 light-grey
+fill_round 15,165 44x44 black radius=22 corners=15
+stroke 15,165 44x44 black width=2 radius=22 corners=15
+fill 124,158 58x58 light-grey
+fill_round 131,165 44x44 black radius=22 corners=15
+stroke 131,165 44x44 black width=2 radius=22 corners=15
+fill 240,158 58x58 light-grey
+fill_round 247,165 44x44 black radius=22 corners=15
+stroke 247,165 44x44 black width=2 radius=22 corners=15
+fill 356,158 58x58 light-grey
+fill_round 363,165 44x44 black radius=22 corners=15
+stroke 363,165 44x44 black width=2 radius=22 corners=15
+fill 66,216 58x58 light-grey
+fill_round 73,223 44x44 black radius=22 corners=15
+stroke 73,223 44x44 black width=2 radius=22 corners=15
+stroke 67,217 56x56 black width=4 radius=0 corners=0
+fill 182,216 58x58 light-grey
+fill_round 189,223 44x44 black radius=22 corners=15
+stroke 189,223 44x44 black width=2 radius=22 corners=15
+fill 298,216 58x58 light-grey
+fill_round 305,223 44x44 black radius=22 corners=15
+stroke 305,223 44x44 black width=2 radius=22 corners=15
+fill 414,216 58x58 light-grey
+fill_round 421,223 44x44 black radius=22 corners=15
+stroke 421,223 44x44 black width=2 radius=22 corners=15
+fill 8,274 58x58 light-grey
+fill 124,274 58x58 light-grey
+fill 240,274 58x58 light-grey
+fill 356,274 58x58 light-grey
+fill 66,332 58x58 light-grey
+stroke 68,334 54x54 dark-grey width=2 radius=0 corners=0
+fill_round 73,339 44x44 white radius=22 corners=15
+stroke 73,339 44x44 black width=2 radius=22 corners=15
+fill 182,332 58x58 light-grey
+fill 298,332 58x58 light-grey
+fill 414,332 58x58 light-grey
+fill 8,390 58x58 light-grey
+stroke 10,392 54x54 dark-grey width=2 radius=0 corners=0
+fill 124,390 58x58 light-grey
+fill_round 131,397 44x44 white radius=22 corners=15
+stroke 131,397 44x44 black width=2 radius=22 corners=15
+fill 240,390 58x58 light-grey
+fill_round 247,397 44x44 white radius=22 corners=15
+stroke 247,397 44x44 black width=2 radius=22 corners=15
+fill 356,390 58x58 light-grey
+fill_round 363,397 44x44 white radius=22 corners=15
+stroke 363,397 44x44 black width=2 radius=22 corners=15
+fill 66,448 58x58 light-grey
+fill_round 73,455 44x44 white radius=22 corners=15
+stroke 73,455 44x44 black width=2 radius=22 corners=15
+fill 182,448 58x58 light-grey
+fill_round 189,455 44x44 white radius=22 corners=15
+stroke 189,455 44x44 black width=2 radius=22 corners=15
+fill 298,448 58x58 light-grey
+fill_round 305,455 44x44 white radius=22 corners=15
+stroke 305,455 44x44 black width=2 radius=22 corners=15
+fill 414,448 58x58 light-grey
+fill_round 421,455 44x44 white radius=22 corners=15
+stroke 421,455 44x44 black width=2 radius=22 corners=15
+fill 8,506 58x58 light-grey
+fill_round 15,513 44x44 white radius=22 corners=15
+stroke 15,513 44x44 black width=2 radius=22 corners=15
+fill 124,506 58x58 light-grey
+fill_round 131,513 44x44 white radius=22 corners=15
+stroke 131,513 44x44 black width=2 radius=22 corners=15
+fill 240,506 58x58 light-grey
+fill_round 247,513 44x44 white radius=22 corners=15
+stroke 247,513 44x44 black width=2 radius=22 corners=15
+fill 356,506 58x58 light-grey
+fill_round 363,513 44x44 white radius=22 corners=15
+stroke 363,513 44x44 black width=2 radius=22 corners=15
+fill_round 30,296 14x14 black radius=7 corners=15
+fill_round 146,296 14x14 black radius=7 corners=15
+stroke 8,100 464x464 black width=2 radius=0 corners=0
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "CHECKERS" font=title align=centre lines=1 flags=0
+text_box 0,48 480x44 "WHITE TO MOVE" font=body align=centre lines=2 flags=0
+fill 66,100 58x58 light-grey
+fill_round 73,107 44x44 black radius=22 corners=15
+stroke 73,107 44x44 black width=2 radius=22 corners=15
+fill 182,100 58x58 light-grey
+fill_round 189,107 44x44 black radius=22 corners=15
+stroke 189,107 44x44 black width=2 radius=22 corners=15
+fill 298,100 58x58 light-grey
+fill_round 305,107 44x44 black radius=22 corners=15
+stroke 305,107 44x44 black width=2 radius=22 corners=15
+fill 414,100 58x58 light-grey
+fill_round 421,107 44x44 black radius=22 corners=15
+stroke 421,107 44x44 black width=2 radius=22 corners=15
+fill 8,158 58x58 light-grey
+fill_round 15,165 44x44 black radius=22 corners=15
+stroke 15,165 44x44 black width=2 radius=22 corners=15
+fill 124,158 58x58 light-grey
+fill_round 131,165 44x44 black radius=22 corners=15
+stroke 131,165 44x44 black width=2 radius=22 corners=15
+fill 240,158 58x58 light-grey
+fill_round 247,165 44x44 black radius=22 corners=15
+stroke 247,165 44x44 black width=2 radius=22 corners=15
+fill 356,158 58x58 light-grey
+fill_round 363,165 44x44 black radius=22 corners=15
+stroke 363,165 44x44 black width=2 radius=22 corners=15
+fill 66,216 58x58 light-grey
+stroke 68,218 54x54 dark-grey width=2 radius=0 corners=0
+fill 182,216 58x58 light-grey
+fill_round 189,223 44x44 black radius=22 corners=15
+stroke 189,223 44x44 black width=2 radius=22 corners=15
+fill 298,216 58x58 light-grey
+fill_round 305,223 44x44 black radius=22 corners=15
+stroke 305,223 44x44 black width=2 radius=22 corners=15
+fill 414,216 58x58 light-grey
+fill_round 421,223 44x44 black radius=22 corners=15
+stroke 421,223 44x44 black width=2 radius=22 corners=15
+fill 8,274 58x58 light-grey
+stroke 10,276 54x54 dark-grey width=2 radius=0 corners=0
+fill_round 15,281 44x44 black radius=22 corners=15
+stroke 15,281 44x44 black width=2 radius=22 corners=15
+fill 124,274 58x58 light-grey
+fill 240,274 58x58 light-grey
+fill 356,274 58x58 light-grey
+fill 66,332 58x58 light-grey
+fill_round 73,339 44x44 white radius=22 corners=15
+stroke 73,339 44x44 black width=2 radius=22 corners=15
+fill 182,332 58x58 light-grey
+fill 298,332 58x58 light-grey
+fill 414,332 58x58 light-grey
+fill 8,390 58x58 light-grey
+fill 124,390 58x58 light-grey
+fill_round 131,397 44x44 white radius=22 corners=15
+stroke 131,397 44x44 black width=2 radius=22 corners=15
+fill 240,390 58x58 light-grey
+fill_round 247,397 44x44 white radius=22 corners=15
+stroke 247,397 44x44 black width=2 radius=22 corners=15
+fill 356,390 58x58 light-grey
+fill_round 363,397 44x44 white radius=22 corners=15
+stroke 363,397 44x44 black width=2 radius=22 corners=15
+fill 66,448 58x58 light-grey
+fill_round 73,455 44x44 white radius=22 corners=15
+stroke 73,455 44x44 black width=2 radius=22 corners=15
+fill 182,448 58x58 light-grey
+fill_round 189,455 44x44 white radius=22 corners=15
+stroke 189,455 44x44 black width=2 radius=22 corners=15
+fill 298,448 58x58 light-grey
+fill_round 305,455 44x44 white radius=22 corners=15
+stroke 305,455 44x44 black width=2 radius=22 corners=15
+fill 414,448 58x58 light-grey
+fill_round 421,455 44x44 white radius=22 corners=15
+stroke 421,455 44x44 black width=2 radius=22 corners=15
+fill 8,506 58x58 light-grey
+fill_round 15,513 44x44 white radius=22 corners=15
+stroke 15,513 44x44 black width=2 radius=22 corners=15
+fill 124,506 58x58 light-grey
+fill_round 131,513 44x44 white radius=22 corners=15
+stroke 131,513 44x44 black width=2 radius=22 corners=15
+fill 240,506 58x58 light-grey
+fill_round 247,513 44x44 white radius=22 corners=15
+stroke 247,513 44x44 black width=2 radius=22 corners=15
+fill 356,506 58x58 light-grey
+fill_round 363,513 44x44 white radius=22 corners=15
+stroke 363,513 44x44 black width=2 radius=22 corners=15
+stroke 8,100 464x464 black width=2 radius=0 corners=0
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "CHECKERS" font=title align=centre lines=1 flags=0
+text_box 0,48 480x44 "WHITE TO MOVE" font=body align=centre lines=2 flags=0
+fill 66,100 58x58 light-grey
+fill_round 73,107 44x44 black radius=22 corners=15
+stroke 73,107 44x44 black width=2 radius=22 corners=15
+fill 182,100 58x58 light-grey
+fill_round 189,107 44x44 black radius=22 corners=15
+stroke 189,107 44x44 black width=2 radius=22 corners=15
+fill 298,100 58x58 light-grey
+fill_round 305,107 44x44 black radius=22 corners=15
+stroke 305,107 44x44 black width=2 radius=22 corners=15
+fill 414,100 58x58 light-grey
+fill_round 421,107 44x44 black radius=22 corners=15
+stroke 421,107 44x44 black width=2 radius=22 corners=15
+fill 8,158 58x58 light-grey
+fill_round 15,165 44x44 black radius=22 corners=15
+stroke 15,165 44x44 black width=2 radius=22 corners=15
+fill 124,158 58x58 light-grey
+fill_round 131,165 44x44 black radius=22 corners=15
+stroke 131,165 44x44 black width=2 radius=22 corners=15
+fill 240,158 58x58 light-grey
+fill_round 247,165 44x44 black radius=22 corners=15
+stroke 247,165 44x44 black width=2 radius=22 corners=15
+fill 356,158 58x58 light-grey
+fill_round 363,165 44x44 black radius=22 corners=15
+stroke 363,165 44x44 black width=2 radius=22 corners=15
+fill 66,216 58x58 light-grey
+stroke 68,218 54x54 dark-grey width=2 radius=0 corners=0
+fill 182,216 58x58 light-grey
+fill_round 189,223 44x44 black radius=22 corners=15
+stroke 189,223 44x44 black width=2 radius=22 corners=15
+fill 298,216 58x58 light-grey
+fill_round 305,223 44x44 black radius=22 corners=15
+stroke 305,223 44x44 black width=2 radius=22 corners=15
+fill 414,216 58x58 light-grey
+fill_round 421,223 44x44 black radius=22 corners=15
+stroke 421,223 44x44 black width=2 radius=22 corners=15
+fill 8,274 58x58 light-grey
+stroke 10,276 54x54 dark-grey width=2 radius=0 corners=0
+fill_round 15,281 44x44 black radius=22 corners=15
+stroke 15,281 44x44 black width=2 radius=22 corners=15
+fill 124,274 58x58 light-grey
+fill 240,274 58x58 light-grey
+fill 356,274 58x58 light-grey
+fill 66,332 58x58 light-grey
+fill_round 73,339 44x44 white radius=22 corners=15
+stroke 73,339 44x44 black width=2 radius=22 corners=15
+fill 182,332 58x58 light-grey
+fill 298,332 58x58 light-grey
+fill 414,332 58x58 light-grey
+fill 8,390 58x58 light-grey
+fill 124,390 58x58 light-grey
+fill_round 131,397 44x44 white radius=22 corners=15
+stroke 131,397 44x44 black width=2 radius=22 corners=15
+fill 240,390 58x58 light-grey
+fill_round 247,397 44x44 white radius=22 corners=15
+stroke 247,397 44x44 black width=2 radius=22 corners=15
+fill 356,390 58x58 light-grey
+fill_round 363,397 44x44 white radius=22 corners=15
+stroke 363,397 44x44 black width=2 radius=22 corners=15
+fill 66,448 58x58 light-grey
+fill_round 73,455 44x44 white radius=22 corners=15
+stroke 73,455 44x44 black width=2 radius=22 corners=15
+fill 182,448 58x58 light-grey
+fill_round 189,455 44x44 white radius=22 corners=15
+stroke 189,455 44x44 black width=2 radius=22 corners=15
+fill 298,448 58x58 light-grey
+fill_round 305,455 44x44 white radius=22 corners=15
+stroke 305,455 44x44 black width=2 radius=22 corners=15
+fill 414,448 58x58 light-grey
+fill_round 421,455 44x44 white radius=22 corners=15
+stroke 421,455 44x44 black width=2 radius=22 corners=15
+fill 8,506 58x58 light-grey
+fill_round 15,513 44x44 white radius=22 corners=15
+stroke 15,513 44x44 black width=2 radius=22 corners=15
+fill 124,506 58x58 light-grey
+fill_round 131,513 44x44 white radius=22 corners=15
+stroke 131,513 44x44 black width=2 radius=22 corners=15
+fill 240,506 58x58 light-grey
+fill_round 247,513 44x44 white radius=22 corners=15
+stroke 247,513 44x44 black width=2 radius=22 corners=15
+fill 356,506 58x58 light-grey
+fill_round 363,513 44x44 white radius=22 corners=15
+stroke 363,513 44x44 black width=2 radius=22 corners=15
+stroke 8,100 464x464 black width=2 radius=0 corners=0
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "CHECKERS" font=title align=centre lines=1 flags=0
+text_box 0,48 480x44 "WHITE TO MOVE" font=body align=centre lines=2 flags=0
+fill 66,100 58x58 light-grey
+fill_round 73,107 44x44 black radius=22 corners=15
+stroke 73,107 44x44 black width=2 radius=22 corners=15
+fill 182,100 58x58 light-grey
+fill_round 189,107 44x44 black radius=22 corners=15
+stroke 189,107 44x44 black width=2 radius=22 corners=15
+fill 298,100 58x58 light-grey
+fill_round 305,107 44x44 black radius=22 corners=15
+stroke 305,107 44x44 black width=2 radius=22 corners=15
+fill 414,100 58x58 light-grey
+fill_round 421,107 44x44 black radius=22 corners=15
+stroke 421,107 44x44 black width=2 radius=22 corners=15
+fill 8,158 58x58 light-grey
+fill_round 15,165 44x44 black radius=22 corners=15
+stroke 15,165 44x44 black width=2 radius=22 corners=15
+fill 124,158 58x58 light-grey
+fill_round 131,165 44x44 black radius=22 corners=15
+stroke 131,165 44x44 black width=2 radius=22 corners=15
+fill 240,158 58x58 light-grey
+fill_round 247,165 44x44 black radius=22 corners=15
+stroke 247,165 44x44 black width=2 radius=22 corners=15
+fill 356,158 58x58 light-grey
+fill_round 363,165 44x44 black radius=22 corners=15
+stroke 363,165 44x44 black width=2 radius=22 corners=15
+fill 66,216 58x58 light-grey
+stroke 68,218 54x54 dark-grey width=2 radius=0 corners=0
+fill 182,216 58x58 light-grey
+fill_round 189,223 44x44 black radius=22 corners=15
+stroke 189,223 44x44 black width=2 radius=22 corners=15
+fill 298,216 58x58 light-grey
+fill_round 305,223 44x44 black radius=22 corners=15
+stroke 305,223 44x44 black width=2 radius=22 corners=15
+fill 414,216 58x58 light-grey
+fill_round 421,223 44x44 black radius=22 corners=15
+stroke 421,223 44x44 black width=2 radius=22 corners=15
+fill 8,274 58x58 light-grey
+stroke 10,276 54x54 dark-grey width=2 radius=0 corners=0
+fill_round 15,281 44x44 black radius=22 corners=15
+stroke 15,281 44x44 black width=2 radius=22 corners=15
+fill 124,274 58x58 light-grey
+fill 240,274 58x58 light-grey
+fill 356,274 58x58 light-grey
+fill 66,332 58x58 light-grey
+fill_round 73,339 44x44 white radius=22 corners=15
+stroke 73,339 44x44 black width=2 radius=22 corners=15
+fill 182,332 58x58 light-grey
+fill 298,332 58x58 light-grey
+fill 414,332 58x58 light-grey
+fill 8,390 58x58 light-grey
+fill 124,390 58x58 light-grey
+fill_round 131,397 44x44 white radius=22 corners=15
+stroke 131,397 44x44 black width=2 radius=22 corners=15
+fill 240,390 58x58 light-grey
+fill_round 247,397 44x44 white radius=22 corners=15
+stroke 247,397 44x44 black width=2 radius=22 corners=15
+fill 356,390 58x58 light-grey
+fill_round 363,397 44x44 white radius=22 corners=15
+stroke 363,397 44x44 black width=2 radius=22 corners=15
+fill 66,448 58x58 light-grey
+fill_round 73,455 44x44 white radius=22 corners=15
+stroke 73,455 44x44 black width=2 radius=22 corners=15
+fill 182,448 58x58 light-grey
+fill_round 189,455 44x44 white radius=22 corners=15
+stroke 189,455 44x44 black width=2 radius=22 corners=15
+fill 298,448 58x58 light-grey
+fill_round 305,455 44x44 white radius=22 corners=15
+stroke 305,455 44x44 black width=2 radius=22 corners=15
+fill 414,448 58x58 light-grey
+fill_round 421,455 44x44 white radius=22 corners=15
+stroke 421,455 44x44 black width=2 radius=22 corners=15
+fill 8,506 58x58 light-grey
+fill_round 15,513 44x44 white radius=22 corners=15
+stroke 15,513 44x44 black width=2 radius=22 corners=15
+fill 124,506 58x58 light-grey
+fill_round 131,513 44x44 white radius=22 corners=15
+stroke 131,513 44x44 black width=2 radius=22 corners=15
+fill 240,506 58x58 light-grey
+fill_round 247,513 44x44 white radius=22 corners=15
+stroke 247,513 44x44 black width=2 radius=22 corners=15
+fill 356,506 58x58 light-grey
+fill_round 363,513 44x44 white radius=22 corners=15
+stroke 363,513 44x44 black width=2 radius=22 corners=15
+stroke 8,100 464x464 black width=2 radius=0 corners=0
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "CHECKERS" font=title align=centre lines=1 flags=0
+text_box 0,48 480x44 "WHITE TO MOVE" font=body align=centre lines=2 flags=0
+fill 66,100 58x58 light-grey
+fill_round 73,107 44x44 black radius=22 corners=15
+stroke 73,107 44x44 black width=2 radius=22 corners=15
+fill 182,100 58x58 light-grey
+fill_round 189,107 44x44 black radius=22 corners=15
+stroke 189,107 44x44 black width=2 radius=22 corners=15
+fill 298,100 58x58 light-grey
+fill_round 305,107 44x44 black radius=22 corners=15
+stroke 305,107 44x44 black width=2 radius=22 corners=15
+fill 414,100 58x58 light-grey
+fill_round 421,107 44x44 black radius=22 corners=15
+stroke 421,107 44x44 black width=2 radius=22 corners=15
+fill 8,158 58x58 light-grey
+fill_round 15,165 44x44 black radius=22 corners=15
+stroke 15,165 44x44 black width=2 radius=22 corners=15
+fill 124,158 58x58 light-grey
+fill_round 131,165 44x44 black radius=22 corners=15
+stroke 131,165 44x44 black width=2 radius=22 corners=15
+fill 240,158 58x58 light-grey
+fill_round 247,165 44x44 black radius=22 corners=15
+stroke 247,165 44x44 black width=2 radius=22 corners=15
+fill 356,158 58x58 light-grey
+fill_round 363,165 44x44 black radius=22 corners=15
+stroke 363,165 44x44 black width=2 radius=22 corners=15
+fill 66,216 58x58 light-grey
+stroke 68,218 54x54 dark-grey width=2 radius=0 corners=0
+fill 182,216 58x58 light-grey
+fill_round 189,223 44x44 black radius=22 corners=15
+stroke 189,223 44x44 black width=2 radius=22 corners=15
+fill 298,216 58x58 light-grey
+fill_round 305,223 44x44 black radius=22 corners=15
+stroke 305,223 44x44 black width=2 radius=22 corners=15
+fill 414,216 58x58 light-grey
+fill_round 421,223 44x44 black radius=22 corners=15
+stroke 421,223 44x44 black width=2 radius=22 corners=15
+fill 8,274 58x58 light-grey
+stroke 10,276 54x54 dark-grey width=2 radius=0 corners=0
+fill_round 15,281 44x44 black radius=22 corners=15
+stroke 15,281 44x44 black width=2 radius=22 corners=15
+fill 124,274 58x58 light-grey
+fill 240,274 58x58 light-grey
+fill 356,274 58x58 light-grey
+fill 66,332 58x58 light-grey
+fill_round 73,339 44x44 white radius=22 corners=15
+stroke 73,339 44x44 black width=2 radius=22 corners=15
+fill 182,332 58x58 light-grey
+fill 298,332 58x58 light-grey
+fill 414,332 58x58 light-grey
+fill 8,390 58x58 light-grey
+fill 124,390 58x58 light-grey
+fill_round 131,397 44x44 white radius=22 corners=15
+stroke 131,397 44x44 black width=2 radius=22 corners=15
+fill 240,390 58x58 light-grey
+fill_round 247,397 44x44 white radius=22 corners=15
+stroke 247,397 44x44 black width=2 radius=22 corners=15
+fill 356,390 58x58 light-grey
+fill_round 363,397 44x44 white radius=22 corners=15
+stroke 363,397 44x44 black width=2 radius=22 corners=15
+fill 66,448 58x58 light-grey
+fill_round 73,455 44x44 white radius=22 corners=15
+stroke 73,455 44x44 black width=2 radius=22 corners=15
+fill 182,448 58x58 light-grey
+fill_round 189,455 44x44 white radius=22 corners=15
+stroke 189,455 44x44 black width=2 radius=22 corners=15
+fill 298,448 58x58 light-grey
+fill_round 305,455 44x44 white radius=22 corners=15
+stroke 305,455 44x44 black width=2 radius=22 corners=15
+fill 414,448 58x58 light-grey
+fill_round 421,455 44x44 white radius=22 corners=15
+stroke 421,455 44x44 black width=2 radius=22 corners=15
+fill 8,506 58x58 light-grey
+fill_round 15,513 44x44 white radius=22 corners=15
+stroke 15,513 44x44 black width=2 radius=22 corners=15
+fill 124,506 58x58 light-grey
+fill_round 131,513 44x44 white radius=22 corners=15
+stroke 131,513 44x44 black width=2 radius=22 corners=15
+fill 240,506 58x58 light-grey
+fill_round 247,513 44x44 white radius=22 corners=15
+stroke 247,513 44x44 black width=2 radius=22 corners=15
+fill 356,506 58x58 light-grey
+fill_round 363,513 44x44 white radius=22 corners=15
+stroke 363,513 44x44 black width=2 radius=22 corners=15
+stroke 8,100 464x464 black width=2 radius=0 corners=0
+button_hints "Menu\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,12 480x28 "CHECKERS" font=title align=centre lines=1 flags=0
+stroke 24,272 432x48 black width=2 radius=12 corners=15
+text_box 24,272 432x48 "CONTINUE" font=body align=centre lines=1 flags=1
+fill_round 24,334 432x48 light-grey radius=12 corners=15
+stroke 24,334 432x48 black width=3 radius=12 corners=15
+text_box 24,334 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,396 432x48 black width=2 radius=12 corners=15
+text_box 24,396 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,458 432x48 black width=2 radius=12 corners=15
+text_box 24,458 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,520 432x48 black width=2 radius=12 corners=15
+text_box 24,520 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "CHECKERS" font=title align=centre lines=1 flags=0
+stroke 24,272 432x48 black width=2 radius=12 corners=15
+text_box 24,272 432x48 "CONTINUE" font=body align=centre lines=1 flags=1
+stroke 24,334 432x48 black width=2 radius=12 corners=15
+text_box 24,334 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+fill_round 24,396 432x48 light-grey radius=12 corners=15
+stroke 24,396 432x48 black width=3 radius=12 corners=15
+text_box 24,396 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,458 432x48 black width=2 radius=12 corners=15
+text_box 24,458 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,520 432x48 black width=2 radius=12 corners=15
+text_box 24,520 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "CHECKERS" font=title align=centre lines=1 flags=0
+stroke 24,272 432x48 black width=2 radius=12 corners=15
+text_box 24,272 432x48 "CONTINUE" font=body align=centre lines=1 flags=1
+stroke 24,334 432x48 black width=2 radius=12 corners=15
+text_box 24,334 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,396 432x48 black width=2 radius=12 corners=15
+text_box 24,396 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+fill_round 24,458 432x48 light-grey radius=12 corners=15
+stroke 24,458 432x48 black width=3 radius=12 corners=15
+text_box 24,458 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,520 432x48 black width=2 radius=12 corners=15
+text_box 24,520 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "CHECKERS" font=title align=centre lines=1 flags=0
+stroke 24,272 432x48 black width=2 radius=12 corners=15
+text_box 24,272 432x48 "CONTINUE" font=body align=centre lines=1 flags=1
+stroke 24,334 432x48 black width=2 radius=12 corners=15
+text_box 24,334 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,396 432x48 black width=2 radius=12 corners=15
+text_box 24,396 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,458 432x48 black width=2 radius=12 corners=15
+text_box 24,458 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+fill_round 24,520 432x48 light-grey radius=12 corners=15
+stroke 24,520 432x48 black width=3 radius=12 corners=15
+text_box 24,520 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+clear
+text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,68 432x664 "MEN STEP DIAGONALLY FORWARD. REACH THE FAR ROW AND A MAN IS CROWNED." font=body align=centre lines=12 flags=0
+text_box 0,742 480x40 "1 / 4" font=small align=centre lines=1 flags=0
+button_hints "Menu\nNext\nBack\nNext"
+refresh
+clear
+text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,68 432x664 "TAKING IS YOUR CHOICE. A CHAIN OF JUMPS IS ONE MOVE." font=body align=centre lines=12 flags=0
+text_box 0,742 480x40 "2 / 4" font=small align=centre lines=1 flags=0
+button_hints "Menu\nNext\nBack\nNext"
+refresh
+clear
+text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,68 432x664 "A CROWNED PIECE SLIDES ANY DISTANCE. NO MOVES LEFT MEANS YOU HAVE LOST. FORTY MOVES EACH WITH NOTHING TAKEN IS A DRAW." font=body align=centre lines=12 flags=0
+text_box 0,742 480x40 "3 / 4" font=small align=centre lines=1 flags=0
+button_hints "Menu\nNext\nBack\nNext"
+refresh
+clear
+text_box 0,12 480x28 "HOW TO PLAY" font=title align=centre lines=1 flags=0
+text_box 24,68 432x664 "TAP A PIECE, THEN WHERE IT GOES. WITH THE BUTTONS: THE ARROWS MOVE OVER THE BOARD, SELECT PICKS UP AND PUTS DOWN." font=body align=centre lines=12 flags=0
+text_box 0,742 480x40 "4 / 4" font=small align=centre lines=1 flags=0
+button_hints "Menu\nNext\nBack\nNext"
+refresh
+clear
+text_box 0,12 480x28 "CHECKERS" font=title align=centre lines=1 flags=0
+stroke 24,272 432x48 black width=2 radius=12 corners=15
+text_box 24,272 432x48 "CONTINUE" font=body align=centre lines=1 flags=1
+stroke 24,334 432x48 black width=2 radius=12 corners=15
+text_box 24,334 432x48 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,396 432x48 black width=2 radius=12 corners=15
+text_box 24,396 432x48 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,458 432x48 black width=2 radius=12 corners=15
+text_box 24,458 432x48 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+fill_round 24,520 432x48 light-grey radius=12 corners=15
+stroke 24,520 432x48 black width=3 radius=12 corners=15
+text_box 24,520 432x48 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+button_hints "Exit\nSelect\nUp\nDown"
+refresh
+exit 0
