@@ -26,8 +26,8 @@ Copyright the CrossRetro authors, also GPL-3.0-or-later.
   suit glyphs are Noto Sans Symbols 2, SIL Open Font License, `OFL.txt`).
 - `catalog.json`: an app store catalog in the format of
   `docs/crossdeck/app-store.md` in CrossDeck.
-- `docs/`: the GitHub Pages site (serve it from `main`, folder `/docs`): a
-  page per app and an index, written by `tools/make_pages.py` (`make pages`,
+- `docs/`: the GitHub Pages site, published by `.github/workflows/pages.yml`
+  on every push that changes it: a page per app and an index, written by `tools/make_pages.py` (`make pages`,
   also run by `make packages`). Style and icon from CrossRetro's pages.
 - `tools/render_trace.py`: draws a screen of desktop-runner output as a PNG,
   to check a layout by eye (needs Pillow).
