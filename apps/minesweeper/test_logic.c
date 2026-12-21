@@ -21,6 +21,10 @@ int main(void) {
   CHECK(g.revealed[first]);
   CHECK(g.revealed_count >= 1);
   CHECK(!ms_reveal(&g, first, 12345));
+  const int revealed_before = g.revealed_count;
+  ms_toggle_flag(&g, first);
+  CHECK(!g.flagged[first] && ms_flags(&g) == 0);
+  CHECK(g.revealed_count == revealed_before);
 
   /* Flag toggles only hidden cells and does not reveal. */
   int hidden = -1;
@@ -43,7 +47,7 @@ int main(void) {
   CHECK(g.state == MS_LOST);
   CHECK(!ms_reveal(&g, hidden, 12345));
 
-  /* Clearing every safe cell wins. */
+  /* Clearing every safe cell wins; mines stay unrevealed. */
   MsGame w;
   ms_start(&w);
   ms_plant(&w, 0, 99);
@@ -52,6 +56,32 @@ int main(void) {
     ms_reveal(&w, i, 99);
   }
   CHECK(w.state == MS_WON);
+  for (int i = 0; i < MS_CELLS; ++i) {
+    if (w.mine[i]) CHECK(!w.revealed[i]);
+  }
+
+  /* A wide open field floods in one go without overrunning the stack. */
+  MsGame big;
+  ms_start(&big);
+  for (int i = 0; i < MS_CELLS; ++i) {
+    big.mine[i] = i < MS_MINES ? 1 : 0;
+  }
+  big.planted = 1;
+  for (int i = 0; i < MS_CELLS; ++i) {
+    int cnt = 0;
+    for (int j = 0; j < MS_CELLS; ++j) {
+      if (!big.mine[j]) continue;
+      int rr = i / MS_COLS - j / MS_COLS;
+      int cc = i % MS_COLS - j % MS_COLS;
+      if (rr < 0) rr = -rr;
+      if (cc < 0) cc = -cc;
+      if (rr <= 1 && cc <= 1 && (rr != 0 || cc != 0)) ++cnt;
+    }
+    big.adjacent[i] = (uint8_t)cnt;
+  }
+  CHECK(ms_reveal(&big, MS_CELLS - 1, 1));
+  CHECK(big.state == MS_WON);
+  CHECK(big.revealed_count == MS_CELLS - MS_MINES);
 
   /* Two seeds give deterministic boards of the right shape. */
   MsGame a, b;

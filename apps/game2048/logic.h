@@ -59,7 +59,7 @@ static inline int g2048_slide_line(uint8_t line[4], uint32_t* score) {
   int merged = 0;
   for (int i = 0; i < 4; ++i) {
     if (line[i] == 0) continue;
-    if (n > 0 && !merged && out[n - 1] == line[i] && out[n - 1] < 255) {
+    if (n > 0 && !merged && out[n - 1] == line[i] && out[n - 1] < 30) {
       out[n - 1] = (uint8_t)(out[n - 1] + 1);
       *score += 1u << out[n - 1];
       changed = 1;
@@ -106,10 +106,11 @@ static inline int g2048_can_move(const G2048State* s) {
   for (int i = 0; i < G2048_CELLS; ++i) {
     if (s->cells[i] == 0) return 1;
   }
-  for (int r = 0; r < 3; ++r) {
-    for (int c = 0; c < 3; ++c) {
+  for (int r = 0; r < 4; ++r) {
+    for (int c = 0; c < 4; ++c) {
       const uint8_t v = s->cells[r * 4 + c];
-      if (v == s->cells[r * 4 + c + 1] || v == s->cells[(r + 1) * 4 + c]) return 1;
+      if (c < 3 && v == s->cells[r * 4 + c + 1]) return 1;
+      if (r < 3 && v == s->cells[(r + 1) * 4 + c]) return 1;
     }
   }
   return 0;

@@ -94,17 +94,22 @@ static inline void ms_plant(MsGame* g, int safe_cell, uint32_t seed) {
 static inline void ms_flood(MsGame* g, int start) {
   int stack[MS_CELLS];
   int top = 0;
+  /* Mark a cell when it is pushed, so each cell is queued once and the stack
+   * can never hold more than MS_CELLS entries. */
+  g->revealed[start] = 1;
+  g->revealed_count++;
   stack[top++] = start;
   while (top > 0) {
     const int cell = stack[--top];
-    if (g->revealed[cell] || g->flagged[cell] || g->mine[cell]) continue;
-    g->revealed[cell] = 1;
-    g->revealed_count++;
     if (g->adjacent[cell] != 0) continue;
     int nb[8];
     const int cnt = ms_neighbors(cell, nb);
     for (int i = 0; i < cnt; ++i) {
-      if (!g->revealed[nb[i]] && !g->flagged[nb[i]] && !g->mine[nb[i]]) stack[top++] = nb[i];
+      if (!g->revealed[nb[i]] && !g->flagged[nb[i]] && !g->mine[nb[i]]) {
+        g->revealed[nb[i]] = 1;
+        g->revealed_count++;
+        stack[top++] = nb[i];
+      }
     }
   }
 }

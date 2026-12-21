@@ -9,13 +9,19 @@ static int cursor_row = 4;
 static int cursor_col = 3;
 static uint32_t seed = 1;
 
+static int hint_band(void) {
+  DsnDevice dev;
+  if (dsn_device(&dev, (uint32_t)sizeof dev) > 0 && dev.hint_height > 0) return (int)dev.hint_height;
+  return 0;
+}
+
 static void layout(int* ox, int* oy, int* cell, int* grid_w, int* grid_h) {
   const int w = dsn_screen_width();
   const int h = dsn_screen_height();
   const int title_h = dsn_line_height(DSN_FONT_TITLE);
   const int body_h = dsn_line_height(DSN_FONT_BODY);
   const int top = 12 + title_h + body_h + 20;
-  const int bottom = body_h + 28;
+  const int bottom = body_h + 28 + hint_band();
   int cw = (w - 2 * MARGIN) / MS_COLS;
   int ch = (h - top - bottom) / MS_ROWS;
   int c = cw < ch ? cw : ch;
@@ -47,7 +53,10 @@ static void draw(void) {
       const int y = oy + r * cell;
       const int show_mine = game.state == MS_LOST && game.mine[i];
       if (game.revealed[i]) {
-        if (game.adjacent[i] > 0 && !show_mine) {
+        if (show_mine) {
+          static const char mine[] = "*";
+          dsn_text_box(x, y + (cell - body_h) / 2, cell, body_h, mine, 1, DSN_FONT_BODY, DSN_ALIGN_CENTER, 1, 0);
+        } else if (game.adjacent[i] > 0) {
           char num[2];
           num[0] = (char)('0' + game.adjacent[i]);
           num[1] = '\0';
@@ -57,12 +66,12 @@ static void draw(void) {
       } else {
         dsn_fill(x + 2, y + 2, cell - 4, cell - 4, DSN_COLOR_LIGHT_GRAY);
         dsn_stroke(x, y, cell, cell, DSN_COLOR_DARK_GRAY, 1, 0, 0);
-        if (game.flagged[i]) {
-          static const char flag[] = "F";
-          dsn_text_box(x, y + (cell - body_h) / 2, cell, body_h, flag, 1, DSN_FONT_BODY, DSN_ALIGN_CENTER, 1, 0);
-        } else if (show_mine) {
+        if (show_mine) {
           static const char mine[] = "*";
           dsn_text_box(x, y + (cell - body_h) / 2, cell, body_h, mine, 1, DSN_FONT_BODY, DSN_ALIGN_CENTER, 1, 0);
+        } else if (game.flagged[i]) {
+          static const char flag[] = "F";
+          dsn_text_box(x, y + (cell - body_h) / 2, cell, body_h, flag, 1, DSN_FONT_BODY, DSN_ALIGN_CENTER, 1, 0);
         }
       }
     }
@@ -91,13 +100,16 @@ static void new_game(void) {
 
 static void reveal_at(int r, int c) {
   if (r < 0 || r >= MS_ROWS || c < 0 || c >= MS_COLS) return;
+  const int old_row = cursor_row;
+  const int old_col = cursor_col;
   cursor_row = r;
   cursor_col = c;
   if (game.state != MS_PLAYING) {
     new_game();
     return;
   }
-  if (ms_reveal(&game, r * MS_COLS + c, seed)) draw();
+  const int revealed = ms_reveal(&game, r * MS_COLS + c, seed);
+  if (revealed || cursor_row != old_row || cursor_col != old_col) draw();
 }
 
 static void flag_at(int r, int c) {

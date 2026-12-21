@@ -14,13 +14,19 @@ static int append_text(char* dst, int cap, int pos, const char* s) {
   return pos;
 }
 
+static int hint_band(void) {
+  DsnDevice dev;
+  if (dsn_device(&dev, (uint32_t)sizeof dev) > 0 && dev.hint_height > 0) return (int)dev.hint_height;
+  return 0;
+}
+
 static void layout(int* ox, int* oy, int* cell, int* grid) {
   const int w = dsn_screen_width();
   const int h = dsn_screen_height();
   const int title_h = dsn_line_height(DSN_FONT_TITLE);
   const int body_h = dsn_line_height(DSN_FONT_BODY);
   const int top = 12 + title_h + body_h + 28;
-  const int bottom = body_h * 2 + 28;
+  const int bottom = body_h * 2 + 28 + hint_band();
   int avail_h = h - top - bottom;
   int g = w - 2 * MARGIN;
   if (avail_h < g) g = avail_h;
@@ -62,7 +68,7 @@ static void draw(void) {
       dsn_stroke(x, y, cell, cell, DSN_COLOR_DARK_GRAY, 1, 0, 0);
       if (exp != 0) {
         char num[16];
-        const int len = deck_itoa(1 << exp, num, sizeof num);
+        const int len = deck_itoa((int)(1u << exp), num, sizeof num);
         const uint8_t font = exp >= 7 ? DSN_FONT_BODY : DSN_FONT_TITLE;
         const int lh = dsn_line_height(font);
         dsn_text_box(x, y + (cell - lh) / 2, cell, lh, num, (uint32_t)len, font, DSN_ALIGN_CENTER, 1, 0);
@@ -127,7 +133,7 @@ int main(void) {
         new_game();
       } else if (banner == G2048_WON) {
         banner = G2048_NONE;
-        draw();
+        after_result();
       } else {
         new_game();
       }

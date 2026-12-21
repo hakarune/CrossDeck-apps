@@ -3,7 +3,7 @@
 
 CROSSDECK ?= ../CrossDeck
 SDK ?= $(CROSSDECK)/runtime/sdk
-RUNNER ?= $(CROSSDECK)/build/runtime-tests/deck-run
+DECK_RUN ?= $(CROSSDECK)/build/runtime-tests/deck-run
 PYTHON ?= python3
 
 TOOLCHAIN_DIR ?= $(shell echo $$HOME)/.platformio/packages/toolchain-riscv32-esp/bin
@@ -20,7 +20,7 @@ APPS := $(notdir $(wildcard apps/*))
 
 all: $(foreach app,$(APPS),build/$(app)/app.bin)
 
-build/%/app.bin: apps/%/app.c apps/%/logic.h $(SDK)/start.S $(SDK)/app.ld $(SDK)/deck.h
+build/%/app.bin: apps/%/app.c apps/%/logic.h $(SDK)/start.S $(SDK)/app.ld $(SDK)/deck.h $(SDK)/deck_calls.h $(SDK)/deck_types.h $(SDK)/deck_util.h
 	@mkdir -p build/$*
 	$(RISCV_GCC) $(CFLAGS) $(LDFLAGS) $(SDK)/start.S $< -o build/$*/app.elf
 	$(RISCV_OBJCOPY) -O binary build/$*/app.elf build/$*/app.bin
@@ -34,7 +34,7 @@ test-logic: $(foreach app,$(APPS),build/tests/$(app))
 	@echo "logic tests: passed"
 
 test-screens: all
-	$(PYTHON) tests/run_screens.py --runner "$(RUNNER)" --build build --apps $(APPS)
+	$(PYTHON) tests/run_screens.py --runner "$(DECK_RUN)" --build build --apps $(APPS)
 
 test: test-logic test-screens
 

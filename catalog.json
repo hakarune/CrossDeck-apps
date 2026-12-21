@@ -17,8 +17,8 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 2563,
-      "sha256": "d1fbd29579689e67c1d43be616b620494c5d93544f87657f0871d9e4f7e4b672",
+      "size": 2553,
+      "sha256": "72212520f418c37699f19e8a07a9392f6db92ac3a0445a2f9e0e369f5d39f19a",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/tictactoe-1.0.0/tictactoe.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/tictactoe"
     },
@@ -35,8 +35,8 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 2278,
-      "sha256": "27ae9e0f85c84e098daca2d71901942d7afc4026a405147b5cdcaf18b31de723",
+      "size": 2316,
+      "sha256": "84d02b1ba646b94bb3f28fbf0fc1f35e7dd357e666536de371e67d3767ceafbb",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/game2048-1.0.0/game2048.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/game2048"
     },
@@ -52,8 +52,8 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 2485,
-      "sha256": "e7a4f977359cb05ec1459979208398c53a9e85d08c9b0592e2fbeb511cb2aca1",
+      "size": 2561,
+      "sha256": "41ef5abda789c64f013dbf5d1616f00424e406f4294278fa6b3c892ec7c564b7",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/minesweeper-1.0.0/minesweeper.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/minesweeper"
     }

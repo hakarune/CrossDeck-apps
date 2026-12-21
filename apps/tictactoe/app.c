@@ -11,13 +11,19 @@ static int vs_device = 1;
 static int cursor_row = 1;
 static int cursor_col = 1;
 
+static int hint_band(void) {
+  DsnDevice dev;
+  if (dsn_device(&dev, (uint32_t)sizeof dev) > 0 && dev.hint_height > 0) return (int)dev.hint_height;
+  return 0;
+}
+
 static void layout(int* ox, int* oy, int* cell, int* grid) {
   const int w = dsn_screen_width();
   const int h = dsn_screen_height();
   const int title_h = dsn_line_height(DSN_FONT_TITLE);
   const int body_h = dsn_line_height(DSN_FONT_BODY);
   const int top = 12 + title_h + 20;
-  const int bottom = body_h * 2 + 28;
+  const int bottom = body_h * 2 + 28 + hint_band();
   const int avail_h = h - top - bottom;
   int g = w - 2 * MARGIN;
   if (avail_h < g) g = avail_h;
@@ -64,17 +70,10 @@ static const char* status_line(void) {
 }
 
 static uint32_t status_len(void) {
-  static const char x[] = "X wins";
-  static const char o[] = "O wins";
-  static const char d[] = "Draw";
-  static const char xt[] = "X to play";
-  static const char ot[] = "O to play";
   const char* s = status_line();
-  if (s == x) return (uint32_t)(sizeof x - 1);
-  if (s == o) return (uint32_t)(sizeof o - 1);
-  if (s == d) return (uint32_t)(sizeof d - 1);
-  if (s == xt) return (uint32_t)(sizeof xt - 1);
-  return (uint32_t)(sizeof ot - 1);
+  uint32_t n = 0;
+  while (s[n] != '\0') ++n;
+  return n;
 }
 
 static void draw_game(void) {

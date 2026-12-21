@@ -60,13 +60,16 @@ def main():
         catalog.update({k: v for k, v in existing.items() if k != "apps"})
     entries = {}
     for app_dir in sorted(p for p in (root / "apps").iterdir() if p.is_dir()):
-        if not (build / app_dir.name / "app.bin").exists():
+        if not (app_dir / "manifest.json").exists():
             continue
-        entry = build_entry(app_dir, build, dist)
-        entries[app_dir.name] = entry
-    # Keep roadmap order as defined by the order in ROADMAP_ORDER, then any others.
-    order = ["tictactoe", "game2048", "minesweeper", "solitaire", "freecell", "checkers", "mancala", "chess",
-             "kids", "calculator", "pomodoro", "notes", "flashcards", "pet", "quest"]
+        if not (build / app_dir.name / "app.bin").exists():
+            raise SystemExit(f"missing build/{app_dir.name}/app.bin; run make first")
+        entries[app_dir.name] = build_entry(app_dir, build, dist)
+    # Roadmap phase 5 order; any other apps follow alphabetically.
+    order = ["tictactoe", "nim", "dotsandboxes", "game2048", "minesweeper", "sudoku",
+             "solitaire", "freecell", "checkers", "mancala", "chess",
+             "memory", "mazes", "colouring", "jigsaw",
+             "calculator", "pomodoro", "notes", "flashcards", "pet", "quest"]
     names = [n for n in order if n in entries] + sorted(n for n in entries if n not in order)
     catalog["apps"] = [entries[n] for n in names]
     catalog_path.write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8")

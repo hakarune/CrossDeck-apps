@@ -46,6 +46,23 @@ int main(void) {
     }
     CHECK(g.outcome == TT_DRAW || g.outcome == TT_O_WINS);
   }
+  /* The AI takes an immediate win when it has one. */
+  tt_start(&g);
+  g.cell[0] = TT_O;
+  g.cell[1] = TT_O;
+  g.cell[3] = TT_X;
+  g.cell[4] = TT_X;
+  g.turn = TT_O;
+  CHECK(tt_best_move(&g) == 2);
+
+  /* And blocks an immediate threat when it has no win of its own. */
+  tt_start(&g);
+  g.cell[0] = TT_X;
+  g.cell[1] = TT_X;
+  g.cell[4] = TT_O;
+  g.turn = TT_O;
+  CHECK(tt_best_move(&g) == 2);
+
   if (fails) return 1;
   printf("tictactoe logic: ok\n");
   return 0;

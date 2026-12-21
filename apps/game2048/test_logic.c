@@ -61,6 +61,28 @@ int main(void) {
   full.cells[0] = 2;
   CHECK(g2048_can_move(&full));
 
+  /* A vertical pair in the rightmost column is still a legal move. */
+  G2048State right;
+  right.score = 0;
+  right.moves = 0;
+  right.rng = 11;
+  set_row(&right, 0, 1, 2, 1, 2);
+  set_row(&right, 1, 2, 1, 2, 1);
+  set_row(&right, 2, 1, 2, 1, 3);
+  set_row(&right, 3, 2, 1, 2, 3);
+  CHECK(g2048_can_move(&right));
+  int shown_lost = 0;
+  CHECK(g2048_result(&right, &shown_lost) == G2048_NONE);
+  /* Sliding left and right are distinct moves, and score only rises on a merge. */
+  G2048State dirs;
+  for (int i = 0; i < G2048_CELLS; ++i) dirs.cells[i] = 0;
+  dirs.cells[3] = 1;
+  dirs.score = 0;
+  dirs.moves = 0;
+  dirs.rng = 13;
+  CHECK(g2048_slide(&dirs, 3));
+  CHECK(dirs.cells[0] == 1 && dirs.cells[3] == 0 && dirs.score == 0);
+
   G2048State win;
   for (int i = 0; i < G2048_CELLS; ++i) win.cells[i] = 0;
   win.cells[0] = G2048_WIN_EXP;
@@ -70,6 +92,17 @@ int main(void) {
   CHECK(g2048_result(&win, &shown) == G2048_WON);
   CHECK(shown == 1);
   CHECK(g2048_result(&win, &shown) == G2048_NONE);
+  /* A full board with no equal neighbours reports LOST. */
+  G2048State lost;
+  lost.score = 0;
+  lost.moves = 0;
+  lost.rng = 17;
+  set_row(&lost, 0, 1, 2, 1, 2);
+  set_row(&lost, 1, 2, 1, 2, 1);
+  set_row(&lost, 2, 1, 2, 1, 2);
+  set_row(&lost, 3, 2, 1, 2, 1);
+  int shown2 = 0;
+  CHECK(g2048_result(&lost, &shown2) == G2048_LOST);
   if (fails) return 1;
   printf("game2048 logic: ok\n");
   return 0;
