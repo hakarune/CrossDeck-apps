@@ -1,7 +1,7 @@
 # CrossDeck Apps
 
 Games and apps for CrossDeck, the e-reader firmware in
-[CrossDeck](https://github.com/hakarune/CrossDeck). Each app is a small C
+[CrossDeck](https://github.com/hakarune/CrossDeck). Each app is a small C or C++
 program built with the CrossDeck runtime SDK and run in its sandbox on the
 X4 and X4 Pro. The apps are ported from CrossRetro's own apps.
 
@@ -12,12 +12,18 @@ Copyright the CrossRetro authors, also GPL-3.0-or-later.
 
 ## Layout
 
-- `apps/<name>/`: `app.c` (screen and input), `logic.h` (rules, no SDK calls),
-  `manifest.json`, `test_logic.c` (host test of the rules), and
+- `apps/<name>/`: `app.c` or `app.cpp` (screen and input), `logic.h` (rules,
+  no SDK calls), `manifest.json`, `test_logic.c` or `.cpp` (host test of the
+  rules), and
   `screens/<name>.in` / `.out` (desktop-runner screen test trace and expected
   output).
+- `common/`: headers shared by the C++ apps. `deckpp.h` has text, layout and
+  save-file helpers; `common/kids/` has the menu, levels, how-to pages,
+  pass-and-play and result screens every kids game shares, plus CrossRetro's
+  kids rules base and picture data (`KidsCommon.h`, `KidsArtData.h`).
 - `catalog.json`: an app store catalog in the format of
   `docs/crossdeck/app-store.md` in CrossDeck.
+- `tools/sudoku/make_bank.cpp`: makes Sudoku's puzzle bank.
 - `tools/make_catalog.py`: builds release zips in `dist/` and refreshes the
   catalog entries with the real size and SHA-256.
 - `tests/run_screens.py`: runs every screen trace in the desktop runner.
@@ -46,8 +52,18 @@ test and a desktop-runner screen trace. Ported so far:
 - **2048** (`apps/game2048`): swipes and keys, win and lose banners.
 - **Minesweeper** (`apps/minesweeper`): 8 x 10, ten mines, first tap safe,
   hold Confirm or long-press to flag.
+- **Nim** (`apps/nim`): who takes the last apple; the device, or pass and
+  play; Easy, Normal and Hard (Hard plays perfectly).
+- **Dots and Boxes** (`apps/dotsandboxes`): 3x3 to 5x5 boxes, the device or
+  pass and play.
+- **Sudoku** (`apps/sudoku`): four levels, pencil marks, undo, hints that name
+  the rule. CrossRetro's generator and grader, run on the computer: the puzzles
+  come from a bank (`make sudoku-bank` remakes it), dealt with the digits
+  relabelled and the grid perhaps transposed, which never changes a puzzle's
+  grade. Generating a Hard puzzle in the app runtime takes seconds even on a
+  desktop.
 
-Still to port from CrossRetro: Nim, Dots and Boxes, Sudoku, Solitaire,
+Still to port from CrossRetro: Solitaire,
 FreeCell, Checkers, Mancala, Chess, Memory, Mazes, Colouring, Jigsaw,
 Calculator, Pomodoro, Notes, Flashcards, PET and Reading Quest, plus the other
 CrossRetro shelf apps (Connect Four, Hangman, and so on). The emulators (Game
@@ -55,6 +71,9 @@ Boy, Apple II) and the Z-machine stay out of the runtime. `catalog.json` lists
 only the apps that are built here; its release URLs point at GitHub releases
 that the owner creates (the local package zips are in `dist/` after
 `make packages`).
+
+C++ apps are built without exceptions, RTTI or global constructors (the
+start-up code runs none), so globals take only constant initial values.
 
 Behaviour kept from CrossRetro: every action has a key path and a touch path,
 Back leaves the current screen and exits from the first screen, and the rules

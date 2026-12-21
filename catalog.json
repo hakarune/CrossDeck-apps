@@ -23,6 +23,42 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/tictactoe"
     },
     {
+      "id": "io.github.hakarune.crossdeck.nim",
+      "title": "Nim",
+      "description": "Who takes the last apple? Take as many as you like from one row. Three levels; on Hard the device knows the secret.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "kids"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 6164,
+      "sha256": "45585e298c800046ca822da99fc766ba38be17cf880f3ce0cd89ebd77a41860e",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/nim-1.0.0/nim.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/nim"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.dotsandboxes",
+      "title": "Dots and Boxes",
+      "description": "Take turns drawing lines between dots; close a box to keep it and draw again. Against the device or a friend, on three board sizes.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "kids"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 7091,
+      "sha256": "21c7875c274aff00724b60a85aafd4e6d7ed860f86361f9e9851a0d57223fd09",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/dotsandboxes-1.0.0/dotsandboxes.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/dotsandboxes"
+    },
+    {
       "id": "io.github.hakarune.crossdeck.game2048",
       "title": "2048",
       "description": "Slide and join the tiles to make 2048.",
@@ -56,6 +92,24 @@
       "sha256": "41ef5abda789c64f013dbf5d1616f00424e406f4294278fa6b3c892ec7c564b7",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/minesweeper-1.0.0/minesweeper.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/minesweeper"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.sudoku",
+      "title": "Sudoku",
+      "description": "Classic 9x9 at four levels, each puzzle graded by the hardest technique it needs. Pencil marks, undo, and hints that name the rule, not the digit.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "puzzle"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 21417,
+      "sha256": "406a83cc4ab68374e6decc439ca42bbc52f4c0685d95f3b2bf253e275b116b7e",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/sudoku-1.0.0/sudoku.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/sudoku"
     }
   ]
 }
