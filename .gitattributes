@@ -1,0 +1,5 @@
+# The release zips hold manifest.json as it is on disk, so its line endings are
+# part of every app's SHA-256: check out LF everywhere.
+* text=auto eol=lf
+*.png binary
+*.zip binary
