@@ -82,7 +82,7 @@ test and a desktop-runner screen trace. Ported so far:
   up by themselves.
 - **Checkers** (`apps/checkers`): against the device at three strengths, or
   pass and play.
-- **Memory** (`apps/memory`): 6, 8 or 15 pairs; the device remembers more at
+- **Matching Pairs** (`apps/matchingpairs`): 6, 8 or 15 pairs; the device remembers more at
   each level; against the device or pass and play.
 - **Mazes** (`apps/mazes`): walk the animal to the star, on three sizes.
 - **Colouring** (`apps/colouring`): choose a shade and fill spaces in big or
@@ -100,37 +100,37 @@ test and a desktop-runner screen trace. Ported so far:
 - **War** (`apps/war`): turn a card, the bigger number wins both.
 - **Snakes and Ladders** (`apps/snakes`): roll and race to the top on three
   boards.
-- **Connect Four** (`apps/connectfour`): drop a disc, get four in a line;
+- **Four in a Row** (`apps/fourinarow`): drop a disc, get four in a line;
   against the device at three levels or two players.
 - **Mancala** (`apps/mancala`): sow the seeds round the board into your store;
   three levels or two players.
-- **Othello** (`apps/othello`): flip the line you outflank, against the device
+- **Reversi** (`apps/reversi`): flip the line you outflank, against the device
   at three levels or pass and play.
 - **Knucklebones** (`apps/knucklebones`): roll dice and place them in three
   columns, matching values multiply, against the device or two players.
 - **Hangman** (`apps/hangman`): twelve lives and a word from your own lists on
   the card or the built-in list.
-- **Picross** (`apps/picross`): 199 nonogram puzzles with row and column clues,
+- **Nonograms** (`apps/nonograms`): 199 nonogram puzzles with row and column clues,
   fill and cross marks, and a saved board.
 - **Hex** (`apps/hex`): connect your two sides of the 11 by 11 hex board,
   against the device at three levels or two players.
 - **Forehead** (`apps/forehead`): hold the device up, guess the word from the
   table's clues, and pass the phone when the round ends.
-- **Wavelength** (`apps/wavelength`): one player sees the target on a 20-slot
+- **Spectrum Guess** (`apps/spectrumguess`): one player sees the target on a 20-slot
   spectrum and gives a clue; the table guesses and scores.
-- **Wordle** (`apps/wordle`): six guesses for a daily five-letter word, with
+- **Five Letters** (`apps/fiveletters`): six guesses for a daily five-letter word, with
   an archive, stats and optional word lists on the card.
-- **Yahtzee** (`apps/yahtzee`): roll five dice, hold and reroll, fill the
+- **Five Dice** (`apps/fivedice`): roll five dice, hold and reroll, fill the
   thirteen-box scorecard against the device.
-- **Battleship** (`apps/battleship`): place your fleet and hunt the device's
+- **Sea Battle** (`apps/seabattle`): place your fleet and hunt the device's
   at three levels, or pass and play.
 - **Hearts** (`apps/hearts`): four-player Hearts with passing, tricks and
   shooting the moon, against the device or around the table.
-- **Jaipur** (`apps/jaipur`): trade, take camels and sell goods for rupees
+- **Camel Market** (`apps/camelmarket`): trade, take camels and sell goods for rupees
   across three rounds against the device.
-- **Insider** (`apps/insider`): a party game of questions, a secret insider
+- **Who Knew** (`apps/whoknew`): a party game of questions, a secret insider
   and a hidden word for four to eight players on one device.
-- **Pomodoro** (`apps/pomodoro`): a focus timer of any length, in large figures
+- **Focus Timer** (`apps/focustimer`): a focus timer of any length, in large figures
   inside a ring that empties.
 - **Reading Stats** (`apps/readingstats`): this week's reading, the streak, two
   weeks of minutes and the year's finished books, from the reader's own log.
@@ -138,8 +138,8 @@ test and a desktop-runner screen trace. Ported so far:
 ### Still to port from CrossRetro
 
 - **Games:** Chess, Go, Shogi, Mahjong, Mahjong Solitaire, Artillery,
-  Ballerburg, Train Tracks, Trivia, The Intercept, Connections, Murdle,
-  D&Diagrams and Sea Salt. Toy Battle and Underhand are in CrossRetro's source
+  Ballerburg, Train Tracks, Trivia, The Intercept, a word-grouping puzzle,
+  murder-mystery logic puzzles, D&Diagrams and a sea-themed card game. Toy Battle and Underhand are in CrossRetro's source
   but not on its shelf.
 - **Apps:** Calculator, Notes, Sketchpad, Sign, Flashcards, Study, Wikipedia,
   Bible, RSS, Weather, Wallpaper Finder, Pet and Reading Quest.

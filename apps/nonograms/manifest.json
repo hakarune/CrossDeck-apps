@@ -1,0 +1,10 @@
+{
+  "title": "Nonograms",
+  "description": "Nonograms in four sizes: read the row and column clues and fill the grid to reveal the hidden picture. Mistakes are counted and progress is kept.",
+  "id": "io.github.hakarune.crossdeck.nonograms",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "puzzle"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/nonograms",
+  "deck": {"min_runtime": "1.0"}
+}

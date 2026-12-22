@@ -9,7 +9,7 @@
 // holds -- so three fours are 36 rather than 12, and that multiplier is the
 // whole game. It ends the moment either grid fills; the higher total wins.
 //
-// The shape follows Jaipur's, for the same reasons:
+// The shape follows Camel Market's, for the same reasons:
 //
 //   * `Game` is the whole shared state AND the wire format, so two devices
 //     cannot drift. It is a POD with no pointers and no padding worth hiding.

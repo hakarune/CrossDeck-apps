@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matching Pairs · CrossDeck Apps</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../">CrossDeck Apps</a></header>
+<main>
+<h1>Matching Pairs</h1>
+<p>All the cards lie face down. Every picture is on two of them. Turn over two cards; if they match they are yours and you go again. If they do not match they stay face up until the next card is turned, so remember where they were. Whoever has the most pairs at the end wins.</p>
+<h2>How to play</h2>
+<p>Tap two cards to turn them over. With the buttons, Prev and Next move the cursor over the cards and Select turns one. Play the device, or pass the reader between two players.</p>
+<h2>Levels</h2>
+<p>The level sets the table: 6 pairs (3 by 4 cards), 8 pairs (4 by 4 cards) or 15 pairs (5 by 6 cards). Against the device it also sets how well the device remembers cards it has seen: Easy keeps 15 per cent, Normal 50 per cent and Hard 85 per cent. The device never peeks at a card nobody has turned over.</p>
+<h2>Files</h2>
+<p><code>level.bin</code>: one byte, the level you last chose: 0 for Easy, 1 for Normal, 2 for Hard.</p>
+
+<h2>Where it lives</h2>
+<p>The store installs it in <code>/plugins/io.github.hakarune.crossdeck.matchingpairs/</code> on the SD card: <code>app.bin</code> and <code>manifest.json</code>, and any files listed above, which the app writes there itself. Updating the app keeps them; removing it deletes the folder.</p>
+<p class="note">Version 1.0.0. <a href="https://github.com/hakarune/CrossDeck-apps/tree/main/apps/matchingpairs">Source</a>.</p>
+<footer>CrossDeck Apps, GPL-3.0-or-later. Ported from CrossRetro.
+<a href="https://github.com/hakarune/CrossDeck-apps">Source on GitHub</a>.</footer>
+</main>
+</body>
+</html>

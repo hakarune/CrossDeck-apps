@@ -1,0 +1,10 @@
+{
+  "title": "Matching Pairs",
+  "description": "Turn over two cards at a time to find matching pairs. Remember where the pictures hide and take more pairs than the device or a friend on three table sizes.",
+  "id": "io.github.hakarune.crossdeck.matchingpairs",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "kids"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/matchingpairs",
+  "deck": {"min_runtime": "1.0"}
+}

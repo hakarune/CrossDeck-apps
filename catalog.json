@@ -166,10 +166,10 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/checkers"
     },
     {
-      "id": "io.github.hakarune.crossdeck.memory",
-      "title": "Memory",
+      "id": "io.github.hakarune.crossdeck.matchingpairs",
+      "title": "Matching Pairs",
       "description": "Turn over two cards at a time to find matching pairs. Remember where the pictures hide and take more pairs than the device or a friend on three table sizes.",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "tags": [
         "game",
         "kids"
@@ -178,10 +178,10 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 20670,
-      "sha256": "77b3848309abacb881db01f8c630a3e0dcd4679e790dc23a1ebbc9e053c684c0",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/memory-1.0.1/memory.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/memory"
+      "size": 20671,
+      "sha256": "d278d1ce7be770e9ce300ab47424df0f100b53f3409e8fc22a67cdc22230dcc6",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/matchingpairs-1.0.0/matchingpairs.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/matchingpairs"
     },
     {
       "id": "io.github.hakarune.crossdeck.mazes",
@@ -346,10 +346,10 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/snakes"
     },
     {
-      "id": "io.github.hakarune.crossdeck.connectfour",
-      "title": "Connect Four",
+      "id": "io.github.hakarune.crossdeck.fourinarow",
+      "title": "Four in a Row",
       "description": "Drop discs into a seven by six grid and line up four. Play the device at three strengths, or pass the reader between two players.",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "tags": [
         "game",
         "board"
@@ -358,10 +358,10 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 6916,
-      "sha256": "d212188533571e708a61b54159de2ef5b980712a8075421ba8eb2bc428b580c0",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/connectfour-1.0.1/connectfour.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/connectfour"
+      "size": 6913,
+      "sha256": "e64e9a6e746a1b8280e49ccc51da0570e66855f6291913cf7efb1c43304c6f70",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fourinarow-1.0.0/fourinarow.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fourinarow"
     },
     {
       "id": "io.github.hakarune.crossdeck.mancala",
@@ -382,10 +382,10 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mancala"
     },
     {
-      "id": "io.github.hakarune.crossdeck.othello",
-      "title": "Othello",
+      "id": "io.github.hakarune.crossdeck.reversi",
+      "title": "Reversi",
       "description": "Reversi on the eight by eight board against the device at three strengths, or two players passing it between them.",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "tags": [
         "game",
         "board"
@@ -394,10 +394,10 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 7417,
-      "sha256": "3bd73e174e1480165204eda49bd867aa5daead78b3c99ddd190457eb67f57c3d",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/othello-1.0.1/othello.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/othello"
+      "size": 7408,
+      "sha256": "b889204c66aa30c484f132d4c684473bbdb60f99c176c0d26a609e2455ce6255",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/reversi-1.0.0/reversi.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/reversi"
     },
     {
       "id": "io.github.hakarune.crossdeck.knucklebones",
@@ -436,10 +436,10 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hangman"
     },
     {
-      "id": "io.github.hakarune.crossdeck.picross",
-      "title": "Picross",
+      "id": "io.github.hakarune.crossdeck.nonograms",
+      "title": "Nonograms",
       "description": "Nonograms in four sizes: read the row and column clues and fill the grid to reveal the hidden picture. Mistakes are counted and progress is kept.",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "tags": [
         "game",
         "puzzle"
@@ -448,10 +448,10 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 14539,
-      "sha256": "af7e54cf9bda3600b3fcfe424df359184c795c8d0451c93b9e03b17b72b62651",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/picross-1.0.1/picross.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/picross"
+      "size": 14533,
+      "sha256": "d9ae47e4b964bcca8cc939abffde3f97f4287b99ccd080b9d3f957d2bbcbedaf",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/nonograms-1.0.0/nonograms.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/nonograms"
     },
     {
       "id": "io.github.hakarune.crossdeck.hex",
@@ -490,10 +490,10 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/forehead"
     },
     {
-      "id": "io.github.hakarune.crossdeck.wavelength",
-      "title": "Wavelength",
+      "id": "io.github.hakarune.crossdeck.spectrumguess",
+      "title": "Spectrum Guess",
       "description": "Guess where a clue sits on a spectrum between two words. Pass one reader around the table; three or more players share one score.",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "tags": [
         "game",
         "party"
@@ -502,16 +502,16 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 16537,
-      "sha256": "10cf98ab1431bbbf8a400a7665bc3f410fc6d82c457efc32b1f658725d958cfb",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/wavelength-1.0.1/wavelength.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/wavelength"
+      "size": 16548,
+      "sha256": "b5b839676e076bc7af7a64eeffc31feb23bbdde42207774e307674d9f5e15159",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/spectrumguess-1.0.0/spectrumguess.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/spectrumguess"
     },
     {
-      "id": "io.github.hakarune.crossdeck.wordle",
-      "title": "Wordle",
+      "id": "io.github.hakarune.crossdeck.fiveletters",
+      "title": "Five Letters",
       "description": "Six guesses for one five-letter word. Each guess marks the letters right place, wrong place or absent, with a keyboard, archive and daily word.",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "tags": [
         "game",
         "word"
@@ -520,16 +520,16 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 17445,
-      "sha256": "51dc16511c1fa9e9b2863525c41de27f2c86dd05826d994dce85fbb1612876f5",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/wordle-1.0.1/wordle.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/wordle"
+      "size": 17456,
+      "sha256": "d733b6efc9e3f36b86978fc12a50ae3fbb66c4b9420494edb97f3936deec269d",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fiveletters-1.0.0/fiveletters.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fiveletters"
     },
     {
-      "id": "io.github.hakarune.crossdeck.yahtzee",
-      "title": "Yahtzee",
+      "id": "io.github.hakarune.crossdeck.fivedice",
+      "title": "Five Dice",
       "description": "Roll five dice, keep what you want and fill thirteen scoring boxes. The device keeps its own card and plays the exact one-step opponent.",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "tags": [
         "game",
         "dice"
@@ -538,16 +538,16 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 12758,
-      "sha256": "3f0b072167ecfc3bdf58dfa2b7057a13c7a244fa4bea95e8b61833b7b4f14fe1",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/yahtzee-1.0.1/yahtzee.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/yahtzee"
+      "size": 12760,
+      "sha256": "ba8240ce6786087ff4c3e9ccf6211f01cdf5bc58d38d9d815873ed15a38af71d",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fivedice-1.0.0/fivedice.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fivedice"
     },
     {
-      "id": "io.github.hakarune.crossdeck.battleship",
-      "title": "Battleship",
+      "id": "io.github.hakarune.crossdeck.seabattle",
+      "title": "Sea Battle",
       "description": "Hunt and sink the other fleet on a ten by ten grid. Play the device at three strengths, or pass the reader between two players.",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "tags": [
         "game",
         "board"
@@ -556,10 +556,10 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 11794,
-      "sha256": "522be3bc312c9902bdd86bea1b0463a5c04b99f8c8fcc36b97efca1c2d5192a3",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/battleship-1.0.1/battleship.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/battleship"
+      "size": 11802,
+      "sha256": "2adf8e11bb105a40f8771b562373fe067a3cc3ca72a6f32f7ebbd6d423ad61a6",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/seabattle-1.0.0/seabattle.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/seabattle"
     },
     {
       "id": "io.github.hakarune.crossdeck.hearts",
@@ -580,10 +580,10 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hearts"
     },
     {
-      "id": "io.github.hakarune.crossdeck.jaipur",
-      "title": "Jaipur",
+      "id": "io.github.hakarune.crossdeck.camelmarket",
+      "title": "Camel Market",
       "description": "Trade spices, cloth, leather and jewels in an ancient market. Take cards, exchange goods, sell at the top of the pile and race the device to two seals of excellence.",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "tags": [
         "game",
         "cards"
@@ -592,16 +592,16 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 16304,
-      "sha256": "7b402eab2c6ab61052ad068155b1cb82400c351bb6c2ca1afb615293adfcae32",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/jaipur-1.0.1/jaipur.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/jaipur"
+      "size": 16308,
+      "sha256": "2706bd192529002c52416d76cf2538b08cf7ac883dafa3aff7e486e88bd0ee23",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/camelmarket-1.0.0/camelmarket.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/camelmarket"
     },
     {
-      "id": "io.github.hakarune.crossdeck.insider",
-      "title": "Insider",
+      "id": "io.github.hakarune.crossdeck.whoknew",
+      "title": "Who Knew",
       "description": "A party game for four to eight players on one reader. One Master and one Insider share a secret word; ask yes-or-no questions, then vote on who the Insider was.",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "tags": [
         "game",
         "party"
@@ -610,14 +610,14 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 14856,
-      "sha256": "72701a243fd297bfb95aa4befee5474645ddc9a7c4429dc8e2135a222167ce10",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/insider-1.0.1/insider.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/insider"
+      "size": 14872,
+      "sha256": "d93853161c2356c9e4b6e54bbf8faeb07ad28c8f2e4a25684d436364229c71da",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/whoknew-1.0.0/whoknew.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/whoknew"
     },
     {
-      "id": "io.github.hakarune.crossdeck.pomodoro",
-      "title": "Pomodoro",
+      "id": "io.github.hakarune.crossdeck.focustimer",
+      "title": "Focus Timer",
       "description": "A focus timer: 15, 25 or 60 minutes or any length you type, counted down in large figures inside a ring that empties.",
       "version": "1.0.0",
       "tags": [
@@ -628,10 +628,10 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 7155,
-      "sha256": "1cf072967c4bd130d63da4f91719d793b9cc6a9b39ff74ccc3f38ce11f35e9c6",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/pomodoro-1.0.0/pomodoro.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/pomodoro"
+      "size": 7152,
+      "sha256": "4672b22c0b6d731d96c631bc3e22cf0899e5068745a826b2759d8b45a0bcdf05",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/focustimer-1.0.0/focustimer.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/focustimer"
     },
     {
       "id": "io.github.hakarune.crossdeck.readingstats",

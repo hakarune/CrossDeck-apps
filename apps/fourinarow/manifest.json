@@ -1,0 +1,10 @@
+{
+  "title": "Four in a Row",
+  "description": "Drop discs into a seven by six grid and line up four. Play the device at three strengths, or pass the reader between two players.",
+  "id": "io.github.hakarune.crossdeck.fourinarow",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "board"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fourinarow",
+  "deck": {"min_runtime": "1.0"}
+}

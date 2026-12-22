@@ -2,7 +2,7 @@
 
 // Klondike solitaire, as pure rules.
 //
-// Freestanding by the same rule as ChessCore and ConnectionsCore: no renderer,
+// Freestanding by the same rule as every other game here: no renderer,
 // no storage, no Arduino. Everything here is decided by looking at the state
 // and nothing here can draw, which is what lets host-tests/solitaire/ deal
 // thousands of games and check every move without a device.

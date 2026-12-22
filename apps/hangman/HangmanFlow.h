@@ -34,7 +34,7 @@ constexpr Screen back(const Screen screen) {
       return Screen::Categories;
     case Screen::Board:
       // Abandoning a word returns to the picker, not out of the app: the first
-      // Back means stop playing, the second means leave. Connect Four and
+      // Back means stop playing, the second means leave. Four in a Row and
       // Checkers already work this way, and Back meaning two different things
       // depending on depth is how players get lost.
       return Screen::Categories;

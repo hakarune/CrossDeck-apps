@@ -6,7 +6,7 @@
 // Three things are saved and they have different lifetimes. The RECORD and the
 // SETTINGS outlive every game; the LAST FINISHED position is the front door's
 // ornament; the GAME IN PROGRESS is one position and is cleared the moment it
-// ends. Wavelength shipped an onExit() that wrote the first and not the last,
+// ends. Spectrum Guess shipped an onExit() that wrote the first and not the last,
 // and a cold tester lost a round by pressing Home one key from Back -- a field
 // that is never written cannot be recovered by fixing when the write happens.
 //

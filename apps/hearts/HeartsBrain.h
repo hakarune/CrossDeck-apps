@@ -4,7 +4,7 @@
 //
 // IT TAKES AN OBSERVATION, NEVER A GAME, and that is the whole architecture.
 // An Observation has no field for anybody else's hand, so a brain cannot cheat
-// by construction rather than by discipline -- the same rule SeaSaltBrain.h
+// by construction rather than by discipline -- the same rule CamelMarketBrain.h
 // sets out and for the same reason. It matters more here than there: three of
 // the four seats at this table are brains running in one process, and the
 // tempting shortcut (one brain that can see all four hands) would turn a game
@@ -28,8 +28,8 @@
 
 namespace hearts {
 
-// How hard the opponent tries. Two settings rather than a slider, like Jaipur's
-// and Sea Salt's: the honest difference is a set of behaviours, not a number.
+// How hard the opponent tries. Two settings rather than a slider, like Camel
+// Market's: the honest difference is a set of behaviours, not a number.
 //
 // A ROOKIE follows suit, ducks under a trick when it can, and sheds its highest
 // card when it is void. It does not track who is void, does not hunt the queen,

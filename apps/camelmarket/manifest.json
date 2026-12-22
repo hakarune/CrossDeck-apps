@@ -1,0 +1,10 @@
+{
+  "title": "Camel Market",
+  "description": "Trade spices, cloth, leather and jewels in an ancient market. Take cards, exchange goods, sell at the top of the pile and race the device to two seals of excellence.",
+  "id": "io.github.hakarune.crossdeck.camelmarket",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "cards"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/camelmarket",
+  "deck": {"min_runtime": "1.0"}
+}
