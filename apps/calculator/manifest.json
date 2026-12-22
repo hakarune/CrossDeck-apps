@@ -2,7 +2,7 @@
   "title": "Calculator",
   "description": "A pocket calculator with exact decimal arithmetic: 0.1 + 0.2 is 0.3.",
   "id": "io.github.hakarune.crossdeck.calculator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "requires": ["buttons"],
   "tags": ["tool"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/calculator",

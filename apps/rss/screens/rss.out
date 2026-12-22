@@ -1,0 +1,188 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,78 432x636 "No posts yet. UPDATE reads your feeds over Wi-Fi." font=body align=centre lines=5 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "FEEDS" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "SAVED" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Reading garden.example... 1 of 3" font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Reading trains.example... 2 of 3" font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Reading gone.example... 3 of 3" font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill 4,106 10x10 black
+text_box 28,80 424x60 "The 9:15 returns" font=body align=left lines=2 flags=0
+text_box 28,140 424x25 "Branch Lines" font=small align=left lines=1 flags=0
+fill 24,167 432x1 black
+fill 4,196 10x10 black
+text_box 28,170 424x60 "Leeks & frost" font=body align=left lines=2 flags=0
+text_box 28,230 424x25 "The Garden Diary" font=small align=left lines=1 flags=0
+fill 24,257 432x1 black
+fill 4,286 10x10 black
+text_box 28,260 424x60 "What to do in January, when there is nothing at all to do in the garden" font=small align=left lines=2 flags=0
+text_box 28,320 424x25 "The Garden Diary" font=small align=left lines=1 flags=0
+fill 24,347 432x1 black
+fill 4,376 10x10 black
+text_box 28,350 424x60 "The robin" font=body align=left lines=2 flags=0
+text_box 28,410 424x25 "The Garden Diary" font=small align=left lines=1 flags=0
+fill 24,437 432x1 black
+fill 4,466 10x10 black
+text_box 28,440 424x60 "Seed lists" font=body align=left lines=2 flags=0
+text_box 28,500 424x25 "The Garden Diary" font=small align=left lines=1 flags=0
+fill 24,527 432x1 black
+fill 4,556 10x10 black
+text_box 28,530 424x60 "A new gate" font=body align=left lines=2 flags=0
+text_box 28,590 424x25 "The Garden Diary" font=small align=left lines=1 flags=0
+fill 24,617 432x1 black
+text_box 24,686 432x26 "1 / 2" font=small align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "FEEDS" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "SAVED" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Branch Lines" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,84 444x40 "The 9:15 returns" font=body align=left lines=1 flags=0
+text_box 24,144 444x40 "The feed has no words for this" font=body align=left lines=1 flags=0
+text_box 24,184 444x40 "post. FULL PAGE looks for" font=body align=left lines=1 flags=0
+text_box 24,224 444x40 "them on the site." font=body align=left lines=1 flags=0
+text_box 24,692 432x26 "Page 1, the last" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "FULL PAGE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "SAVE" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Reading the page..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Branch Lines" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,84 444x40 "The 9:15 returns" font=body align=left lines=1 flags=0
+text_box 24,144 444x40 "After eleven years the morning" font=body align=left lines=1 flags=0
+text_box 24,184 444x40 "train is back, and the station" font=body align=left lines=1 flags=0
+text_box 24,224 444x40 "cat was there to meet it. The" font=body align=left lines=1 flags=0
+text_box 24,264 444x40 "new timetable has four trains a" font=body align=left lines=1 flags=0
+text_box 24,304 444x40 "day each way and one on" font=body align=left lines=1 flags=0
+text_box 24,344 444x40 "Sundays." font=body align=left lines=1 flags=0
+text_box 24,404 444x40 "After eleven years the morning" font=body align=left lines=1 flags=0
+text_box 24,444 444x40 "train is back, and the station" font=body align=left lines=1 flags=0
+text_box 24,484 444x40 "cat was there to meet it. The" font=body align=left lines=1 flags=0
+text_box 24,524 444x40 "new timetable has four trains a" font=body align=left lines=1 flags=0
+text_box 24,564 444x40 "day each way and one on" font=body align=left lines=1 flags=0
+text_box 24,604 444x40 "Sundays." font=body align=left lines=1 flags=0
+text_box 24,692 432x26 "Page 1" font=small align=centre lines=1 flags=0
+stroke 24,722 432x68 black width=2 radius=12 corners=15
+text_box 34,730 412x52 "SAVE" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 28,80 424x60 "The 9:15 returns" font=body align=left lines=2 flags=0
+text_box 28,140 424x25 "Branch Lines" font=small align=left lines=1 flags=0
+fill 24,167 432x1 black
+fill 4,196 10x10 black
+text_box 28,170 424x60 "Leeks & frost" font=body align=left lines=2 flags=0
+text_box 28,230 424x25 "The Garden Diary" font=small align=left lines=1 flags=0
+fill 24,257 432x1 black
+fill 4,286 10x10 black
+text_box 28,260 424x60 "What to do in January, when there is nothing at all to do in the garden" font=small align=left lines=2 flags=0
+text_box 28,320 424x25 "The Garden Diary" font=small align=left lines=1 flags=0
+fill 24,347 432x1 black
+fill 4,376 10x10 black
+text_box 28,350 424x60 "The robin" font=body align=left lines=2 flags=0
+text_box 28,410 424x25 "The Garden Diary" font=small align=left lines=1 flags=0
+fill 24,437 432x1 black
+fill 4,466 10x10 black
+text_box 28,440 424x60 "Seed lists" font=body align=left lines=2 flags=0
+text_box 28,500 424x25 "The Garden Diary" font=small align=left lines=1 flags=0
+fill 24,527 432x1 black
+fill 4,556 10x10 black
+text_box 28,530 424x60 "A new gate" font=body align=left lines=2 flags=0
+text_box 28,590 424x25 "The Garden Diary" font=small align=left lines=1 flags=0
+fill 24,617 432x1 black
+text_box 24,686 432x26 "1 / 2" font=small align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "FEEDS" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "SAVED" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+exit 0

@@ -71,7 +71,7 @@ def look(screen, buttons, table):
             texts = [t for t in texts if not (x <= t[0][0] and y <= t[0][1] and x + w >= t[0][2] and y + h >= t[0][3])]
         if (x < -4 or x + w > W + 4 or y < -4) and w < 2 * W:
             yield f"off the screen: {line[:90]}"
-        if y + h > limit + 4 and h < H - 60:
+        if y + h > limit + 4 and h < H - 60 and not line.endswith(' white'):
             yield f"{'under the hints' if buttons else 'off the bottom'}: {line[:90]}"
         t = TEXT.search(line) if word == "text_box" else None
         if t:

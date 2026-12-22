@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flashcards · CrossDeck Apps</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../">CrossDeck Apps</a></header>
+<main>
+<h1>Flashcards</h1>
+<p>Shows a question, then its answer, and asks how well you knew it. Cards you know come back after days or months; the others come back in minutes.</p>
+<h2>Put decks on the card</h2>
+<p>Make a folder named <code>flashcards</code> on the card and copy text files into it: <code>.csv</code>, <code>.tsv</code> or <code>.txt</code>. Each line is a card: the question, a comma, tab or semicolon, and the answer. A spreadsheet saved as CSV works. So do notes exported from Anki as plain text.</p>
+<p>Anki's own packages (<code>.apkg</code>) cannot be read here, and pictures and sounds are left out. A deck may have 1,500 cards.</p>
+<h2>How to use it</h2>
+<p><b>Again</b>, <b>Hard</b>, <b>Good</b> and <b>Easy</b> each show how long the card will then wait. New cards come at 20 a day unless you change it, and reviews stop at 200 a day. The day turns at four in the morning.</p>
+<p>The schedule is FSRS-5 with its published weights. It needs the reader's clock, which is set when the reader joins Wi-Fi.</p>
+<h2>Files</h2>
+<p><code>deck-*.sav</code> in this app's folder: how you did on each deck. It goes by the words of the question, so you can add, remove and reorder cards in the file. Change a question and it counts as a new card. Rename the file and the deck starts over.</p>
+
+<h2>Where it lives</h2>
+<p>The store installs it in <code>/plugins/io.github.hakarune.crossdeck.flashcards/</code> on the SD card: <code>app.bin</code> and <code>manifest.json</code>, and any files listed above, which the app writes there itself. Updating the app keeps them; removing it deletes the folder.</p>
+<p class="note">Version 1.0.0. <a href="https://github.com/hakarune/CrossDeck-apps/tree/main/apps/flashcards">Source</a>.</p>
+<footer>CrossDeck Apps, GPL-3.0-or-later. Ported from CrossRetro.
+<a href="https://github.com/hakarune/CrossDeck-apps">Source on GitHub</a>.</footer>
+</main>
+</body>
+</html>

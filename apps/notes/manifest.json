@@ -1,0 +1,10 @@
+{
+  "title": "Notes",
+  "description": "Lists to tick off and plain notes, kept as Markdown files you can also edit on a computer.",
+  "id": "io.github.hakarune.crossdeck.notes",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["tool"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/notes",
+  "deck": {"min_runtime": "1.0"}
+}

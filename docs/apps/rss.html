@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RSS · CrossDeck Apps</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../">CrossDeck Apps</a></header>
+<main>
+<h1>RSS</h1>
+<p>Reads the feeds of sites you follow and keeps the posts on the card, so you can read them anywhere.</p>
+<h2>How to use it</h2>
+<p>Under <b>Feeds</b>, type a site's address and its feed is found. <b>Update</b> reads the newest 15 posts of each; nothing is read until you ask. A square marks posts you have not opened.</p>
+<p>Some feeds give only the first lines. <b>Full page</b> then reads the article from the site itself. This does not work on sites that need a browser. <b>Save</b> keeps a post until you delete it.</p>
+<p>Posts are shown as words only, without their pictures. The reader must already know your Wi-Fi network.</p>
+<h2>Files</h2>
+<p>All in this app's folder. <code>feeds.txt</code>: your feeds, one address to a line; you can write it on a computer. <code>feed-*.xml</code>: the last posts. <code>saved-*.txt</code>: the posts you saved.</p>
+
+<h2>Where it lives</h2>
+<p>The store installs it in <code>/plugins/io.github.hakarune.crossdeck.rss/</code> on the SD card: <code>app.bin</code> and <code>manifest.json</code>, and any files listed above, which the app writes there itself. Updating the app keeps them; removing it deletes the folder.</p>
+<p class="note">Version 1.0.0. <a href="https://github.com/hakarune/CrossDeck-apps/tree/main/apps/rss">Source</a>.</p>
+<footer>CrossDeck Apps, GPL-3.0-or-later. Ported from CrossRetro.
+<a href="https://github.com/hakarune/CrossDeck-apps">Source on GitHub</a>.</footer>
+</main>
+</body>
+</html>

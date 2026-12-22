@@ -1,0 +1,148 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "NOTES" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 378,84 70x54 "0 of 30" font=small align=right lines=1 flags=0
+text_box 32,84 334x54 "Packing" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 390,148 58x54 "2 of 6" font=small align=right lines=1 flags=0
+text_box 32,148 346x54 "Shopping" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 395,212 53x54 "Note" font=small align=right lines=1 flags=0
+text_box 32,212 351x54 "Soup" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "+ LIST" font=body align=centre lines=2 flags=2
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "+ NOTE" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 363,12 93x48 "MENU" font=small align=centre lines=1 flags=0
+stroke 363,12 93x48 black width=2 radius=8 corners=15
+text_box 64,8 291x58 "Packing" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,78 200x28 "30 left of 30" font=small align=left lines=1 flags=0
+stroke 224,86 232x14 black width=2 radius=0 corners=0
+stroke 24,123 34x34 black width=3 radius=6 corners=15
+text_box 74,120 386x40 "Thing number 1" font=body align=left lines=1 flags=0
+stroke 24,185 34x34 black width=3 radius=6 corners=15
+text_box 74,182 386x40 "Thing number 2" font=body align=left lines=1 flags=0
+stroke 24,247 34x34 black width=3 radius=6 corners=15
+text_box 74,244 386x40 "Thing number 3" font=body align=left lines=1 flags=0
+stroke 24,309 34x34 black width=3 radius=6 corners=15
+text_box 74,306 386x40 "Thing number 4" font=body align=left lines=1 flags=0
+stroke 24,371 34x34 black width=3 radius=6 corners=15
+text_box 74,368 386x40 "Thing number 5" font=body align=left lines=1 flags=0
+stroke 24,433 34x34 black width=3 radius=6 corners=15
+text_box 74,430 386x40 "Thing number 6" font=body align=left lines=1 flags=0
+stroke 24,495 34x34 black width=3 radius=6 corners=15
+text_box 74,492 386x40 "Thing number 7" font=body align=left lines=1 flags=0
+stroke 24,557 34x34 black width=3 radius=6 corners=15
+text_box 74,554 386x40 "Thing number 8" font=body align=left lines=1 flags=0
+stroke 24,619 34x34 black width=3 radius=6 corners=15
+text_box 74,616 386x40 "Thing number 9" font=body align=left lines=1 flags=0
+text_box 24,692 432x26 "Page 1" font=small align=centre lines=1 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "ADD" font=body align=centre lines=2 flags=2
+button_hints "Back\nTick\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 363,12 93x48 "MENU" font=small align=centre lines=1 flags=0
+stroke 363,12 93x48 black width=2 radius=8 corners=15
+text_box 64,8 291x58 "Packing" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,78 200x28 "30 left of 30" font=small align=left lines=1 flags=0
+stroke 224,86 232x14 black width=2 radius=0 corners=0
+stroke 24,123 34x34 black width=3 radius=6 corners=15
+text_box 74,120 386x40 "Thing number 1" font=body align=left lines=1 flags=0
+stroke 24,185 34x34 black width=3 radius=6 corners=15
+text_box 74,182 386x40 "Thing number 2" font=body align=left lines=1 flags=0
+stroke 24,247 34x34 black width=3 radius=6 corners=15
+text_box 74,244 386x40 "Thing number 3" font=body align=left lines=1 flags=0
+stroke 24,309 34x34 black width=3 radius=6 corners=15
+text_box 74,306 386x40 "Thing number 4" font=body align=left lines=1 flags=0
+stroke 24,371 34x34 black width=3 radius=6 corners=15
+text_box 74,368 386x40 "Thing number 5" font=body align=left lines=1 flags=0
+stroke 24,433 34x34 black width=3 radius=6 corners=15
+text_box 74,430 386x40 "Thing number 6" font=body align=left lines=1 flags=0
+stroke 24,495 34x34 black width=3 radius=6 corners=15
+text_box 74,492 386x40 "Thing number 7" font=body align=left lines=1 flags=0
+stroke 24,557 34x34 black width=3 radius=6 corners=15
+text_box 74,554 386x40 "Thing number 8" font=body align=left lines=1 flags=0
+stroke 24,619 34x34 black width=3 radius=6 corners=15
+text_box 74,616 386x40 "Thing number 9" font=body align=left lines=1 flags=0
+text_box 24,692 432x26 "Page 1" font=small align=centre lines=1 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "ADD" font=body align=centre lines=2 flags=2
+button_hints "Back\nTick\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 363,12 93x48 "MENU" font=small align=centre lines=1 flags=0
+stroke 363,12 93x48 black width=2 radius=8 corners=15
+text_box 64,8 291x58 "Packing" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,78 200x28 "29 left of 30" font=small align=left lines=1 flags=0
+stroke 224,86 232x14 black width=2 radius=0 corners=0
+fill 224,86 7x14 black
+stroke 24,123 34x34 black width=3 radius=6 corners=15
+text_box 74,120 386x40 "Thing number 1" font=body align=left lines=1 flags=0
+stroke 24,185 34x34 black width=3 radius=6 corners=15
+line 32,203 -> 39,210 width=4 black
+line 39,210 -> 51,194 width=4 black
+text_box 74,182 386x40 "Thing number 2" font=body align=left lines=1 flags=0
+fill 74,202 219x2 black
+stroke 24,247 34x34 black width=3 radius=6 corners=15
+text_box 74,244 386x40 "Thing number 3" font=body align=left lines=1 flags=0
+stroke 24,309 34x34 black width=3 radius=6 corners=15
+text_box 74,306 386x40 "Thing number 4" font=body align=left lines=1 flags=0
+stroke 24,371 34x34 black width=3 radius=6 corners=15
+text_box 74,368 386x40 "Thing number 5" font=body align=left lines=1 flags=0
+stroke 24,433 34x34 black width=3 radius=6 corners=15
+text_box 74,430 386x40 "Thing number 6" font=body align=left lines=1 flags=0
+stroke 24,495 34x34 black width=3 radius=6 corners=15
+text_box 74,492 386x40 "Thing number 7" font=body align=left lines=1 flags=0
+stroke 24,557 34x34 black width=3 radius=6 corners=15
+text_box 74,554 386x40 "Thing number 8" font=body align=left lines=1 flags=0
+stroke 24,619 34x34 black width=3 radius=6 corners=15
+text_box 74,616 386x40 "Thing number 9" font=body align=left lines=1 flags=0
+text_box 24,692 432x26 "Page 1" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "CLEAR DONE" font=body align=centre lines=2 flags=0
+button_hints "Back\nTick\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "NOTES" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 378,84 70x54 "1 of 30" font=small align=right lines=1 flags=0
+text_box 32,84 334x54 "Packing" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 390,148 58x54 "2 of 6" font=small align=right lines=1 flags=0
+text_box 32,148 346x54 "Shopping" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 395,212 53x54 "Note" font=small align=right lines=1 flags=0
+text_box 32,212 351x54 "Soup" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "+ LIST" font=body align=centre lines=2 flags=2
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "+ NOTE" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+exit 0

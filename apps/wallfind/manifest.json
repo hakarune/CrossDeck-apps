@@ -1,0 +1,10 @@
+{
+  "title": "Wallpaper Finder",
+  "description": "Finds pictures made for e-paper on four sites and saves the ones you like as sleep screens.",
+  "id": "io.github.hakarune.crossdeck.wallfind",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["tool", "wifi"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/wallfind",
+  "deck": {"min_runtime": "1.0"}
+}

@@ -67,6 +67,8 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 - **Open Trivia DB** (opentdb.com), Trivia's questions: CC BY-SA 4.0.
 - **Open-Meteo** (open-meteo.com), Weather's forecasts and places: CC BY 4.0.
+- **E-InkWall, EinkDeck, EinkDashboard, ReaderBackdrops**, Wallpaper Finder's
+  pictures: each belongs to its maker.
 
 Names of published games, where they appear, belong to their owners. This
 project is not connected with any of them.

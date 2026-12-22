@@ -1,0 +1,3 @@
+garden.example/feed.xml
+https://trains.example/atom.xml
+https://gone.example/none.xml

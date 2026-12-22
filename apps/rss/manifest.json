@@ -1,0 +1,10 @@
+{
+  "title": "RSS",
+  "description": "New posts from up to twelve sites, read over Wi-Fi and kept on the card.",
+  "id": "io.github.hakarune.crossdeck.rss",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["reading", "wifi"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/rss",
+  "deck": {"min_runtime": "1.0"}
+}

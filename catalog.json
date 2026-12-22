@@ -833,7 +833,7 @@
       "id": "io.github.hakarune.crossdeck.fourgroups",
       "title": "Four Groups",
       "description": "Sixteen words, four hidden groups of four. Forty puzzles written for this app.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tags": [
         "game",
         "word"
@@ -842,16 +842,16 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 13546,
-      "sha256": "e854abd7b140ebe51b4b0a6586c0a64626b4aff4db57a4499fbdbb3337f1eab3",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fourgroups-1.0.0/fourgroups.zip",
+      "size": 13562,
+      "sha256": "8b8bcf2ed5df8cc7eebd240498121deb19e1946caa3b95b4b82ad45f38539533",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fourgroups-1.0.1/fourgroups.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fourgroups"
     },
     {
       "id": "io.github.hakarune.crossdeck.trivia",
       "title": "Trivia",
       "description": "Questions from Open Trivia DB, kept on the card. Answer alone from four choices, or read them out to the room.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tags": [
         "game",
         "word",
@@ -861,16 +861,16 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 9196,
-      "sha256": "f1b321531a32ca0a4539163fe40ebceee99e6caa6f69a2117dfcac18caeb5a8c",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/trivia-1.0.0/trivia.zip",
+      "size": 9253,
+      "sha256": "2e05de35010659f999448a2b687a64d8b31827d93c515a3e51cb18a5f300109a",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/trivia-1.0.1/trivia.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/trivia"
     },
     {
       "id": "io.github.hakarune.crossdeck.calculator",
       "title": "Calculator",
       "description": "A pocket calculator with exact decimal arithmetic: 0.1 + 0.2 is 0.3.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tags": [
         "tool"
       ],
@@ -878,15 +878,32 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 7730,
-      "sha256": "a43ebbf6fd73ac1ac55c4764f47d963e2b170b85dcb5713f54ed3af2bd4b6f20",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/calculator-1.0.0/calculator.zip",
+      "size": 7729,
+      "sha256": "57fc703d5ead559239b0b2e36bac7f4a0ea491a16de5a0671d76025031d9d373",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/calculator-1.0.1/calculator.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/calculator"
     },
     {
       "id": "io.github.hakarune.crossdeck.sign",
       "title": "Sign",
       "description": "One short message across the whole screen, for a desk or a door.",
+      "version": "1.0.1",
+      "tags": [
+        "tool"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 6333,
+      "sha256": "eeade78bacc810014cf607d31f0137b9473a74bcd87b84591f48c79b4b868473",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/sign-1.0.1/sign.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/sign"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.notes",
+      "title": "Notes",
+      "description": "Lists to tick off and plain notes, kept as Markdown files you can also edit on a computer.",
       "version": "1.0.0",
       "tags": [
         "tool"
@@ -895,10 +912,28 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 6281,
-      "sha256": "4271be888fc5a46ce2563cbc4c4f1f242f48e338294c7a22e2161358f75a6a5f",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/sign-1.0.0/sign.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/sign"
+      "size": 10255,
+      "sha256": "044045c282bd42619fc9d2821a91f072423ebc56ac549216b71596f42014486a",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/notes-1.0.0/notes.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/notes"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.flashcards",
+      "title": "Flashcards",
+      "description": "Review decks you make in a spreadsheet or export from Anki as text, on Anki's own schedule.",
+      "version": "1.0.0",
+      "tags": [
+        "tool",
+        "reading"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 23572,
+      "sha256": "1048682b5a7f5ba3a0a3e6f0b6f99689a503295538e20c2a5f671e143d9b43ac",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/flashcards-1.0.0/flashcards.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/flashcards"
     },
     {
       "id": "io.github.hakarune.crossdeck.timer",
@@ -922,6 +957,42 @@
       "id": "io.github.hakarune.crossdeck.weather",
       "title": "Weather",
       "description": "Now and the week ahead for one place, from Open-Meteo. The last forecast stays on the card.",
+      "version": "1.0.1",
+      "tags": [
+        "tool",
+        "wifi"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 13333,
+      "sha256": "585116d0eb9b355a62630f57bb11cefc0203fb76a6a0375adb16a25d0d832d84",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/weather-1.0.1/weather.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/weather"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.rss",
+      "title": "RSS",
+      "description": "New posts from up to twelve sites, read over Wi-Fi and kept on the card.",
+      "version": "1.0.0",
+      "tags": [
+        "reading",
+        "wifi"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 18767,
+      "sha256": "463ac8efaec2b46535b3332b57fb0cb182947651f01f11babe8074af63a21eb5",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/rss-1.0.0/rss.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/rss"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.wallfind",
+      "title": "Wallpaper Finder",
+      "description": "Finds pictures made for e-paper on four sites and saves the ones you like as sleep screens.",
       "version": "1.0.0",
       "tags": [
         "tool",
@@ -931,10 +1002,10 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 13274,
-      "sha256": "02f7a7c5601fab97872bab79cfad9551018a35f03f4ff366af58d32eb46097f7",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/weather-1.0.0/weather.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/weather"
+      "size": 9155,
+      "sha256": "b7f718446df58a82b1d3d23764c18f84c3010d36f3a9fdaea794345547f915e5",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/wallfind-1.0.0/wallfind.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/wallfind"
     },
     {
       "id": "io.github.hakarune.crossdeck.readingstats",

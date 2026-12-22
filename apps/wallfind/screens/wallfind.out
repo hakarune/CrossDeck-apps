@@ -1,0 +1,151 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "WALLPAPER FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x260 "Shows one picture at a time from sites that make them for e-paper. Save the ones you like as sleep screens." font=body align=centre lines=7 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "FIND ONE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "SITES" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "WALLPAPER FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "WALLPAPER FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Looking for a picture..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+back_button clear
+bitmap 0,0 480x800 480x800 format=1 mode=0 color=black rotation=0
+fill 0,682 480x118 white
+fill 0,682 480x2 black
+text_box 24,688 432x28 "From einkwall.ink" font=small align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "NEXT" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "SAVE" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "SITES" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "WALLPAPER FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "WALLPAPER FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Looking for a picture..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "WALLPAPER FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "That one did not work. Trying another..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "WALLPAPER FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "That one did not work. Trying another..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "WALLPAPER FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "That one did not work. Trying another..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+back_button clear
+bitmap 0,0 480x800 480x800 format=1 mode=0 color=black rotation=0
+fill 0,682 480x118 white
+fill 0,682 480x2 black
+text_box 24,688 432x28 "From einkwall.ink" font=small align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "NEXT" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "SAVE" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "SITES" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh_full
+clear
+back_button clear
+bitmap 0,0 480x800 480x800 format=1 mode=0 color=black rotation=0
+fill 0,682 480x118 white
+fill 0,682 480x2 black
+text_box 24,688 432x28 "From einkwall.ink" font=small align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "NEXT" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "SAVE" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "SITES" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "WALLPAPER FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "WALLPAPER FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Looking for a picture..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+back_button clear
+bitmap 0,0 480x800 480x800 format=1 mode=0 color=black rotation=0
+fill 0,682 480x118 white
+fill 0,682 480x2 black
+text_box 24,688 432x28 "From einkwall.ink" font=small align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "NEXT" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "SAVE" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "SITES" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh_full
+exit 0

@@ -2,7 +2,7 @@
   "title": "Sign",
   "description": "One short message across the whole screen, for a desk or a door.",
   "id": "io.github.hakarune.crossdeck.sign",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "requires": ["buttons"],
   "tags": ["tool"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/sign",

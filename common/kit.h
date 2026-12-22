@@ -84,17 +84,24 @@ inline void button(const ui::Rect& r, const char* label, const int id, const boo
   pick(r, id, filled);
 }
 
-// Buttons side by side along the bottom; returns where their row starts.
+// Buttons side by side along the bottom, from footerTop() down. Drawn after a
+// list, so that the frame meets the list first.
+inline int footerTop() { return bottom() - kButtonH - 10; }
 struct Choice {
   const char* label;
   int id;
   bool filled;
 };
 inline int footer(const Choice* c, const int n) {
-  const int y = bottom() - kButtonH - 10;
+  const int y = footerTop();
   const int w = (inner() - (n - 1) * kGap) / n;
+  // One size for all of them: the small one if any label needs it.
+  uint8_t font = DSN_FONT_BODY;
   for (int i = 0; i < n; ++i) {
-    button(ui::Rect{kMargin + i * (w + kGap), y, w, kButtonH}, c[i].label, c[i].id, c[i].filled);
+    if (ui::textWidth(c[i].label, ui::len(c[i].label), DSN_FONT_BODY, 0) > w - 20) font = DSN_FONT_SMALL;
+  }
+  for (int i = 0; i < n; ++i) {
+    button(ui::Rect{kMargin + i * (w + kGap), y, w, kButtonH}, c[i].label, c[i].id, c[i].filled, font);
   }
   return y;
 }

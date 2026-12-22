@@ -2,7 +2,7 @@
   "title": "Trivia",
   "description": "Questions from Open Trivia DB, kept on the card. Answer alone from four choices, or read them out to the room.",
   "id": "io.github.hakarune.crossdeck.trivia",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "requires": ["buttons"],
   "tags": ["game", "word", "wifi"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/trivia",

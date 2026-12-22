@@ -120,7 +120,7 @@ void show() {
 void setBackAt() {
   DsnClock now;
   minutes = 12 * 60;
-  if (dsn_clock(&now, sizeof now) > 0) minutes = (now.hour * 60 + now.minute + 29) / 15 * 15;
+  if (dsn_clock(&now, sizeof now) >= 0) minutes = (now.hour * 60 + now.minute + 29) / 15 * 15;
   kit::focusId = kLater;
   for (;;) {
     const int a = kit::ask(drawBackAt);

@@ -54,9 +54,9 @@ text_box 30,644 200x65 "APPLE" font=body align=centre lines=1 flags=0
 stroke 244,642 212x69 black width=1 radius=0 corners=0
 text_box 250,644 200x65 "CHRISTMAS" font=body align=centre lines=1 flags=0
 fill_round 24,722 136x68 black radius=12 corners=15
-text_box 34,730 116x52 "SUBMIT" font=body align=centre lines=2 flags=2
+text_box 34,730 116x52 "SUBMIT" font=small align=centre lines=2 flags=2
 stroke 172,722 136x68 black width=2 radius=12 corners=15
-text_box 182,730 116x52 "CLEAR" font=body align=centre lines=2 flags=0
+text_box 182,730 116x52 "CLEAR" font=small align=centre lines=2 flags=0
 stroke 320,722 136x68 black width=2 radius=12 corners=15
 text_box 330,730 116x52 "SHUFFLE" font=small align=centre lines=2 flags=0
 button_hints "Back\nSelect\nPrev\nNext"
@@ -101,9 +101,9 @@ text_box 30,644 200x65 "APPLE" font=body align=centre lines=1 flags=0
 stroke 244,642 212x69 black width=1 radius=0 corners=0
 text_box 250,644 200x65 "CHRISTMAS" font=body align=centre lines=1 flags=0
 fill_round 24,722 136x68 black radius=12 corners=15
-text_box 34,730 116x52 "SUBMIT" font=body align=centre lines=2 flags=2
+text_box 34,730 116x52 "SUBMIT" font=small align=centre lines=2 flags=2
 stroke 172,722 136x68 black width=2 radius=12 corners=15
-text_box 182,730 116x52 "CLEAR" font=body align=centre lines=2 flags=0
+text_box 182,730 116x52 "CLEAR" font=small align=centre lines=2 flags=0
 stroke 320,722 136x68 black width=2 radius=12 corners=15
 text_box 330,730 116x52 "SHUFFLE" font=small align=centre lines=2 flags=0
 button_hints "Back\nSelect\nPrev\nNext"
@@ -148,9 +148,9 @@ text_box 30,644 200x65 "APPLE" font=body align=centre lines=1 flags=0
 stroke 244,642 212x69 black width=1 radius=0 corners=0
 text_box 250,644 200x65 "CHRISTMAS" font=body align=centre lines=1 flags=0
 fill_round 24,722 136x68 black radius=12 corners=15
-text_box 34,730 116x52 "SUBMIT" font=body align=centre lines=2 flags=2
+text_box 34,730 116x52 "SUBMIT" font=small align=centre lines=2 flags=2
 stroke 172,722 136x68 black width=2 radius=12 corners=15
-text_box 182,730 116x52 "CLEAR" font=body align=centre lines=2 flags=0
+text_box 182,730 116x52 "CLEAR" font=small align=centre lines=2 flags=0
 stroke 320,722 136x68 black width=2 radius=12 corners=15
 text_box 330,730 116x52 "SHUFFLE" font=small align=centre lines=2 flags=0
 button_hints "Back\nSelect\nPrev\nNext"
@@ -195,9 +195,9 @@ text_box 30,644 200x65 "APPLE" font=body align=centre lines=1 flags=0
 stroke 244,642 212x69 black width=1 radius=0 corners=0
 text_box 250,644 200x65 "CHRISTMAS" font=body align=centre lines=1 flags=0
 fill_round 24,722 136x68 black radius=12 corners=15
-text_box 34,730 116x52 "SUBMIT" font=body align=centre lines=2 flags=2
+text_box 34,730 116x52 "SUBMIT" font=small align=centre lines=2 flags=2
 stroke 172,722 136x68 black width=2 radius=12 corners=15
-text_box 182,730 116x52 "CLEAR" font=body align=centre lines=2 flags=0
+text_box 182,730 116x52 "CLEAR" font=small align=centre lines=2 flags=0
 stroke 320,722 136x68 black width=2 radius=12 corners=15
 text_box 330,730 116x52 "SHUFFLE" font=small align=centre lines=2 flags=0
 button_hints "Back\nSelect\nPrev\nNext"
@@ -242,9 +242,9 @@ text_box 30,644 200x65 "APPLE" font=body align=centre lines=1 flags=0
 stroke 244,642 212x69 black width=1 radius=0 corners=0
 text_box 250,644 200x65 "CHRISTMAS" font=body align=centre lines=1 flags=0
 fill_round 24,722 136x68 black radius=12 corners=15
-text_box 34,730 116x52 "SUBMIT" font=body align=centre lines=2 flags=2
+text_box 34,730 116x52 "SUBMIT" font=small align=centre lines=2 flags=2
 stroke 172,722 136x68 black width=2 radius=12 corners=15
-text_box 182,730 116x52 "CLEAR" font=body align=centre lines=2 flags=0
+text_box 182,730 116x52 "CLEAR" font=small align=centre lines=2 flags=0
 stroke 320,722 136x68 black width=2 radius=12 corners=15
 text_box 330,730 116x52 "SHUFFLE" font=small align=centre lines=2 flags=0
 button_hints "Back\nSelect\nPrev\nNext"
@@ -289,9 +289,9 @@ text_box 30,644 200x65 "APPLE" font=body align=centre lines=1 flags=0
 stroke 244,642 212x69 black width=1 radius=0 corners=0
 text_box 250,644 200x65 "CHRISTMAS" font=body align=centre lines=1 flags=0
 fill_round 24,722 136x68 black radius=12 corners=15
-text_box 34,730 116x52 "SUBMIT" font=body align=centre lines=2 flags=2
+text_box 34,730 116x52 "SUBMIT" font=small align=centre lines=2 flags=2
 stroke 172,722 136x68 black width=2 radius=12 corners=15
-text_box 182,730 116x52 "CLEAR" font=body align=centre lines=2 flags=0
+text_box 182,730 116x52 "CLEAR" font=small align=centre lines=2 flags=0
 stroke 320,722 136x68 black width=2 radius=12 corners=15
 text_box 330,730 116x52 "SHUFFLE" font=small align=centre lines=2 flags=0
 button_hints "Back\nSelect\nPrev\nNext"
@@ -336,9 +336,9 @@ text_box 30,644 200x65 "APPLE" font=body align=centre lines=1 flags=0
 stroke 244,642 212x69 black width=1 radius=0 corners=0
 text_box 250,644 200x65 "CHRISTMAS" font=body align=centre lines=1 flags=0
 fill_round 24,722 136x68 black radius=12 corners=15
-text_box 34,730 116x52 "SUBMIT" font=body align=centre lines=2 flags=2
+text_box 34,730 116x52 "SUBMIT" font=small align=centre lines=2 flags=2
 stroke 172,722 136x68 black width=2 radius=12 corners=15
-text_box 182,730 116x52 "CLEAR" font=body align=centre lines=2 flags=0
+text_box 182,730 116x52 "CLEAR" font=small align=centre lines=2 flags=0
 stroke 320,722 136x68 black width=2 radius=12 corners=15
 text_box 330,730 116x52 "SHUFFLE" font=small align=centre lines=2 flags=0
 button_hints "Back\nSelect\nPrev\nNext"
@@ -383,9 +383,9 @@ text_box 30,644 200x65 "APPLE" font=body align=centre lines=1 flags=0
 stroke 244,642 212x69 black width=1 radius=0 corners=0
 text_box 250,644 200x65 "CHRISTMAS" font=body align=centre lines=1 flags=0
 fill_round 24,722 136x68 black radius=12 corners=15
-text_box 34,730 116x52 "SUBMIT" font=body align=centre lines=2 flags=2
+text_box 34,730 116x52 "SUBMIT" font=small align=centre lines=2 flags=2
 stroke 172,722 136x68 black width=2 radius=12 corners=15
-text_box 182,730 116x52 "CLEAR" font=body align=centre lines=2 flags=0
+text_box 182,730 116x52 "CLEAR" font=small align=centre lines=2 flags=0
 stroke 320,722 136x68 black width=2 radius=12 corners=15
 text_box 330,730 116x52 "SHUFFLE" font=small align=centre lines=2 flags=0
 button_hints "Back\nSelect\nPrev\nNext"

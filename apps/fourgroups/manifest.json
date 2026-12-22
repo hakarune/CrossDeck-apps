@@ -2,7 +2,7 @@
   "title": "Four Groups",
   "description": "Sixteen words, four hidden groups of four. Forty puzzles written for this app.",
   "id": "io.github.hakarune.crossdeck.fourgroups",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "requires": ["buttons"],
   "tags": ["game", "word"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fourgroups",
