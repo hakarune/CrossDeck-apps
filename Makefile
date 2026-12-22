@@ -24,9 +24,22 @@ LDFLAGS = -T $(SDK)/app.ld -Wl,--gc-sections -Wl,--build-id=none -Wl,--no-warn-r
 LIBGCC ?= $(shell $(RISCV_GCC) -march=rv32i_zicsr_zifencei -mabi=ilp32 -print-libgcc-file-name)
 LDLIBS = $(LIBGCC)
 HOST_CFLAGS = -std=c11 -O2 -Wall -Wextra
-HOST_CXXFLAGS = -std=c++17 -O2 -Wall -Wextra -Icommon
+HOST_CXXFLAGS = -std=c++17 -O2 -Wall -Wextra -Icommon -Icommon/retro/src/apps_local/link
 
 APPS := $(notdir $(wildcard apps/*))
+
+# Apps that keep CrossRetro's own screens (a ui/ folder): the C++ library
+# built without compressed instructions, FreeInkUI from CrossDeck's
+# freeink-sdk, and common/retro. app_mem and app_stack set their memory.
+RETRO := common/retro
+FREEINK ?= $(CROSSDECK)/freeink-sdk/libs
+RETRO_LIB = $(dir $(shell $(RISCV_GCC) -march=rv32i_zicsr_zifencei -mabi=ilp32 -print-file-name=libstdc++.a))
+RETRO_CXXFLAGS = -march=rv32im -mabi=ilp32 -Os -flto -ffunction-sections -fdata-sections -Wall -Wextra -std=gnu++20 \
+         -fno-exceptions -fno-rtti -fno-threadsafe-statics -I$(SDK) -Icommon -I$(RETRO)/include \
+         -I$(RETRO)/src/apps_local/link -I$(RETRO)/lib/GfxRenderer -isystem $(FREEINK)/ui/FreeInkUI/include \
+         -isystem $(FREEINK)/assets/Icons/include
+RETRO_LDFLAGS = -nostdlib -nostartfiles -T $(RETRO)/retro.ld -Wl,--gc-sections -Wl,--build-id=none -Wl,--no-warn-rwx-segments
+RETRO_LIBS = -L$(RETRO_LIB) -Wl,--start-group -lstdc++ -lc -lm $(LIBGCC) -Wl,--end-group
 
 .SECONDEXPANSION:
 
@@ -34,13 +47,21 @@ all: $(foreach app,$(APPS),build/$(app)/app.bin)
 
 SDK_DEPS := $(SDK)/start.S $(SDK)/app.ld $(SDK)/deck.h $(SDK)/deck_calls.h $(SDK)/deck_types.h $(SDK)/deck_util.h
 COMMON := $(wildcard common/*.h common/*.cpp common/*/*.h)
+RETRO_DEPS := $(RETRO)/runtime.cpp $(RETRO)/retro.ld $(shell find $(RETRO) -name '*.h')
 
 # An app is app.c (C) or app.cpp (C++), with its rules in logic.h and their
 # host test in test_logic.c or test_logic.cpp. A C++ app's other .cpp files are
 # built into both the app and its host test.
-build/%/app.bin: $$(wildcard apps/%/*.c apps/%/*.cpp apps/%/*.h) $(SDK_DEPS) $(COMMON)
+build/%/app.bin: $$(wildcard apps/%/*.c apps/%/*.cpp apps/%/*.h apps/%/ui/*) $(SDK_DEPS) $(COMMON) $$(if $$(wildcard apps/%/ui),$(RETRO_DEPS))
 	@mkdir -p build/$*
-	@if [ -f apps/$*/app.cpp ]; then \
+	@if [ -d apps/$*/ui ]; then \
+	  echo "$(RISCV_GXX) apps/$*/ui"; \
+	  $(RISCV_GXX) $(RETRO_CXXFLAGS) -Iapps/$* $(RETRO_LDFLAGS) \
+	    $(if $(wildcard apps/$*/app_mem),-Xlinker --defsym=APP_MEM=$(shell cat apps/$*/app_mem)) \
+	    $(if $(wildcard apps/$*/app_stack),-Xlinker --defsym=APP_STACK=$(shell cat apps/$*/app_stack)) \
+	    $(SDK)/start.S $(RETRO)/runtime.cpp $(wildcard $(FREEINK)/ui/FreeInkUI/src/*.cpp) $(filter-out apps/$*/test_logic.cpp,$(wildcard apps/$*/*.cpp)) \
+	    $(wildcard apps/$*/ui/*.cpp) $(RETRO_LIBS) -o build/$*/app.elf || exit 1; \
+	elif [ -f apps/$*/app.cpp ]; then \
 	  echo "$(RISCV_GXX) apps/$*/app.cpp"; \
 	  $(RISCV_GXX) $(CXXFLAGS) $(LDFLAGS) $(if $(wildcard apps/$*/app_mem),-Xlinker --defsym=APP_MEM=$(shell cat apps/$*/app_mem)) $(SDK)/start.S common/libc.cpp \
 	    $(filter-out apps/$*/test_logic.cpp,$(wildcard apps/$*/*.cpp)) $(LDLIBS) -o build/$*/app.elf || exit 1; \

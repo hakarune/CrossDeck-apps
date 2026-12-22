@@ -1,0 +1,10 @@
+{
+  "title": "Train Tracks",
+  "description": "Lay one unbroken track between two stations, using the count beside each row and column. Three levels.",
+  "id": "io.github.hakarune.crossdeck.traintracks",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "puzzle"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/traintracks",
+  "deck": {"min_runtime": "1.0"}
+}

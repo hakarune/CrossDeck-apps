@@ -1,0 +1,10 @@
+{
+  "title": "The Intercept",
+  "description": "A short interactive story: Bletchley Park, a missing component, and an interview you may not walk out of.",
+  "id": "io.github.hakarune.crossdeck.theintercept",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "story"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/theintercept",
+  "deck": {"min_runtime": "1.0"}
+}

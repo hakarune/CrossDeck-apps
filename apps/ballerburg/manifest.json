@@ -1,0 +1,10 @@
+{
+  "title": "Ballerburg",
+  "description": "Castle against castle over a mountain. Hit the king or the powder store, or knock out both cannons.",
+  "id": "io.github.hakarune.crossdeck.ballerburg",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/ballerburg",
+  "deck": {"min_runtime": "1.0"}
+}

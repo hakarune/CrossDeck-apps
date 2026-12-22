@@ -1,0 +1,297 @@
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 282,18 182x40 "ELEMENTARY" font=body align=right lines=1 flags=2
+text_box 86,18 177x40 "WHODUNIT" font=body align=left lines=1 flags=3
+fill_round 16,682 448x62 white radius=10 corners=15
+stroke 16,682 448x62 black width=1 radius=10 corners=15
+text_box 20,684 440x58 "HOW TO SOLVE" font=body align=centre lines=1 flags=0
+fill_round 16,616 448x62 white radius=10 corners=15
+stroke 16,616 448x62 black width=1 radius=10 corners=15
+text_box 20,618 440x58 "DIFFICULTY" font=body align=centre lines=1 flags=0
+fill_round 16,550 448x62 black radius=10 corners=15
+text_box 145,561 190x40 "OPEN A CASE" font=body align=centre lines=1 flags=2
+text_box 16,119 448x51 "A NEW CASE" font=title align=left lines=1 flags=0
+text_box 16,172 448x25 "3 OF EACH, PLAIN CLUES" font=small align=left lines=1 flags=0
+text_box 16,209 448x25 "NO CASE OPEN." font=small align=left lines=1 flags=0
+stroke 19,685 442x56 white width=2 radius=0 corners=0
+stroke 16,682 448x62 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 290x51 "HOW TO SOLVE" font=title align=left lines=1 flags=3
+text_box 16,119 448x40 "EVERYONE HAS A PLACE" font=body align=left lines=1 flags=0
+text_box 16,161 448x25 "Each suspect carried one weapon and was in" font=small align=left lines=1 flags=0
+text_box 16,186 448x25 "one place, and no two of them share. One of" font=small align=left lines=1 flags=0
+text_box 16,211 448x25 "them did it." font=small align=left lines=1 flags=0
+text_box 16,252 448x40 "THE GRID IS YOUR PENCIL" font=body align=left lines=1 flags=0
+text_box 16,294 448x25 "Every pair of things meets in one square. Tap" font=small align=left lines=1 flags=0
+text_box 16,319 448x25 "once to rule it out, again to lock it in. Locking" font=small align=left lines=1 flags=0
+text_box 16,344 448x25 "one rules out the rest of its row and column in" font=small align=left lines=1 flags=0
+text_box 16,369 448x25 "a lighter mark." font=small align=left lines=1 flags=0
+stroke 16,404 32x32 black width=1 radius=0 corners=15
+text_box 56,407 180x25 "NOT SURE" font=small align=left lines=1 flags=0
+stroke 240,404 32x32 black width=1 radius=0 corners=15
+fill_round 248,412 16x16 black radius=3 corners=15
+text_box 280,407 180x25 "IT WAS THEM" font=small align=left lines=1 flags=0
+stroke 16,446 32x32 black width=1 radius=0 corners=15
+fill 23,460 17x4 black
+text_box 56,449 180x25 "YOU RULED OUT" font=small align=left lines=1 flags=0
+stroke 240,446 32x32 black width=1 radius=0 corners=15
+fill 247,461 17x2 black
+text_box 280,449 180x25 "GRID RULED OUT" font=small align=left lines=1 flags=0
+text_box 16,510 448x40 "THE CLUES DO THE REST" font=body align=left lines=1 flags=0
+text_box 16,552 448x25 "Read one, mark what it rules out, tap its" font=small align=left lines=1 flags=0
+text_box 16,577 448x25 "number to tick it off. Clues never lie, unless" font=small align=left lines=1 flags=0
+text_box 16,602 448x25 "the case says a suspect is speaking." font=small align=left lines=1 flags=0
+text_box 16,643 448x40 "THEN NAME THEM" font=body align=left lines=1 flags=0
+text_box 16,685 448x25 "The last clue says what was beside the body." font=small align=left lines=1 flags=0
+text_box 16,710 448x25 "Find that thing on your grid." font=small align=left lines=1 flags=0
+stroke 19,122 442x619 white width=2 radius=0 corners=0
+stroke 16,119 448x625 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 282,18 182x40 "ELEMENTARY" font=body align=right lines=1 flags=2
+text_box 86,18 177x40 "WHODUNIT" font=body align=left lines=1 flags=3
+fill_round 16,682 448x62 white radius=10 corners=15
+stroke 16,682 448x62 black width=1 radius=10 corners=15
+text_box 20,684 440x58 "HOW TO SOLVE" font=body align=centre lines=1 flags=0
+fill_round 16,616 448x62 white radius=10 corners=15
+stroke 16,616 448x62 black width=1 radius=10 corners=15
+text_box 20,618 440x58 "DIFFICULTY" font=body align=centre lines=1 flags=0
+fill_round 16,550 448x62 black radius=10 corners=15
+text_box 145,561 190x40 "OPEN A CASE" font=body align=centre lines=1 flags=2
+text_box 16,119 448x51 "A NEW CASE" font=title align=left lines=1 flags=0
+text_box 16,172 448x25 "3 OF EACH, PLAIN CLUES" font=small align=left lines=1 flags=0
+text_box 16,209 448x25 "NO CASE OPEN." font=small align=left lines=1 flags=0
+stroke 19,553 442x56 white width=2 radius=0 corners=0
+stroke 16,550 448x62 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,350 480x60 "A NEW CASE" font=title align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 225x51 "WHODUNIT" font=title align=left lines=1 flags=3
+bitmap 384,26 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 440,26 24x24 24x24 format=0 mode=0 color=white rotation=0
+fill_round 16,682 448x62 black radius=10 corners=15
+text_box 181,693 117x40 "ACCUSE" font=body align=centre lines=1 flags=2
+stroke 16,119 24x27 black width=1 radius=5 corners=15
+text_box 16,120 24x25 "1" font=small align=centre lines=1 flags=0
+text_box 48,119 416x25 "The one in the office had black hair." font=small align=left lines=1 flags=0
+stroke 16,154 24x27 black width=1 radius=5 corners=15
+text_box 16,155 24x25 "2" font=small align=centre lines=1 flags=0
+text_box 48,154 416x25 "The one in the attic had blue eyes." font=small align=left lines=1 flags=0
+stroke 16,189 24x27 black width=1 radius=5 corners=15
+text_box 16,190 24x25 "3" font=small align=centre lines=1 flags=0
+text_box 48,189 416x25 "VERA did not carry the iron." font=small align=left lines=1 flags=0
+stroke 16,224 24x27 black width=1 radius=5 corners=15
+text_box 16,225 24x25 "4" font=small align=centre lines=1 flags=0
+text_box 48,224 416x25 "The one in the attic did not carry the iron." font=small align=left lines=1 flags=0
+stroke 16,259 24x27 black width=1 radius=5 corners=15
+text_box 16,260 24x25 "5" font=small align=centre lines=1 flags=0
+text_box 48,259 416x25 "The one in the office did not carry the" font=small align=left lines=1 flags=0
+text_box 48,284 416x25 "cane." font=small align=left lines=1 flags=0
+stroke 16,319 24x27 black width=1 radius=5 corners=15
+text_box 16,320 24x25 "6" font=small align=centre lines=1 flags=0
+text_box 48,319 416x25 "The body was found beside the weapon" font=small align=left lines=1 flags=0
+text_box 48,344 416x25 "with a silver tip." font=small align=left lines=1 flags=0
+stroke 19,685 442x56 white width=2 radius=0 corners=0
+stroke 16,682 448x62 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 152x51 "ACCUSE" font=title align=left lines=1 flags=3
+text_box 16,119 448x29 "SUSPECTS" font=small align=left lines=1 flags=0
+fill_round 16,148 220x40 white radius=8 corners=15
+stroke 16,148 220x40 black width=1 radius=8 corners=15
+text_box 20,150 212x36 "TOMAS" font=small align=centre lines=1 flags=0
+fill_round 244,148 220x40 white radius=8 corners=15
+stroke 244,148 220x40 black width=1 radius=8 corners=15
+text_box 248,150 212x36 "VERA" font=small align=centre lines=1 flags=0
+fill_round 16,196 220x40 white radius=8 corners=15
+stroke 16,196 220x40 black width=1 radius=8 corners=15
+text_box 20,198 212x36 "PABLO" font=small align=centre lines=1 flags=0
+text_box 16,254 448x29 "WEAPONS" font=small align=left lines=1 flags=0
+fill_round 16,283 220x40 white radius=8 corners=15
+stroke 16,283 220x40 black width=1 radius=8 corners=15
+text_box 20,285 212x36 "IRON" font=small align=centre lines=1 flags=0
+fill_round 244,283 220x40 white radius=8 corners=15
+stroke 244,283 220x40 black width=1 radius=8 corners=15
+text_box 248,285 212x36 "NAIL" font=small align=centre lines=1 flags=0
+fill_round 16,331 220x40 white radius=8 corners=15
+stroke 16,331 220x40 black width=1 radius=8 corners=15
+text_box 20,333 212x36 "CANE" font=small align=centre lines=1 flags=0
+text_box 16,389 448x29 "PLACES" font=small align=left lines=1 flags=0
+fill_round 16,418 220x40 white radius=8 corners=15
+stroke 16,418 220x40 black width=1 radius=8 corners=15
+text_box 20,420 212x36 "FARM" font=small align=centre lines=1 flags=0
+fill_round 244,418 220x40 white radius=8 corners=15
+stroke 244,418 220x40 black width=1 radius=8 corners=15
+text_box 248,420 212x36 "OFFICE" font=small align=centre lines=1 flags=0
+fill_round 16,466 220x40 white radius=8 corners=15
+stroke 16,466 220x40 black width=1 radius=8 corners=15
+text_box 20,468 212x36 "ATTIC" font=small align=centre lines=1 flags=0
+fill_round 16,682 448x62 light-grey radius=10 corners=15
+stroke 16,682 448x62 dark-grey width=1 radius=10 corners=15
+text_box 20,684 440x58 "THAT IS MY ACCUSATION" font=body align=centre lines=1 flags=0
+stroke 19,467 214x38 white width=2 radius=0 corners=0
+stroke 16,464 220x44 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 152x51 "ACCUSE" font=title align=left lines=1 flags=3
+text_box 16,119 448x29 "SUSPECTS" font=small align=left lines=1 flags=0
+fill_round 16,148 220x40 white radius=8 corners=15
+stroke 16,148 220x40 black width=1 radius=8 corners=15
+text_box 20,150 212x36 "TOMAS" font=small align=centre lines=1 flags=0
+fill_round 244,148 220x40 white radius=8 corners=15
+stroke 244,148 220x40 black width=1 radius=8 corners=15
+text_box 248,150 212x36 "VERA" font=small align=centre lines=1 flags=0
+fill_round 16,196 220x40 white radius=8 corners=15
+stroke 16,196 220x40 black width=1 radius=8 corners=15
+text_box 20,198 212x36 "PABLO" font=small align=centre lines=1 flags=0
+text_box 16,254 448x29 "WEAPONS" font=small align=left lines=1 flags=0
+fill_round 16,283 220x40 white radius=8 corners=15
+stroke 16,283 220x40 black width=1 radius=8 corners=15
+text_box 20,285 212x36 "IRON" font=small align=centre lines=1 flags=0
+fill_round 244,283 220x40 white radius=8 corners=15
+stroke 244,283 220x40 black width=1 radius=8 corners=15
+text_box 248,285 212x36 "NAIL" font=small align=centre lines=1 flags=0
+fill_round 16,331 220x40 white radius=8 corners=15
+stroke 16,331 220x40 black width=1 radius=8 corners=15
+text_box 20,333 212x36 "CANE" font=small align=centre lines=1 flags=0
+text_box 16,389 448x29 "PLACES" font=small align=left lines=1 flags=0
+fill_round 16,418 220x40 white radius=8 corners=15
+stroke 16,418 220x40 black width=1 radius=8 corners=15
+text_box 20,420 212x36 "FARM" font=small align=centre lines=1 flags=0
+fill_round 244,418 220x40 white radius=8 corners=15
+stroke 244,418 220x40 black width=1 radius=8 corners=15
+text_box 248,420 212x36 "OFFICE" font=small align=centre lines=1 flags=0
+fill_round 16,466 220x40 white radius=8 corners=15
+stroke 16,466 220x40 black width=1 radius=8 corners=15
+text_box 20,468 212x36 "ATTIC" font=small align=centre lines=1 flags=0
+fill_round 16,682 448x62 light-grey radius=10 corners=15
+stroke 16,682 448x62 dark-grey width=1 radius=10 corners=15
+text_box 20,684 440x58 "THAT IS MY ACCUSATION" font=body align=centre lines=1 flags=0
+stroke 19,149 214x38 white width=2 radius=0 corners=0
+stroke 16,146 220x44 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 152x51 "ACCUSE" font=title align=left lines=1 flags=3
+text_box 16,119 448x29 "SUSPECTS" font=small align=left lines=1 flags=0
+fill_round 16,148 220x40 black radius=8 corners=15
+text_box 85,155 81x25 "TOMAS" font=small align=centre lines=1 flags=2
+fill_round 244,148 220x40 white radius=8 corners=15
+stroke 244,148 220x40 black width=1 radius=8 corners=15
+text_box 248,150 212x36 "VERA" font=small align=centre lines=1 flags=0
+fill_round 16,196 220x40 white radius=8 corners=15
+stroke 16,196 220x40 black width=1 radius=8 corners=15
+text_box 20,198 212x36 "PABLO" font=small align=centre lines=1 flags=0
+text_box 16,254 448x29 "WEAPONS" font=small align=left lines=1 flags=0
+fill_round 16,283 220x40 white radius=8 corners=15
+stroke 16,283 220x40 black width=1 radius=8 corners=15
+text_box 20,285 212x36 "IRON" font=small align=centre lines=1 flags=0
+fill_round 244,283 220x40 white radius=8 corners=15
+stroke 244,283 220x40 black width=1 radius=8 corners=15
+text_box 248,285 212x36 "NAIL" font=small align=centre lines=1 flags=0
+fill_round 16,331 220x40 white radius=8 corners=15
+stroke 16,331 220x40 black width=1 radius=8 corners=15
+text_box 20,333 212x36 "CANE" font=small align=centre lines=1 flags=0
+text_box 16,389 448x29 "PLACES" font=small align=left lines=1 flags=0
+fill_round 16,418 220x40 white radius=8 corners=15
+stroke 16,418 220x40 black width=1 radius=8 corners=15
+text_box 20,420 212x36 "FARM" font=small align=centre lines=1 flags=0
+fill_round 244,418 220x40 white radius=8 corners=15
+stroke 244,418 220x40 black width=1 radius=8 corners=15
+text_box 248,420 212x36 "OFFICE" font=small align=centre lines=1 flags=0
+fill_round 16,466 220x40 white radius=8 corners=15
+stroke 16,466 220x40 black width=1 radius=8 corners=15
+text_box 20,468 212x36 "ATTIC" font=small align=centre lines=1 flags=0
+fill_round 16,682 448x62 light-grey radius=10 corners=15
+stroke 16,682 448x62 dark-grey width=1 radius=10 corners=15
+text_box 20,684 440x58 "THAT IS MY ACCUSATION" font=body align=centre lines=1 flags=0
+stroke 19,149 214x38 white width=2 radius=0 corners=0
+stroke 16,146 220x44 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 225x51 "WHODUNIT" font=title align=left lines=1 flags=3
+bitmap 384,26 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 440,26 24x24 24x24 format=0 mode=0 color=white rotation=0
+fill_round 16,682 448x62 black radius=10 corners=15
+text_box 181,693 117x40 "ACCUSE" font=body align=centre lines=1 flags=2
+stroke 16,119 24x27 black width=1 radius=5 corners=15
+text_box 16,120 24x25 "1" font=small align=centre lines=1 flags=0
+text_box 48,119 416x25 "The one in the office had black hair." font=small align=left lines=1 flags=0
+stroke 16,154 24x27 black width=1 radius=5 corners=15
+text_box 16,155 24x25 "2" font=small align=centre lines=1 flags=0
+text_box 48,154 416x25 "The one in the attic had blue eyes." font=small align=left lines=1 flags=0
+stroke 16,189 24x27 black width=1 radius=5 corners=15
+text_box 16,190 24x25 "3" font=small align=centre lines=1 flags=0
+text_box 48,189 416x25 "VERA did not carry the iron." font=small align=left lines=1 flags=0
+stroke 16,224 24x27 black width=1 radius=5 corners=15
+text_box 16,225 24x25 "4" font=small align=centre lines=1 flags=0
+text_box 48,224 416x25 "The one in the attic did not carry the iron." font=small align=left lines=1 flags=0
+stroke 16,259 24x27 black width=1 radius=5 corners=15
+text_box 16,260 24x25 "5" font=small align=centre lines=1 flags=0
+text_box 48,259 416x25 "The one in the office did not carry the" font=small align=left lines=1 flags=0
+text_box 48,284 416x25 "cane." font=small align=left lines=1 flags=0
+stroke 16,319 24x27 black width=1 radius=5 corners=15
+text_box 16,320 24x25 "6" font=small align=centre lines=1 flags=0
+text_box 48,319 416x25 "The body was found beside the weapon" font=small align=left lines=1 flags=0
+text_box 48,344 416x25 "with a silver tip." font=small align=left lines=1 flags=0
+stroke 371,3 50x70 white width=2 radius=0 corners=0
+stroke 368,0 56x76 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh

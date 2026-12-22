@@ -1,0 +1,2923 @@
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 129x51 "SHOGI" font=title align=left lines=1 flags=3
+fill 16,330 448x65 black
+text_box 28,330 76x40 "PLAY" font=body align=left lines=1 flags=2
+text_box 28,370 220x25 "AGAINST THE DEVICE" font=small align=left lines=1 flags=2
+fill 16,399 448x65 white
+stroke 16,399 448x65 black width=1 radius=0 corners=15
+text_box 28,399 424x40 "NEW GAME" font=body align=left lines=1 flags=0
+text_box 28,439 424x25 "YOU PLAY BLACK" font=small align=left lines=1 flags=0
+fill 16,468 448x65 white
+stroke 16,468 448x65 black width=1 radius=0 corners=15
+text_box 28,468 424x40 "2 PLAYERS" font=body align=left lines=1 flags=0
+text_box 28,508 424x25 "PASS AND PLAY" font=small align=left lines=1 flags=0
+fill 16,537 448x62 white
+stroke 16,537 448x62 black width=1 radius=0 corners=15
+text_box 385,537 67x62 "BLACK" font=small align=right lines=1 flags=0
+text_box 28,537 347x62 "YOUR COLOUR" font=body align=left lines=1 flags=0
+fill 16,603 448x62 white
+stroke 16,603 448x62 black width=1 radius=0 corners=15
+text_box 400,603 52x62 "EASY" font=small align=right lines=1 flags=0
+text_box 28,603 362x62 "LEVEL" font=body align=left lines=1 flags=0
+fill 16,669 448x62 white
+stroke 16,669 448x62 black width=1 radius=0 corners=15
+text_box 28,669 424x62 "HOW TO PLAY" font=body align=left lines=1 flags=0
+fill 154,139 171x171 white
+fill 173,139 1x171 black
+fill 154,158 171x1 black
+fill 192,139 1x171 black
+fill 154,177 171x1 black
+fill 211,139 1x171 black
+fill 154,196 171x1 black
+fill 230,139 1x171 black
+fill 154,215 171x1 black
+fill 249,139 1x171 black
+fill 154,234 171x1 black
+fill 268,139 1x171 black
+fill 154,253 171x1 black
+fill 287,139 1x171 black
+fill 154,272 171x1 black
+fill 306,139 1x171 black
+fill 154,291 171x1 black
+triangle 163,156 168,152 169,141 black
+triangle 163,156 169,141 157,141 black
+triangle 163,156 157,141 158,152 black
+triangle 163,152 166,149 167,143 white
+triangle 163,152 167,143 159,143 white
+triangle 163,152 159,143 160,149 white
+triangle 182,156 187,152 188,141 black
+triangle 182,156 188,141 176,141 black
+triangle 182,156 176,141 177,152 black
+triangle 182,152 185,149 186,143 white
+triangle 182,152 186,143 178,143 white
+triangle 182,152 178,143 179,149 white
+triangle 201,156 206,152 207,141 black
+triangle 201,156 207,141 195,141 black
+triangle 201,156 195,141 196,152 black
+triangle 201,152 204,149 205,143 white
+triangle 201,152 205,143 197,143 white
+triangle 201,152 197,143 198,149 white
+triangle 220,156 225,152 226,141 black
+triangle 220,156 226,141 214,141 black
+triangle 220,156 214,141 215,152 black
+triangle 220,152 223,149 224,143 white
+triangle 220,152 224,143 216,143 white
+triangle 220,152 216,143 217,149 white
+triangle 239,156 244,152 245,141 black
+triangle 239,156 245,141 233,141 black
+triangle 239,156 233,141 234,152 black
+triangle 239,152 242,149 243,143 white
+triangle 239,152 243,143 235,143 white
+triangle 239,152 235,143 236,149 white
+triangle 258,156 263,152 264,141 black
+triangle 258,156 264,141 252,141 black
+triangle 258,156 252,141 253,152 black
+triangle 258,152 261,149 262,143 white
+triangle 258,152 262,143 254,143 white
+triangle 258,152 254,143 255,149 white
+triangle 277,156 282,152 283,141 black
+triangle 277,156 283,141 271,141 black
+triangle 277,156 271,141 272,152 black
+triangle 277,152 280,149 281,143 white
+triangle 277,152 281,143 273,143 white
+triangle 277,152 273,143 274,149 white
+triangle 296,156 301,152 302,141 black
+triangle 296,156 302,141 290,141 black
+triangle 296,156 290,141 291,152 black
+triangle 296,152 299,149 300,143 white
+triangle 296,152 300,143 292,143 white
+triangle 296,152 292,143 293,149 white
+triangle 315,156 320,152 321,141 black
+triangle 315,156 321,141 309,141 black
+triangle 315,156 309,141 310,152 black
+triangle 315,152 318,149 319,143 white
+triangle 315,152 319,143 311,143 white
+triangle 315,152 311,143 312,149 white
+triangle 182,175 187,171 188,160 black
+triangle 182,175 188,160 176,160 black
+triangle 182,175 176,160 177,171 black
+triangle 182,171 185,168 186,162 white
+triangle 182,171 186,162 178,162 white
+triangle 182,171 178,162 179,168 white
+triangle 296,175 301,171 302,160 black
+triangle 296,175 302,160 290,160 black
+triangle 296,175 290,160 291,171 black
+triangle 296,171 299,168 300,162 white
+triangle 296,171 300,162 292,162 white
+triangle 296,171 292,162 293,168 white
+triangle 163,194 168,190 169,179 black
+triangle 163,194 169,179 157,179 black
+triangle 163,194 157,179 158,190 black
+triangle 163,190 166,187 167,181 white
+triangle 163,190 167,181 159,181 white
+triangle 163,190 159,181 160,187 white
+triangle 182,194 187,190 188,179 black
+triangle 182,194 188,179 176,179 black
+triangle 182,194 176,179 177,190 black
+triangle 182,190 185,187 186,181 white
+triangle 182,190 186,181 178,181 white
+triangle 182,190 178,181 179,187 white
+triangle 201,194 206,190 207,179 black
+triangle 201,194 207,179 195,179 black
+triangle 201,194 195,179 196,190 black
+triangle 201,190 204,187 205,181 white
+triangle 201,190 205,181 197,181 white
+triangle 201,190 197,181 198,187 white
+triangle 220,194 225,190 226,179 black
+triangle 220,194 226,179 214,179 black
+triangle 220,194 214,179 215,190 black
+triangle 220,190 223,187 224,181 white
+triangle 220,190 224,181 216,181 white
+triangle 220,190 216,181 217,187 white
+triangle 239,194 244,190 245,179 black
+triangle 239,194 245,179 233,179 black
+triangle 239,194 233,179 234,190 black
+triangle 239,190 242,187 243,181 white
+triangle 239,190 243,181 235,181 white
+triangle 239,190 235,181 236,187 white
+triangle 258,194 263,190 264,179 black
+triangle 258,194 264,179 252,179 black
+triangle 258,194 252,179 253,190 black
+triangle 258,190 261,187 262,181 white
+triangle 258,190 262,181 254,181 white
+triangle 258,190 254,181 255,187 white
+triangle 277,194 282,190 283,179 black
+triangle 277,194 283,179 271,179 black
+triangle 277,194 271,179 272,190 black
+triangle 277,190 280,187 281,181 white
+triangle 277,190 281,181 273,181 white
+triangle 277,190 273,181 274,187 white
+triangle 296,194 301,190 302,179 black
+triangle 296,194 302,179 290,179 black
+triangle 296,194 290,179 291,190 black
+triangle 296,190 299,187 300,181 white
+triangle 296,190 300,181 292,181 white
+triangle 296,190 292,181 293,187 white
+triangle 315,194 320,190 321,179 black
+triangle 315,194 321,179 309,179 black
+triangle 315,194 309,179 310,190 black
+triangle 315,190 318,187 319,181 white
+triangle 315,190 319,181 311,181 white
+triangle 315,190 311,181 312,187 white
+triangle 163,255 168,258 169,270 black
+triangle 163,255 169,270 157,270 black
+triangle 163,255 157,270 158,258 black
+triangle 163,259 166,261 167,268 white
+triangle 163,259 167,268 159,268 white
+triangle 163,259 159,268 160,261 white
+triangle 182,255 187,258 188,270 black
+triangle 182,255 188,270 176,270 black
+triangle 182,255 176,270 177,258 black
+triangle 182,259 185,261 186,268 white
+triangle 182,259 186,268 178,268 white
+triangle 182,259 178,268 179,261 white
+triangle 201,255 206,258 207,270 black
+triangle 201,255 207,270 195,270 black
+triangle 201,255 195,270 196,258 black
+triangle 201,259 204,261 205,268 white
+triangle 201,259 205,268 197,268 white
+triangle 201,259 197,268 198,261 white
+triangle 220,255 225,258 226,270 black
+triangle 220,255 226,270 214,270 black
+triangle 220,255 214,270 215,258 black
+triangle 220,259 223,261 224,268 white
+triangle 220,259 224,268 216,268 white
+triangle 220,259 216,268 217,261 white
+triangle 239,255 244,258 245,270 black
+triangle 239,255 245,270 233,270 black
+triangle 239,255 233,270 234,258 black
+triangle 239,259 242,261 243,268 white
+triangle 239,259 243,268 235,268 white
+triangle 239,259 235,268 236,261 white
+triangle 258,255 263,258 264,270 black
+triangle 258,255 264,270 252,270 black
+triangle 258,255 252,270 253,258 black
+triangle 258,259 261,261 262,268 white
+triangle 258,259 262,268 254,268 white
+triangle 258,259 254,268 255,261 white
+triangle 277,255 282,258 283,270 black
+triangle 277,255 283,270 271,270 black
+triangle 277,255 271,270 272,258 black
+triangle 277,259 280,261 281,268 white
+triangle 277,259 281,268 273,268 white
+triangle 277,259 273,268 274,261 white
+triangle 296,255 301,258 302,270 black
+triangle 296,255 302,270 290,270 black
+triangle 296,255 290,270 291,258 black
+triangle 296,259 299,261 300,268 white
+triangle 296,259 300,268 292,268 white
+triangle 296,259 292,268 293,261 white
+triangle 315,255 320,258 321,270 black
+triangle 315,255 321,270 309,270 black
+triangle 315,255 309,270 310,258 black
+triangle 315,259 318,261 319,268 white
+triangle 315,259 319,268 311,268 white
+triangle 315,259 311,268 312,261 white
+triangle 182,274 187,277 188,289 black
+triangle 182,274 188,289 176,289 black
+triangle 182,274 176,289 177,277 black
+triangle 182,278 185,280 186,287 white
+triangle 182,278 186,287 178,287 white
+triangle 182,278 178,287 179,280 white
+triangle 296,274 301,277 302,289 black
+triangle 296,274 302,289 290,289 black
+triangle 296,274 290,289 291,277 black
+triangle 296,278 299,280 300,287 white
+triangle 296,278 300,287 292,287 white
+triangle 296,278 292,287 293,280 white
+triangle 163,293 168,296 169,308 black
+triangle 163,293 169,308 157,308 black
+triangle 163,293 157,308 158,296 black
+triangle 163,297 166,299 167,306 white
+triangle 163,297 167,306 159,306 white
+triangle 163,297 159,306 160,299 white
+triangle 182,293 187,296 188,308 black
+triangle 182,293 188,308 176,308 black
+triangle 182,293 176,308 177,296 black
+triangle 182,297 185,299 186,306 white
+triangle 182,297 186,306 178,306 white
+triangle 182,297 178,306 179,299 white
+triangle 201,293 206,296 207,308 black
+triangle 201,293 207,308 195,308 black
+triangle 201,293 195,308 196,296 black
+triangle 201,297 204,299 205,306 white
+triangle 201,297 205,306 197,306 white
+triangle 201,297 197,306 198,299 white
+triangle 220,293 225,296 226,308 black
+triangle 220,293 226,308 214,308 black
+triangle 220,293 214,308 215,296 black
+triangle 220,297 223,299 224,306 white
+triangle 220,297 224,306 216,306 white
+triangle 220,297 216,306 217,299 white
+triangle 239,293 244,296 245,308 black
+triangle 239,293 245,308 233,308 black
+triangle 239,293 233,308 234,296 black
+triangle 239,297 242,299 243,306 white
+triangle 239,297 243,306 235,306 white
+triangle 239,297 235,306 236,299 white
+triangle 258,293 263,296 264,308 black
+triangle 258,293 264,308 252,308 black
+triangle 258,293 252,308 253,296 black
+triangle 258,297 261,299 262,306 white
+triangle 258,297 262,306 254,306 white
+triangle 258,297 254,306 255,299 white
+triangle 277,293 282,296 283,308 black
+triangle 277,293 283,308 271,308 black
+triangle 277,293 271,308 272,296 black
+triangle 277,297 280,299 281,306 white
+triangle 277,297 281,306 273,306 white
+triangle 277,297 273,306 274,299 white
+triangle 296,293 301,296 302,308 black
+triangle 296,293 302,308 290,308 black
+triangle 296,293 290,308 291,296 black
+triangle 296,297 299,299 300,306 white
+triangle 296,297 300,306 292,306 white
+triangle 296,297 292,306 293,299 white
+triangle 315,293 320,296 321,308 black
+triangle 315,293 321,308 309,308 black
+triangle 315,293 309,308 310,296 black
+triangle 315,297 318,299 319,306 white
+triangle 315,297 319,306 311,306 white
+triangle 315,297 311,306 312,299 white
+stroke 150,135 179x179 black width=4 radius=0 corners=15
+stroke 19,333 442x59 white width=2 radius=0 corners=0
+stroke 16,330 448x65 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 397,23 67x40 "EASY" font=body align=right lines=1 flags=2
+text_box 86,12 129x51 "SHOGI" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 151,698 177x40 "YOUR MOVE" font=body align=centre lines=1 flags=2
+fill 24,183 432x432 white
+fill 72,183 1x432 black
+fill 24,231 432x1 black
+fill 120,183 1x432 black
+fill 24,279 432x1 black
+fill 168,183 1x432 black
+fill 24,327 432x1 black
+fill 216,183 1x432 black
+fill 24,375 432x1 black
+fill 264,183 1x432 black
+fill 24,423 432x1 black
+fill 312,183 1x432 black
+fill 24,471 432x1 black
+fill 360,183 1x432 black
+fill 24,519 432x1 black
+fill 408,183 1x432 black
+fill 24,567 432x1 black
+triangle 48,227 61,217 64,187 black
+triangle 48,227 64,187 31,187 black
+triangle 48,227 31,187 34,217 black
+triangle 48,222 58,214 61,190 white
+triangle 48,222 61,190 34,190 white
+triangle 48,222 34,190 37,214 white
+text_box 28,189 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,227 109,217 112,187 black
+triangle 96,227 112,187 79,187 black
+triangle 96,227 79,187 82,217 black
+triangle 96,222 106,214 109,190 white
+triangle 96,222 109,190 82,190 white
+triangle 96,222 82,190 85,214 white
+text_box 76,189 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 144,227 157,217 160,187 black
+triangle 144,227 160,187 127,187 black
+triangle 144,227 127,187 130,217 black
+triangle 144,222 154,214 157,190 white
+triangle 144,222 157,190 130,190 white
+triangle 144,222 130,190 133,214 white
+text_box 124,189 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 192,227 205,217 208,187 black
+triangle 192,227 208,187 175,187 black
+triangle 192,227 175,187 178,217 black
+triangle 192,222 202,214 205,190 white
+triangle 192,222 205,190 178,190 white
+triangle 192,222 178,190 181,214 white
+text_box 172,189 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 240,227 253,217 256,187 black
+triangle 240,227 256,187 223,187 black
+triangle 240,227 223,187 226,217 black
+triangle 240,222 250,214 253,190 white
+triangle 240,222 253,190 226,190 white
+triangle 240,222 226,190 229,214 white
+text_box 220,189 40x25 "K" font=small align=centre lines=1 flags=1
+triangle 288,227 301,217 304,187 black
+triangle 288,227 304,187 271,187 black
+triangle 288,227 271,187 274,217 black
+triangle 288,222 298,214 301,190 white
+triangle 288,222 301,190 274,190 white
+triangle 288,222 274,190 277,214 white
+text_box 268,189 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 336,227 349,217 352,187 black
+triangle 336,227 352,187 319,187 black
+triangle 336,227 319,187 322,217 black
+triangle 336,222 346,214 349,190 white
+triangle 336,222 349,190 322,190 white
+triangle 336,222 322,190 325,214 white
+text_box 316,189 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 384,227 397,217 400,187 black
+triangle 384,227 400,187 367,187 black
+triangle 384,227 367,187 370,217 black
+triangle 384,222 394,214 397,190 white
+triangle 384,222 397,190 370,190 white
+triangle 384,222 370,190 373,214 white
+text_box 364,189 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 432,227 445,217 448,187 black
+triangle 432,227 448,187 415,187 black
+triangle 432,227 415,187 418,217 black
+triangle 432,222 442,214 445,190 white
+triangle 432,222 445,190 418,190 white
+triangle 432,222 418,190 421,214 white
+text_box 412,189 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,275 109,265 112,235 black
+triangle 96,275 112,235 79,235 black
+triangle 96,275 79,235 82,265 black
+triangle 96,270 106,262 109,238 white
+triangle 96,270 109,238 82,238 white
+triangle 96,270 82,238 85,262 white
+text_box 76,237 40x25 "R" font=small align=centre lines=1 flags=1
+triangle 384,275 397,265 400,235 black
+triangle 384,275 400,235 367,235 black
+triangle 384,275 367,235 370,265 black
+triangle 384,270 394,262 397,238 white
+triangle 384,270 397,238 370,238 white
+triangle 384,270 370,238 373,262 white
+text_box 364,237 40x25 "B" font=small align=centre lines=1 flags=1
+triangle 48,323 61,313 64,283 black
+triangle 48,323 64,283 31,283 black
+triangle 48,323 31,283 34,313 black
+triangle 48,318 58,310 61,286 white
+triangle 48,318 61,286 34,286 white
+triangle 48,318 34,286 37,310 white
+text_box 28,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,323 109,313 112,283 black
+triangle 96,323 112,283 79,283 black
+triangle 96,323 79,283 82,313 black
+triangle 96,318 106,310 109,286 white
+triangle 96,318 109,286 82,286 white
+triangle 96,318 82,286 85,310 white
+text_box 76,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 144,323 157,313 160,283 black
+triangle 144,323 160,283 127,283 black
+triangle 144,323 127,283 130,313 black
+triangle 144,318 154,310 157,286 white
+triangle 144,318 157,286 130,286 white
+triangle 144,318 130,286 133,310 white
+text_box 124,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 192,323 205,313 208,283 black
+triangle 192,323 208,283 175,283 black
+triangle 192,323 175,283 178,313 black
+triangle 192,318 202,310 205,286 white
+triangle 192,318 205,286 178,286 white
+triangle 192,318 178,286 181,310 white
+text_box 172,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 240,323 253,313 256,283 black
+triangle 240,323 256,283 223,283 black
+triangle 240,323 223,283 226,313 black
+triangle 240,318 250,310 253,286 white
+triangle 240,318 253,286 226,286 white
+triangle 240,318 226,286 229,310 white
+text_box 220,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 288,323 301,313 304,283 black
+triangle 288,323 304,283 271,283 black
+triangle 288,323 271,283 274,313 black
+triangle 288,318 298,310 301,286 white
+triangle 288,318 301,286 274,286 white
+triangle 288,318 274,286 277,310 white
+text_box 268,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 336,323 349,313 352,283 black
+triangle 336,323 352,283 319,283 black
+triangle 336,323 319,283 322,313 black
+triangle 336,318 346,310 349,286 white
+triangle 336,318 349,286 322,286 white
+triangle 336,318 322,286 325,310 white
+text_box 316,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 384,323 397,313 400,283 black
+triangle 384,323 400,283 367,283 black
+triangle 384,323 367,283 370,313 black
+triangle 384,318 394,310 397,286 white
+triangle 384,318 397,286 370,286 white
+triangle 384,318 370,286 373,310 white
+text_box 364,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 432,323 445,313 448,283 black
+triangle 432,323 448,283 415,283 black
+triangle 432,323 415,283 418,313 black
+triangle 432,318 442,310 445,286 white
+triangle 432,318 445,286 418,286 white
+triangle 432,318 418,286 421,310 white
+text_box 412,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 48,475 61,485 64,515 black
+triangle 48,475 64,515 31,515 black
+triangle 48,475 31,515 34,485 black
+triangle 48,480 58,488 61,512 white
+triangle 48,480 61,512 34,512 white
+triangle 48,480 34,512 37,488 white
+text_box 28,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,475 109,485 112,515 black
+triangle 96,475 112,515 79,515 black
+triangle 96,475 79,515 82,485 black
+triangle 96,480 106,488 109,512 white
+triangle 96,480 109,512 82,512 white
+triangle 96,480 82,512 85,488 white
+text_box 76,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 144,475 157,485 160,515 black
+triangle 144,475 160,515 127,515 black
+triangle 144,475 127,515 130,485 black
+triangle 144,480 154,488 157,512 white
+triangle 144,480 157,512 130,512 white
+triangle 144,480 130,512 133,488 white
+text_box 124,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 192,475 205,485 208,515 black
+triangle 192,475 208,515 175,515 black
+triangle 192,475 175,515 178,485 black
+triangle 192,480 202,488 205,512 white
+triangle 192,480 205,512 178,512 white
+triangle 192,480 178,512 181,488 white
+text_box 172,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 240,475 253,485 256,515 black
+triangle 240,475 256,515 223,515 black
+triangle 240,475 223,515 226,485 black
+triangle 240,480 250,488 253,512 white
+triangle 240,480 253,512 226,512 white
+triangle 240,480 226,512 229,488 white
+text_box 220,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 288,475 301,485 304,515 black
+triangle 288,475 304,515 271,515 black
+triangle 288,475 271,515 274,485 black
+triangle 288,480 298,488 301,512 white
+triangle 288,480 301,512 274,512 white
+triangle 288,480 274,512 277,488 white
+text_box 268,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 336,475 349,485 352,515 black
+triangle 336,475 352,515 319,515 black
+triangle 336,475 319,515 322,485 black
+triangle 336,480 346,488 349,512 white
+triangle 336,480 349,512 322,512 white
+triangle 336,480 322,512 325,488 white
+text_box 316,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 384,475 397,485 400,515 black
+triangle 384,475 400,515 367,515 black
+triangle 384,475 367,515 370,485 black
+triangle 384,480 394,488 397,512 white
+triangle 384,480 397,512 370,512 white
+triangle 384,480 370,512 373,488 white
+text_box 364,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 432,475 445,485 448,515 black
+triangle 432,475 448,515 415,515 black
+triangle 432,475 415,515 418,485 black
+triangle 432,480 442,488 445,512 white
+triangle 432,480 445,512 418,512 white
+triangle 432,480 418,512 421,488 white
+text_box 412,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,523 109,533 112,563 black
+triangle 96,523 112,563 79,563 black
+triangle 96,523 79,563 82,533 black
+triangle 96,528 106,536 109,560 white
+triangle 96,528 109,560 82,560 white
+triangle 96,528 82,560 85,536 white
+text_box 76,537 40x25 "B" font=small align=centre lines=1 flags=1
+triangle 384,523 397,533 400,563 black
+triangle 384,523 400,563 367,563 black
+triangle 384,523 367,563 370,533 black
+triangle 384,528 394,536 397,560 white
+triangle 384,528 397,560 370,560 white
+triangle 384,528 370,560 373,536 white
+text_box 364,537 40x25 "R" font=small align=centre lines=1 flags=1
+triangle 48,571 61,581 64,611 black
+triangle 48,571 64,611 31,611 black
+triangle 48,571 31,611 34,581 black
+triangle 48,576 58,584 61,608 white
+triangle 48,576 61,608 34,608 white
+triangle 48,576 34,608 37,584 white
+text_box 28,585 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,571 109,581 112,611 black
+triangle 96,571 112,611 79,611 black
+triangle 96,571 79,611 82,581 black
+triangle 96,576 106,584 109,608 white
+triangle 96,576 109,608 82,608 white
+triangle 96,576 82,608 85,584 white
+text_box 76,585 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 144,571 157,581 160,611 black
+triangle 144,571 160,611 127,611 black
+triangle 144,571 127,611 130,581 black
+triangle 144,576 154,584 157,608 white
+triangle 144,576 157,608 130,608 white
+triangle 144,576 130,608 133,584 white
+text_box 124,585 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 192,571 205,581 208,611 black
+triangle 192,571 208,611 175,611 black
+triangle 192,571 175,611 178,581 black
+triangle 192,576 202,584 205,608 white
+triangle 192,576 205,608 178,608 white
+triangle 192,576 178,608 181,584 white
+text_box 172,585 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 240,571 253,581 256,611 black
+triangle 240,571 256,611 223,611 black
+triangle 240,571 223,611 226,581 black
+triangle 240,576 250,584 253,608 white
+triangle 240,576 253,608 226,608 white
+triangle 240,576 226,608 229,584 white
+text_box 220,585 40x25 "K" font=small align=centre lines=1 flags=1
+triangle 288,571 301,581 304,611 black
+triangle 288,571 304,611 271,611 black
+triangle 288,571 271,611 274,581 black
+triangle 288,576 298,584 301,608 white
+triangle 288,576 301,608 274,608 white
+triangle 288,576 274,608 277,584 white
+text_box 268,585 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 336,571 349,581 352,611 black
+triangle 336,571 352,611 319,611 black
+triangle 336,571 319,611 322,581 black
+triangle 336,576 346,584 349,608 white
+triangle 336,576 349,608 322,608 white
+triangle 336,576 322,608 325,584 white
+text_box 316,585 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 384,571 397,581 400,611 black
+triangle 384,571 400,611 367,611 black
+triangle 384,571 367,611 370,581 black
+triangle 384,576 394,584 397,608 white
+triangle 384,576 397,608 370,608 white
+triangle 384,576 370,608 373,584 white
+text_box 364,585 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 432,571 445,581 448,611 black
+triangle 432,571 448,611 415,611 black
+triangle 432,571 415,611 418,581 black
+triangle 432,576 442,584 445,608 white
+triangle 432,576 445,608 418,608 white
+triangle 432,576 418,608 421,584 white
+text_box 412,585 40x25 "L" font=small align=centre lines=1 flags=1
+stroke 20,179 440x440 black width=4 radius=0 corners=15
+stroke 219,570 42x42 white width=2 radius=0 corners=0
+stroke 216,567 48x48 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 397,23 67x40 "EASY" font=body align=right lines=1 flags=2
+text_box 86,12 129x51 "SHOGI" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 151,698 177x40 "YOUR MOVE" font=body align=centre lines=1 flags=2
+fill 24,183 432x432 white
+fill 72,183 1x432 black
+fill 24,231 432x1 black
+fill 120,183 1x432 black
+fill 24,279 432x1 black
+fill 168,183 1x432 black
+fill 24,327 432x1 black
+fill 216,183 1x432 black
+fill 24,375 432x1 black
+fill 264,183 1x432 black
+fill 24,423 432x1 black
+fill 312,183 1x432 black
+fill 24,471 432x1 black
+fill 360,183 1x432 black
+fill 24,519 432x1 black
+fill 408,183 1x432 black
+fill 24,567 432x1 black
+triangle 48,227 61,217 64,187 black
+triangle 48,227 64,187 31,187 black
+triangle 48,227 31,187 34,217 black
+triangle 48,222 58,214 61,190 white
+triangle 48,222 61,190 34,190 white
+triangle 48,222 34,190 37,214 white
+text_box 28,189 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,227 109,217 112,187 black
+triangle 96,227 112,187 79,187 black
+triangle 96,227 79,187 82,217 black
+triangle 96,222 106,214 109,190 white
+triangle 96,222 109,190 82,190 white
+triangle 96,222 82,190 85,214 white
+text_box 76,189 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 144,227 157,217 160,187 black
+triangle 144,227 160,187 127,187 black
+triangle 144,227 127,187 130,217 black
+triangle 144,222 154,214 157,190 white
+triangle 144,222 157,190 130,190 white
+triangle 144,222 130,190 133,214 white
+text_box 124,189 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 192,227 205,217 208,187 black
+triangle 192,227 208,187 175,187 black
+triangle 192,227 175,187 178,217 black
+triangle 192,222 202,214 205,190 white
+triangle 192,222 205,190 178,190 white
+triangle 192,222 178,190 181,214 white
+text_box 172,189 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 240,227 253,217 256,187 black
+triangle 240,227 256,187 223,187 black
+triangle 240,227 223,187 226,217 black
+triangle 240,222 250,214 253,190 white
+triangle 240,222 253,190 226,190 white
+triangle 240,222 226,190 229,214 white
+text_box 220,189 40x25 "K" font=small align=centre lines=1 flags=1
+triangle 288,227 301,217 304,187 black
+triangle 288,227 304,187 271,187 black
+triangle 288,227 271,187 274,217 black
+triangle 288,222 298,214 301,190 white
+triangle 288,222 301,190 274,190 white
+triangle 288,222 274,190 277,214 white
+text_box 268,189 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 336,227 349,217 352,187 black
+triangle 336,227 352,187 319,187 black
+triangle 336,227 319,187 322,217 black
+triangle 336,222 346,214 349,190 white
+triangle 336,222 349,190 322,190 white
+triangle 336,222 322,190 325,214 white
+text_box 316,189 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 384,227 397,217 400,187 black
+triangle 384,227 400,187 367,187 black
+triangle 384,227 367,187 370,217 black
+triangle 384,222 394,214 397,190 white
+triangle 384,222 397,190 370,190 white
+triangle 384,222 370,190 373,214 white
+text_box 364,189 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 432,227 445,217 448,187 black
+triangle 432,227 448,187 415,187 black
+triangle 432,227 415,187 418,217 black
+triangle 432,222 442,214 445,190 white
+triangle 432,222 445,190 418,190 white
+triangle 432,222 418,190 421,214 white
+text_box 412,189 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,275 109,265 112,235 black
+triangle 96,275 112,235 79,235 black
+triangle 96,275 79,235 82,265 black
+triangle 96,270 106,262 109,238 white
+triangle 96,270 109,238 82,238 white
+triangle 96,270 82,238 85,262 white
+text_box 76,237 40x25 "R" font=small align=centre lines=1 flags=1
+triangle 384,275 397,265 400,235 black
+triangle 384,275 400,235 367,235 black
+triangle 384,275 367,235 370,265 black
+triangle 384,270 394,262 397,238 white
+triangle 384,270 397,238 370,238 white
+triangle 384,270 370,238 373,262 white
+text_box 364,237 40x25 "B" font=small align=centre lines=1 flags=1
+triangle 48,323 61,313 64,283 black
+triangle 48,323 64,283 31,283 black
+triangle 48,323 31,283 34,313 black
+triangle 48,318 58,310 61,286 white
+triangle 48,318 61,286 34,286 white
+triangle 48,318 34,286 37,310 white
+text_box 28,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,323 109,313 112,283 black
+triangle 96,323 112,283 79,283 black
+triangle 96,323 79,283 82,313 black
+triangle 96,318 106,310 109,286 white
+triangle 96,318 109,286 82,286 white
+triangle 96,318 82,286 85,310 white
+text_box 76,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 144,323 157,313 160,283 black
+triangle 144,323 160,283 127,283 black
+triangle 144,323 127,283 130,313 black
+triangle 144,318 154,310 157,286 white
+triangle 144,318 157,286 130,286 white
+triangle 144,318 130,286 133,310 white
+text_box 124,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 192,323 205,313 208,283 black
+triangle 192,323 208,283 175,283 black
+triangle 192,323 175,283 178,313 black
+triangle 192,318 202,310 205,286 white
+triangle 192,318 205,286 178,286 white
+triangle 192,318 178,286 181,310 white
+text_box 172,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 240,323 253,313 256,283 black
+triangle 240,323 256,283 223,283 black
+triangle 240,323 223,283 226,313 black
+triangle 240,318 250,310 253,286 white
+triangle 240,318 253,286 226,286 white
+triangle 240,318 226,286 229,310 white
+text_box 220,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 288,323 301,313 304,283 black
+triangle 288,323 304,283 271,283 black
+triangle 288,323 271,283 274,313 black
+triangle 288,318 298,310 301,286 white
+triangle 288,318 301,286 274,286 white
+triangle 288,318 274,286 277,310 white
+text_box 268,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 336,323 349,313 352,283 black
+triangle 336,323 352,283 319,283 black
+triangle 336,323 319,283 322,313 black
+triangle 336,318 346,310 349,286 white
+triangle 336,318 349,286 322,286 white
+triangle 336,318 322,286 325,310 white
+text_box 316,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 384,323 397,313 400,283 black
+triangle 384,323 400,283 367,283 black
+triangle 384,323 367,283 370,313 black
+triangle 384,318 394,310 397,286 white
+triangle 384,318 397,286 370,286 white
+triangle 384,318 370,286 373,310 white
+text_box 364,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 432,323 445,313 448,283 black
+triangle 432,323 448,283 415,283 black
+triangle 432,323 415,283 418,313 black
+triangle 432,318 442,310 445,286 white
+triangle 432,318 445,286 418,286 white
+triangle 432,318 418,286 421,310 white
+text_box 412,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 48,475 61,485 64,515 black
+triangle 48,475 64,515 31,515 black
+triangle 48,475 31,515 34,485 black
+triangle 48,480 58,488 61,512 white
+triangle 48,480 61,512 34,512 white
+triangle 48,480 34,512 37,488 white
+text_box 28,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,475 109,485 112,515 black
+triangle 96,475 112,515 79,515 black
+triangle 96,475 79,515 82,485 black
+triangle 96,480 106,488 109,512 white
+triangle 96,480 109,512 82,512 white
+triangle 96,480 82,512 85,488 white
+text_box 76,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 144,475 157,485 160,515 black
+triangle 144,475 160,515 127,515 black
+triangle 144,475 127,515 130,485 black
+triangle 144,480 154,488 157,512 white
+triangle 144,480 157,512 130,512 white
+triangle 144,480 130,512 133,488 white
+text_box 124,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 192,475 205,485 208,515 black
+triangle 192,475 208,515 175,515 black
+triangle 192,475 175,515 178,485 black
+triangle 192,480 202,488 205,512 white
+triangle 192,480 205,512 178,512 white
+triangle 192,480 178,512 181,488 white
+text_box 172,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 240,475 253,485 256,515 black
+triangle 240,475 256,515 223,515 black
+triangle 240,475 223,515 226,485 black
+triangle 240,480 250,488 253,512 white
+triangle 240,480 253,512 226,512 white
+triangle 240,480 226,512 229,488 white
+text_box 220,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 288,475 301,485 304,515 black
+triangle 288,475 304,515 271,515 black
+triangle 288,475 271,515 274,485 black
+triangle 288,480 298,488 301,512 white
+triangle 288,480 301,512 274,512 white
+triangle 288,480 274,512 277,488 white
+text_box 268,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 336,475 349,485 352,515 black
+triangle 336,475 352,515 319,515 black
+triangle 336,475 319,515 322,485 black
+triangle 336,480 346,488 349,512 white
+triangle 336,480 349,512 322,512 white
+triangle 336,480 322,512 325,488 white
+text_box 316,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 384,475 397,485 400,515 black
+triangle 384,475 400,515 367,515 black
+triangle 384,475 367,515 370,485 black
+triangle 384,480 394,488 397,512 white
+triangle 384,480 397,512 370,512 white
+triangle 384,480 370,512 373,488 white
+text_box 364,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 432,475 445,485 448,515 black
+triangle 432,475 448,515 415,515 black
+triangle 432,475 415,515 418,485 black
+triangle 432,480 442,488 445,512 white
+triangle 432,480 445,512 418,512 white
+triangle 432,480 418,512 421,488 white
+text_box 412,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,523 109,533 112,563 black
+triangle 96,523 112,563 79,563 black
+triangle 96,523 79,563 82,533 black
+triangle 96,528 106,536 109,560 white
+triangle 96,528 109,560 82,560 white
+triangle 96,528 82,560 85,536 white
+text_box 76,537 40x25 "B" font=small align=centre lines=1 flags=1
+fill 189,538 6x1 black
+fill 188,539 8x1 black
+fill 187,540 10x1 black
+fill 187,541 10x1 black
+fill 187,542 10x1 black
+fill 186,543 12x1 black
+fill 187,544 10x1 black
+fill 187,545 10x1 black
+fill 187,546 10x1 black
+fill 188,547 8x1 black
+fill 189,548 6x1 black
+fill 237,538 6x1 black
+fill 236,539 8x1 black
+fill 235,540 10x1 black
+fill 235,541 10x1 black
+fill 235,542 10x1 black
+fill 234,543 12x1 black
+fill 235,544 10x1 black
+fill 235,545 10x1 black
+fill 235,546 10x1 black
+fill 236,547 8x1 black
+fill 237,548 6x1 black
+fill 285,538 6x1 black
+fill 284,539 8x1 black
+fill 283,540 10x1 black
+fill 283,541 10x1 black
+fill 283,542 10x1 black
+fill 282,543 12x1 black
+fill 283,544 10x1 black
+fill 283,545 10x1 black
+fill 283,546 10x1 black
+fill 284,547 8x1 black
+fill 285,548 6x1 black
+triangle 384,523 397,533 400,563 black
+triangle 384,523 400,563 367,563 black
+triangle 384,523 367,563 370,533 black
+triangle 384,528 394,536 397,560 white
+triangle 384,528 397,560 370,560 white
+triangle 384,528 370,560 373,536 white
+text_box 364,537 40x25 "R" font=small align=centre lines=1 flags=1
+triangle 48,571 61,581 64,611 black
+triangle 48,571 64,611 31,611 black
+triangle 48,571 31,611 34,581 black
+triangle 48,576 58,584 61,608 white
+triangle 48,576 61,608 34,608 white
+triangle 48,576 34,608 37,584 white
+text_box 28,585 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,571 109,581 112,611 black
+triangle 96,571 112,611 79,611 black
+triangle 96,571 79,611 82,581 black
+triangle 96,576 106,584 109,608 white
+triangle 96,576 109,608 82,608 white
+triangle 96,576 82,608 85,584 white
+text_box 76,585 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 144,571 157,581 160,611 black
+triangle 144,571 160,611 127,611 black
+triangle 144,571 127,611 130,581 black
+triangle 144,576 154,584 157,608 white
+triangle 144,576 157,608 130,608 white
+triangle 144,576 130,608 133,584 white
+text_box 124,585 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 192,571 205,581 208,611 black
+triangle 192,571 208,611 175,611 black
+triangle 192,571 175,611 178,581 black
+triangle 192,576 202,584 205,608 white
+triangle 192,576 205,608 178,608 white
+triangle 192,576 178,608 181,584 white
+text_box 172,585 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 240,571 253,581 256,611 black
+triangle 240,571 256,611 223,611 black
+triangle 240,571 223,611 226,581 black
+triangle 240,576 250,584 253,608 white
+triangle 240,576 253,608 226,608 white
+triangle 240,576 226,608 229,584 white
+text_box 220,585 40x25 "K" font=small align=centre lines=1 flags=1
+stroke 217,568 47x47 black width=4 radius=0 corners=15
+triangle 288,571 301,581 304,611 black
+triangle 288,571 304,611 271,611 black
+triangle 288,571 271,611 274,581 black
+triangle 288,576 298,584 301,608 white
+triangle 288,576 301,608 274,608 white
+triangle 288,576 274,608 277,584 white
+text_box 268,585 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 336,571 349,581 352,611 black
+triangle 336,571 352,611 319,611 black
+triangle 336,571 319,611 322,581 black
+triangle 336,576 346,584 349,608 white
+triangle 336,576 349,608 322,608 white
+triangle 336,576 322,608 325,584 white
+text_box 316,585 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 384,571 397,581 400,611 black
+triangle 384,571 400,611 367,611 black
+triangle 384,571 367,611 370,581 black
+triangle 384,576 394,584 397,608 white
+triangle 384,576 397,608 370,608 white
+triangle 384,576 370,608 373,584 white
+text_box 364,585 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 432,571 445,581 448,611 black
+triangle 432,571 448,611 415,611 black
+triangle 432,571 415,611 418,581 black
+triangle 432,576 442,584 445,608 white
+triangle 432,576 445,608 418,608 white
+triangle 432,576 418,608 421,584 white
+text_box 412,585 40x25 "L" font=small align=centre lines=1 flags=1
+stroke 20,179 440x440 black width=4 radius=0 corners=15
+stroke 219,570 42x42 white width=2 radius=0 corners=0
+stroke 216,567 48x48 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 397,23 67x40 "EASY" font=body align=right lines=1 flags=2
+text_box 86,12 129x51 "SHOGI" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 151,698 177x40 "YOUR MOVE" font=body align=centre lines=1 flags=2
+fill 24,183 432x432 white
+fill 72,183 1x432 black
+fill 24,231 432x1 black
+fill 120,183 1x432 black
+fill 24,279 432x1 black
+fill 168,183 1x432 black
+fill 24,327 432x1 black
+fill 216,183 1x432 black
+fill 24,375 432x1 black
+fill 264,183 1x432 black
+fill 24,423 432x1 black
+fill 312,183 1x432 black
+fill 24,471 432x1 black
+fill 360,183 1x432 black
+fill 24,519 432x1 black
+fill 408,183 1x432 black
+fill 24,567 432x1 black
+triangle 48,227 61,217 64,187 black
+triangle 48,227 64,187 31,187 black
+triangle 48,227 31,187 34,217 black
+triangle 48,222 58,214 61,190 white
+triangle 48,222 61,190 34,190 white
+triangle 48,222 34,190 37,214 white
+text_box 28,189 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,227 109,217 112,187 black
+triangle 96,227 112,187 79,187 black
+triangle 96,227 79,187 82,217 black
+triangle 96,222 106,214 109,190 white
+triangle 96,222 109,190 82,190 white
+triangle 96,222 82,190 85,214 white
+text_box 76,189 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 144,227 157,217 160,187 black
+triangle 144,227 160,187 127,187 black
+triangle 144,227 127,187 130,217 black
+triangle 144,222 154,214 157,190 white
+triangle 144,222 157,190 130,190 white
+triangle 144,222 130,190 133,214 white
+text_box 124,189 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 192,227 205,217 208,187 black
+triangle 192,227 208,187 175,187 black
+triangle 192,227 175,187 178,217 black
+triangle 192,222 202,214 205,190 white
+triangle 192,222 205,190 178,190 white
+triangle 192,222 178,190 181,214 white
+text_box 172,189 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 240,227 253,217 256,187 black
+triangle 240,227 256,187 223,187 black
+triangle 240,227 223,187 226,217 black
+triangle 240,222 250,214 253,190 white
+triangle 240,222 253,190 226,190 white
+triangle 240,222 226,190 229,214 white
+text_box 220,189 40x25 "K" font=small align=centre lines=1 flags=1
+triangle 288,227 301,217 304,187 black
+triangle 288,227 304,187 271,187 black
+triangle 288,227 271,187 274,217 black
+triangle 288,222 298,214 301,190 white
+triangle 288,222 301,190 274,190 white
+triangle 288,222 274,190 277,214 white
+text_box 268,189 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 336,227 349,217 352,187 black
+triangle 336,227 352,187 319,187 black
+triangle 336,227 319,187 322,217 black
+triangle 336,222 346,214 349,190 white
+triangle 336,222 349,190 322,190 white
+triangle 336,222 322,190 325,214 white
+text_box 316,189 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 384,227 397,217 400,187 black
+triangle 384,227 400,187 367,187 black
+triangle 384,227 367,187 370,217 black
+triangle 384,222 394,214 397,190 white
+triangle 384,222 397,190 370,190 white
+triangle 384,222 370,190 373,214 white
+text_box 364,189 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 432,227 445,217 448,187 black
+triangle 432,227 448,187 415,187 black
+triangle 432,227 415,187 418,217 black
+triangle 432,222 442,214 445,190 white
+triangle 432,222 445,190 418,190 white
+triangle 432,222 418,190 421,214 white
+text_box 412,189 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,275 109,265 112,235 black
+triangle 96,275 112,235 79,235 black
+triangle 96,275 79,235 82,265 black
+triangle 96,270 106,262 109,238 white
+triangle 96,270 109,238 82,238 white
+triangle 96,270 82,238 85,262 white
+text_box 76,237 40x25 "R" font=small align=centre lines=1 flags=1
+triangle 384,275 397,265 400,235 black
+triangle 384,275 400,235 367,235 black
+triangle 384,275 367,235 370,265 black
+triangle 384,270 394,262 397,238 white
+triangle 384,270 397,238 370,238 white
+triangle 384,270 370,238 373,262 white
+text_box 364,237 40x25 "B" font=small align=centre lines=1 flags=1
+triangle 48,323 61,313 64,283 black
+triangle 48,323 64,283 31,283 black
+triangle 48,323 31,283 34,313 black
+triangle 48,318 58,310 61,286 white
+triangle 48,318 61,286 34,286 white
+triangle 48,318 34,286 37,310 white
+text_box 28,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,323 109,313 112,283 black
+triangle 96,323 112,283 79,283 black
+triangle 96,323 79,283 82,313 black
+triangle 96,318 106,310 109,286 white
+triangle 96,318 109,286 82,286 white
+triangle 96,318 82,286 85,310 white
+text_box 76,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 144,323 157,313 160,283 black
+triangle 144,323 160,283 127,283 black
+triangle 144,323 127,283 130,313 black
+triangle 144,318 154,310 157,286 white
+triangle 144,318 157,286 130,286 white
+triangle 144,318 130,286 133,310 white
+text_box 124,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 192,323 205,313 208,283 black
+triangle 192,323 208,283 175,283 black
+triangle 192,323 175,283 178,313 black
+triangle 192,318 202,310 205,286 white
+triangle 192,318 205,286 178,286 white
+triangle 192,318 178,286 181,310 white
+text_box 172,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 240,323 253,313 256,283 black
+triangle 240,323 256,283 223,283 black
+triangle 240,323 223,283 226,313 black
+triangle 240,318 250,310 253,286 white
+triangle 240,318 253,286 226,286 white
+triangle 240,318 226,286 229,310 white
+text_box 220,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 288,323 301,313 304,283 black
+triangle 288,323 304,283 271,283 black
+triangle 288,323 271,283 274,313 black
+triangle 288,318 298,310 301,286 white
+triangle 288,318 301,286 274,286 white
+triangle 288,318 274,286 277,310 white
+text_box 268,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 336,323 349,313 352,283 black
+triangle 336,323 352,283 319,283 black
+triangle 336,323 319,283 322,313 black
+triangle 336,318 346,310 349,286 white
+triangle 336,318 349,286 322,286 white
+triangle 336,318 322,286 325,310 white
+text_box 316,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 384,323 397,313 400,283 black
+triangle 384,323 400,283 367,283 black
+triangle 384,323 367,283 370,313 black
+triangle 384,318 394,310 397,286 white
+triangle 384,318 397,286 370,286 white
+triangle 384,318 370,286 373,310 white
+text_box 364,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 432,323 445,313 448,283 black
+triangle 432,323 448,283 415,283 black
+triangle 432,323 415,283 418,313 black
+triangle 432,318 442,310 445,286 white
+triangle 432,318 445,286 418,286 white
+triangle 432,318 418,286 421,310 white
+text_box 412,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 48,475 61,485 64,515 black
+triangle 48,475 64,515 31,515 black
+triangle 48,475 31,515 34,485 black
+triangle 48,480 58,488 61,512 white
+triangle 48,480 61,512 34,512 white
+triangle 48,480 34,512 37,488 white
+text_box 28,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,475 109,485 112,515 black
+triangle 96,475 112,515 79,515 black
+triangle 96,475 79,515 82,485 black
+triangle 96,480 106,488 109,512 white
+triangle 96,480 109,512 82,512 white
+triangle 96,480 82,512 85,488 white
+text_box 76,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 144,475 157,485 160,515 black
+triangle 144,475 160,515 127,515 black
+triangle 144,475 127,515 130,485 black
+triangle 144,480 154,488 157,512 white
+triangle 144,480 157,512 130,512 white
+triangle 144,480 130,512 133,488 white
+text_box 124,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 192,475 205,485 208,515 black
+triangle 192,475 208,515 175,515 black
+triangle 192,475 175,515 178,485 black
+triangle 192,480 202,488 205,512 white
+triangle 192,480 205,512 178,512 white
+triangle 192,480 178,512 181,488 white
+text_box 172,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 240,475 253,485 256,515 black
+triangle 240,475 256,515 223,515 black
+triangle 240,475 223,515 226,485 black
+triangle 240,480 250,488 253,512 white
+triangle 240,480 253,512 226,512 white
+triangle 240,480 226,512 229,488 white
+text_box 220,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 288,475 301,485 304,515 black
+triangle 288,475 304,515 271,515 black
+triangle 288,475 271,515 274,485 black
+triangle 288,480 298,488 301,512 white
+triangle 288,480 301,512 274,512 white
+triangle 288,480 274,512 277,488 white
+text_box 268,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 336,475 349,485 352,515 black
+triangle 336,475 352,515 319,515 black
+triangle 336,475 319,515 322,485 black
+triangle 336,480 346,488 349,512 white
+triangle 336,480 349,512 322,512 white
+triangle 336,480 322,512 325,488 white
+text_box 316,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 384,475 397,485 400,515 black
+triangle 384,475 400,515 367,515 black
+triangle 384,475 367,515 370,485 black
+triangle 384,480 394,488 397,512 white
+triangle 384,480 397,512 370,512 white
+triangle 384,480 370,512 373,488 white
+text_box 364,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 432,475 445,485 448,515 black
+triangle 432,475 448,515 415,515 black
+triangle 432,475 415,515 418,485 black
+triangle 432,480 442,488 445,512 white
+triangle 432,480 445,512 418,512 white
+triangle 432,480 418,512 421,488 white
+text_box 412,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,523 109,533 112,563 black
+triangle 96,523 112,563 79,563 black
+triangle 96,523 79,563 82,533 black
+triangle 96,528 106,536 109,560 white
+triangle 96,528 109,560 82,560 white
+triangle 96,528 82,560 85,536 white
+text_box 76,537 40x25 "B" font=small align=centre lines=1 flags=1
+triangle 384,523 397,533 400,563 black
+triangle 384,523 400,563 367,563 black
+triangle 384,523 367,563 370,533 black
+triangle 384,528 394,536 397,560 white
+triangle 384,528 397,560 370,560 white
+triangle 384,528 370,560 373,536 white
+text_box 364,537 40x25 "R" font=small align=centre lines=1 flags=1
+triangle 48,571 61,581 64,611 black
+triangle 48,571 64,611 31,611 black
+triangle 48,571 31,611 34,581 black
+triangle 48,576 58,584 61,608 white
+triangle 48,576 61,608 34,608 white
+triangle 48,576 34,608 37,584 white
+text_box 28,585 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,571 109,581 112,611 black
+triangle 96,571 112,611 79,611 black
+triangle 96,571 79,611 82,581 black
+triangle 96,576 106,584 109,608 white
+triangle 96,576 109,608 82,608 white
+triangle 96,576 82,608 85,584 white
+text_box 76,585 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 144,571 157,581 160,611 black
+triangle 144,571 160,611 127,611 black
+triangle 144,571 127,611 130,581 black
+triangle 144,576 154,584 157,608 white
+triangle 144,576 157,608 130,608 white
+triangle 144,576 130,608 133,584 white
+text_box 124,585 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 192,571 205,581 208,611 black
+triangle 192,571 208,611 175,611 black
+triangle 192,571 175,611 178,581 black
+triangle 192,576 202,584 205,608 white
+triangle 192,576 205,608 178,608 white
+triangle 192,576 178,608 181,584 white
+text_box 172,585 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 240,571 253,581 256,611 black
+triangle 240,571 256,611 223,611 black
+triangle 240,571 223,611 226,581 black
+triangle 240,576 250,584 253,608 white
+triangle 240,576 253,608 226,608 white
+triangle 240,576 226,608 229,584 white
+text_box 220,585 40x25 "K" font=small align=centre lines=1 flags=1
+triangle 288,571 301,581 304,611 black
+triangle 288,571 304,611 271,611 black
+triangle 288,571 271,611 274,581 black
+triangle 288,576 298,584 301,608 white
+triangle 288,576 301,608 274,608 white
+triangle 288,576 274,608 277,584 white
+text_box 268,585 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 336,571 349,581 352,611 black
+triangle 336,571 352,611 319,611 black
+triangle 336,571 319,611 322,581 black
+triangle 336,576 346,584 349,608 white
+triangle 336,576 349,608 322,608 white
+triangle 336,576 322,608 325,584 white
+text_box 316,585 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 384,571 397,581 400,611 black
+triangle 384,571 400,611 367,611 black
+triangle 384,571 367,611 370,581 black
+triangle 384,576 394,584 397,608 white
+triangle 384,576 397,608 370,608 white
+triangle 384,576 370,608 373,584 white
+text_box 364,585 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 432,571 445,581 448,611 black
+triangle 432,571 448,611 415,611 black
+triangle 432,571 415,611 418,581 black
+triangle 432,576 442,584 445,608 white
+triangle 432,576 445,608 418,608 white
+triangle 432,576 418,608 421,584 white
+text_box 412,585 40x25 "L" font=small align=centre lines=1 flags=1
+stroke 20,179 440x440 black width=4 radius=0 corners=15
+stroke 219,570 42x42 white width=2 radius=0 corners=0
+stroke 216,567 48x48 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 397,23 67x40 "EASY" font=body align=right lines=1 flags=2
+text_box 86,12 129x51 "SHOGI" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 151,698 177x40 "YOUR MOVE" font=body align=centre lines=1 flags=2
+fill 24,183 432x432 white
+fill 72,183 1x432 black
+fill 24,231 432x1 black
+fill 120,183 1x432 black
+fill 24,279 432x1 black
+fill 168,183 1x432 black
+fill 24,327 432x1 black
+fill 216,183 1x432 black
+fill 24,375 432x1 black
+fill 264,183 1x432 black
+fill 24,423 432x1 black
+fill 312,183 1x432 black
+fill 24,471 432x1 black
+fill 360,183 1x432 black
+fill 24,519 432x1 black
+fill 408,183 1x432 black
+fill 24,567 432x1 black
+triangle 48,227 61,217 64,187 black
+triangle 48,227 64,187 31,187 black
+triangle 48,227 31,187 34,217 black
+triangle 48,222 58,214 61,190 white
+triangle 48,222 61,190 34,190 white
+triangle 48,222 34,190 37,214 white
+text_box 28,189 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,227 109,217 112,187 black
+triangle 96,227 112,187 79,187 black
+triangle 96,227 79,187 82,217 black
+triangle 96,222 106,214 109,190 white
+triangle 96,222 109,190 82,190 white
+triangle 96,222 82,190 85,214 white
+text_box 76,189 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 144,227 157,217 160,187 black
+triangle 144,227 160,187 127,187 black
+triangle 144,227 127,187 130,217 black
+triangle 144,222 154,214 157,190 white
+triangle 144,222 157,190 130,190 white
+triangle 144,222 130,190 133,214 white
+text_box 124,189 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 192,227 205,217 208,187 black
+triangle 192,227 208,187 175,187 black
+triangle 192,227 175,187 178,217 black
+triangle 192,222 202,214 205,190 white
+triangle 192,222 205,190 178,190 white
+triangle 192,222 178,190 181,214 white
+text_box 172,189 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 240,227 253,217 256,187 black
+triangle 240,227 256,187 223,187 black
+triangle 240,227 223,187 226,217 black
+triangle 240,222 250,214 253,190 white
+triangle 240,222 253,190 226,190 white
+triangle 240,222 226,190 229,214 white
+text_box 220,189 40x25 "K" font=small align=centre lines=1 flags=1
+triangle 288,227 301,217 304,187 black
+triangle 288,227 304,187 271,187 black
+triangle 288,227 271,187 274,217 black
+triangle 288,222 298,214 301,190 white
+triangle 288,222 301,190 274,190 white
+triangle 288,222 274,190 277,214 white
+text_box 268,189 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 336,227 349,217 352,187 black
+triangle 336,227 352,187 319,187 black
+triangle 336,227 319,187 322,217 black
+triangle 336,222 346,214 349,190 white
+triangle 336,222 349,190 322,190 white
+triangle 336,222 322,190 325,214 white
+text_box 316,189 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 384,227 397,217 400,187 black
+triangle 384,227 400,187 367,187 black
+triangle 384,227 367,187 370,217 black
+triangle 384,222 394,214 397,190 white
+triangle 384,222 397,190 370,190 white
+triangle 384,222 370,190 373,214 white
+text_box 364,189 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 432,227 445,217 448,187 black
+triangle 432,227 448,187 415,187 black
+triangle 432,227 415,187 418,217 black
+triangle 432,222 442,214 445,190 white
+triangle 432,222 445,190 418,190 white
+triangle 432,222 418,190 421,214 white
+text_box 412,189 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,275 109,265 112,235 black
+triangle 96,275 112,235 79,235 black
+triangle 96,275 79,235 82,265 black
+triangle 96,270 106,262 109,238 white
+triangle 96,270 109,238 82,238 white
+triangle 96,270 82,238 85,262 white
+text_box 76,237 40x25 "R" font=small align=centre lines=1 flags=1
+triangle 384,275 397,265 400,235 black
+triangle 384,275 400,235 367,235 black
+triangle 384,275 367,235 370,265 black
+triangle 384,270 394,262 397,238 white
+triangle 384,270 397,238 370,238 white
+triangle 384,270 370,238 373,262 white
+text_box 364,237 40x25 "B" font=small align=centre lines=1 flags=1
+triangle 48,323 61,313 64,283 black
+triangle 48,323 64,283 31,283 black
+triangle 48,323 31,283 34,313 black
+triangle 48,318 58,310 61,286 white
+triangle 48,318 61,286 34,286 white
+triangle 48,318 34,286 37,310 white
+text_box 28,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,323 109,313 112,283 black
+triangle 96,323 112,283 79,283 black
+triangle 96,323 79,283 82,313 black
+triangle 96,318 106,310 109,286 white
+triangle 96,318 109,286 82,286 white
+triangle 96,318 82,286 85,310 white
+text_box 76,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 144,323 157,313 160,283 black
+triangle 144,323 160,283 127,283 black
+triangle 144,323 127,283 130,313 black
+triangle 144,318 154,310 157,286 white
+triangle 144,318 157,286 130,286 white
+triangle 144,318 130,286 133,310 white
+text_box 124,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 192,323 205,313 208,283 black
+triangle 192,323 208,283 175,283 black
+triangle 192,323 175,283 178,313 black
+triangle 192,318 202,310 205,286 white
+triangle 192,318 205,286 178,286 white
+triangle 192,318 178,286 181,310 white
+text_box 172,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 240,323 253,313 256,283 black
+triangle 240,323 256,283 223,283 black
+triangle 240,323 223,283 226,313 black
+triangle 240,318 250,310 253,286 white
+triangle 240,318 253,286 226,286 white
+triangle 240,318 226,286 229,310 white
+text_box 220,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 288,323 301,313 304,283 black
+triangle 288,323 304,283 271,283 black
+triangle 288,323 271,283 274,313 black
+triangle 288,318 298,310 301,286 white
+triangle 288,318 301,286 274,286 white
+triangle 288,318 274,286 277,310 white
+text_box 268,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 336,323 349,313 352,283 black
+triangle 336,323 352,283 319,283 black
+triangle 336,323 319,283 322,313 black
+triangle 336,318 346,310 349,286 white
+triangle 336,318 349,286 322,286 white
+triangle 336,318 322,286 325,310 white
+text_box 316,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 384,323 397,313 400,283 black
+triangle 384,323 400,283 367,283 black
+triangle 384,323 367,283 370,313 black
+triangle 384,318 394,310 397,286 white
+triangle 384,318 397,286 370,286 white
+triangle 384,318 370,286 373,310 white
+text_box 364,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 432,323 445,313 448,283 black
+triangle 432,323 448,283 415,283 black
+triangle 432,323 415,283 418,313 black
+triangle 432,318 442,310 445,286 white
+triangle 432,318 445,286 418,286 white
+triangle 432,318 418,286 421,310 white
+text_box 412,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 48,475 61,485 64,515 black
+triangle 48,475 64,515 31,515 black
+triangle 48,475 31,515 34,485 black
+triangle 48,480 58,488 61,512 white
+triangle 48,480 61,512 34,512 white
+triangle 48,480 34,512 37,488 white
+text_box 28,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,475 109,485 112,515 black
+triangle 96,475 112,515 79,515 black
+triangle 96,475 79,515 82,485 black
+triangle 96,480 106,488 109,512 white
+triangle 96,480 109,512 82,512 white
+triangle 96,480 82,512 85,488 white
+text_box 76,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 144,475 157,485 160,515 black
+triangle 144,475 160,515 127,515 black
+triangle 144,475 127,515 130,485 black
+triangle 144,480 154,488 157,512 white
+triangle 144,480 157,512 130,512 white
+triangle 144,480 130,512 133,488 white
+text_box 124,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 192,475 205,485 208,515 black
+triangle 192,475 208,515 175,515 black
+triangle 192,475 175,515 178,485 black
+triangle 192,480 202,488 205,512 white
+triangle 192,480 205,512 178,512 white
+triangle 192,480 178,512 181,488 white
+text_box 172,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 240,475 253,485 256,515 black
+triangle 240,475 256,515 223,515 black
+triangle 240,475 223,515 226,485 black
+triangle 240,480 250,488 253,512 white
+triangle 240,480 253,512 226,512 white
+triangle 240,480 226,512 229,488 white
+text_box 220,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 288,475 301,485 304,515 black
+triangle 288,475 304,515 271,515 black
+triangle 288,475 271,515 274,485 black
+triangle 288,480 298,488 301,512 white
+triangle 288,480 301,512 274,512 white
+triangle 288,480 274,512 277,488 white
+text_box 268,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 336,475 349,485 352,515 black
+triangle 336,475 352,515 319,515 black
+triangle 336,475 319,515 322,485 black
+triangle 336,480 346,488 349,512 white
+triangle 336,480 349,512 322,512 white
+triangle 336,480 322,512 325,488 white
+text_box 316,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 384,475 397,485 400,515 black
+triangle 384,475 400,515 367,515 black
+triangle 384,475 367,515 370,485 black
+triangle 384,480 394,488 397,512 white
+triangle 384,480 397,512 370,512 white
+triangle 384,480 370,512 373,488 white
+text_box 364,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 432,475 445,485 448,515 black
+triangle 432,475 448,515 415,515 black
+triangle 432,475 415,515 418,485 black
+triangle 432,480 442,488 445,512 white
+triangle 432,480 445,512 418,512 white
+triangle 432,480 418,512 421,488 white
+text_box 412,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,523 109,533 112,563 black
+triangle 96,523 112,563 79,563 black
+triangle 96,523 79,563 82,533 black
+triangle 96,528 106,536 109,560 white
+triangle 96,528 109,560 82,560 white
+triangle 96,528 82,560 85,536 white
+text_box 76,537 40x25 "B" font=small align=centre lines=1 flags=1
+fill 189,538 6x1 black
+fill 188,539 8x1 black
+fill 187,540 10x1 black
+fill 187,541 10x1 black
+fill 187,542 10x1 black
+fill 186,543 12x1 black
+fill 187,544 10x1 black
+fill 187,545 10x1 black
+fill 187,546 10x1 black
+fill 188,547 8x1 black
+fill 189,548 6x1 black
+fill 237,538 6x1 black
+fill 236,539 8x1 black
+fill 235,540 10x1 black
+fill 235,541 10x1 black
+fill 235,542 10x1 black
+fill 234,543 12x1 black
+fill 235,544 10x1 black
+fill 235,545 10x1 black
+fill 235,546 10x1 black
+fill 236,547 8x1 black
+fill 237,548 6x1 black
+fill 285,538 6x1 black
+fill 284,539 8x1 black
+fill 283,540 10x1 black
+fill 283,541 10x1 black
+fill 283,542 10x1 black
+fill 282,543 12x1 black
+fill 283,544 10x1 black
+fill 283,545 10x1 black
+fill 283,546 10x1 black
+fill 284,547 8x1 black
+fill 285,548 6x1 black
+triangle 384,523 397,533 400,563 black
+triangle 384,523 400,563 367,563 black
+triangle 384,523 367,563 370,533 black
+triangle 384,528 394,536 397,560 white
+triangle 384,528 397,560 370,560 white
+triangle 384,528 370,560 373,536 white
+text_box 364,537 40x25 "R" font=small align=centre lines=1 flags=1
+triangle 48,571 61,581 64,611 black
+triangle 48,571 64,611 31,611 black
+triangle 48,571 31,611 34,581 black
+triangle 48,576 58,584 61,608 white
+triangle 48,576 61,608 34,608 white
+triangle 48,576 34,608 37,584 white
+text_box 28,585 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,571 109,581 112,611 black
+triangle 96,571 112,611 79,611 black
+triangle 96,571 79,611 82,581 black
+triangle 96,576 106,584 109,608 white
+triangle 96,576 109,608 82,608 white
+triangle 96,576 82,608 85,584 white
+text_box 76,585 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 144,571 157,581 160,611 black
+triangle 144,571 160,611 127,611 black
+triangle 144,571 127,611 130,581 black
+triangle 144,576 154,584 157,608 white
+triangle 144,576 157,608 130,608 white
+triangle 144,576 130,608 133,584 white
+text_box 124,585 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 192,571 205,581 208,611 black
+triangle 192,571 208,611 175,611 black
+triangle 192,571 175,611 178,581 black
+triangle 192,576 202,584 205,608 white
+triangle 192,576 205,608 178,608 white
+triangle 192,576 178,608 181,584 white
+text_box 172,585 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 240,571 253,581 256,611 black
+triangle 240,571 256,611 223,611 black
+triangle 240,571 223,611 226,581 black
+triangle 240,576 250,584 253,608 white
+triangle 240,576 253,608 226,608 white
+triangle 240,576 226,608 229,584 white
+text_box 220,585 40x25 "K" font=small align=centre lines=1 flags=1
+stroke 217,568 47x47 black width=4 radius=0 corners=15
+triangle 288,571 301,581 304,611 black
+triangle 288,571 304,611 271,611 black
+triangle 288,571 271,611 274,581 black
+triangle 288,576 298,584 301,608 white
+triangle 288,576 301,608 274,608 white
+triangle 288,576 274,608 277,584 white
+text_box 268,585 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 336,571 349,581 352,611 black
+triangle 336,571 352,611 319,611 black
+triangle 336,571 319,611 322,581 black
+triangle 336,576 346,584 349,608 white
+triangle 336,576 349,608 322,608 white
+triangle 336,576 322,608 325,584 white
+text_box 316,585 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 384,571 397,581 400,611 black
+triangle 384,571 400,611 367,611 black
+triangle 384,571 367,611 370,581 black
+triangle 384,576 394,584 397,608 white
+triangle 384,576 397,608 370,608 white
+triangle 384,576 370,608 373,584 white
+text_box 364,585 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 432,571 445,581 448,611 black
+triangle 432,571 448,611 415,611 black
+triangle 432,571 415,611 418,581 black
+triangle 432,576 442,584 445,608 white
+triangle 432,576 445,608 418,608 white
+triangle 432,576 418,608 421,584 white
+text_box 412,585 40x25 "L" font=small align=centre lines=1 flags=1
+stroke 20,179 440x440 black width=4 radius=0 corners=15
+stroke 219,570 42x42 white width=2 radius=0 corners=0
+stroke 216,567 48x48 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 397,23 67x40 "EASY" font=body align=right lines=1 flags=2
+text_box 86,12 129x51 "SHOGI" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 151,698 177x40 "YOUR MOVE" font=body align=centre lines=1 flags=2
+fill 24,183 432x432 white
+fill 72,183 1x432 black
+fill 24,231 432x1 black
+fill 120,183 1x432 black
+fill 24,279 432x1 black
+fill 168,183 1x432 black
+fill 24,327 432x1 black
+fill 216,183 1x432 black
+fill 24,375 432x1 black
+fill 264,183 1x432 black
+fill 24,423 432x1 black
+fill 312,183 1x432 black
+fill 24,471 432x1 black
+fill 360,183 1x432 black
+fill 24,519 432x1 black
+fill 408,183 1x432 black
+fill 24,567 432x1 black
+triangle 48,227 61,217 64,187 black
+triangle 48,227 64,187 31,187 black
+triangle 48,227 31,187 34,217 black
+triangle 48,222 58,214 61,190 white
+triangle 48,222 61,190 34,190 white
+triangle 48,222 34,190 37,214 white
+text_box 28,189 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,227 109,217 112,187 black
+triangle 96,227 112,187 79,187 black
+triangle 96,227 79,187 82,217 black
+triangle 96,222 106,214 109,190 white
+triangle 96,222 109,190 82,190 white
+triangle 96,222 82,190 85,214 white
+text_box 76,189 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 144,227 157,217 160,187 black
+triangle 144,227 160,187 127,187 black
+triangle 144,227 127,187 130,217 black
+triangle 144,222 154,214 157,190 white
+triangle 144,222 157,190 130,190 white
+triangle 144,222 130,190 133,214 white
+text_box 124,189 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 192,227 205,217 208,187 black
+triangle 192,227 208,187 175,187 black
+triangle 192,227 175,187 178,217 black
+triangle 192,222 202,214 205,190 white
+triangle 192,222 205,190 178,190 white
+triangle 192,222 178,190 181,214 white
+text_box 172,189 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 240,227 253,217 256,187 black
+triangle 240,227 256,187 223,187 black
+triangle 240,227 223,187 226,217 black
+triangle 240,222 250,214 253,190 white
+triangle 240,222 253,190 226,190 white
+triangle 240,222 226,190 229,214 white
+text_box 220,189 40x25 "K" font=small align=centre lines=1 flags=1
+triangle 288,227 301,217 304,187 black
+triangle 288,227 304,187 271,187 black
+triangle 288,227 271,187 274,217 black
+triangle 288,222 298,214 301,190 white
+triangle 288,222 301,190 274,190 white
+triangle 288,222 274,190 277,214 white
+text_box 268,189 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 336,227 349,217 352,187 black
+triangle 336,227 352,187 319,187 black
+triangle 336,227 319,187 322,217 black
+triangle 336,222 346,214 349,190 white
+triangle 336,222 349,190 322,190 white
+triangle 336,222 322,190 325,214 white
+text_box 316,189 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 384,227 397,217 400,187 black
+triangle 384,227 400,187 367,187 black
+triangle 384,227 367,187 370,217 black
+triangle 384,222 394,214 397,190 white
+triangle 384,222 397,190 370,190 white
+triangle 384,222 370,190 373,214 white
+text_box 364,189 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 432,227 445,217 448,187 black
+triangle 432,227 448,187 415,187 black
+triangle 432,227 415,187 418,217 black
+triangle 432,222 442,214 445,190 white
+triangle 432,222 445,190 418,190 white
+triangle 432,222 418,190 421,214 white
+text_box 412,189 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,275 109,265 112,235 black
+triangle 96,275 112,235 79,235 black
+triangle 96,275 79,235 82,265 black
+triangle 96,270 106,262 109,238 white
+triangle 96,270 109,238 82,238 white
+triangle 96,270 82,238 85,262 white
+text_box 76,237 40x25 "R" font=small align=centre lines=1 flags=1
+triangle 384,275 397,265 400,235 black
+triangle 384,275 400,235 367,235 black
+triangle 384,275 367,235 370,265 black
+triangle 384,270 394,262 397,238 white
+triangle 384,270 397,238 370,238 white
+triangle 384,270 370,238 373,262 white
+text_box 364,237 40x25 "B" font=small align=centre lines=1 flags=1
+triangle 48,323 61,313 64,283 black
+triangle 48,323 64,283 31,283 black
+triangle 48,323 31,283 34,313 black
+triangle 48,318 58,310 61,286 white
+triangle 48,318 61,286 34,286 white
+triangle 48,318 34,286 37,310 white
+text_box 28,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,323 109,313 112,283 black
+triangle 96,323 112,283 79,283 black
+triangle 96,323 79,283 82,313 black
+triangle 96,318 106,310 109,286 white
+triangle 96,318 109,286 82,286 white
+triangle 96,318 82,286 85,310 white
+text_box 76,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 144,323 157,313 160,283 black
+triangle 144,323 160,283 127,283 black
+triangle 144,323 127,283 130,313 black
+triangle 144,318 154,310 157,286 white
+triangle 144,318 157,286 130,286 white
+triangle 144,318 130,286 133,310 white
+text_box 124,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 192,323 205,313 208,283 black
+triangle 192,323 208,283 175,283 black
+triangle 192,323 175,283 178,313 black
+triangle 192,318 202,310 205,286 white
+triangle 192,318 205,286 178,286 white
+triangle 192,318 178,286 181,310 white
+text_box 172,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 240,323 253,313 256,283 black
+triangle 240,323 256,283 223,283 black
+triangle 240,323 223,283 226,313 black
+triangle 240,318 250,310 253,286 white
+triangle 240,318 253,286 226,286 white
+triangle 240,318 226,286 229,310 white
+text_box 220,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 288,323 301,313 304,283 black
+triangle 288,323 304,283 271,283 black
+triangle 288,323 271,283 274,313 black
+triangle 288,318 298,310 301,286 white
+triangle 288,318 301,286 274,286 white
+triangle 288,318 274,286 277,310 white
+text_box 268,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 336,323 349,313 352,283 black
+triangle 336,323 352,283 319,283 black
+triangle 336,323 319,283 322,313 black
+triangle 336,318 346,310 349,286 white
+triangle 336,318 349,286 322,286 white
+triangle 336,318 322,286 325,310 white
+text_box 316,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 384,323 397,313 400,283 black
+triangle 384,323 400,283 367,283 black
+triangle 384,323 367,283 370,313 black
+triangle 384,318 394,310 397,286 white
+triangle 384,318 397,286 370,286 white
+triangle 384,318 370,286 373,310 white
+text_box 364,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 432,323 445,313 448,283 black
+triangle 432,323 448,283 415,283 black
+triangle 432,323 415,283 418,313 black
+triangle 432,318 442,310 445,286 white
+triangle 432,318 445,286 418,286 white
+triangle 432,318 418,286 421,310 white
+text_box 412,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 48,475 61,485 64,515 black
+triangle 48,475 64,515 31,515 black
+triangle 48,475 31,515 34,485 black
+triangle 48,480 58,488 61,512 white
+triangle 48,480 61,512 34,512 white
+triangle 48,480 34,512 37,488 white
+text_box 28,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,475 109,485 112,515 black
+triangle 96,475 112,515 79,515 black
+triangle 96,475 79,515 82,485 black
+triangle 96,480 106,488 109,512 white
+triangle 96,480 109,512 82,512 white
+triangle 96,480 82,512 85,488 white
+text_box 76,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 144,475 157,485 160,515 black
+triangle 144,475 160,515 127,515 black
+triangle 144,475 127,515 130,485 black
+triangle 144,480 154,488 157,512 white
+triangle 144,480 157,512 130,512 white
+triangle 144,480 130,512 133,488 white
+text_box 124,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 192,475 205,485 208,515 black
+triangle 192,475 208,515 175,515 black
+triangle 192,475 175,515 178,485 black
+triangle 192,480 202,488 205,512 white
+triangle 192,480 205,512 178,512 white
+triangle 192,480 178,512 181,488 white
+text_box 172,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 240,475 253,485 256,515 black
+triangle 240,475 256,515 223,515 black
+triangle 240,475 223,515 226,485 black
+triangle 240,480 250,488 253,512 white
+triangle 240,480 253,512 226,512 white
+triangle 240,480 226,512 229,488 white
+text_box 220,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 288,475 301,485 304,515 black
+triangle 288,475 304,515 271,515 black
+triangle 288,475 271,515 274,485 black
+triangle 288,480 298,488 301,512 white
+triangle 288,480 301,512 274,512 white
+triangle 288,480 274,512 277,488 white
+text_box 268,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 336,475 349,485 352,515 black
+triangle 336,475 352,515 319,515 black
+triangle 336,475 319,515 322,485 black
+triangle 336,480 346,488 349,512 white
+triangle 336,480 349,512 322,512 white
+triangle 336,480 322,512 325,488 white
+text_box 316,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 384,475 397,485 400,515 black
+triangle 384,475 400,515 367,515 black
+triangle 384,475 367,515 370,485 black
+triangle 384,480 394,488 397,512 white
+triangle 384,480 397,512 370,512 white
+triangle 384,480 370,512 373,488 white
+text_box 364,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 432,475 445,485 448,515 black
+triangle 432,475 448,515 415,515 black
+triangle 432,475 415,515 418,485 black
+triangle 432,480 442,488 445,512 white
+triangle 432,480 445,512 418,512 white
+triangle 432,480 418,512 421,488 white
+text_box 412,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,523 109,533 112,563 black
+triangle 96,523 112,563 79,563 black
+triangle 96,523 79,563 82,533 black
+triangle 96,528 106,536 109,560 white
+triangle 96,528 109,560 82,560 white
+triangle 96,528 82,560 85,536 white
+text_box 76,537 40x25 "B" font=small align=centre lines=1 flags=1
+fill 189,538 6x1 black
+fill 188,539 8x1 black
+fill 187,540 10x1 black
+fill 187,541 10x1 black
+fill 187,542 10x1 black
+fill 186,543 12x1 black
+fill 187,544 10x1 black
+fill 187,545 10x1 black
+fill 187,546 10x1 black
+fill 188,547 8x1 black
+fill 189,548 6x1 black
+fill 237,538 6x1 black
+fill 236,539 8x1 black
+fill 235,540 10x1 black
+fill 235,541 10x1 black
+fill 235,542 10x1 black
+fill 234,543 12x1 black
+fill 235,544 10x1 black
+fill 235,545 10x1 black
+fill 235,546 10x1 black
+fill 236,547 8x1 black
+fill 237,548 6x1 black
+fill 285,538 6x1 black
+fill 284,539 8x1 black
+fill 283,540 10x1 black
+fill 283,541 10x1 black
+fill 283,542 10x1 black
+fill 282,543 12x1 black
+fill 283,544 10x1 black
+fill 283,545 10x1 black
+fill 283,546 10x1 black
+fill 284,547 8x1 black
+fill 285,548 6x1 black
+triangle 384,523 397,533 400,563 black
+triangle 384,523 400,563 367,563 black
+triangle 384,523 367,563 370,533 black
+triangle 384,528 394,536 397,560 white
+triangle 384,528 397,560 370,560 white
+triangle 384,528 370,560 373,536 white
+text_box 364,537 40x25 "R" font=small align=centre lines=1 flags=1
+triangle 48,571 61,581 64,611 black
+triangle 48,571 64,611 31,611 black
+triangle 48,571 31,611 34,581 black
+triangle 48,576 58,584 61,608 white
+triangle 48,576 61,608 34,608 white
+triangle 48,576 34,608 37,584 white
+text_box 28,585 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,571 109,581 112,611 black
+triangle 96,571 112,611 79,611 black
+triangle 96,571 79,611 82,581 black
+triangle 96,576 106,584 109,608 white
+triangle 96,576 109,608 82,608 white
+triangle 96,576 82,608 85,584 white
+text_box 76,585 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 144,571 157,581 160,611 black
+triangle 144,571 160,611 127,611 black
+triangle 144,571 127,611 130,581 black
+triangle 144,576 154,584 157,608 white
+triangle 144,576 157,608 130,608 white
+triangle 144,576 130,608 133,584 white
+text_box 124,585 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 192,571 205,581 208,611 black
+triangle 192,571 208,611 175,611 black
+triangle 192,571 175,611 178,581 black
+triangle 192,576 202,584 205,608 white
+triangle 192,576 205,608 178,608 white
+triangle 192,576 178,608 181,584 white
+text_box 172,585 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 240,571 253,581 256,611 black
+triangle 240,571 256,611 223,611 black
+triangle 240,571 223,611 226,581 black
+triangle 240,576 250,584 253,608 white
+triangle 240,576 253,608 226,608 white
+triangle 240,576 226,608 229,584 white
+text_box 220,585 40x25 "K" font=small align=centre lines=1 flags=1
+stroke 217,568 47x47 black width=4 radius=0 corners=15
+triangle 288,571 301,581 304,611 black
+triangle 288,571 304,611 271,611 black
+triangle 288,571 271,611 274,581 black
+triangle 288,576 298,584 301,608 white
+triangle 288,576 301,608 274,608 white
+triangle 288,576 274,608 277,584 white
+text_box 268,585 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 336,571 349,581 352,611 black
+triangle 336,571 352,611 319,611 black
+triangle 336,571 319,611 322,581 black
+triangle 336,576 346,584 349,608 white
+triangle 336,576 349,608 322,608 white
+triangle 336,576 322,608 325,584 white
+text_box 316,585 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 384,571 397,581 400,611 black
+triangle 384,571 400,611 367,611 black
+triangle 384,571 367,611 370,581 black
+triangle 384,576 394,584 397,608 white
+triangle 384,576 397,608 370,608 white
+triangle 384,576 370,608 373,584 white
+text_box 364,585 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 432,571 445,581 448,611 black
+triangle 432,571 448,611 415,611 black
+triangle 432,571 415,611 418,581 black
+triangle 432,576 442,584 445,608 white
+triangle 432,576 445,608 418,608 white
+triangle 432,576 418,608 421,584 white
+text_box 412,585 40x25 "L" font=small align=centre lines=1 flags=1
+stroke 20,179 440x440 black width=4 radius=0 corners=15
+stroke 219,522 42x42 white width=2 radius=0 corners=0
+stroke 216,519 48x48 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 397,23 67x40 "EASY" font=body align=right lines=1 flags=2
+text_box 86,12 129x51 "SHOGI" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 151,698 177x40 "YOUR MOVE" font=body align=centre lines=1 flags=2
+fill 24,183 432x432 white
+fill 72,183 1x432 black
+fill 24,231 432x1 black
+fill 120,183 1x432 black
+fill 24,279 432x1 black
+fill 168,183 1x432 black
+fill 24,327 432x1 black
+fill 216,183 1x432 black
+fill 24,375 432x1 black
+fill 264,183 1x432 black
+fill 24,423 432x1 black
+fill 312,183 1x432 black
+fill 24,471 432x1 black
+fill 360,183 1x432 black
+fill 24,519 432x1 black
+fill 408,183 1x432 black
+fill 24,567 432x1 black
+triangle 48,227 61,217 64,187 black
+triangle 48,227 64,187 31,187 black
+triangle 48,227 31,187 34,217 black
+triangle 48,222 58,214 61,190 white
+triangle 48,222 61,190 34,190 white
+triangle 48,222 34,190 37,214 white
+text_box 28,189 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,227 109,217 112,187 black
+triangle 96,227 112,187 79,187 black
+triangle 96,227 79,187 82,217 black
+triangle 96,222 106,214 109,190 white
+triangle 96,222 109,190 82,190 white
+triangle 96,222 82,190 85,214 white
+text_box 76,189 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 144,227 157,217 160,187 black
+triangle 144,227 160,187 127,187 black
+triangle 144,227 127,187 130,217 black
+triangle 144,222 154,214 157,190 white
+triangle 144,222 157,190 130,190 white
+triangle 144,222 130,190 133,214 white
+text_box 124,189 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 192,227 205,217 208,187 black
+triangle 192,227 208,187 175,187 black
+triangle 192,227 175,187 178,217 black
+triangle 192,222 202,214 205,190 white
+triangle 192,222 205,190 178,190 white
+triangle 192,222 178,190 181,214 white
+text_box 172,189 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 240,227 253,217 256,187 black
+triangle 240,227 256,187 223,187 black
+triangle 240,227 223,187 226,217 black
+triangle 240,222 250,214 253,190 white
+triangle 240,222 253,190 226,190 white
+triangle 240,222 226,190 229,214 white
+text_box 220,189 40x25 "K" font=small align=centre lines=1 flags=1
+triangle 288,227 301,217 304,187 black
+triangle 288,227 304,187 271,187 black
+triangle 288,227 271,187 274,217 black
+triangle 288,222 298,214 301,190 white
+triangle 288,222 301,190 274,190 white
+triangle 288,222 274,190 277,214 white
+text_box 268,189 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 336,227 349,217 352,187 black
+triangle 336,227 352,187 319,187 black
+triangle 336,227 319,187 322,217 black
+triangle 336,222 346,214 349,190 white
+triangle 336,222 349,190 322,190 white
+triangle 336,222 322,190 325,214 white
+text_box 316,189 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 384,227 397,217 400,187 black
+triangle 384,227 400,187 367,187 black
+triangle 384,227 367,187 370,217 black
+triangle 384,222 394,214 397,190 white
+triangle 384,222 397,190 370,190 white
+triangle 384,222 370,190 373,214 white
+text_box 364,189 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 432,227 445,217 448,187 black
+triangle 432,227 448,187 415,187 black
+triangle 432,227 415,187 418,217 black
+triangle 432,222 442,214 445,190 white
+triangle 432,222 445,190 418,190 white
+triangle 432,222 418,190 421,214 white
+text_box 412,189 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,275 109,265 112,235 black
+triangle 96,275 112,235 79,235 black
+triangle 96,275 79,235 82,265 black
+triangle 96,270 106,262 109,238 white
+triangle 96,270 109,238 82,238 white
+triangle 96,270 82,238 85,262 white
+text_box 76,237 40x25 "R" font=small align=centre lines=1 flags=1
+triangle 384,275 397,265 400,235 black
+triangle 384,275 400,235 367,235 black
+triangle 384,275 367,235 370,265 black
+triangle 384,270 394,262 397,238 white
+triangle 384,270 397,238 370,238 white
+triangle 384,270 370,238 373,262 white
+text_box 364,237 40x25 "B" font=small align=centre lines=1 flags=1
+triangle 48,323 61,313 64,283 black
+triangle 48,323 64,283 31,283 black
+triangle 48,323 31,283 34,313 black
+triangle 48,318 58,310 61,286 white
+triangle 48,318 61,286 34,286 white
+triangle 48,318 34,286 37,310 white
+text_box 28,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,323 109,313 112,283 black
+triangle 96,323 112,283 79,283 black
+triangle 96,323 79,283 82,313 black
+triangle 96,318 106,310 109,286 white
+triangle 96,318 109,286 82,286 white
+triangle 96,318 82,286 85,310 white
+text_box 76,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 144,323 157,313 160,283 black
+triangle 144,323 160,283 127,283 black
+triangle 144,323 127,283 130,313 black
+triangle 144,318 154,310 157,286 white
+triangle 144,318 157,286 130,286 white
+triangle 144,318 130,286 133,310 white
+text_box 124,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 192,323 205,313 208,283 black
+triangle 192,323 208,283 175,283 black
+triangle 192,323 175,283 178,313 black
+triangle 192,318 202,310 205,286 white
+triangle 192,318 205,286 178,286 white
+triangle 192,318 178,286 181,310 white
+text_box 172,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 240,323 253,313 256,283 black
+triangle 240,323 256,283 223,283 black
+triangle 240,323 223,283 226,313 black
+triangle 240,318 250,310 253,286 white
+triangle 240,318 253,286 226,286 white
+triangle 240,318 226,286 229,310 white
+text_box 220,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 288,323 301,313 304,283 black
+triangle 288,323 304,283 271,283 black
+triangle 288,323 271,283 274,313 black
+triangle 288,318 298,310 301,286 white
+triangle 288,318 301,286 274,286 white
+triangle 288,318 274,286 277,310 white
+text_box 268,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 336,323 349,313 352,283 black
+triangle 336,323 352,283 319,283 black
+triangle 336,323 319,283 322,313 black
+triangle 336,318 346,310 349,286 white
+triangle 336,318 349,286 322,286 white
+triangle 336,318 322,286 325,310 white
+text_box 316,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 384,323 397,313 400,283 black
+triangle 384,323 400,283 367,283 black
+triangle 384,323 367,283 370,313 black
+triangle 384,318 394,310 397,286 white
+triangle 384,318 397,286 370,286 white
+triangle 384,318 370,286 373,310 white
+text_box 364,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 432,323 445,313 448,283 black
+triangle 432,323 448,283 415,283 black
+triangle 432,323 415,283 418,313 black
+triangle 432,318 442,310 445,286 white
+triangle 432,318 445,286 418,286 white
+triangle 432,318 418,286 421,310 white
+text_box 412,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 48,475 61,485 64,515 black
+triangle 48,475 64,515 31,515 black
+triangle 48,475 31,515 34,485 black
+triangle 48,480 58,488 61,512 white
+triangle 48,480 61,512 34,512 white
+triangle 48,480 34,512 37,488 white
+text_box 28,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,475 109,485 112,515 black
+triangle 96,475 112,515 79,515 black
+triangle 96,475 79,515 82,485 black
+triangle 96,480 106,488 109,512 white
+triangle 96,480 109,512 82,512 white
+triangle 96,480 82,512 85,488 white
+text_box 76,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 144,475 157,485 160,515 black
+triangle 144,475 160,515 127,515 black
+triangle 144,475 127,515 130,485 black
+triangle 144,480 154,488 157,512 white
+triangle 144,480 157,512 130,512 white
+triangle 144,480 130,512 133,488 white
+text_box 124,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 192,475 205,485 208,515 black
+triangle 192,475 208,515 175,515 black
+triangle 192,475 175,515 178,485 black
+triangle 192,480 202,488 205,512 white
+triangle 192,480 205,512 178,512 white
+triangle 192,480 178,512 181,488 white
+text_box 172,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 240,475 253,485 256,515 black
+triangle 240,475 256,515 223,515 black
+triangle 240,475 223,515 226,485 black
+triangle 240,480 250,488 253,512 white
+triangle 240,480 253,512 226,512 white
+triangle 240,480 226,512 229,488 white
+text_box 220,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 288,475 301,485 304,515 black
+triangle 288,475 304,515 271,515 black
+triangle 288,475 271,515 274,485 black
+triangle 288,480 298,488 301,512 white
+triangle 288,480 301,512 274,512 white
+triangle 288,480 274,512 277,488 white
+text_box 268,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 336,475 349,485 352,515 black
+triangle 336,475 352,515 319,515 black
+triangle 336,475 319,515 322,485 black
+triangle 336,480 346,488 349,512 white
+triangle 336,480 349,512 322,512 white
+triangle 336,480 322,512 325,488 white
+text_box 316,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 384,475 397,485 400,515 black
+triangle 384,475 400,515 367,515 black
+triangle 384,475 367,515 370,485 black
+triangle 384,480 394,488 397,512 white
+triangle 384,480 397,512 370,512 white
+triangle 384,480 370,512 373,488 white
+text_box 364,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 432,475 445,485 448,515 black
+triangle 432,475 448,515 415,515 black
+triangle 432,475 415,515 418,485 black
+triangle 432,480 442,488 445,512 white
+triangle 432,480 445,512 418,512 white
+triangle 432,480 418,512 421,488 white
+text_box 412,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,523 109,533 112,563 black
+triangle 96,523 112,563 79,563 black
+triangle 96,523 79,563 82,533 black
+triangle 96,528 106,536 109,560 white
+triangle 96,528 109,560 82,560 white
+triangle 96,528 82,560 85,536 white
+text_box 76,537 40x25 "B" font=small align=centre lines=1 flags=1
+fill 189,538 6x1 black
+fill 188,539 8x1 black
+fill 187,540 10x1 black
+fill 187,541 10x1 black
+fill 187,542 10x1 black
+fill 186,543 12x1 black
+fill 187,544 10x1 black
+fill 187,545 10x1 black
+fill 187,546 10x1 black
+fill 188,547 8x1 black
+fill 189,548 6x1 black
+fill 237,538 6x1 black
+fill 236,539 8x1 black
+fill 235,540 10x1 black
+fill 235,541 10x1 black
+fill 235,542 10x1 black
+fill 234,543 12x1 black
+fill 235,544 10x1 black
+fill 235,545 10x1 black
+fill 235,546 10x1 black
+fill 236,547 8x1 black
+fill 237,548 6x1 black
+fill 285,538 6x1 black
+fill 284,539 8x1 black
+fill 283,540 10x1 black
+fill 283,541 10x1 black
+fill 283,542 10x1 black
+fill 282,543 12x1 black
+fill 283,544 10x1 black
+fill 283,545 10x1 black
+fill 283,546 10x1 black
+fill 284,547 8x1 black
+fill 285,548 6x1 black
+triangle 384,523 397,533 400,563 black
+triangle 384,523 400,563 367,563 black
+triangle 384,523 367,563 370,533 black
+triangle 384,528 394,536 397,560 white
+triangle 384,528 397,560 370,560 white
+triangle 384,528 370,560 373,536 white
+text_box 364,537 40x25 "R" font=small align=centre lines=1 flags=1
+triangle 48,571 61,581 64,611 black
+triangle 48,571 64,611 31,611 black
+triangle 48,571 31,611 34,581 black
+triangle 48,576 58,584 61,608 white
+triangle 48,576 61,608 34,608 white
+triangle 48,576 34,608 37,584 white
+text_box 28,585 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,571 109,581 112,611 black
+triangle 96,571 112,611 79,611 black
+triangle 96,571 79,611 82,581 black
+triangle 96,576 106,584 109,608 white
+triangle 96,576 109,608 82,608 white
+triangle 96,576 82,608 85,584 white
+text_box 76,585 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 144,571 157,581 160,611 black
+triangle 144,571 160,611 127,611 black
+triangle 144,571 127,611 130,581 black
+triangle 144,576 154,584 157,608 white
+triangle 144,576 157,608 130,608 white
+triangle 144,576 130,608 133,584 white
+text_box 124,585 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 192,571 205,581 208,611 black
+triangle 192,571 208,611 175,611 black
+triangle 192,571 175,611 178,581 black
+triangle 192,576 202,584 205,608 white
+triangle 192,576 205,608 178,608 white
+triangle 192,576 178,608 181,584 white
+text_box 172,585 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 240,571 253,581 256,611 black
+triangle 240,571 256,611 223,611 black
+triangle 240,571 223,611 226,581 black
+triangle 240,576 250,584 253,608 white
+triangle 240,576 253,608 226,608 white
+triangle 240,576 226,608 229,584 white
+text_box 220,585 40x25 "K" font=small align=centre lines=1 flags=1
+stroke 217,568 47x47 black width=4 radius=0 corners=15
+triangle 288,571 301,581 304,611 black
+triangle 288,571 304,611 271,611 black
+triangle 288,571 271,611 274,581 black
+triangle 288,576 298,584 301,608 white
+triangle 288,576 301,608 274,608 white
+triangle 288,576 274,608 277,584 white
+text_box 268,585 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 336,571 349,581 352,611 black
+triangle 336,571 352,611 319,611 black
+triangle 336,571 319,611 322,581 black
+triangle 336,576 346,584 349,608 white
+triangle 336,576 349,608 322,608 white
+triangle 336,576 322,608 325,584 white
+text_box 316,585 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 384,571 397,581 400,611 black
+triangle 384,571 400,611 367,611 black
+triangle 384,571 367,611 370,581 black
+triangle 384,576 394,584 397,608 white
+triangle 384,576 397,608 370,608 white
+triangle 384,576 370,608 373,584 white
+text_box 364,585 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 432,571 445,581 448,611 black
+triangle 432,571 448,611 415,611 black
+triangle 432,571 415,611 418,581 black
+triangle 432,576 442,584 445,608 white
+triangle 432,576 445,608 418,608 white
+triangle 432,576 418,608 421,584 white
+text_box 412,585 40x25 "L" font=small align=centre lines=1 flags=1
+stroke 20,179 440x440 black width=4 radius=0 corners=15
+stroke 219,474 42x42 white width=2 radius=0 corners=0
+stroke 216,471 48x48 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 397,23 67x40 "EASY" font=body align=right lines=1 flags=2
+text_box 86,12 129x51 "SHOGI" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 151,698 177x40 "YOUR MOVE" font=body align=centre lines=1 flags=2
+fill 24,183 432x432 white
+fill 72,183 1x432 black
+fill 24,231 432x1 black
+fill 120,183 1x432 black
+fill 24,279 432x1 black
+fill 168,183 1x432 black
+fill 24,327 432x1 black
+fill 216,183 1x432 black
+fill 24,375 432x1 black
+fill 264,183 1x432 black
+fill 24,423 432x1 black
+fill 312,183 1x432 black
+fill 24,471 432x1 black
+fill 360,183 1x432 black
+fill 24,519 432x1 black
+fill 408,183 1x432 black
+fill 24,567 432x1 black
+triangle 48,227 61,217 64,187 black
+triangle 48,227 64,187 31,187 black
+triangle 48,227 31,187 34,217 black
+triangle 48,222 58,214 61,190 white
+triangle 48,222 61,190 34,190 white
+triangle 48,222 34,190 37,214 white
+text_box 28,189 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,227 109,217 112,187 black
+triangle 96,227 112,187 79,187 black
+triangle 96,227 79,187 82,217 black
+triangle 96,222 106,214 109,190 white
+triangle 96,222 109,190 82,190 white
+triangle 96,222 82,190 85,214 white
+text_box 76,189 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 144,227 157,217 160,187 black
+triangle 144,227 160,187 127,187 black
+triangle 144,227 127,187 130,217 black
+triangle 144,222 154,214 157,190 white
+triangle 144,222 157,190 130,190 white
+triangle 144,222 130,190 133,214 white
+text_box 124,189 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 192,227 205,217 208,187 black
+triangle 192,227 208,187 175,187 black
+triangle 192,227 175,187 178,217 black
+triangle 192,222 202,214 205,190 white
+triangle 192,222 205,190 178,190 white
+triangle 192,222 178,190 181,214 white
+text_box 172,189 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 240,227 253,217 256,187 black
+triangle 240,227 256,187 223,187 black
+triangle 240,227 223,187 226,217 black
+triangle 240,222 250,214 253,190 white
+triangle 240,222 253,190 226,190 white
+triangle 240,222 226,190 229,214 white
+text_box 220,189 40x25 "K" font=small align=centre lines=1 flags=1
+triangle 288,227 301,217 304,187 black
+triangle 288,227 304,187 271,187 black
+triangle 288,227 271,187 274,217 black
+triangle 288,222 298,214 301,190 white
+triangle 288,222 301,190 274,190 white
+triangle 288,222 274,190 277,214 white
+text_box 268,189 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 336,227 349,217 352,187 black
+triangle 336,227 352,187 319,187 black
+triangle 336,227 319,187 322,217 black
+triangle 336,222 346,214 349,190 white
+triangle 336,222 349,190 322,190 white
+triangle 336,222 322,190 325,214 white
+text_box 316,189 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 384,227 397,217 400,187 black
+triangle 384,227 400,187 367,187 black
+triangle 384,227 367,187 370,217 black
+triangle 384,222 394,214 397,190 white
+triangle 384,222 397,190 370,190 white
+triangle 384,222 370,190 373,214 white
+text_box 364,189 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 432,227 445,217 448,187 black
+triangle 432,227 448,187 415,187 black
+triangle 432,227 415,187 418,217 black
+triangle 432,222 442,214 445,190 white
+triangle 432,222 445,190 418,190 white
+triangle 432,222 418,190 421,214 white
+text_box 412,189 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,275 109,265 112,235 black
+triangle 96,275 112,235 79,235 black
+triangle 96,275 79,235 82,265 black
+triangle 96,270 106,262 109,238 white
+triangle 96,270 109,238 82,238 white
+triangle 96,270 82,238 85,262 white
+text_box 76,237 40x25 "R" font=small align=centre lines=1 flags=1
+triangle 384,275 397,265 400,235 black
+triangle 384,275 400,235 367,235 black
+triangle 384,275 367,235 370,265 black
+triangle 384,270 394,262 397,238 white
+triangle 384,270 397,238 370,238 white
+triangle 384,270 370,238 373,262 white
+text_box 364,237 40x25 "B" font=small align=centre lines=1 flags=1
+triangle 48,323 61,313 64,283 black
+triangle 48,323 64,283 31,283 black
+triangle 48,323 31,283 34,313 black
+triangle 48,318 58,310 61,286 white
+triangle 48,318 61,286 34,286 white
+triangle 48,318 34,286 37,310 white
+text_box 28,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,323 109,313 112,283 black
+triangle 96,323 112,283 79,283 black
+triangle 96,323 79,283 82,313 black
+triangle 96,318 106,310 109,286 white
+triangle 96,318 109,286 82,286 white
+triangle 96,318 82,286 85,310 white
+text_box 76,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 144,323 157,313 160,283 black
+triangle 144,323 160,283 127,283 black
+triangle 144,323 127,283 130,313 black
+triangle 144,318 154,310 157,286 white
+triangle 144,318 157,286 130,286 white
+triangle 144,318 130,286 133,310 white
+text_box 124,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 192,323 205,313 208,283 black
+triangle 192,323 208,283 175,283 black
+triangle 192,323 175,283 178,313 black
+triangle 192,318 202,310 205,286 white
+triangle 192,318 205,286 178,286 white
+triangle 192,318 178,286 181,310 white
+text_box 172,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 240,323 253,313 256,283 black
+triangle 240,323 256,283 223,283 black
+triangle 240,323 223,283 226,313 black
+triangle 240,318 250,310 253,286 white
+triangle 240,318 253,286 226,286 white
+triangle 240,318 226,286 229,310 white
+text_box 220,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 288,323 301,313 304,283 black
+triangle 288,323 304,283 271,283 black
+triangle 288,323 271,283 274,313 black
+triangle 288,318 298,310 301,286 white
+triangle 288,318 301,286 274,286 white
+triangle 288,318 274,286 277,310 white
+text_box 268,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 336,323 349,313 352,283 black
+triangle 336,323 352,283 319,283 black
+triangle 336,323 319,283 322,313 black
+triangle 336,318 346,310 349,286 white
+triangle 336,318 349,286 322,286 white
+triangle 336,318 322,286 325,310 white
+text_box 316,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 384,323 397,313 400,283 black
+triangle 384,323 400,283 367,283 black
+triangle 384,323 367,283 370,313 black
+triangle 384,318 394,310 397,286 white
+triangle 384,318 397,286 370,286 white
+triangle 384,318 370,286 373,310 white
+text_box 364,285 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 432,323 445,313 448,283 black
+triangle 432,323 448,283 415,283 black
+triangle 432,323 415,283 418,313 black
+triangle 432,318 442,310 445,286 white
+triangle 432,318 445,286 418,286 white
+triangle 432,318 418,286 421,310 white
+text_box 412,285 40x25 "P" font=small align=centre lines=1 flags=1
+fill 237,442 6x1 black
+fill 236,443 8x1 black
+fill 235,444 10x1 black
+fill 235,445 10x1 black
+fill 235,446 10x1 black
+fill 234,447 12x1 black
+fill 235,448 10x1 black
+fill 235,449 10x1 black
+fill 235,450 10x1 black
+fill 236,451 8x1 black
+fill 237,452 6x1 black
+triangle 48,475 61,485 64,515 black
+triangle 48,475 64,515 31,515 black
+triangle 48,475 31,515 34,485 black
+triangle 48,480 58,488 61,512 white
+triangle 48,480 61,512 34,512 white
+triangle 48,480 34,512 37,488 white
+text_box 28,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,475 109,485 112,515 black
+triangle 96,475 112,515 79,515 black
+triangle 96,475 79,515 82,485 black
+triangle 96,480 106,488 109,512 white
+triangle 96,480 109,512 82,512 white
+triangle 96,480 82,512 85,488 white
+text_box 76,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 144,475 157,485 160,515 black
+triangle 144,475 160,515 127,515 black
+triangle 144,475 127,515 130,485 black
+triangle 144,480 154,488 157,512 white
+triangle 144,480 157,512 130,512 white
+triangle 144,480 130,512 133,488 white
+text_box 124,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 192,475 205,485 208,515 black
+triangle 192,475 208,515 175,515 black
+triangle 192,475 175,515 178,485 black
+triangle 192,480 202,488 205,512 white
+triangle 192,480 205,512 178,512 white
+triangle 192,480 178,512 181,488 white
+text_box 172,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 240,475 253,485 256,515 black
+triangle 240,475 256,515 223,515 black
+triangle 240,475 223,515 226,485 black
+triangle 240,480 250,488 253,512 white
+triangle 240,480 253,512 226,512 white
+triangle 240,480 226,512 229,488 white
+text_box 220,489 40x25 "P" font=small align=centre lines=1 flags=1
+stroke 217,472 47x47 black width=4 radius=0 corners=15
+triangle 288,475 301,485 304,515 black
+triangle 288,475 304,515 271,515 black
+triangle 288,475 271,515 274,485 black
+triangle 288,480 298,488 301,512 white
+triangle 288,480 301,512 274,512 white
+triangle 288,480 274,512 277,488 white
+text_box 268,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 336,475 349,485 352,515 black
+triangle 336,475 352,515 319,515 black
+triangle 336,475 319,515 322,485 black
+triangle 336,480 346,488 349,512 white
+triangle 336,480 349,512 322,512 white
+triangle 336,480 322,512 325,488 white
+text_box 316,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 384,475 397,485 400,515 black
+triangle 384,475 400,515 367,515 black
+triangle 384,475 367,515 370,485 black
+triangle 384,480 394,488 397,512 white
+triangle 384,480 397,512 370,512 white
+triangle 384,480 370,512 373,488 white
+text_box 364,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 432,475 445,485 448,515 black
+triangle 432,475 448,515 415,515 black
+triangle 432,475 415,515 418,485 black
+triangle 432,480 442,488 445,512 white
+triangle 432,480 445,512 418,512 white
+triangle 432,480 418,512 421,488 white
+text_box 412,489 40x25 "P" font=small align=centre lines=1 flags=1
+triangle 96,523 109,533 112,563 black
+triangle 96,523 112,563 79,563 black
+triangle 96,523 79,563 82,533 black
+triangle 96,528 106,536 109,560 white
+triangle 96,528 109,560 82,560 white
+triangle 96,528 82,560 85,536 white
+text_box 76,537 40x25 "B" font=small align=centre lines=1 flags=1
+triangle 384,523 397,533 400,563 black
+triangle 384,523 400,563 367,563 black
+triangle 384,523 367,563 370,533 black
+triangle 384,528 394,536 397,560 white
+triangle 384,528 397,560 370,560 white
+triangle 384,528 370,560 373,536 white
+text_box 364,537 40x25 "R" font=small align=centre lines=1 flags=1
+triangle 48,571 61,581 64,611 black
+triangle 48,571 64,611 31,611 black
+triangle 48,571 31,611 34,581 black
+triangle 48,576 58,584 61,608 white
+triangle 48,576 61,608 34,608 white
+triangle 48,576 34,608 37,584 white
+text_box 28,585 40x25 "L" font=small align=centre lines=1 flags=1
+triangle 96,571 109,581 112,611 black
+triangle 96,571 112,611 79,611 black
+triangle 96,571 79,611 82,581 black
+triangle 96,576 106,584 109,608 white
+triangle 96,576 109,608 82,608 white
+triangle 96,576 82,608 85,584 white
+text_box 76,585 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 144,571 157,581 160,611 black
+triangle 144,571 160,611 127,611 black
+triangle 144,571 127,611 130,581 black
+triangle 144,576 154,584 157,608 white
+triangle 144,576 157,608 130,608 white
+triangle 144,576 130,608 133,584 white
+text_box 124,585 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 192,571 205,581 208,611 black
+triangle 192,571 208,611 175,611 black
+triangle 192,571 175,611 178,581 black
+triangle 192,576 202,584 205,608 white
+triangle 192,576 205,608 178,608 white
+triangle 192,576 178,608 181,584 white
+text_box 172,585 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 240,571 253,581 256,611 black
+triangle 240,571 256,611 223,611 black
+triangle 240,571 223,611 226,581 black
+triangle 240,576 250,584 253,608 white
+triangle 240,576 253,608 226,608 white
+triangle 240,576 226,608 229,584 white
+text_box 220,585 40x25 "K" font=small align=centre lines=1 flags=1
+triangle 288,571 301,581 304,611 black
+triangle 288,571 304,611 271,611 black
+triangle 288,571 271,611 274,581 black
+triangle 288,576 298,584 301,608 white
+triangle 288,576 301,608 274,608 white
+triangle 288,576 274,608 277,584 white
+text_box 268,585 40x25 "G" font=small align=centre lines=1 flags=1
+triangle 336,571 349,581 352,611 black
+triangle 336,571 352,611 319,611 black
+triangle 336,571 319,611 322,581 black
+triangle 336,576 346,584 349,608 white
+triangle 336,576 349,608 322,608 white
+triangle 336,576 322,608 325,584 white
+text_box 316,585 40x25 "S" font=small align=centre lines=1 flags=1
+triangle 384,571 397,581 400,611 black
+triangle 384,571 400,611 367,611 black
+triangle 384,571 367,611 370,581 black
+triangle 384,576 394,584 397,608 white
+triangle 384,576 397,608 370,608 white
+triangle 384,576 370,608 373,584 white
+text_box 364,585 40x25 "N" font=small align=centre lines=1 flags=1
+triangle 432,571 445,581 448,611 black
+triangle 432,571 448,611 415,611 black
+triangle 432,571 415,611 418,581 black
+triangle 432,576 442,584 445,608 white
+triangle 432,576 445,608 418,608 white
+triangle 432,576 418,608 421,584 white
+text_box 412,585 40x25 "L" font=small align=centre lines=1 flags=1
+stroke 20,179 440x440 black width=4 radius=0 corners=15
+stroke 219,474 42x42 white width=2 radius=0 corners=0
+stroke 216,471 48x48 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 129x51 "SHOGI" font=title align=left lines=1 flags=3
+fill 16,330 448x65 black
+text_box 28,330 76x40 "PLAY" font=body align=left lines=1 flags=2
+text_box 28,370 220x25 "AGAINST THE DEVICE" font=small align=left lines=1 flags=2
+fill 16,399 448x65 white
+stroke 16,399 448x65 black width=1 radius=0 corners=15
+text_box 28,399 424x40 "NEW GAME" font=body align=left lines=1 flags=0
+text_box 28,439 424x25 "YOU PLAY BLACK" font=small align=left lines=1 flags=0
+fill 16,468 448x65 white
+stroke 16,468 448x65 black width=1 radius=0 corners=15
+text_box 28,468 424x40 "2 PLAYERS" font=body align=left lines=1 flags=0
+text_box 28,508 424x25 "PASS AND PLAY" font=small align=left lines=1 flags=0
+fill 16,537 448x62 white
+stroke 16,537 448x62 black width=1 radius=0 corners=15
+text_box 385,537 67x62 "BLACK" font=small align=right lines=1 flags=0
+text_box 28,537 347x62 "YOUR COLOUR" font=body align=left lines=1 flags=0
+fill 16,603 448x62 white
+stroke 16,603 448x62 black width=1 radius=0 corners=15
+text_box 400,603 52x62 "EASY" font=small align=right lines=1 flags=0
+text_box 28,603 362x62 "LEVEL" font=body align=left lines=1 flags=0
+fill 16,669 448x62 white
+stroke 16,669 448x62 black width=1 radius=0 corners=15
+text_box 28,669 424x62 "HOW TO PLAY" font=body align=left lines=1 flags=0
+fill 154,139 171x171 white
+fill 173,139 1x171 black
+fill 154,158 171x1 black
+fill 192,139 1x171 black
+fill 154,177 171x1 black
+fill 211,139 1x171 black
+fill 154,196 171x1 black
+fill 230,139 1x171 black
+fill 154,215 171x1 black
+fill 249,139 1x171 black
+fill 154,234 171x1 black
+fill 268,139 1x171 black
+fill 154,253 171x1 black
+fill 287,139 1x171 black
+fill 154,272 171x1 black
+fill 306,139 1x171 black
+fill 154,291 171x1 black
+triangle 163,156 168,152 169,141 black
+triangle 163,156 169,141 157,141 black
+triangle 163,156 157,141 158,152 black
+triangle 163,152 166,149 167,143 white
+triangle 163,152 167,143 159,143 white
+triangle 163,152 159,143 160,149 white
+triangle 182,156 187,152 188,141 black
+triangle 182,156 188,141 176,141 black
+triangle 182,156 176,141 177,152 black
+triangle 182,152 185,149 186,143 white
+triangle 182,152 186,143 178,143 white
+triangle 182,152 178,143 179,149 white
+triangle 201,156 206,152 207,141 black
+triangle 201,156 207,141 195,141 black
+triangle 201,156 195,141 196,152 black
+triangle 201,152 204,149 205,143 white
+triangle 201,152 205,143 197,143 white
+triangle 201,152 197,143 198,149 white
+triangle 220,156 225,152 226,141 black
+triangle 220,156 226,141 214,141 black
+triangle 220,156 214,141 215,152 black
+triangle 220,152 223,149 224,143 white
+triangle 220,152 224,143 216,143 white
+triangle 220,152 216,143 217,149 white
+triangle 239,156 244,152 245,141 black
+triangle 239,156 245,141 233,141 black
+triangle 239,156 233,141 234,152 black
+triangle 239,152 242,149 243,143 white
+triangle 239,152 243,143 235,143 white
+triangle 239,152 235,143 236,149 white
+triangle 258,156 263,152 264,141 black
+triangle 258,156 264,141 252,141 black
+triangle 258,156 252,141 253,152 black
+triangle 258,152 261,149 262,143 white
+triangle 258,152 262,143 254,143 white
+triangle 258,152 254,143 255,149 white
+triangle 277,156 282,152 283,141 black
+triangle 277,156 283,141 271,141 black
+triangle 277,156 271,141 272,152 black
+triangle 277,152 280,149 281,143 white
+triangle 277,152 281,143 273,143 white
+triangle 277,152 273,143 274,149 white
+triangle 296,156 301,152 302,141 black
+triangle 296,156 302,141 290,141 black
+triangle 296,156 290,141 291,152 black
+triangle 296,152 299,149 300,143 white
+triangle 296,152 300,143 292,143 white
+triangle 296,152 292,143 293,149 white
+triangle 315,156 320,152 321,141 black
+triangle 315,156 321,141 309,141 black
+triangle 315,156 309,141 310,152 black
+triangle 315,152 318,149 319,143 white
+triangle 315,152 319,143 311,143 white
+triangle 315,152 311,143 312,149 white
+triangle 182,175 187,171 188,160 black
+triangle 182,175 188,160 176,160 black
+triangle 182,175 176,160 177,171 black
+triangle 182,171 185,168 186,162 white
+triangle 182,171 186,162 178,162 white
+triangle 182,171 178,162 179,168 white
+triangle 296,175 301,171 302,160 black
+triangle 296,175 302,160 290,160 black
+triangle 296,175 290,160 291,171 black
+triangle 296,171 299,168 300,162 white
+triangle 296,171 300,162 292,162 white
+triangle 296,171 292,162 293,168 white
+triangle 163,194 168,190 169,179 black
+triangle 163,194 169,179 157,179 black
+triangle 163,194 157,179 158,190 black
+triangle 163,190 166,187 167,181 white
+triangle 163,190 167,181 159,181 white
+triangle 163,190 159,181 160,187 white
+triangle 182,194 187,190 188,179 black
+triangle 182,194 188,179 176,179 black
+triangle 182,194 176,179 177,190 black
+triangle 182,190 185,187 186,181 white
+triangle 182,190 186,181 178,181 white
+triangle 182,190 178,181 179,187 white
+triangle 201,194 206,190 207,179 black
+triangle 201,194 207,179 195,179 black
+triangle 201,194 195,179 196,190 black
+triangle 201,190 204,187 205,181 white
+triangle 201,190 205,181 197,181 white
+triangle 201,190 197,181 198,187 white
+triangle 220,194 225,190 226,179 black
+triangle 220,194 226,179 214,179 black
+triangle 220,194 214,179 215,190 black
+triangle 220,190 223,187 224,181 white
+triangle 220,190 224,181 216,181 white
+triangle 220,190 216,181 217,187 white
+triangle 239,194 244,190 245,179 black
+triangle 239,194 245,179 233,179 black
+triangle 239,194 233,179 234,190 black
+triangle 239,190 242,187 243,181 white
+triangle 239,190 243,181 235,181 white
+triangle 239,190 235,181 236,187 white
+triangle 258,194 263,190 264,179 black
+triangle 258,194 264,179 252,179 black
+triangle 258,194 252,179 253,190 black
+triangle 258,190 261,187 262,181 white
+triangle 258,190 262,181 254,181 white
+triangle 258,190 254,181 255,187 white
+triangle 277,194 282,190 283,179 black
+triangle 277,194 283,179 271,179 black
+triangle 277,194 271,179 272,190 black
+triangle 277,190 280,187 281,181 white
+triangle 277,190 281,181 273,181 white
+triangle 277,190 273,181 274,187 white
+triangle 296,194 301,190 302,179 black
+triangle 296,194 302,179 290,179 black
+triangle 296,194 290,179 291,190 black
+triangle 296,190 299,187 300,181 white
+triangle 296,190 300,181 292,181 white
+triangle 296,190 292,181 293,187 white
+triangle 315,194 320,190 321,179 black
+triangle 315,194 321,179 309,179 black
+triangle 315,194 309,179 310,190 black
+triangle 315,190 318,187 319,181 white
+triangle 315,190 319,181 311,181 white
+triangle 315,190 311,181 312,187 white
+triangle 163,255 168,258 169,270 black
+triangle 163,255 169,270 157,270 black
+triangle 163,255 157,270 158,258 black
+triangle 163,259 166,261 167,268 white
+triangle 163,259 167,268 159,268 white
+triangle 163,259 159,268 160,261 white
+triangle 182,255 187,258 188,270 black
+triangle 182,255 188,270 176,270 black
+triangle 182,255 176,270 177,258 black
+triangle 182,259 185,261 186,268 white
+triangle 182,259 186,268 178,268 white
+triangle 182,259 178,268 179,261 white
+triangle 201,255 206,258 207,270 black
+triangle 201,255 207,270 195,270 black
+triangle 201,255 195,270 196,258 black
+triangle 201,259 204,261 205,268 white
+triangle 201,259 205,268 197,268 white
+triangle 201,259 197,268 198,261 white
+triangle 220,255 225,258 226,270 black
+triangle 220,255 226,270 214,270 black
+triangle 220,255 214,270 215,258 black
+triangle 220,259 223,261 224,268 white
+triangle 220,259 224,268 216,268 white
+triangle 220,259 216,268 217,261 white
+triangle 239,255 244,258 245,270 black
+triangle 239,255 245,270 233,270 black
+triangle 239,255 233,270 234,258 black
+triangle 239,259 242,261 243,268 white
+triangle 239,259 243,268 235,268 white
+triangle 239,259 235,268 236,261 white
+triangle 258,255 263,258 264,270 black
+triangle 258,255 264,270 252,270 black
+triangle 258,255 252,270 253,258 black
+triangle 258,259 261,261 262,268 white
+triangle 258,259 262,268 254,268 white
+triangle 258,259 254,268 255,261 white
+triangle 277,255 282,258 283,270 black
+triangle 277,255 283,270 271,270 black
+triangle 277,255 271,270 272,258 black
+triangle 277,259 280,261 281,268 white
+triangle 277,259 281,268 273,268 white
+triangle 277,259 273,268 274,261 white
+triangle 296,255 301,258 302,270 black
+triangle 296,255 302,270 290,270 black
+triangle 296,255 290,270 291,258 black
+triangle 296,259 299,261 300,268 white
+triangle 296,259 300,268 292,268 white
+triangle 296,259 292,268 293,261 white
+triangle 315,255 320,258 321,270 black
+triangle 315,255 321,270 309,270 black
+triangle 315,255 309,270 310,258 black
+triangle 315,259 318,261 319,268 white
+triangle 315,259 319,268 311,268 white
+triangle 315,259 311,268 312,261 white
+triangle 182,274 187,277 188,289 black
+triangle 182,274 188,289 176,289 black
+triangle 182,274 176,289 177,277 black
+triangle 182,278 185,280 186,287 white
+triangle 182,278 186,287 178,287 white
+triangle 182,278 178,287 179,280 white
+triangle 296,274 301,277 302,289 black
+triangle 296,274 302,289 290,289 black
+triangle 296,274 290,289 291,277 black
+triangle 296,278 299,280 300,287 white
+triangle 296,278 300,287 292,287 white
+triangle 296,278 292,287 293,280 white
+triangle 163,293 168,296 169,308 black
+triangle 163,293 169,308 157,308 black
+triangle 163,293 157,308 158,296 black
+triangle 163,297 166,299 167,306 white
+triangle 163,297 167,306 159,306 white
+triangle 163,297 159,306 160,299 white
+triangle 182,293 187,296 188,308 black
+triangle 182,293 188,308 176,308 black
+triangle 182,293 176,308 177,296 black
+triangle 182,297 185,299 186,306 white
+triangle 182,297 186,306 178,306 white
+triangle 182,297 178,306 179,299 white
+triangle 201,293 206,296 207,308 black
+triangle 201,293 207,308 195,308 black
+triangle 201,293 195,308 196,296 black
+triangle 201,297 204,299 205,306 white
+triangle 201,297 205,306 197,306 white
+triangle 201,297 197,306 198,299 white
+triangle 220,293 225,296 226,308 black
+triangle 220,293 226,308 214,308 black
+triangle 220,293 214,308 215,296 black
+triangle 220,297 223,299 224,306 white
+triangle 220,297 224,306 216,306 white
+triangle 220,297 216,306 217,299 white
+triangle 239,293 244,296 245,308 black
+triangle 239,293 245,308 233,308 black
+triangle 239,293 233,308 234,296 black
+triangle 239,297 242,299 243,306 white
+triangle 239,297 243,306 235,306 white
+triangle 239,297 235,306 236,299 white
+triangle 258,293 263,296 264,308 black
+triangle 258,293 264,308 252,308 black
+triangle 258,293 252,308 253,296 black
+triangle 258,297 261,299 262,306 white
+triangle 258,297 262,306 254,306 white
+triangle 258,297 254,306 255,299 white
+triangle 277,293 282,296 283,308 black
+triangle 277,293 283,308 271,308 black
+triangle 277,293 271,308 272,296 black
+triangle 277,297 280,299 281,306 white
+triangle 277,297 281,306 273,306 white
+triangle 277,297 273,306 274,299 white
+triangle 296,293 301,296 302,308 black
+triangle 296,293 302,308 290,308 black
+triangle 296,293 290,308 291,296 black
+triangle 296,297 299,299 300,306 white
+triangle 296,297 300,306 292,306 white
+triangle 296,297 292,306 293,299 white
+triangle 315,293 320,296 321,308 black
+triangle 315,293 321,308 309,308 black
+triangle 315,293 309,308 310,296 black
+triangle 315,297 318,299 319,306 white
+triangle 315,297 319,306 311,306 white
+triangle 315,297 311,306 312,299 white
+stroke 150,135 179x179 black width=4 radius=0 corners=15
+stroke 19,471 442x59 white width=2 radius=0 corners=0
+stroke 16,468 448x65 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh

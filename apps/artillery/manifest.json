@@ -1,0 +1,10 @@
+{
+  "title": "Artillery",
+  "description": "Two castles, one hill and a gust of wind. Set the angle and the powder and fire, against the device or a friend.",
+  "id": "io.github.hakarune.crossdeck.artillery",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/artillery",
+  "deck": {"min_runtime": "1.0"}
+}

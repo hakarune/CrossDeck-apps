@@ -1,0 +1,10 @@
+{
+  "title": "Seashore",
+  "description": "A quick card game of pairs, collections and nerve against the device. First to forty points.",
+  "id": "io.github.hakarune.crossdeck.seashore",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "cards"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/seashore",
+  "deck": {"min_runtime": "1.0"}
+}

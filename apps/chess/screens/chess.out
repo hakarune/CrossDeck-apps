@@ -1,0 +1,1008 @@
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 123x51 "CHESS" font=title align=left lines=1 flags=3
+fill 16,602 448x62 black
+text_box 28,613 164x40 "NEW GAME" font=body align=left lines=1 flags=2
+fill 16,668 448x62 white
+stroke 16,668 448x62 black width=1 radius=0 corners=15
+text_box 28,668 424x62 "SETTINGS" font=body align=left lines=1 flags=0
+fill 100,131 24x4 black
+fill 100,131 4x24 black
+fill 356,131 24x4 black
+fill 376,131 4x24 black
+fill 100,407 24x4 black
+fill 100,387 4x24 black
+fill 356,407 24x4 black
+fill 376,387 4x24 black
+fill 112,367 32x32 light-grey
+bitmap 116,371 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 116,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 148,371 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 148,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 176,367 32x32 light-grey
+bitmap 180,371 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 180,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 212,371 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 212,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 240,367 32x32 light-grey
+bitmap 244,371 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 244,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 276,371 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 276,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 304,367 32x32 light-grey
+bitmap 308,371 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 308,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 340,371 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 340,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 116,339 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 116,339 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 144,335 32x32 light-grey
+bitmap 148,339 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 148,339 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 180,339 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 180,339 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 208,335 32x32 light-grey
+bitmap 212,339 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 212,339 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 244,339 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 244,339 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 272,335 32x32 light-grey
+bitmap 276,339 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 276,339 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 308,339 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 308,339 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 336,335 32x32 light-grey
+bitmap 340,339 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 340,339 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 112,303 32x32 light-grey
+fill 176,303 32x32 light-grey
+fill 240,303 32x32 light-grey
+fill 304,303 32x32 light-grey
+fill 144,271 32x32 light-grey
+fill 208,271 32x32 light-grey
+fill 272,271 32x32 light-grey
+fill 336,271 32x32 light-grey
+fill 112,239 32x32 light-grey
+fill 176,239 32x32 light-grey
+fill 240,239 32x32 light-grey
+fill 304,239 32x32 light-grey
+fill 144,207 32x32 light-grey
+fill 208,207 32x32 light-grey
+fill 272,207 32x32 light-grey
+fill 336,207 32x32 light-grey
+fill 112,175 32x32 light-grey
+bitmap 116,179 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 148,179 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 176,175 32x32 light-grey
+bitmap 180,179 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 212,179 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 240,175 32x32 light-grey
+bitmap 244,179 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 276,179 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 304,175 32x32 light-grey
+bitmap 308,179 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 340,179 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 116,147 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 144,143 32x32 light-grey
+bitmap 148,147 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 180,147 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 208,143 32x32 light-grey
+bitmap 212,147 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 244,147 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 272,143 32x32 light-grey
+bitmap 276,147 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 308,147 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 336,143 32x32 light-grey
+bitmap 340,147 24x24 24x24 format=0 mode=0 color=black rotation=0
+stroke 19,605 442x56 white width=2 radius=0 corners=0
+stroke 16,602 448x62 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 123x51 "CHESS" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 151,698 177x40 "YOUR MOVE" font=body align=centre lines=1 flags=2
+fill_round 441,18 6x6 white radius=1 corners=15
+fill_round 452,24 6x6 white radius=1 corners=15
+fill_round 458,35 6x6 white radius=1 corners=15
+fill_round 452,46 6x6 white radius=1 corners=15
+fill_round 441,52 6x6 white radius=1 corners=15
+fill_round 430,46 6x6 white radius=1 corners=15
+fill_round 424,35 6x6 white radius=1 corners=15
+fill_round 430,24 6x6 white radius=1 corners=15
+fill_round 427,21 34x34 white radius=17 corners=15
+fill_round 436,30 16x16 black radius=8 corners=15
+fill 28,511 53x53 light-grey
+bitmap 30,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 30,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 83,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 83,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 134,511 53x53 light-grey
+bitmap 136,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 136,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 189,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 189,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 240,511 53x53 light-grey
+bitmap 242,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 242,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 295,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 295,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 346,511 53x53 light-grey
+bitmap 348,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 348,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 401,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 401,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 30,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 30,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 81,458 53x53 light-grey
+bitmap 83,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 83,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 136,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 136,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 187,458 53x53 light-grey
+bitmap 189,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 189,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 242,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 242,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 293,458 53x53 light-grey
+bitmap 295,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 295,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 348,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 348,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 399,458 53x53 light-grey
+bitmap 401,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 401,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 28,405 53x53 light-grey
+fill 134,405 53x53 light-grey
+fill 240,405 53x53 light-grey
+fill 346,405 53x53 light-grey
+fill 81,352 53x53 light-grey
+fill 187,352 53x53 light-grey
+fill 293,352 53x53 light-grey
+fill 399,352 53x53 light-grey
+fill 28,299 53x53 light-grey
+fill 134,299 53x53 light-grey
+fill 240,299 53x53 light-grey
+fill 346,299 53x53 light-grey
+fill 81,246 53x53 light-grey
+fill 187,246 53x53 light-grey
+fill 293,246 53x53 light-grey
+fill 399,246 53x53 light-grey
+fill 28,193 53x53 light-grey
+bitmap 30,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 83,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 134,193 53x53 light-grey
+bitmap 136,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 189,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 240,193 53x53 light-grey
+bitmap 242,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 295,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 346,193 53x53 light-grey
+bitmap 348,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 401,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 30,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 81,140 53x53 light-grey
+bitmap 83,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 136,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 187,140 53x53 light-grey
+bitmap 189,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 242,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 293,140 53x53 light-grey
+bitmap 295,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 348,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 399,140 53x53 light-grey
+bitmap 401,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 11,123 34x3 black
+fill 11,123 3x34 black
+fill 435,123 34x3 black
+fill 466,123 3x34 black
+fill 11,578 34x3 black
+fill 11,547 3x34 black
+fill 435,578 34x3 black
+fill 466,547 3x34 black
+stroke 19,131 442x442 black width=9 radius=0 corners=0
+stroke 243,461 47x47 white width=2 radius=0 corners=0
+stroke 240,458 53x53 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 123x51 "CHESS" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 151,698 177x40 "YOUR MOVE" font=body align=centre lines=1 flags=2
+fill_round 441,18 6x6 white radius=1 corners=15
+fill_round 452,24 6x6 white radius=1 corners=15
+fill_round 458,35 6x6 white radius=1 corners=15
+fill_round 452,46 6x6 white radius=1 corners=15
+fill_round 441,52 6x6 white radius=1 corners=15
+fill_round 430,46 6x6 white radius=1 corners=15
+fill_round 424,35 6x6 white radius=1 corners=15
+fill_round 430,24 6x6 white radius=1 corners=15
+fill_round 427,21 34x34 white radius=17 corners=15
+fill_round 436,30 16x16 black radius=8 corners=15
+fill 28,511 53x53 light-grey
+bitmap 30,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 30,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 83,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 83,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 134,511 53x53 light-grey
+bitmap 136,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 136,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 189,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 189,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 240,511 53x53 light-grey
+bitmap 242,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 242,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 295,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 295,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 346,511 53x53 light-grey
+bitmap 348,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 348,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 401,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 401,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 30,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 30,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 81,458 53x53 light-grey
+bitmap 83,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 83,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 136,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 136,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 187,458 53x53 light-grey
+bitmap 189,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 189,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 242,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 242,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 293,458 53x53 light-grey
+bitmap 295,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 295,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 348,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 348,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 399,458 53x53 light-grey
+bitmap 401,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 401,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 28,405 53x53 light-grey
+fill 134,405 53x53 light-grey
+fill 240,405 53x53 light-grey
+fill_round 260,425 13x13 black radius=6 corners=15
+fill 346,405 53x53 light-grey
+fill 81,352 53x53 light-grey
+fill 187,352 53x53 light-grey
+fill_round 260,372 13x13 black radius=6 corners=15
+fill 293,352 53x53 light-grey
+fill 399,352 53x53 light-grey
+fill 28,299 53x53 light-grey
+fill 134,299 53x53 light-grey
+fill 240,299 53x53 light-grey
+fill 346,299 53x53 light-grey
+fill 81,246 53x53 light-grey
+fill 187,246 53x53 light-grey
+fill 293,246 53x53 light-grey
+fill 399,246 53x53 light-grey
+fill 28,193 53x53 light-grey
+bitmap 30,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 83,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 134,193 53x53 light-grey
+bitmap 136,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 189,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 240,193 53x53 light-grey
+bitmap 242,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 295,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 346,193 53x53 light-grey
+bitmap 348,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 401,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 30,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 81,140 53x53 light-grey
+bitmap 83,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 136,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 187,140 53x53 light-grey
+bitmap 189,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 242,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 293,140 53x53 light-grey
+bitmap 295,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 348,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 399,140 53x53 light-grey
+bitmap 401,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 11,123 34x3 black
+fill 11,123 3x34 black
+fill 435,123 34x3 black
+fill 466,123 3x34 black
+fill 11,578 34x3 black
+fill 11,547 3x34 black
+fill 435,578 34x3 black
+fill 466,547 3x34 black
+stroke 236,454 61x61 black width=4 radius=0 corners=0
+stroke 19,131 442x442 black width=9 radius=0 corners=0
+stroke 243,461 47x47 white width=2 radius=0 corners=0
+stroke 240,458 53x53 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 123x51 "CHESS" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 151,698 177x40 "YOUR MOVE" font=body align=centre lines=1 flags=2
+fill_round 441,18 6x6 white radius=1 corners=15
+fill_round 452,24 6x6 white radius=1 corners=15
+fill_round 458,35 6x6 white radius=1 corners=15
+fill_round 452,46 6x6 white radius=1 corners=15
+fill_round 441,52 6x6 white radius=1 corners=15
+fill_round 430,46 6x6 white radius=1 corners=15
+fill_round 424,35 6x6 white radius=1 corners=15
+fill_round 430,24 6x6 white radius=1 corners=15
+fill_round 427,21 34x34 white radius=17 corners=15
+fill_round 436,30 16x16 black radius=8 corners=15
+fill 28,511 53x53 light-grey
+bitmap 30,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 30,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 83,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 83,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 134,511 53x53 light-grey
+bitmap 136,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 136,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 189,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 189,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 240,511 53x53 light-grey
+bitmap 242,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 242,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 295,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 295,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 346,511 53x53 light-grey
+bitmap 348,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 348,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 401,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 401,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 30,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 30,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 81,458 53x53 light-grey
+bitmap 83,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 83,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 136,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 136,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 187,458 53x53 light-grey
+bitmap 189,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 189,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 242,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 242,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 293,458 53x53 light-grey
+bitmap 295,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 295,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 348,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 348,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 399,458 53x53 light-grey
+bitmap 401,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 401,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 28,405 53x53 light-grey
+fill 134,405 53x53 light-grey
+fill 240,405 53x53 light-grey
+fill 346,405 53x53 light-grey
+fill 81,352 53x53 light-grey
+fill 187,352 53x53 light-grey
+fill 293,352 53x53 light-grey
+fill 399,352 53x53 light-grey
+fill 28,299 53x53 light-grey
+fill 134,299 53x53 light-grey
+fill 240,299 53x53 light-grey
+fill 346,299 53x53 light-grey
+fill 81,246 53x53 light-grey
+fill 187,246 53x53 light-grey
+fill 293,246 53x53 light-grey
+fill 399,246 53x53 light-grey
+fill 28,193 53x53 light-grey
+bitmap 30,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 83,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 134,193 53x53 light-grey
+bitmap 136,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 189,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 240,193 53x53 light-grey
+bitmap 242,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 295,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 346,193 53x53 light-grey
+bitmap 348,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 401,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 30,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 81,140 53x53 light-grey
+bitmap 83,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 136,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 187,140 53x53 light-grey
+bitmap 189,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 242,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 293,140 53x53 light-grey
+bitmap 295,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 348,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 399,140 53x53 light-grey
+bitmap 401,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 11,123 34x3 black
+fill 11,123 3x34 black
+fill 435,123 34x3 black
+fill 466,123 3x34 black
+fill 11,578 34x3 black
+fill 11,547 3x34 black
+fill 435,578 34x3 black
+fill 466,547 3x34 black
+stroke 19,131 442x442 black width=9 radius=0 corners=0
+stroke 243,461 47x47 white width=2 radius=0 corners=0
+stroke 240,458 53x53 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 123x51 "CHESS" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 151,698 177x40 "YOUR MOVE" font=body align=centre lines=1 flags=2
+fill_round 441,18 6x6 white radius=1 corners=15
+fill_round 452,24 6x6 white radius=1 corners=15
+fill_round 458,35 6x6 white radius=1 corners=15
+fill_round 452,46 6x6 white radius=1 corners=15
+fill_round 441,52 6x6 white radius=1 corners=15
+fill_round 430,46 6x6 white radius=1 corners=15
+fill_round 424,35 6x6 white radius=1 corners=15
+fill_round 430,24 6x6 white radius=1 corners=15
+fill_round 427,21 34x34 white radius=17 corners=15
+fill_round 436,30 16x16 black radius=8 corners=15
+fill 28,511 53x53 light-grey
+bitmap 30,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 30,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 83,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 83,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 134,511 53x53 light-grey
+bitmap 136,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 136,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 189,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 189,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 240,511 53x53 light-grey
+bitmap 242,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 242,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 295,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 295,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 346,511 53x53 light-grey
+bitmap 348,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 348,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 401,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 401,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 30,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 30,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 81,458 53x53 light-grey
+bitmap 83,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 83,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 136,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 136,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 187,458 53x53 light-grey
+bitmap 189,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 189,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 242,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 242,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 293,458 53x53 light-grey
+bitmap 295,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 295,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 348,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 348,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 399,458 53x53 light-grey
+bitmap 401,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 401,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 28,405 53x53 light-grey
+fill 134,405 53x53 light-grey
+fill 240,405 53x53 light-grey
+fill 346,405 53x53 light-grey
+fill 81,352 53x53 light-grey
+fill 187,352 53x53 light-grey
+fill 293,352 53x53 light-grey
+fill 399,352 53x53 light-grey
+fill 28,299 53x53 light-grey
+fill 134,299 53x53 light-grey
+fill 240,299 53x53 light-grey
+fill 346,299 53x53 light-grey
+fill 81,246 53x53 light-grey
+fill 187,246 53x53 light-grey
+fill 293,246 53x53 light-grey
+fill 399,246 53x53 light-grey
+fill 28,193 53x53 light-grey
+bitmap 30,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 83,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 134,193 53x53 light-grey
+bitmap 136,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 189,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 240,193 53x53 light-grey
+bitmap 242,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 295,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 346,193 53x53 light-grey
+bitmap 348,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 401,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 30,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 81,140 53x53 light-grey
+bitmap 83,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 136,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 187,140 53x53 light-grey
+bitmap 189,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 242,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 293,140 53x53 light-grey
+bitmap 295,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 348,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 399,140 53x53 light-grey
+bitmap 401,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 11,123 34x3 black
+fill 11,123 3x34 black
+fill 435,123 34x3 black
+fill 466,123 3x34 black
+fill 11,578 34x3 black
+fill 11,547 3x34 black
+fill 435,578 34x3 black
+fill 466,547 3x34 black
+stroke 19,131 442x442 black width=9 radius=0 corners=0
+stroke 243,408 47x47 white width=2 radius=0 corners=0
+stroke 240,405 53x53 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 123x51 "CHESS" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 151,698 177x40 "YOUR MOVE" font=body align=centre lines=1 flags=2
+fill_round 441,18 6x6 white radius=1 corners=15
+fill_round 452,24 6x6 white radius=1 corners=15
+fill_round 458,35 6x6 white radius=1 corners=15
+fill_round 452,46 6x6 white radius=1 corners=15
+fill_round 441,52 6x6 white radius=1 corners=15
+fill_round 430,46 6x6 white radius=1 corners=15
+fill_round 424,35 6x6 white radius=1 corners=15
+fill_round 430,24 6x6 white radius=1 corners=15
+fill_round 427,21 34x34 white radius=17 corners=15
+fill_round 436,30 16x16 black radius=8 corners=15
+fill 28,511 53x53 light-grey
+bitmap 30,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 30,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 83,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 83,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 134,511 53x53 light-grey
+bitmap 136,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 136,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 189,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 189,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 240,511 53x53 light-grey
+bitmap 242,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 242,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 295,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 295,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 346,511 53x53 light-grey
+bitmap 348,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 348,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 401,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 401,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 30,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 30,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 81,458 53x53 light-grey
+bitmap 83,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 83,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 136,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 136,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 187,458 53x53 light-grey
+bitmap 189,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 189,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 242,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 242,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 293,458 53x53 light-grey
+bitmap 295,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 295,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 348,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 348,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 399,458 53x53 light-grey
+bitmap 401,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 401,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 28,405 53x53 light-grey
+fill 134,405 53x53 light-grey
+fill 240,405 53x53 light-grey
+fill 346,405 53x53 light-grey
+fill 81,352 53x53 light-grey
+fill 187,352 53x53 light-grey
+fill 293,352 53x53 light-grey
+fill 399,352 53x53 light-grey
+fill 28,299 53x53 light-grey
+fill 134,299 53x53 light-grey
+fill 240,299 53x53 light-grey
+fill 346,299 53x53 light-grey
+fill 81,246 53x53 light-grey
+fill 187,246 53x53 light-grey
+fill 293,246 53x53 light-grey
+fill 399,246 53x53 light-grey
+fill 28,193 53x53 light-grey
+bitmap 30,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 83,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 134,193 53x53 light-grey
+bitmap 136,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 189,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 240,193 53x53 light-grey
+bitmap 242,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 295,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 346,193 53x53 light-grey
+bitmap 348,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 401,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 30,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 81,140 53x53 light-grey
+bitmap 83,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 136,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 187,140 53x53 light-grey
+bitmap 189,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 242,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 293,140 53x53 light-grey
+bitmap 295,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 348,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 399,140 53x53 light-grey
+bitmap 401,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 11,123 34x3 black
+fill 11,123 3x34 black
+fill 435,123 34x3 black
+fill 466,123 3x34 black
+fill 11,578 34x3 black
+fill 11,547 3x34 black
+fill 435,578 34x3 black
+fill 466,547 3x34 black
+stroke 19,131 442x442 black width=9 radius=0 corners=0
+stroke 243,355 47x47 white width=2 radius=0 corners=0
+stroke 240,352 53x53 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 123x51 "CHESS" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 151,698 177x40 "YOUR MOVE" font=body align=centre lines=1 flags=2
+fill_round 441,18 6x6 white radius=1 corners=15
+fill_round 452,24 6x6 white radius=1 corners=15
+fill_round 458,35 6x6 white radius=1 corners=15
+fill_round 452,46 6x6 white radius=1 corners=15
+fill_round 441,52 6x6 white radius=1 corners=15
+fill_round 430,46 6x6 white radius=1 corners=15
+fill_round 424,35 6x6 white radius=1 corners=15
+fill_round 430,24 6x6 white radius=1 corners=15
+fill_round 427,21 34x34 white radius=17 corners=15
+fill_round 436,30 16x16 black radius=8 corners=15
+fill 28,511 53x53 light-grey
+bitmap 30,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 30,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 83,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 83,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 134,511 53x53 light-grey
+bitmap 136,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 136,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 189,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 189,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 240,511 53x53 light-grey
+bitmap 242,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 242,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 295,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 295,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 346,511 53x53 light-grey
+bitmap 348,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 348,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 401,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 401,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 30,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 30,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 81,458 53x53 light-grey
+bitmap 83,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 83,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 136,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 136,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 187,458 53x53 light-grey
+bitmap 189,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 189,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 242,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 242,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 293,458 53x53 light-grey
+bitmap 295,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 295,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 348,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 348,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 399,458 53x53 light-grey
+bitmap 401,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 401,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 28,405 53x53 light-grey
+fill 134,405 53x53 light-grey
+fill 240,405 53x53 light-grey
+fill 346,405 53x53 light-grey
+fill 81,352 53x53 light-grey
+fill 187,352 53x53 light-grey
+fill 293,352 53x53 light-grey
+fill 399,352 53x53 light-grey
+fill 28,299 53x53 light-grey
+fill 134,299 53x53 light-grey
+fill 240,299 53x53 light-grey
+fill 346,299 53x53 light-grey
+fill 81,246 53x53 light-grey
+fill 187,246 53x53 light-grey
+fill 293,246 53x53 light-grey
+fill 399,246 53x53 light-grey
+fill 28,193 53x53 light-grey
+bitmap 30,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 83,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 134,193 53x53 light-grey
+bitmap 136,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 189,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 240,193 53x53 light-grey
+bitmap 242,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 295,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 346,193 53x53 light-grey
+bitmap 348,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 401,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 30,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 81,140 53x53 light-grey
+bitmap 83,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 136,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 187,140 53x53 light-grey
+bitmap 189,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 242,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 293,140 53x53 light-grey
+bitmap 295,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 348,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 399,140 53x53 light-grey
+bitmap 401,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 11,123 34x3 black
+fill 11,123 3x34 black
+fill 435,123 34x3 black
+fill 466,123 3x34 black
+fill 11,578 34x3 black
+fill 11,547 3x34 black
+fill 435,578 34x3 black
+fill 466,547 3x34 black
+stroke 19,131 442x442 black width=9 radius=0 corners=0
+stroke 243,355 47x47 white width=2 radius=0 corners=0
+stroke 240,352 53x53 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 123x51 "CHESS" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 151,698 177x40 "YOUR MOVE" font=body align=centre lines=1 flags=2
+fill_round 441,18 6x6 white radius=1 corners=15
+fill_round 452,24 6x6 white radius=1 corners=15
+fill_round 458,35 6x6 white radius=1 corners=15
+fill_round 452,46 6x6 white radius=1 corners=15
+fill_round 441,52 6x6 white radius=1 corners=15
+fill_round 430,46 6x6 white radius=1 corners=15
+fill_round 424,35 6x6 white radius=1 corners=15
+fill_round 430,24 6x6 white radius=1 corners=15
+fill_round 427,21 34x34 white radius=17 corners=15
+fill_round 436,30 16x16 black radius=8 corners=15
+fill 28,511 53x53 light-grey
+bitmap 30,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 30,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 83,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 83,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 134,511 53x53 light-grey
+bitmap 136,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 136,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 189,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 189,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 240,511 53x53 light-grey
+bitmap 242,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 242,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 295,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 295,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 346,511 53x53 light-grey
+bitmap 348,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 348,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 401,513 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 401,513 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 30,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 30,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 81,458 53x53 light-grey
+bitmap 83,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 83,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 136,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 136,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 187,458 53x53 light-grey
+bitmap 189,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 189,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 242,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 242,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 293,458 53x53 light-grey
+bitmap 295,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 295,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 348,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 348,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 399,458 53x53 light-grey
+bitmap 401,460 48x48 48x48 format=0 mode=0 color=white rotation=0
+bitmap 401,460 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 28,405 53x53 light-grey
+fill 134,405 53x53 light-grey
+fill 240,405 53x53 light-grey
+fill 346,405 53x53 light-grey
+fill 81,352 53x53 light-grey
+fill 187,352 53x53 light-grey
+fill 293,352 53x53 light-grey
+fill 399,352 53x53 light-grey
+fill 28,299 53x53 light-grey
+fill 134,299 53x53 light-grey
+fill 240,299 53x53 light-grey
+fill 346,299 53x53 light-grey
+fill 81,246 53x53 light-grey
+fill 187,246 53x53 light-grey
+fill 293,246 53x53 light-grey
+fill 399,246 53x53 light-grey
+fill 28,193 53x53 light-grey
+bitmap 30,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 83,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 134,193 53x53 light-grey
+bitmap 136,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 189,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 240,193 53x53 light-grey
+bitmap 242,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 295,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 346,193 53x53 light-grey
+bitmap 348,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 401,195 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 30,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 81,140 53x53 light-grey
+bitmap 83,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 136,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 187,140 53x53 light-grey
+bitmap 189,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 242,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 293,140 53x53 light-grey
+bitmap 295,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+bitmap 348,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 399,140 53x53 light-grey
+bitmap 401,142 48x48 48x48 format=0 mode=0 color=black rotation=0
+fill 11,123 34x3 black
+fill 11,123 3x34 black
+fill 435,123 34x3 black
+fill 466,123 3x34 black
+fill 11,578 34x3 black
+fill 11,547 3x34 black
+fill 435,578 34x3 black
+fill 466,547 3x34 black
+stroke 19,131 442x442 black width=9 radius=0 corners=0
+stroke 243,355 47x47 white width=2 radius=0 corners=0
+stroke 240,352 53x53 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 123x51 "CHESS" font=title align=left lines=1 flags=3
+fill 16,534 448x62 black
+text_box 370,552 82x25 "1 WHITE" font=small align=right lines=1 flags=2
+text_box 28,545 157x40 "CONTINUE" font=body align=left lines=1 flags=2
+fill 16,600 448x62 white
+stroke 16,600 448x62 black width=1 radius=0 corners=15
+text_box 28,600 424x62 "NEW GAME" font=body align=left lines=1 flags=0
+fill 16,666 448x62 white
+stroke 16,666 448x62 black width=1 radius=0 corners=15
+text_box 28,666 424x62 "SETTINGS" font=body align=left lines=1 flags=0
+fill 100,131 24x4 black
+fill 100,131 4x24 black
+fill 356,131 24x4 black
+fill 376,131 4x24 black
+fill 100,407 24x4 black
+fill 100,387 4x24 black
+fill 356,407 24x4 black
+fill 376,387 4x24 black
+fill 112,367 32x32 light-grey
+bitmap 116,371 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 116,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 148,371 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 148,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 176,367 32x32 light-grey
+bitmap 180,371 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 180,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 212,371 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 212,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 240,367 32x32 light-grey
+bitmap 244,371 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 244,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 276,371 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 276,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 304,367 32x32 light-grey
+bitmap 308,371 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 308,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 340,371 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 340,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 116,339 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 116,339 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 144,335 32x32 light-grey
+bitmap 148,339 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 148,339 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 180,339 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 180,339 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 208,335 32x32 light-grey
+bitmap 212,339 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 212,339 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 244,339 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 244,339 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 272,335 32x32 light-grey
+bitmap 276,339 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 276,339 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 308,339 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 308,339 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 336,335 32x32 light-grey
+bitmap 340,339 24x24 24x24 format=0 mode=0 color=white rotation=0
+bitmap 340,339 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 112,303 32x32 light-grey
+fill 176,303 32x32 light-grey
+fill 240,303 32x32 light-grey
+fill 304,303 32x32 light-grey
+fill 144,271 32x32 light-grey
+fill 208,271 32x32 light-grey
+fill 272,271 32x32 light-grey
+fill 336,271 32x32 light-grey
+fill 112,239 32x32 light-grey
+fill 176,239 32x32 light-grey
+fill 240,239 32x32 light-grey
+fill 304,239 32x32 light-grey
+fill 144,207 32x32 light-grey
+fill 208,207 32x32 light-grey
+fill 272,207 32x32 light-grey
+fill 336,207 32x32 light-grey
+fill 112,175 32x32 light-grey
+bitmap 116,179 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 148,179 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 176,175 32x32 light-grey
+bitmap 180,179 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 212,179 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 240,175 32x32 light-grey
+bitmap 244,179 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 276,179 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 304,175 32x32 light-grey
+bitmap 308,179 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 340,179 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 116,147 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 144,143 32x32 light-grey
+bitmap 148,147 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 180,147 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 208,143 32x32 light-grey
+bitmap 212,147 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 244,147 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 272,143 32x32 light-grey
+bitmap 276,147 24x24 24x24 format=0 mode=0 color=black rotation=0
+bitmap 308,147 24x24 24x24 format=0 mode=0 color=black rotation=0
+fill 336,143 32x32 light-grey
+bitmap 340,147 24x24 24x24 format=0 mode=0 color=black rotation=0
+stroke 19,537 442x56 white width=2 radius=0 corners=0
+stroke 16,534 448x62 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh

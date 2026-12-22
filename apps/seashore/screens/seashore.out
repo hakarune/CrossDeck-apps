@@ -1,0 +1,1234 @@
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 200x51 "SEASHORE" font=title align=left lines=1 flags=3
+text_box 16,119 448x26 "0 PLAYED   0 WON" font=small align=left lines=1 flags=0
+fill 16,151 448x3 black
+fill 16,602 448x62 black
+text_box 28,613 164x40 "NEW GAME" font=body align=left lines=1 flags=2
+fill 16,668 448x62 white
+stroke 16,668 448x62 black width=1 radius=0 corners=15
+text_box 28,668 424x62 "HOW TO PLAY" font=body align=left lines=1 flags=0
+bitmap 16,229 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 48,219 150x44 "CRAB" font=small align=left lines=1 flags=0
+text_box 176,219 50x44 "X9" font=small align=right lines=1 flags=0
+bitmap 16,273 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 48,263 150x44 "BOAT" font=small align=left lines=1 flags=0
+text_box 176,263 50x44 "X8" font=small align=right lines=1 flags=0
+bitmap 16,317 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 48,307 150x44 "FISH" font=small align=left lines=1 flags=0
+text_box 176,307 50x44 "X7" font=small align=right lines=1 flags=0
+bitmap 16,361 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 48,351 150x44 "SWIMMER" font=small align=left lines=1 flags=0
+text_box 176,351 50x44 "X5" font=small align=right lines=1 flags=0
+bitmap 16,405 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 48,395 150x44 "SHARK" font=small align=left lines=1 flags=0
+text_box 176,395 50x44 "X5" font=small align=right lines=1 flags=0
+bitmap 16,449 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 48,439 150x44 "SHELL" font=small align=left lines=1 flags=0
+text_box 176,439 50x44 "X6" font=small align=right lines=1 flags=0
+bitmap 16,493 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 48,483 150x44 "TURTLE" font=small align=left lines=1 flags=0
+text_box 176,483 50x44 "X5" font=small align=right lines=1 flags=0
+bitmap 254,229 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 286,219 150x44 "GULL" font=small align=left lines=1 flags=0
+text_box 414,219 36x44 "X3" font=small align=right lines=1 flags=0
+bitmap 254,273 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 286,263 150x44 "SAILOR" font=small align=left lines=1 flags=0
+text_box 414,263 36x44 "X2" font=small align=right lines=1 flags=0
+bitmap 254,317 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 286,307 150x44 "MERMAID" font=small align=left lines=1 flags=0
+text_box 414,307 36x44 "X4" font=small align=right lines=1 flags=0
+bitmap 254,361 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 286,351 150x44 "LIGHTHOUSE" font=small align=left lines=1 flags=0
+text_box 414,351 36x44 "X1" font=small align=right lines=1 flags=0
+bitmap 254,405 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 286,395 150x44 "SHOAL" font=small align=left lines=1 flags=0
+text_box 414,395 36x44 "X1" font=small align=right lines=1 flags=0
+bitmap 254,449 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 286,439 150x44 "NEST" font=small align=left lines=1 flags=0
+text_box 414,439 36x44 "X1" font=small align=right lines=1 flags=0
+bitmap 254,493 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 286,483 150x44 "CAPTAIN" font=small align=left lines=1 flags=0
+text_box 414,483 36x44 "X1" font=small align=right lines=1 flags=0
+stroke 19,605 442x56 white width=2 radius=0 corners=0
+stroke 16,602 448x62 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 405,23 59x40 "0 - 0" font=body align=right lines=1 flags=2
+text_box 86,12 200x51 "SEASHORE" font=title align=left lines=1 flags=3
+stroke 16,119 448x44 black width=1 radius=0 corners=15
+text_box 24,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 56,119 68x25 "THEY" font=small align=left lines=1 flags=0
+text_box 56,139 68x25 "HOLD" font=small align=left lines=1 flags=0
+fill 128,119 1x44 black
+text_box 136,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 168,119 68x25 "THEIR" font=small align=left lines=1 flags=0
+text_box 168,139 68x25 "TABLE" font=small align=left lines=1 flags=0
+fill 240,119 1x44 black
+text_box 248,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 280,119 68x25 "YOUR" font=small align=left lines=1 flags=0
+text_box 280,139 68x25 "TABLE" font=small align=left lines=1 flags=0
+fill 352,119 1x44 black
+text_box 360,119 28x44 "0" font=body align=left lines=1 flags=0
+bitmap 384,131 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 410,128 50x25 "BEST" font=small align=left lines=1 flags=0
+fill 16,169 144x96 light-grey
+stroke 16,169 144x96 black width=2 radius=0 corners=15
+text_box 16,177 144x40 "DECK" font=small align=centre lines=1 flags=0
+text_box 16,217 144x40 "56" font=body align=centre lines=1 flags=0
+fill 167,169 144x96 white
+stroke 167,169 144x96 black width=2 radius=0 corners=15
+bitmap 173,175 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 167,164 136x42 "1" font=body align=right lines=1 flags=0
+bitmap 219,195 40x40 40x40 format=0 mode=0 color=black rotation=0
+text_box 167,237 144x25 "SHARK X5" font=small align=centre lines=1 flags=0
+fill 318,169 144x96 white
+stroke 318,169 144x96 black width=2 radius=0 corners=15
+bitmap 324,175 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 318,164 136x42 "1" font=body align=right lines=1 flags=0
+bitmap 370,195 40x40 40x40 format=0 mode=0 color=black rotation=0
+text_box 318,237 144x25 "CRAB X9" font=small align=centre lines=1 flags=0
+stroke 16,271 448x40 black width=2 radius=0 corners=15
+fill 16,271 149x40 black
+text_box 48,278 85x25 "HAND 0" font=small align=centre lines=1 flags=2
+fill 165,271 1x40 black
+text_box 165,271 149x40 "YOURS 0" font=small align=centre lines=1 flags=0
+fill 314,271 1x40 black
+text_box 314,271 150x40 "THEIRS 0" font=small align=centre lines=1 flags=0
+fill 16,692 291x52 light-grey
+text_box 20,694 283x48 "TAKE A CARD" font=body align=centre lines=1 flags=0
+fill 314,692 150x52 light-grey
+text_box 318,694 142x48 "0 PTS" font=body align=centre lines=1 flags=0
+fill 16,630 6x2 black
+fill 16,682 6x2 black
+fill 26,630 6x2 black
+fill 26,682 6x2 black
+fill 36,630 6x2 black
+fill 36,682 6x2 black
+fill 46,630 6x2 black
+fill 46,682 6x2 black
+fill 56,630 6x2 black
+fill 56,682 6x2 black
+fill 66,630 6x2 black
+fill 66,682 6x2 black
+fill 76,630 6x2 black
+fill 76,682 6x2 black
+fill 86,630 6x2 black
+fill 86,682 6x2 black
+fill 96,630 6x2 black
+fill 96,682 6x2 black
+fill 106,630 6x2 black
+fill 106,682 6x2 black
+fill 116,630 6x2 black
+fill 116,682 6x2 black
+fill 126,630 6x2 black
+fill 126,682 6x2 black
+fill 136,630 6x2 black
+fill 136,682 6x2 black
+fill 146,630 6x2 black
+fill 146,682 6x2 black
+fill 156,630 6x2 black
+fill 156,682 6x2 black
+fill 166,630 6x2 black
+fill 166,682 6x2 black
+fill 176,630 6x2 black
+fill 176,682 6x2 black
+fill 186,630 6x2 black
+fill 186,682 6x2 black
+fill 196,630 6x2 black
+fill 196,682 6x2 black
+fill 206,630 6x2 black
+fill 206,682 6x2 black
+fill 216,630 6x2 black
+fill 216,682 6x2 black
+fill 226,630 6x2 black
+fill 226,682 6x2 black
+fill 236,630 6x2 black
+fill 236,682 6x2 black
+fill 246,630 6x2 black
+fill 246,682 6x2 black
+fill 256,630 6x2 black
+fill 256,682 6x2 black
+fill 266,630 6x2 black
+fill 266,682 6x2 black
+fill 276,630 6x2 black
+fill 276,682 6x2 black
+fill 286,630 6x2 black
+fill 286,682 6x2 black
+fill 296,630 6x2 black
+fill 296,682 6x2 black
+fill 306,630 6x2 black
+fill 306,682 6x2 black
+fill 316,630 6x2 black
+fill 316,682 6x2 black
+fill 326,630 6x2 black
+fill 326,682 6x2 black
+fill 336,630 6x2 black
+fill 336,682 6x2 black
+fill 346,630 6x2 black
+fill 346,682 6x2 black
+fill 356,630 6x2 black
+fill 356,682 6x2 black
+fill 366,630 6x2 black
+fill 366,682 6x2 black
+fill 376,630 6x2 black
+fill 376,682 6x2 black
+fill 386,630 6x2 black
+fill 386,682 6x2 black
+fill 396,630 6x2 black
+fill 396,682 6x2 black
+fill 406,630 6x2 black
+fill 406,682 6x2 black
+fill 416,630 6x2 black
+fill 416,682 6x2 black
+fill 426,630 6x2 black
+fill 426,682 6x2 black
+fill 436,630 6x2 black
+fill 436,682 6x2 black
+fill 446,630 6x2 black
+fill 446,682 6x2 black
+fill 456,630 6x2 black
+fill 456,682 6x2 black
+fill 16,630 2x6 black
+fill 462,630 2x6 black
+fill 16,640 2x6 black
+fill 462,640 2x6 black
+fill 16,650 2x6 black
+fill 462,650 2x6 black
+fill 16,660 2x6 black
+fill 462,660 2x6 black
+fill 16,670 2x6 black
+fill 462,670 2x6 black
+fill 16,680 2x4 black
+fill 462,680 2x4 black
+text_box 16,630 448x54 "TAKE A CARD: TWO FROM THE DECK, OR THE TOP OF A PILE." font=small align=centre lines=2 flags=0
+stroke 168,274 143x34 white width=2 radius=0 corners=0
+stroke 165,271 149x40 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 405,23 59x40 "0 - 0" font=body align=right lines=1 flags=2
+text_box 86,12 200x51 "SEASHORE" font=title align=left lines=1 flags=3
+stroke 16,119 448x44 black width=1 radius=0 corners=15
+text_box 24,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 56,119 68x25 "THEY" font=small align=left lines=1 flags=0
+text_box 56,139 68x25 "HOLD" font=small align=left lines=1 flags=0
+fill 128,119 1x44 black
+text_box 136,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 168,119 68x25 "THEIR" font=small align=left lines=1 flags=0
+text_box 168,139 68x25 "TABLE" font=small align=left lines=1 flags=0
+fill 240,119 1x44 black
+text_box 248,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 280,119 68x25 "YOUR" font=small align=left lines=1 flags=0
+text_box 280,139 68x25 "TABLE" font=small align=left lines=1 flags=0
+fill 352,119 1x44 black
+text_box 360,119 28x44 "0" font=body align=left lines=1 flags=0
+bitmap 384,131 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 410,128 50x25 "BEST" font=small align=left lines=1 flags=0
+fill 16,169 144x96 light-grey
+stroke 16,169 144x96 black width=2 radius=0 corners=15
+text_box 16,177 144x40 "DECK" font=small align=centre lines=1 flags=0
+text_box 16,217 144x40 "56" font=body align=centre lines=1 flags=0
+fill 167,169 144x96 white
+stroke 167,169 144x96 black width=2 radius=0 corners=15
+bitmap 173,175 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 167,164 136x42 "1" font=body align=right lines=1 flags=0
+bitmap 219,195 40x40 40x40 format=0 mode=0 color=black rotation=0
+text_box 167,237 144x25 "SHARK X5" font=small align=centre lines=1 flags=0
+fill 318,169 144x96 white
+stroke 318,169 144x96 black width=2 radius=0 corners=15
+bitmap 324,175 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 318,164 136x42 "1" font=body align=right lines=1 flags=0
+bitmap 370,195 40x40 40x40 format=0 mode=0 color=black rotation=0
+text_box 318,237 144x25 "CRAB X9" font=small align=centre lines=1 flags=0
+stroke 16,271 448x40 black width=2 radius=0 corners=15
+text_box 16,271 149x40 "HAND 0" font=small align=centre lines=1 flags=0
+fill 165,271 149x40 black
+text_box 192,278 94x25 "YOURS 0" font=small align=centre lines=1 flags=2
+fill 314,271 1x40 black
+text_box 314,271 150x40 "THEIRS 0" font=small align=centre lines=1 flags=0
+fill 16,692 291x52 light-grey
+text_box 20,694 283x48 "TAKE A CARD" font=body align=centre lines=1 flags=0
+fill 314,692 150x52 light-grey
+text_box 318,694 142x48 "0 PTS" font=body align=centre lines=1 flags=0
+fill 16,630 6x2 black
+fill 16,682 6x2 black
+fill 26,630 6x2 black
+fill 26,682 6x2 black
+fill 36,630 6x2 black
+fill 36,682 6x2 black
+fill 46,630 6x2 black
+fill 46,682 6x2 black
+fill 56,630 6x2 black
+fill 56,682 6x2 black
+fill 66,630 6x2 black
+fill 66,682 6x2 black
+fill 76,630 6x2 black
+fill 76,682 6x2 black
+fill 86,630 6x2 black
+fill 86,682 6x2 black
+fill 96,630 6x2 black
+fill 96,682 6x2 black
+fill 106,630 6x2 black
+fill 106,682 6x2 black
+fill 116,630 6x2 black
+fill 116,682 6x2 black
+fill 126,630 6x2 black
+fill 126,682 6x2 black
+fill 136,630 6x2 black
+fill 136,682 6x2 black
+fill 146,630 6x2 black
+fill 146,682 6x2 black
+fill 156,630 6x2 black
+fill 156,682 6x2 black
+fill 166,630 6x2 black
+fill 166,682 6x2 black
+fill 176,630 6x2 black
+fill 176,682 6x2 black
+fill 186,630 6x2 black
+fill 186,682 6x2 black
+fill 196,630 6x2 black
+fill 196,682 6x2 black
+fill 206,630 6x2 black
+fill 206,682 6x2 black
+fill 216,630 6x2 black
+fill 216,682 6x2 black
+fill 226,630 6x2 black
+fill 226,682 6x2 black
+fill 236,630 6x2 black
+fill 236,682 6x2 black
+fill 246,630 6x2 black
+fill 246,682 6x2 black
+fill 256,630 6x2 black
+fill 256,682 6x2 black
+fill 266,630 6x2 black
+fill 266,682 6x2 black
+fill 276,630 6x2 black
+fill 276,682 6x2 black
+fill 286,630 6x2 black
+fill 286,682 6x2 black
+fill 296,630 6x2 black
+fill 296,682 6x2 black
+fill 306,630 6x2 black
+fill 306,682 6x2 black
+fill 316,630 6x2 black
+fill 316,682 6x2 black
+fill 326,630 6x2 black
+fill 326,682 6x2 black
+fill 336,630 6x2 black
+fill 336,682 6x2 black
+fill 346,630 6x2 black
+fill 346,682 6x2 black
+fill 356,630 6x2 black
+fill 356,682 6x2 black
+fill 366,630 6x2 black
+fill 366,682 6x2 black
+fill 376,630 6x2 black
+fill 376,682 6x2 black
+fill 386,630 6x2 black
+fill 386,682 6x2 black
+fill 396,630 6x2 black
+fill 396,682 6x2 black
+fill 406,630 6x2 black
+fill 406,682 6x2 black
+fill 416,630 6x2 black
+fill 416,682 6x2 black
+fill 426,630 6x2 black
+fill 426,682 6x2 black
+fill 436,630 6x2 black
+fill 436,682 6x2 black
+fill 446,630 6x2 black
+fill 446,682 6x2 black
+fill 456,630 6x2 black
+fill 456,682 6x2 black
+fill 16,630 2x6 black
+fill 462,630 2x6 black
+fill 16,640 2x6 black
+fill 462,640 2x6 black
+fill 16,650 2x6 black
+fill 462,650 2x6 black
+fill 16,660 2x6 black
+fill 462,660 2x6 black
+fill 16,670 2x6 black
+fill 462,670 2x6 black
+fill 16,680 2x4 black
+fill 462,680 2x4 black
+text_box 16,630 448x54 "TAKE A CARD: TWO FROM THE DECK, OR THE TOP OF A PILE." font=small align=centre lines=2 flags=0
+stroke 168,274 143x34 white width=2 radius=0 corners=0
+stroke 165,271 149x40 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 405,23 59x40 "0 - 0" font=body align=right lines=1 flags=2
+text_box 86,12 200x51 "SEASHORE" font=title align=left lines=1 flags=3
+stroke 16,119 448x44 black width=1 radius=0 corners=15
+text_box 24,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 56,119 68x25 "THEY" font=small align=left lines=1 flags=0
+text_box 56,139 68x25 "HOLD" font=small align=left lines=1 flags=0
+fill 128,119 1x44 black
+text_box 136,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 168,119 68x25 "THEIR" font=small align=left lines=1 flags=0
+text_box 168,139 68x25 "TABLE" font=small align=left lines=1 flags=0
+fill 240,119 1x44 black
+text_box 248,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 280,119 68x25 "YOUR" font=small align=left lines=1 flags=0
+text_box 280,139 68x25 "TABLE" font=small align=left lines=1 flags=0
+fill 352,119 1x44 black
+text_box 360,119 28x44 "0" font=body align=left lines=1 flags=0
+bitmap 384,131 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 410,128 50x25 "BEST" font=small align=left lines=1 flags=0
+fill 16,169 144x96 light-grey
+stroke 16,169 144x96 black width=2 radius=0 corners=15
+text_box 16,177 144x40 "DECK" font=small align=centre lines=1 flags=0
+text_box 16,217 144x40 "56" font=body align=centre lines=1 flags=0
+fill 167,169 144x96 white
+stroke 167,169 144x96 black width=2 radius=0 corners=15
+bitmap 173,175 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 167,164 136x42 "1" font=body align=right lines=1 flags=0
+bitmap 219,195 40x40 40x40 format=0 mode=0 color=black rotation=0
+text_box 167,237 144x25 "SHARK X5" font=small align=centre lines=1 flags=0
+fill 318,169 144x96 white
+stroke 318,169 144x96 black width=2 radius=0 corners=15
+bitmap 324,175 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 318,164 136x42 "1" font=body align=right lines=1 flags=0
+bitmap 370,195 40x40 40x40 format=0 mode=0 color=black rotation=0
+text_box 318,237 144x25 "CRAB X9" font=small align=centre lines=1 flags=0
+stroke 16,271 448x40 black width=2 radius=0 corners=15
+text_box 16,271 149x40 "HAND 0" font=small align=centre lines=1 flags=0
+fill 165,271 149x40 black
+text_box 192,278 94x25 "YOURS 0" font=small align=centre lines=1 flags=2
+fill 314,271 1x40 black
+text_box 314,271 150x40 "THEIRS 0" font=small align=centre lines=1 flags=0
+fill 16,692 291x52 light-grey
+text_box 20,694 283x48 "TAKE A CARD" font=body align=centre lines=1 flags=0
+fill 314,692 150x52 light-grey
+text_box 318,694 142x48 "0 PTS" font=body align=centre lines=1 flags=0
+fill 16,630 6x2 black
+fill 16,682 6x2 black
+fill 26,630 6x2 black
+fill 26,682 6x2 black
+fill 36,630 6x2 black
+fill 36,682 6x2 black
+fill 46,630 6x2 black
+fill 46,682 6x2 black
+fill 56,630 6x2 black
+fill 56,682 6x2 black
+fill 66,630 6x2 black
+fill 66,682 6x2 black
+fill 76,630 6x2 black
+fill 76,682 6x2 black
+fill 86,630 6x2 black
+fill 86,682 6x2 black
+fill 96,630 6x2 black
+fill 96,682 6x2 black
+fill 106,630 6x2 black
+fill 106,682 6x2 black
+fill 116,630 6x2 black
+fill 116,682 6x2 black
+fill 126,630 6x2 black
+fill 126,682 6x2 black
+fill 136,630 6x2 black
+fill 136,682 6x2 black
+fill 146,630 6x2 black
+fill 146,682 6x2 black
+fill 156,630 6x2 black
+fill 156,682 6x2 black
+fill 166,630 6x2 black
+fill 166,682 6x2 black
+fill 176,630 6x2 black
+fill 176,682 6x2 black
+fill 186,630 6x2 black
+fill 186,682 6x2 black
+fill 196,630 6x2 black
+fill 196,682 6x2 black
+fill 206,630 6x2 black
+fill 206,682 6x2 black
+fill 216,630 6x2 black
+fill 216,682 6x2 black
+fill 226,630 6x2 black
+fill 226,682 6x2 black
+fill 236,630 6x2 black
+fill 236,682 6x2 black
+fill 246,630 6x2 black
+fill 246,682 6x2 black
+fill 256,630 6x2 black
+fill 256,682 6x2 black
+fill 266,630 6x2 black
+fill 266,682 6x2 black
+fill 276,630 6x2 black
+fill 276,682 6x2 black
+fill 286,630 6x2 black
+fill 286,682 6x2 black
+fill 296,630 6x2 black
+fill 296,682 6x2 black
+fill 306,630 6x2 black
+fill 306,682 6x2 black
+fill 316,630 6x2 black
+fill 316,682 6x2 black
+fill 326,630 6x2 black
+fill 326,682 6x2 black
+fill 336,630 6x2 black
+fill 336,682 6x2 black
+fill 346,630 6x2 black
+fill 346,682 6x2 black
+fill 356,630 6x2 black
+fill 356,682 6x2 black
+fill 366,630 6x2 black
+fill 366,682 6x2 black
+fill 376,630 6x2 black
+fill 376,682 6x2 black
+fill 386,630 6x2 black
+fill 386,682 6x2 black
+fill 396,630 6x2 black
+fill 396,682 6x2 black
+fill 406,630 6x2 black
+fill 406,682 6x2 black
+fill 416,630 6x2 black
+fill 416,682 6x2 black
+fill 426,630 6x2 black
+fill 426,682 6x2 black
+fill 436,630 6x2 black
+fill 436,682 6x2 black
+fill 446,630 6x2 black
+fill 446,682 6x2 black
+fill 456,630 6x2 black
+fill 456,682 6x2 black
+fill 16,630 2x6 black
+fill 462,630 2x6 black
+fill 16,640 2x6 black
+fill 462,640 2x6 black
+fill 16,650 2x6 black
+fill 462,650 2x6 black
+fill 16,660 2x6 black
+fill 462,660 2x6 black
+fill 16,670 2x6 black
+fill 462,670 2x6 black
+fill 16,680 2x4 black
+fill 462,680 2x4 black
+text_box 16,630 448x54 "TAKE A CARD: TWO FROM THE DECK, OR THE TOP OF A PILE." font=small align=centre lines=2 flags=0
+stroke 317,274 144x34 white width=2 radius=0 corners=0
+stroke 314,271 150x40 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 405,23 59x40 "0 - 0" font=body align=right lines=1 flags=2
+text_box 86,12 200x51 "SEASHORE" font=title align=left lines=1 flags=3
+stroke 16,119 448x44 black width=1 radius=0 corners=15
+text_box 24,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 56,119 68x25 "THEY" font=small align=left lines=1 flags=0
+text_box 56,139 68x25 "HOLD" font=small align=left lines=1 flags=0
+fill 128,119 1x44 black
+text_box 136,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 168,119 68x25 "THEIR" font=small align=left lines=1 flags=0
+text_box 168,139 68x25 "TABLE" font=small align=left lines=1 flags=0
+fill 240,119 1x44 black
+text_box 248,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 280,119 68x25 "YOUR" font=small align=left lines=1 flags=0
+text_box 280,139 68x25 "TABLE" font=small align=left lines=1 flags=0
+fill 352,119 1x44 black
+text_box 360,119 28x44 "0" font=body align=left lines=1 flags=0
+bitmap 384,131 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 410,128 50x25 "BEST" font=small align=left lines=1 flags=0
+fill 16,169 144x96 light-grey
+stroke 16,169 144x96 black width=2 radius=0 corners=15
+text_box 16,177 144x40 "DECK" font=small align=centre lines=1 flags=0
+text_box 16,217 144x40 "56" font=body align=centre lines=1 flags=0
+fill 167,169 144x96 white
+stroke 167,169 144x96 black width=2 radius=0 corners=15
+bitmap 173,175 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 167,164 136x42 "1" font=body align=right lines=1 flags=0
+bitmap 219,195 40x40 40x40 format=0 mode=0 color=black rotation=0
+text_box 167,237 144x25 "SHARK X5" font=small align=centre lines=1 flags=0
+fill 318,169 144x96 white
+stroke 318,169 144x96 black width=2 radius=0 corners=15
+bitmap 324,175 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 318,164 136x42 "1" font=body align=right lines=1 flags=0
+bitmap 370,195 40x40 40x40 format=0 mode=0 color=black rotation=0
+text_box 318,237 144x25 "CRAB X9" font=small align=centre lines=1 flags=0
+stroke 16,271 448x40 black width=2 radius=0 corners=15
+text_box 16,271 149x40 "HAND 0" font=small align=centre lines=1 flags=0
+fill 165,271 1x40 black
+text_box 165,271 149x40 "YOURS 0" font=small align=centre lines=1 flags=0
+fill 314,271 150x40 black
+text_box 341,278 96x25 "THEIRS 0" font=small align=centre lines=1 flags=2
+fill 16,692 291x52 light-grey
+text_box 20,694 283x48 "TAKE A CARD" font=body align=centre lines=1 flags=0
+fill 314,692 150x52 light-grey
+text_box 318,694 142x48 "0 PTS" font=body align=centre lines=1 flags=0
+fill 16,630 6x2 black
+fill 16,682 6x2 black
+fill 26,630 6x2 black
+fill 26,682 6x2 black
+fill 36,630 6x2 black
+fill 36,682 6x2 black
+fill 46,630 6x2 black
+fill 46,682 6x2 black
+fill 56,630 6x2 black
+fill 56,682 6x2 black
+fill 66,630 6x2 black
+fill 66,682 6x2 black
+fill 76,630 6x2 black
+fill 76,682 6x2 black
+fill 86,630 6x2 black
+fill 86,682 6x2 black
+fill 96,630 6x2 black
+fill 96,682 6x2 black
+fill 106,630 6x2 black
+fill 106,682 6x2 black
+fill 116,630 6x2 black
+fill 116,682 6x2 black
+fill 126,630 6x2 black
+fill 126,682 6x2 black
+fill 136,630 6x2 black
+fill 136,682 6x2 black
+fill 146,630 6x2 black
+fill 146,682 6x2 black
+fill 156,630 6x2 black
+fill 156,682 6x2 black
+fill 166,630 6x2 black
+fill 166,682 6x2 black
+fill 176,630 6x2 black
+fill 176,682 6x2 black
+fill 186,630 6x2 black
+fill 186,682 6x2 black
+fill 196,630 6x2 black
+fill 196,682 6x2 black
+fill 206,630 6x2 black
+fill 206,682 6x2 black
+fill 216,630 6x2 black
+fill 216,682 6x2 black
+fill 226,630 6x2 black
+fill 226,682 6x2 black
+fill 236,630 6x2 black
+fill 236,682 6x2 black
+fill 246,630 6x2 black
+fill 246,682 6x2 black
+fill 256,630 6x2 black
+fill 256,682 6x2 black
+fill 266,630 6x2 black
+fill 266,682 6x2 black
+fill 276,630 6x2 black
+fill 276,682 6x2 black
+fill 286,630 6x2 black
+fill 286,682 6x2 black
+fill 296,630 6x2 black
+fill 296,682 6x2 black
+fill 306,630 6x2 black
+fill 306,682 6x2 black
+fill 316,630 6x2 black
+fill 316,682 6x2 black
+fill 326,630 6x2 black
+fill 326,682 6x2 black
+fill 336,630 6x2 black
+fill 336,682 6x2 black
+fill 346,630 6x2 black
+fill 346,682 6x2 black
+fill 356,630 6x2 black
+fill 356,682 6x2 black
+fill 366,630 6x2 black
+fill 366,682 6x2 black
+fill 376,630 6x2 black
+fill 376,682 6x2 black
+fill 386,630 6x2 black
+fill 386,682 6x2 black
+fill 396,630 6x2 black
+fill 396,682 6x2 black
+fill 406,630 6x2 black
+fill 406,682 6x2 black
+fill 416,630 6x2 black
+fill 416,682 6x2 black
+fill 426,630 6x2 black
+fill 426,682 6x2 black
+fill 436,630 6x2 black
+fill 436,682 6x2 black
+fill 446,630 6x2 black
+fill 446,682 6x2 black
+fill 456,630 6x2 black
+fill 456,682 6x2 black
+fill 16,630 2x6 black
+fill 462,630 2x6 black
+fill 16,640 2x6 black
+fill 462,640 2x6 black
+fill 16,650 2x6 black
+fill 462,650 2x6 black
+fill 16,660 2x6 black
+fill 462,660 2x6 black
+fill 16,670 2x6 black
+fill 462,670 2x6 black
+fill 16,680 2x4 black
+fill 462,680 2x4 black
+text_box 16,630 448x54 "TAKE A CARD: TWO FROM THE DECK, OR THE TOP OF A PILE." font=small align=centre lines=2 flags=0
+stroke 317,274 144x34 white width=2 radius=0 corners=0
+stroke 314,271 150x40 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 405,23 59x40 "0 - 0" font=body align=right lines=1 flags=2
+text_box 86,12 200x51 "SEASHORE" font=title align=left lines=1 flags=3
+stroke 16,119 448x44 black width=1 radius=0 corners=15
+text_box 24,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 56,119 68x25 "THEY" font=small align=left lines=1 flags=0
+text_box 56,139 68x25 "HOLD" font=small align=left lines=1 flags=0
+fill 128,119 1x44 black
+text_box 136,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 168,119 68x25 "THEIR" font=small align=left lines=1 flags=0
+text_box 168,139 68x25 "TABLE" font=small align=left lines=1 flags=0
+fill 240,119 1x44 black
+text_box 248,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 280,119 68x25 "YOUR" font=small align=left lines=1 flags=0
+text_box 280,139 68x25 "TABLE" font=small align=left lines=1 flags=0
+fill 352,119 1x44 black
+text_box 360,119 28x44 "0" font=body align=left lines=1 flags=0
+bitmap 384,131 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 410,128 50x25 "BEST" font=small align=left lines=1 flags=0
+fill 16,169 144x96 light-grey
+stroke 16,169 144x96 black width=2 radius=0 corners=15
+text_box 16,177 144x40 "DECK" font=small align=centre lines=1 flags=0
+text_box 16,217 144x40 "56" font=body align=centre lines=1 flags=0
+fill 167,169 144x96 white
+stroke 167,169 144x96 black width=2 radius=0 corners=15
+bitmap 173,175 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 167,164 136x42 "1" font=body align=right lines=1 flags=0
+bitmap 219,195 40x40 40x40 format=0 mode=0 color=black rotation=0
+text_box 167,237 144x25 "SHARK X5" font=small align=centre lines=1 flags=0
+fill 318,169 144x96 white
+stroke 318,169 144x96 black width=2 radius=0 corners=15
+bitmap 324,175 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 318,164 136x42 "1" font=body align=right lines=1 flags=0
+bitmap 370,195 40x40 40x40 format=0 mode=0 color=black rotation=0
+text_box 318,237 144x25 "CRAB X9" font=small align=centre lines=1 flags=0
+stroke 16,271 448x40 black width=2 radius=0 corners=15
+text_box 16,271 149x40 "HAND 0" font=small align=centre lines=1 flags=0
+fill 165,271 1x40 black
+text_box 165,271 149x40 "YOURS 0" font=small align=centre lines=1 flags=0
+fill 314,271 150x40 black
+text_box 341,278 96x25 "THEIRS 0" font=small align=centre lines=1 flags=2
+fill 16,692 291x52 light-grey
+text_box 20,694 283x48 "TAKE A CARD" font=body align=centre lines=1 flags=0
+fill 314,692 150x52 light-grey
+text_box 318,694 142x48 "0 PTS" font=body align=centre lines=1 flags=0
+fill 16,630 6x2 black
+fill 16,682 6x2 black
+fill 26,630 6x2 black
+fill 26,682 6x2 black
+fill 36,630 6x2 black
+fill 36,682 6x2 black
+fill 46,630 6x2 black
+fill 46,682 6x2 black
+fill 56,630 6x2 black
+fill 56,682 6x2 black
+fill 66,630 6x2 black
+fill 66,682 6x2 black
+fill 76,630 6x2 black
+fill 76,682 6x2 black
+fill 86,630 6x2 black
+fill 86,682 6x2 black
+fill 96,630 6x2 black
+fill 96,682 6x2 black
+fill 106,630 6x2 black
+fill 106,682 6x2 black
+fill 116,630 6x2 black
+fill 116,682 6x2 black
+fill 126,630 6x2 black
+fill 126,682 6x2 black
+fill 136,630 6x2 black
+fill 136,682 6x2 black
+fill 146,630 6x2 black
+fill 146,682 6x2 black
+fill 156,630 6x2 black
+fill 156,682 6x2 black
+fill 166,630 6x2 black
+fill 166,682 6x2 black
+fill 176,630 6x2 black
+fill 176,682 6x2 black
+fill 186,630 6x2 black
+fill 186,682 6x2 black
+fill 196,630 6x2 black
+fill 196,682 6x2 black
+fill 206,630 6x2 black
+fill 206,682 6x2 black
+fill 216,630 6x2 black
+fill 216,682 6x2 black
+fill 226,630 6x2 black
+fill 226,682 6x2 black
+fill 236,630 6x2 black
+fill 236,682 6x2 black
+fill 246,630 6x2 black
+fill 246,682 6x2 black
+fill 256,630 6x2 black
+fill 256,682 6x2 black
+fill 266,630 6x2 black
+fill 266,682 6x2 black
+fill 276,630 6x2 black
+fill 276,682 6x2 black
+fill 286,630 6x2 black
+fill 286,682 6x2 black
+fill 296,630 6x2 black
+fill 296,682 6x2 black
+fill 306,630 6x2 black
+fill 306,682 6x2 black
+fill 316,630 6x2 black
+fill 316,682 6x2 black
+fill 326,630 6x2 black
+fill 326,682 6x2 black
+fill 336,630 6x2 black
+fill 336,682 6x2 black
+fill 346,630 6x2 black
+fill 346,682 6x2 black
+fill 356,630 6x2 black
+fill 356,682 6x2 black
+fill 366,630 6x2 black
+fill 366,682 6x2 black
+fill 376,630 6x2 black
+fill 376,682 6x2 black
+fill 386,630 6x2 black
+fill 386,682 6x2 black
+fill 396,630 6x2 black
+fill 396,682 6x2 black
+fill 406,630 6x2 black
+fill 406,682 6x2 black
+fill 416,630 6x2 black
+fill 416,682 6x2 black
+fill 426,630 6x2 black
+fill 426,682 6x2 black
+fill 436,630 6x2 black
+fill 436,682 6x2 black
+fill 446,630 6x2 black
+fill 446,682 6x2 black
+fill 456,630 6x2 black
+fill 456,682 6x2 black
+fill 16,630 2x6 black
+fill 462,630 2x6 black
+fill 16,640 2x6 black
+fill 462,640 2x6 black
+fill 16,650 2x6 black
+fill 462,650 2x6 black
+fill 16,660 2x6 black
+fill 462,660 2x6 black
+fill 16,670 2x6 black
+fill 462,670 2x6 black
+fill 16,680 2x4 black
+fill 462,680 2x4 black
+text_box 16,630 448x54 "TAKE A CARD: TWO FROM THE DECK, OR THE TOP OF A PILE." font=small align=centre lines=2 flags=0
+stroke 317,274 144x34 white width=2 radius=0 corners=0
+stroke 314,271 150x40 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 405,23 59x40 "0 - 0" font=body align=right lines=1 flags=2
+text_box 86,12 200x51 "SEASHORE" font=title align=left lines=1 flags=3
+stroke 16,119 448x44 black width=1 radius=0 corners=15
+text_box 24,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 56,119 68x25 "THEY" font=small align=left lines=1 flags=0
+text_box 56,139 68x25 "HOLD" font=small align=left lines=1 flags=0
+fill 128,119 1x44 black
+text_box 136,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 168,119 68x25 "THEIR" font=small align=left lines=1 flags=0
+text_box 168,139 68x25 "TABLE" font=small align=left lines=1 flags=0
+fill 240,119 1x44 black
+text_box 248,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 280,119 68x25 "YOUR" font=small align=left lines=1 flags=0
+text_box 280,139 68x25 "TABLE" font=small align=left lines=1 flags=0
+fill 352,119 1x44 black
+text_box 360,119 28x44 "0" font=body align=left lines=1 flags=0
+bitmap 384,131 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 410,128 50x25 "BEST" font=small align=left lines=1 flags=0
+fill 16,169 144x96 light-grey
+stroke 16,169 144x96 black width=2 radius=0 corners=15
+text_box 16,177 144x40 "DECK" font=small align=centre lines=1 flags=0
+text_box 16,217 144x40 "56" font=body align=centre lines=1 flags=0
+fill 167,169 144x96 white
+stroke 167,169 144x96 black width=2 radius=0 corners=15
+bitmap 173,175 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 167,164 136x42 "1" font=body align=right lines=1 flags=0
+bitmap 219,195 40x40 40x40 format=0 mode=0 color=black rotation=0
+text_box 167,237 144x25 "SHARK X5" font=small align=centre lines=1 flags=0
+fill 318,169 144x96 white
+stroke 318,169 144x96 black width=2 radius=0 corners=15
+bitmap 324,175 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 318,164 136x42 "1" font=body align=right lines=1 flags=0
+bitmap 370,195 40x40 40x40 format=0 mode=0 color=black rotation=0
+text_box 318,237 144x25 "CRAB X9" font=small align=centre lines=1 flags=0
+stroke 16,271 448x40 black width=2 radius=0 corners=15
+text_box 16,271 149x40 "HAND 0" font=small align=centre lines=1 flags=0
+fill 165,271 1x40 black
+text_box 165,271 149x40 "YOURS 0" font=small align=centre lines=1 flags=0
+fill 314,271 150x40 black
+text_box 341,278 96x25 "THEIRS 0" font=small align=centre lines=1 flags=2
+fill 16,692 291x52 light-grey
+text_box 20,694 283x48 "TAKE A CARD" font=body align=centre lines=1 flags=0
+fill 314,692 150x52 light-grey
+text_box 318,694 142x48 "0 PTS" font=body align=centre lines=1 flags=0
+fill 16,630 6x2 black
+fill 16,682 6x2 black
+fill 26,630 6x2 black
+fill 26,682 6x2 black
+fill 36,630 6x2 black
+fill 36,682 6x2 black
+fill 46,630 6x2 black
+fill 46,682 6x2 black
+fill 56,630 6x2 black
+fill 56,682 6x2 black
+fill 66,630 6x2 black
+fill 66,682 6x2 black
+fill 76,630 6x2 black
+fill 76,682 6x2 black
+fill 86,630 6x2 black
+fill 86,682 6x2 black
+fill 96,630 6x2 black
+fill 96,682 6x2 black
+fill 106,630 6x2 black
+fill 106,682 6x2 black
+fill 116,630 6x2 black
+fill 116,682 6x2 black
+fill 126,630 6x2 black
+fill 126,682 6x2 black
+fill 136,630 6x2 black
+fill 136,682 6x2 black
+fill 146,630 6x2 black
+fill 146,682 6x2 black
+fill 156,630 6x2 black
+fill 156,682 6x2 black
+fill 166,630 6x2 black
+fill 166,682 6x2 black
+fill 176,630 6x2 black
+fill 176,682 6x2 black
+fill 186,630 6x2 black
+fill 186,682 6x2 black
+fill 196,630 6x2 black
+fill 196,682 6x2 black
+fill 206,630 6x2 black
+fill 206,682 6x2 black
+fill 216,630 6x2 black
+fill 216,682 6x2 black
+fill 226,630 6x2 black
+fill 226,682 6x2 black
+fill 236,630 6x2 black
+fill 236,682 6x2 black
+fill 246,630 6x2 black
+fill 246,682 6x2 black
+fill 256,630 6x2 black
+fill 256,682 6x2 black
+fill 266,630 6x2 black
+fill 266,682 6x2 black
+fill 276,630 6x2 black
+fill 276,682 6x2 black
+fill 286,630 6x2 black
+fill 286,682 6x2 black
+fill 296,630 6x2 black
+fill 296,682 6x2 black
+fill 306,630 6x2 black
+fill 306,682 6x2 black
+fill 316,630 6x2 black
+fill 316,682 6x2 black
+fill 326,630 6x2 black
+fill 326,682 6x2 black
+fill 336,630 6x2 black
+fill 336,682 6x2 black
+fill 346,630 6x2 black
+fill 346,682 6x2 black
+fill 356,630 6x2 black
+fill 356,682 6x2 black
+fill 366,630 6x2 black
+fill 366,682 6x2 black
+fill 376,630 6x2 black
+fill 376,682 6x2 black
+fill 386,630 6x2 black
+fill 386,682 6x2 black
+fill 396,630 6x2 black
+fill 396,682 6x2 black
+fill 406,630 6x2 black
+fill 406,682 6x2 black
+fill 416,630 6x2 black
+fill 416,682 6x2 black
+fill 426,630 6x2 black
+fill 426,682 6x2 black
+fill 436,630 6x2 black
+fill 436,682 6x2 black
+fill 446,630 6x2 black
+fill 446,682 6x2 black
+fill 456,630 6x2 black
+fill 456,682 6x2 black
+fill 16,630 2x6 black
+fill 462,630 2x6 black
+fill 16,640 2x6 black
+fill 462,640 2x6 black
+fill 16,650 2x6 black
+fill 462,650 2x6 black
+fill 16,660 2x6 black
+fill 462,660 2x6 black
+fill 16,670 2x6 black
+fill 462,670 2x6 black
+fill 16,680 2x4 black
+fill 462,680 2x4 black
+text_box 16,630 448x54 "TAKE A CARD: TWO FROM THE DECK, OR THE TOP OF A PILE." font=small align=centre lines=2 flags=0
+stroke 19,172 138x90 white width=2 radius=0 corners=0
+stroke 16,169 144x96 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 405,23 59x40 "0 - 0" font=body align=right lines=1 flags=2
+text_box 86,12 200x51 "SEASHORE" font=title align=left lines=1 flags=3
+stroke 16,119 448x44 black width=1 radius=0 corners=15
+text_box 24,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 56,119 68x25 "THEY" font=small align=left lines=1 flags=0
+text_box 56,139 68x25 "HOLD" font=small align=left lines=1 flags=0
+fill 128,119 1x44 black
+text_box 136,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 168,119 68x25 "THEIR" font=small align=left lines=1 flags=0
+text_box 168,139 68x25 "TABLE" font=small align=left lines=1 flags=0
+fill 240,119 1x44 black
+text_box 248,119 28x44 "0" font=body align=left lines=1 flags=0
+text_box 280,119 68x25 "YOUR" font=small align=left lines=1 flags=0
+text_box 280,139 68x25 "TABLE" font=small align=left lines=1 flags=0
+fill 352,119 1x44 black
+text_box 360,119 28x44 "0" font=body align=left lines=1 flags=0
+bitmap 384,131 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 410,128 50x25 "BEST" font=small align=left lines=1 flags=0
+fill 16,169 144x96 light-grey
+stroke 16,169 144x96 black width=2 radius=0 corners=15
+text_box 16,177 144x40 "DECK" font=small align=centre lines=1 flags=0
+text_box 16,217 144x40 "54" font=body align=centre lines=1 flags=0
+fill 167,169 144x96 white
+stroke 167,169 144x96 black width=2 radius=0 corners=15
+bitmap 173,175 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 167,164 136x42 "1" font=body align=right lines=1 flags=0
+bitmap 219,195 40x40 40x40 format=0 mode=0 color=black rotation=0
+text_box 167,237 144x25 "SHARK X5" font=small align=centre lines=1 flags=0
+fill 318,169 144x96 white
+stroke 318,169 144x96 black width=2 radius=0 corners=15
+bitmap 324,175 20x20 24x24 format=0 mode=1 color=black rotation=0
+text_box 318,164 136x42 "1" font=body align=right lines=1 flags=0
+bitmap 370,195 40x40 40x40 format=0 mode=0 color=black rotation=0
+text_box 318,237 144x25 "CRAB X9" font=small align=centre lines=1 flags=0
+stroke 16,271 448x40 black width=2 radius=0 corners=15
+text_box 16,271 149x40 "HAND 0" font=small align=centre lines=1 flags=0
+fill 165,271 1x40 black
+text_box 165,271 149x40 "YOURS 0" font=small align=centre lines=1 flags=0
+fill 314,271 150x40 black
+text_box 341,278 96x25 "THEIRS 0" font=small align=centre lines=1 flags=2
+fill 16,692 291x52 light-grey
+text_box 20,694 283x48 "KEEP ONE" font=body align=centre lines=1 flags=0
+fill 314,692 150x52 light-grey
+text_box 318,694 142x48 "0 PTS" font=body align=centre lines=1 flags=0
+fill 16,630 6x2 black
+fill 16,682 6x2 black
+fill 26,630 6x2 black
+fill 26,682 6x2 black
+fill 36,630 6x2 black
+fill 36,682 6x2 black
+fill 46,630 6x2 black
+fill 46,682 6x2 black
+fill 56,630 6x2 black
+fill 56,682 6x2 black
+fill 66,630 6x2 black
+fill 66,682 6x2 black
+fill 76,630 6x2 black
+fill 76,682 6x2 black
+fill 86,630 6x2 black
+fill 86,682 6x2 black
+fill 96,630 6x2 black
+fill 96,682 6x2 black
+fill 106,630 6x2 black
+fill 106,682 6x2 black
+fill 116,630 6x2 black
+fill 116,682 6x2 black
+fill 126,630 6x2 black
+fill 126,682 6x2 black
+fill 136,630 6x2 black
+fill 136,682 6x2 black
+fill 146,630 6x2 black
+fill 146,682 6x2 black
+fill 156,630 6x2 black
+fill 156,682 6x2 black
+fill 166,630 6x2 black
+fill 166,682 6x2 black
+fill 176,630 6x2 black
+fill 176,682 6x2 black
+fill 186,630 6x2 black
+fill 186,682 6x2 black
+fill 196,630 6x2 black
+fill 196,682 6x2 black
+fill 206,630 6x2 black
+fill 206,682 6x2 black
+fill 216,630 6x2 black
+fill 216,682 6x2 black
+fill 226,630 6x2 black
+fill 226,682 6x2 black
+fill 236,630 6x2 black
+fill 236,682 6x2 black
+fill 246,630 6x2 black
+fill 246,682 6x2 black
+fill 256,630 6x2 black
+fill 256,682 6x2 black
+fill 266,630 6x2 black
+fill 266,682 6x2 black
+fill 276,630 6x2 black
+fill 276,682 6x2 black
+fill 286,630 6x2 black
+fill 286,682 6x2 black
+fill 296,630 6x2 black
+fill 296,682 6x2 black
+fill 306,630 6x2 black
+fill 306,682 6x2 black
+fill 316,630 6x2 black
+fill 316,682 6x2 black
+fill 326,630 6x2 black
+fill 326,682 6x2 black
+fill 336,630 6x2 black
+fill 336,682 6x2 black
+fill 346,630 6x2 black
+fill 346,682 6x2 black
+fill 356,630 6x2 black
+fill 356,682 6x2 black
+fill 366,630 6x2 black
+fill 366,682 6x2 black
+fill 376,630 6x2 black
+fill 376,682 6x2 black
+fill 386,630 6x2 black
+fill 386,682 6x2 black
+fill 396,630 6x2 black
+fill 396,682 6x2 black
+fill 406,630 6x2 black
+fill 406,682 6x2 black
+fill 416,630 6x2 black
+fill 416,682 6x2 black
+fill 426,630 6x2 black
+fill 426,682 6x2 black
+fill 436,630 6x2 black
+fill 436,682 6x2 black
+fill 446,630 6x2 black
+fill 446,682 6x2 black
+fill 456,630 6x2 black
+fill 456,682 6x2 black
+fill 16,630 2x6 black
+fill 462,630 2x6 black
+fill 16,640 2x6 black
+fill 462,640 2x6 black
+fill 16,650 2x6 black
+fill 462,650 2x6 black
+fill 16,660 2x6 black
+fill 462,660 2x6 black
+fill 16,670 2x6 black
+fill 462,670 2x6 black
+fill 16,680 2x4 black
+fill 462,680 2x4 black
+text_box 16,633 448x25 "TWO FROM THE DECK." font=small align=centre lines=1 flags=0
+text_box 16,657 448x25 "TAP THE ONE YOU KEEP." font=small align=centre lines=1 flags=0
+stroke 19,172 138x90 white width=2 radius=0 corners=0
+stroke 16,169 144x96 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 200x51 "SEASHORE" font=title align=left lines=1 flags=3
+text_box 16,119 448x26 "0 PLAYED   0 WON" font=small align=left lines=1 flags=0
+fill 16,151 448x3 black
+fill 16,534 448x62 black
+text_box 320,552 132x25 "ROUND 1, 0-0" font=small align=right lines=1 flags=2
+text_box 28,545 157x40 "CONTINUE" font=body align=left lines=1 flags=2
+fill 16,600 448x62 white
+stroke 16,600 448x62 black width=1 radius=0 corners=15
+text_box 28,600 424x62 "NEW GAME" font=body align=left lines=1 flags=0
+fill 16,666 448x62 white
+stroke 16,666 448x62 black width=1 radius=0 corners=15
+text_box 28,666 424x62 "HOW TO PLAY" font=body align=left lines=1 flags=0
+bitmap 16,195 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 48,185 150x44 "CRAB" font=small align=left lines=1 flags=0
+text_box 176,185 50x44 "X9" font=small align=right lines=1 flags=0
+bitmap 16,239 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 48,229 150x44 "BOAT" font=small align=left lines=1 flags=0
+text_box 176,229 50x44 "X8" font=small align=right lines=1 flags=0
+bitmap 16,283 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 48,273 150x44 "FISH" font=small align=left lines=1 flags=0
+text_box 176,273 50x44 "X7" font=small align=right lines=1 flags=0
+bitmap 16,327 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 48,317 150x44 "SWIMMER" font=small align=left lines=1 flags=0
+text_box 176,317 50x44 "X5" font=small align=right lines=1 flags=0
+bitmap 16,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 48,361 150x44 "SHARK" font=small align=left lines=1 flags=0
+text_box 176,361 50x44 "X5" font=small align=right lines=1 flags=0
+bitmap 16,415 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 48,405 150x44 "SHELL" font=small align=left lines=1 flags=0
+text_box 176,405 50x44 "X6" font=small align=right lines=1 flags=0
+bitmap 16,459 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 48,449 150x44 "TURTLE" font=small align=left lines=1 flags=0
+text_box 176,449 50x44 "X5" font=small align=right lines=1 flags=0
+bitmap 254,195 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 286,185 150x44 "GULL" font=small align=left lines=1 flags=0
+text_box 414,185 36x44 "X3" font=small align=right lines=1 flags=0
+bitmap 254,239 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 286,229 150x44 "SAILOR" font=small align=left lines=1 flags=0
+text_box 414,229 36x44 "X2" font=small align=right lines=1 flags=0
+bitmap 254,283 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 286,273 150x44 "MERMAID" font=small align=left lines=1 flags=0
+text_box 414,273 36x44 "X4" font=small align=right lines=1 flags=0
+bitmap 254,327 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 286,317 150x44 "LIGHTHOUSE" font=small align=left lines=1 flags=0
+text_box 414,317 36x44 "X1" font=small align=right lines=1 flags=0
+bitmap 254,371 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 286,361 150x44 "SHOAL" font=small align=left lines=1 flags=0
+text_box 414,361 36x44 "X1" font=small align=right lines=1 flags=0
+bitmap 254,415 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 286,405 150x44 "NEST" font=small align=left lines=1 flags=0
+text_box 414,405 36x44 "X1" font=small align=right lines=1 flags=0
+bitmap 254,459 24x24 24x24 format=0 mode=0 color=black rotation=0
+text_box 286,449 150x44 "CAPTAIN" font=small align=left lines=1 flags=0
+text_box 414,449 36x44 "X1" font=small align=right lines=1 flags=0
+stroke 19,537 442x56 white width=2 radius=0 corners=0
+stroke 16,534 448x62 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh

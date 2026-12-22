@@ -616,6 +616,220 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/insider"
     },
     {
+      "id": "io.github.hakarune.crossdeck.chess",
+      "title": "Chess",
+      "description": "Full chess against the device at three strengths, or two players passing the reader or facing each other across it.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "board"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 49871,
+      "sha256": "d633254af62af41f54e59dd41f5060714306ff4f52fe29a1e3b891419588cf84",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/chess-1.0.0/chess.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/chess"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.go",
+      "title": "Go",
+      "description": "Go on nine, thirteen or nineteen lines, against the device with handicap stones or between two players.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "board"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 55375,
+      "sha256": "378a528a29904c388b27af948665a5cedf739379567e020b50c5af77ac1b87d4",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/go-1.0.0/go.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/go"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.shogi",
+      "title": "Shogi",
+      "description": "Japanese chess on the full nine by nine board. Captured pieces change sides. The device at three levels, or two players.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "board"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 48084,
+      "sha256": "544a81e86d858c7aea82fcc87fbc01c03636fbfd2504dbc7acf4b778978d8ce7",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/shogi-1.0.0/shogi.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/shogi"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.mahjong",
+      "title": "Mahjong",
+      "description": "Four-player mahjong with casual Hong Kong rules, against three device players.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "cards"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 57694,
+      "sha256": "0e8987af203cc129be63140135075cda9e65d98038c195f16ec0231dc8ce7966",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/mahjong-1.0.0/mahjong.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mahjong"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.mahjongsolitaire",
+      "title": "Mahjong Solitaire",
+      "description": "Clear the board by matching free pairs of tiles. Three layouts, undo and hints, and every deal can be won.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "puzzle"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 50236,
+      "sha256": "584d898b51cb61bc23916faeeaa2ff89cb74fdfb5e8fd53e65975dd81abd345c",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/mahjongsolitaire-1.0.0/mahjongsolitaire.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mahjongsolitaire"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.seashore",
+      "title": "Seashore",
+      "description": "A quick card game of pairs, collections and nerve against the device. First to forty points.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "cards"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 57842,
+      "sha256": "aba8de0d39c11ca4fef35b83660187d6c9a147aee2182d1fa13f4bd24b1ab2c8",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/seashore-1.0.0/seashore.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/seashore"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.whodunit",
+      "title": "Whodunit",
+      "description": "A new murder to solve every time. Rule out suspects, weapons and places on the grid, then accuse.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "puzzle"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 49523,
+      "sha256": "629f6576cbf9744866bbf4422b3fad83e28274f6b163f5a0c6f99d267b89ce65",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/whodunit-1.0.0/whodunit.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/whodunit"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.dungeongrid",
+      "title": "Dungeon Grid",
+      "description": "Find the walls of 64 small dungeons from the numbers round the edge, the monsters and the treasure.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "puzzle"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 37594,
+      "sha256": "bf95ee0be370549ea09af256932988876e8a7008449e464a0f5fa98730fe35df",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/dungeongrid-1.0.0/dungeongrid.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/dungeongrid"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.traintracks",
+      "title": "Train Tracks",
+      "description": "Lay one unbroken track between two stations, using the count beside each row and column. Three levels.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "puzzle"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 45891,
+      "sha256": "3ef443bbcbfe0f89a62aaf74c0cd35a0a8b5a177499c392440e91fdb99b20551",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/traintracks-1.0.0/traintracks.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/traintracks"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.theintercept",
+      "title": "The Intercept",
+      "description": "A short interactive story: Bletchley Park, a missing component, and an interview you may not walk out of.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "story"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 36505,
+      "sha256": "ecc5855be7d0f87d82bb83fdfc1e4b2e984606a9b75a0ccc99e17302c893de3d",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/theintercept-1.0.0/theintercept.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/theintercept"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.artillery",
+      "title": "Artillery",
+      "description": "Two castles, one hill and a gust of wind. Set the angle and the powder and fire, against the device or a friend.",
+      "version": "1.0.0",
+      "tags": [
+        "game"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 49453,
+      "sha256": "9257d4f59b403cc196567aeb2fb004fb5521ea6750cd5a143588562099213755",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/artillery-1.0.0/artillery.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/artillery"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.ballerburg",
+      "title": "Ballerburg",
+      "description": "Castle against castle over a mountain. Hit the king or the powder store, or knock out both cannons.",
+      "version": "1.0.0",
+      "tags": [
+        "game"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 52498,
+      "sha256": "55577df1c6b4f105c9d1a6bbd4d2f123760340e03102140692504624f35f6c2c",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/ballerburg-1.0.0/ballerburg.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/ballerburg"
+    },
+    {
       "id": "io.github.hakarune.crossdeck.timer",
       "title": "Timer",
       "description": "A focus timer: 15, 25 or 60 minutes or any length you type, counted down in large figures inside a ring that empties.",

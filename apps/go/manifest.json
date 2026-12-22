@@ -1,0 +1,10 @@
+{
+  "title": "Go",
+  "description": "Go on nine, thirteen or nineteen lines, against the device with handicap stones or between two players.",
+  "id": "io.github.hakarune.crossdeck.go",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "board"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/go",
+  "deck": {"min_runtime": "1.0"}
+}

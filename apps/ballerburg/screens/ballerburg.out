@@ -1,0 +1,1377 @@
+clear
+fill 0,0 480x56 black
+fill 0,60 480x3 black
+fill 0,0 480x56 black
+fill_round 12,4 48x48 black radius=10 corners=15
+stroke 12,4 48x48 white width=1 radius=10 corners=15
+bitmap 20,12 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 276,8 188x40 "CPU NORMAL" font=body align=right lines=1 flags=2
+text_box 66,8 197x40 "BALLERBURG" font=body align=left lines=1 flags=3
+text_box 16,99 448x26 "HIT THE KING OR THE MAGAZINE" font=small align=left lines=1 flags=0
+fill 16,131 448x3 black
+fill 16,125 448x62 black
+text_box 28,136 241x40 "PLAY COMPUTER" font=body align=left lines=1 flags=2
+fill 16,191 448x62 white
+stroke 16,191 448x62 black width=1 radius=0 corners=15
+text_box 362,191 90x62 "NORMAL" font=small align=right lines=1 flags=0
+text_box 28,191 324x62 "DIFFICULTY" font=body align=left lines=1 flags=0
+fill 16,257 448x62 white
+stroke 16,257 448x62 black width=1 radius=0 corners=15
+text_box 401,257 51x62 "KEEP" font=small align=right lines=1 flags=0
+text_box 28,257 363x62 "CASTLE" font=body align=left lines=1 flags=0
+fill 16,323 448x62 white
+stroke 16,323 448x62 black width=1 radius=0 corners=15
+text_box 28,323 424x62 "TWO PLAYERS" font=body align=left lines=1 flags=0
+fill 16,389 448x62 white
+stroke 16,389 448x62 black width=1 radius=0 corners=15
+text_box 28,389 424x62 "HOW TO PLAY" font=body align=left lines=1 flags=0
+button_hints "Back\nSelect\nUp\nDown"
+refresh
+clear
+fill 0,0 480x56 black
+fill 0,60 480x3 black
+fill 0,0 480x56 black
+fill_round 12,4 48x48 black radius=10 corners=15
+stroke 12,4 48x48 white width=1 radius=10 corners=15
+bitmap 20,12 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 276,8 188x40 "CPU NORMAL" font=body align=right lines=1 flags=2
+text_box 66,8 197x40 "BALLERBURG" font=body align=left lines=1 flags=3
+fill 0,266 480x171 white
+fill 0,427 480x10 light-grey
+line 0,427 -> 3,427 width=3 black
+line 3,427 -> 6,427 width=3 black
+line 6,427 -> 9,427 width=3 black
+line 9,427 -> 12,427 width=3 black
+line 12,427 -> 15,427 width=3 black
+line 15,427 -> 18,427 width=3 black
+line 18,427 -> 21,427 width=3 black
+line 21,427 -> 24,427 width=3 black
+line 24,427 -> 27,427 width=3 black
+line 27,427 -> 30,427 width=3 black
+line 30,427 -> 33,427 width=3 black
+line 33,427 -> 36,427 width=3 black
+line 36,427 -> 39,427 width=3 black
+line 39,427 -> 42,427 width=3 black
+line 42,427 -> 45,427 width=3 black
+line 45,427 -> 48,427 width=3 black
+line 48,427 -> 51,427 width=3 black
+line 51,427 -> 54,427 width=3 black
+line 54,427 -> 57,427 width=3 black
+line 57,427 -> 60,427 width=3 black
+line 60,427 -> 63,427 width=3 black
+line 63,427 -> 66,427 width=3 black
+line 66,427 -> 69,427 width=3 black
+line 69,427 -> 72,427 width=3 black
+line 72,427 -> 75,427 width=3 black
+line 75,427 -> 78,427 width=3 black
+line 78,427 -> 81,427 width=3 black
+line 81,427 -> 84,427 width=3 black
+line 84,427 -> 87,427 width=3 black
+line 87,427 -> 90,427 width=3 black
+line 90,427 -> 93,427 width=3 black
+line 93,427 -> 96,427 width=3 black
+line 96,427 -> 99,427 width=3 black
+line 99,427 -> 102,427 width=3 black
+line 102,427 -> 105,427 width=3 black
+line 105,427 -> 108,427 width=3 black
+line 108,427 -> 111,427 width=3 black
+line 111,427 -> 114,427 width=3 black
+line 114,427 -> 117,427 width=3 black
+line 117,427 -> 120,427 width=3 black
+line 120,427 -> 123,427 width=3 black
+line 123,427 -> 126,427 width=3 black
+line 126,427 -> 129,427 width=3 black
+line 129,427 -> 132,427 width=3 black
+line 132,427 -> 135,427 width=3 black
+line 135,427 -> 138,427 width=3 black
+line 138,427 -> 141,427 width=3 black
+fill 144,426 3x1 light-grey
+line 141,427 -> 144,426 width=3 black
+fill 147,425 3x2 light-grey
+line 144,426 -> 147,425 width=3 black
+fill 150,423 3x4 light-grey
+line 147,425 -> 150,423 width=3 black
+fill 153,421 3x6 light-grey
+line 150,423 -> 153,421 width=3 black
+fill 156,419 3x8 light-grey
+line 153,421 -> 156,419 width=3 black
+fill 159,415 3x12 light-grey
+line 156,419 -> 159,415 width=3 black
+fill 162,412 3x15 light-grey
+line 159,415 -> 162,412 width=3 black
+fill 165,408 3x19 light-grey
+line 162,412 -> 165,408 width=3 black
+fill 168,404 3x23 light-grey
+line 165,408 -> 168,404 width=3 black
+fill 171,399 3x28 light-grey
+line 168,404 -> 171,399 width=3 black
+fill 174,395 3x32 light-grey
+line 171,399 -> 174,395 width=3 black
+fill 177,390 3x37 light-grey
+line 174,395 -> 177,390 width=3 black
+fill 180,384 3x43 light-grey
+line 177,390 -> 180,384 width=3 black
+fill 183,380 3x47 light-grey
+line 180,384 -> 183,380 width=3 black
+fill 186,375 3x52 light-grey
+line 183,380 -> 186,375 width=3 black
+fill 189,370 3x57 light-grey
+line 186,375 -> 189,370 width=3 black
+fill 192,365 3x62 light-grey
+line 189,370 -> 192,365 width=3 black
+fill 195,360 3x67 light-grey
+line 192,365 -> 195,360 width=3 black
+fill 198,355 3x72 light-grey
+line 195,360 -> 198,355 width=3 black
+fill 201,351 3x76 light-grey
+line 198,355 -> 201,351 width=3 black
+fill 204,347 3x80 light-grey
+line 201,351 -> 204,347 width=3 black
+fill 207,343 3x84 light-grey
+line 204,347 -> 207,343 width=3 black
+fill 210,340 3x87 light-grey
+line 207,343 -> 210,340 width=3 black
+fill 213,337 3x90 light-grey
+line 210,340 -> 213,337 width=3 black
+fill 216,334 3x93 light-grey
+line 213,337 -> 216,334 width=3 black
+fill 219,332 3x95 light-grey
+line 216,334 -> 219,332 width=3 black
+fill 222,331 3x96 light-grey
+line 219,332 -> 222,331 width=3 black
+fill 225,330 3x97 light-grey
+line 222,331 -> 225,330 width=3 black
+fill 228,329 3x98 light-grey
+line 225,330 -> 228,329 width=3 black
+fill 231,329 3x98 light-grey
+line 228,329 -> 231,329 width=3 black
+fill 234,330 3x97 light-grey
+line 231,329 -> 234,330 width=3 black
+fill 237,331 3x96 light-grey
+line 234,330 -> 237,331 width=3 black
+fill 240,333 3x94 light-grey
+line 237,331 -> 240,333 width=3 black
+fill 243,335 3x92 light-grey
+line 240,333 -> 243,335 width=3 black
+fill 246,337 3x90 light-grey
+line 243,335 -> 246,337 width=3 black
+fill 249,340 3x87 light-grey
+line 246,337 -> 249,340 width=3 black
+fill 252,344 3x83 light-grey
+line 249,340 -> 252,344 width=3 black
+fill 255,347 3x80 light-grey
+line 252,344 -> 255,347 width=3 black
+fill 258,352 3x75 light-grey
+line 255,347 -> 258,352 width=3 black
+fill 261,356 3x71 light-grey
+line 258,352 -> 261,356 width=3 black
+fill 264,361 3x66 light-grey
+line 261,356 -> 264,361 width=3 black
+fill 267,366 3x61 light-grey
+line 264,361 -> 267,366 width=3 black
+fill 270,371 3x56 light-grey
+line 267,366 -> 270,371 width=3 black
+fill 273,376 3x51 light-grey
+line 270,371 -> 273,376 width=3 black
+fill 276,381 3x46 light-grey
+line 273,376 -> 276,381 width=3 black
+fill 279,386 3x41 light-grey
+line 276,381 -> 279,386 width=3 black
+fill 282,390 3x37 light-grey
+line 279,386 -> 282,390 width=3 black
+fill 285,396 3x31 light-grey
+line 282,390 -> 285,396 width=3 black
+fill 288,400 3x27 light-grey
+line 285,396 -> 288,400 width=3 black
+fill 291,405 3x22 light-grey
+line 288,400 -> 291,405 width=3 black
+fill 294,409 3x18 light-grey
+line 291,405 -> 294,409 width=3 black
+fill 297,413 3x14 light-grey
+line 294,409 -> 297,413 width=3 black
+fill 300,416 3x11 light-grey
+line 297,413 -> 300,416 width=3 black
+fill 303,419 3x8 light-grey
+line 300,416 -> 303,419 width=3 black
+fill 306,422 3x5 light-grey
+line 303,419 -> 306,422 width=3 black
+fill 309,423 3x4 light-grey
+line 306,422 -> 309,423 width=3 black
+fill 312,425 3x2 light-grey
+line 309,423 -> 312,425 width=3 black
+fill 315,426 3x1 light-grey
+line 312,425 -> 315,426 width=3 black
+line 315,426 -> 318,427 width=3 black
+line 318,427 -> 321,427 width=3 black
+line 321,427 -> 324,427 width=3 black
+line 324,427 -> 327,427 width=3 black
+line 327,427 -> 330,427 width=3 black
+line 330,427 -> 333,427 width=3 black
+line 333,427 -> 336,427 width=3 black
+line 336,427 -> 339,427 width=3 black
+line 339,427 -> 342,427 width=3 black
+line 342,427 -> 345,427 width=3 black
+line 345,427 -> 348,427 width=3 black
+line 348,427 -> 351,427 width=3 black
+line 351,427 -> 354,427 width=3 black
+line 354,427 -> 357,427 width=3 black
+line 357,427 -> 360,427 width=3 black
+line 360,427 -> 363,427 width=3 black
+line 363,427 -> 366,427 width=3 black
+line 366,427 -> 369,427 width=3 black
+line 369,427 -> 372,427 width=3 black
+line 372,427 -> 375,427 width=3 black
+line 375,427 -> 378,427 width=3 black
+line 378,427 -> 381,427 width=3 black
+line 381,427 -> 384,427 width=3 black
+line 384,427 -> 387,427 width=3 black
+line 387,427 -> 390,427 width=3 black
+line 390,427 -> 393,427 width=3 black
+line 393,427 -> 396,427 width=3 black
+line 396,427 -> 399,427 width=3 black
+line 399,427 -> 402,427 width=3 black
+line 402,427 -> 405,427 width=3 black
+line 405,427 -> 408,427 width=3 black
+line 408,427 -> 411,427 width=3 black
+line 411,427 -> 414,427 width=3 black
+line 414,427 -> 417,427 width=3 black
+line 417,427 -> 420,427 width=3 black
+line 420,427 -> 423,427 width=3 black
+line 423,427 -> 426,427 width=3 black
+line 426,427 -> 429,427 width=3 black
+line 429,427 -> 432,427 width=3 black
+line 432,427 -> 435,427 width=3 black
+line 435,427 -> 438,427 width=3 black
+line 438,427 -> 441,427 width=3 black
+line 441,427 -> 444,427 width=3 black
+line 444,427 -> 447,427 width=3 black
+line 447,427 -> 450,427 width=3 black
+line 450,427 -> 453,427 width=3 black
+line 453,427 -> 456,427 width=3 black
+line 456,427 -> 459,427 width=3 black
+line 459,427 -> 462,427 width=3 black
+line 462,427 -> 465,427 width=3 black
+line 465,427 -> 468,427 width=3 black
+line 468,427 -> 471,427 width=3 black
+line 471,427 -> 474,427 width=3 black
+line 474,427 -> 477,427 width=3 black
+line 477,427 -> 480,427 width=3 black
+line 184,361 -> 192,369 width=2 black
+line 207,365 -> 215,373 width=2 black
+line 229,361 -> 237,369 width=2 black
+line 251,365 -> 259,373 width=2 black
+line 274,361 -> 282,369 width=2 black
+fill 35,381 70x46 white
+stroke 35,381 70x46 black width=4 radius=0 corners=15
+fill 37,373 8x10 black
+fill 51,373 8x10 black
+fill 65,373 8x10 black
+fill 79,373 8x10 black
+fill 93,373 7x10 black
+fill 63,411 14x16 black
+fill 58,367 18x18 white
+stroke 58,367 18x18 black width=2 radius=0 corners=15
+fill 58,372 18x8 black
+triangle 57,372 56,372 64,372 black
+triangle 64,372 67,372 70,372 black
+triangle 70,372 78,372 77,372 black
+fill_round 46,367 12x16 white radius=6 corners=15
+stroke 46,367 12x16 black width=3 radius=6 corners=15
+line 50,372 -> 54,372 width=2 black
+line 50,377 -> 54,377 width=2 black
+fill 76,367 9x16 white
+stroke 76,367 9x16 black width=2 radius=0 corners=15
+fill 73,367 4x1 black
+fill 72,368 6x1 black
+fill 72,369 6x1 black
+fill 71,370 8x1 black
+fill 72,371 6x1 black
+fill 72,372 6x1 black
+fill 73,373 4x1 black
+fill 83,367 4x1 black
+fill 82,368 6x1 black
+fill 82,369 6x1 black
+fill 81,370 8x1 black
+fill 82,371 6x1 black
+fill 82,372 6x1 black
+fill 83,373 4x1 black
+fill 73,377 4x1 black
+fill 72,378 6x1 black
+fill 72,379 6x1 black
+fill 71,380 8x1 black
+fill 72,381 6x1 black
+fill 72,382 6x1 black
+fill 73,383 4x1 black
+fill 83,377 4x1 black
+fill 82,378 6x1 black
+fill 82,379 6x1 black
+fill 81,380 8x1 black
+fill 82,381 6x1 black
+fill 82,382 6x1 black
+fill 83,383 4x1 black
+fill 85,367 10x11 white
+stroke 85,367 10x11 black width=2 radius=0 corners=15
+triangle 90,371 89,372 91,372 black
+triangle 90,373 89,372 91,372 black
+line 66,358 -> 66,348 width=2 black
+line 66,353 -> 58,349 width=3 black
+triangle 58,349 66,352 63,358 black
+fill 33,367 13x14 white
+stroke 33,367 13x14 black width=3 radius=0 corners=15
+line 39,374 -> 58,363 width=6 black
+fill 36,370 6x1 black
+fill 35,371 8x1 black
+fill 35,372 8x1 black
+fill 35,373 8x1 black
+fill 34,374 10x1 black
+fill 35,375 8x1 black
+fill 35,376 8x1 black
+fill 35,377 8x1 black
+fill 36,378 6x1 black
+fill 38,373 2x1 white
+fill 37,374 4x1 white
+fill 38,375 2x1 white
+fill 35,369 4x1 black
+fill 35,370 4x1 black
+fill 34,371 6x1 black
+fill 35,372 4x1 black
+fill 35,373 4x1 black
+fill 95,367 12x14 white
+stroke 95,367 12x14 black width=2 radius=0 corners=15
+line 101,374 -> 120,363 width=6 black
+fill 98,370 6x1 black
+fill 97,371 8x1 black
+fill 97,372 8x1 black
+fill 97,373 8x1 black
+fill 96,374 10x1 black
+fill 97,375 8x1 black
+fill 97,376 8x1 black
+fill 97,377 8x1 black
+fill 98,378 6x1 black
+fill 100,373 2x1 white
+fill 99,374 4x1 white
+fill 100,375 2x1 white
+fill 355,381 69x46 white
+stroke 355,381 69x46 black width=4 radius=0 corners=15
+fill 357,373 8x10 black
+fill 371,373 8x10 black
+fill 385,373 8x10 black
+fill 399,373 7x10 black
+fill 412,373 8x10 black
+fill 382,411 15x16 black
+fill 384,367 18x18 white
+stroke 384,367 18x18 black width=2 radius=0 corners=15
+fill 384,372 18x8 black
+triangle 383,372 382,372 390,372 black
+triangle 390,372 393,372 396,372 black
+triangle 396,372 404,372 403,372 black
+fill_round 402,367 12x16 white radius=6 corners=15
+stroke 402,367 12x16 black width=3 radius=6 corners=15
+line 406,372 -> 410,372 width=2 black
+line 406,377 -> 410,377 width=2 black
+fill 374,367 10x16 white
+stroke 374,367 10x16 black width=2 radius=0 corners=15
+fill 372,367 4x1 black
+fill 371,368 6x1 black
+fill 371,369 6x1 black
+fill 370,370 8x1 black
+fill 371,371 6x1 black
+fill 371,372 6x1 black
+fill 372,373 4x1 black
+fill 382,367 4x1 black
+fill 381,368 6x1 black
+fill 381,369 6x1 black
+fill 380,370 8x1 black
+fill 381,371 6x1 black
+fill 381,372 6x1 black
+fill 382,373 4x1 black
+fill 372,377 4x1 black
+fill 371,378 6x1 black
+fill 371,379 6x1 black
+fill 370,380 8x1 black
+fill 371,381 6x1 black
+fill 371,382 6x1 black
+fill 372,383 4x1 black
+fill 382,377 4x1 black
+fill 381,378 6x1 black
+fill 381,379 6x1 black
+fill 380,380 8x1 black
+fill 381,381 6x1 black
+fill 381,382 6x1 black
+fill 382,383 4x1 black
+fill 364,367 10x11 white
+stroke 364,367 10x11 black width=2 radius=0 corners=15
+triangle 369,371 368,372 370,372 black
+triangle 369,373 368,372 370,372 black
+line 392,358 -> 392,348 width=2 black
+line 392,353 -> 384,349 width=3 black
+triangle 384,349 392,352 389,358 black
+fill 414,367 13x14 white
+stroke 414,367 13x14 black width=3 radius=0 corners=15
+line 420,374 -> 401,363 width=6 black
+fill 417,370 6x1 black
+fill 416,371 8x1 black
+fill 416,372 8x1 black
+fill 416,373 8x1 black
+fill 415,374 10x1 black
+fill 416,375 8x1 black
+fill 416,376 8x1 black
+fill 416,377 8x1 black
+fill 417,378 6x1 black
+fill 419,373 2x1 white
+fill 418,374 4x1 white
+fill 419,375 2x1 white
+fill 416,369 4x1 black
+fill 416,370 4x1 black
+fill 415,371 6x1 black
+fill 416,372 4x1 black
+fill 416,373 4x1 black
+fill 352,367 12x14 white
+stroke 352,367 12x14 black width=2 radius=0 corners=15
+line 358,374 -> 339,363 width=6 black
+fill 355,370 6x1 black
+fill 354,371 8x1 black
+fill 354,372 8x1 black
+fill 354,373 8x1 black
+fill 353,374 10x1 black
+fill 354,375 8x1 black
+fill 354,376 8x1 black
+fill 354,377 8x1 black
+fill 355,378 6x1 black
+fill 357,373 2x1 white
+fill 356,374 4x1 white
+fill 357,375 2x1 white
+fill 0,629 480x3 black
+text_box 14,636 121x42 "YOUR TURN" font=small align=left lines=1 flags=0
+text_box 149,636 98x42 "ANGLE 30" font=small align=left lines=1 flags=0
+text_box 261,636 120x42 "POWDER 10" font=small align=left lines=1 flags=0
+text_box 450,636 16x42 "7" font=small align=right lines=1 flags=0
+line 440,657 -> 392,657 width=4 black
+triangle 392,657 406,647 406,667 black
+fill 10,684 70x60 black
+text_box 15,701 59x25 "AIM -" font=small align=centre lines=1 flags=2
+fill 84,684 70x60 black
+text_box 88,701 62x25 "AIM +" font=small align=centre lines=1 flags=2
+fill 158,684 79x60 black
+text_box 164,701 66x25 "PWR -" font=small align=centre lines=1 flags=2
+fill 241,684 79x60 black
+text_box 245,701 71x25 "PWR +" font=small align=centre lines=1 flags=2
+fill 324,684 74x60 black
+text_box 328,701 66x25 "GUN 1" font=small align=centre lines=1 flags=2
+fill 402,684 68x60 black
+text_box 410,701 52x25 "FIRE" font=small align=centre lines=1 flags=2
+button_hints "Menu\nFire\nUp\nDown"
+refresh
+clear
+fill 0,0 480x56 black
+fill 0,60 480x3 black
+fill 0,0 480x56 black
+fill_round 12,4 48x48 black radius=10 corners=15
+stroke 12,4 48x48 white width=1 radius=10 corners=15
+bitmap 20,12 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 276,8 188x40 "CPU NORMAL" font=body align=right lines=1 flags=2
+text_box 66,8 197x40 "BALLERBURG" font=body align=left lines=1 flags=3
+fill 0,266 480x171 white
+fill 0,427 480x10 light-grey
+line 0,427 -> 3,427 width=3 black
+line 3,427 -> 6,427 width=3 black
+line 6,427 -> 9,427 width=3 black
+line 9,427 -> 12,427 width=3 black
+line 12,427 -> 15,427 width=3 black
+line 15,427 -> 18,427 width=3 black
+line 18,427 -> 21,427 width=3 black
+line 21,427 -> 24,427 width=3 black
+line 24,427 -> 27,427 width=3 black
+line 27,427 -> 30,427 width=3 black
+line 30,427 -> 33,427 width=3 black
+line 33,427 -> 36,427 width=3 black
+line 36,427 -> 39,427 width=3 black
+line 39,427 -> 42,427 width=3 black
+line 42,427 -> 45,427 width=3 black
+line 45,427 -> 48,427 width=3 black
+line 48,427 -> 51,427 width=3 black
+line 51,427 -> 54,427 width=3 black
+line 54,427 -> 57,427 width=3 black
+line 57,427 -> 60,427 width=3 black
+line 60,427 -> 63,427 width=3 black
+line 63,427 -> 66,427 width=3 black
+line 66,427 -> 69,427 width=3 black
+line 69,427 -> 72,427 width=3 black
+line 72,427 -> 75,427 width=3 black
+line 75,427 -> 78,427 width=3 black
+line 78,427 -> 81,427 width=3 black
+line 81,427 -> 84,427 width=3 black
+line 84,427 -> 87,427 width=3 black
+line 87,427 -> 90,427 width=3 black
+line 90,427 -> 93,427 width=3 black
+line 93,427 -> 96,427 width=3 black
+line 96,427 -> 99,427 width=3 black
+line 99,427 -> 102,427 width=3 black
+line 102,427 -> 105,427 width=3 black
+line 105,427 -> 108,427 width=3 black
+line 108,427 -> 111,427 width=3 black
+line 111,427 -> 114,427 width=3 black
+line 114,427 -> 117,427 width=3 black
+line 117,427 -> 120,427 width=3 black
+line 120,427 -> 123,427 width=3 black
+line 123,427 -> 126,427 width=3 black
+line 126,427 -> 129,427 width=3 black
+line 129,427 -> 132,427 width=3 black
+line 132,427 -> 135,427 width=3 black
+line 135,427 -> 138,427 width=3 black
+line 138,427 -> 141,427 width=3 black
+fill 144,426 3x1 light-grey
+line 141,427 -> 144,426 width=3 black
+fill 147,425 3x2 light-grey
+line 144,426 -> 147,425 width=3 black
+fill 150,423 3x4 light-grey
+line 147,425 -> 150,423 width=3 black
+fill 153,421 3x6 light-grey
+line 150,423 -> 153,421 width=3 black
+fill 156,419 3x8 light-grey
+line 153,421 -> 156,419 width=3 black
+fill 159,415 3x12 light-grey
+line 156,419 -> 159,415 width=3 black
+fill 162,412 3x15 light-grey
+line 159,415 -> 162,412 width=3 black
+fill 165,408 3x19 light-grey
+line 162,412 -> 165,408 width=3 black
+fill 168,404 3x23 light-grey
+line 165,408 -> 168,404 width=3 black
+fill 171,399 3x28 light-grey
+line 168,404 -> 171,399 width=3 black
+fill 174,395 3x32 light-grey
+line 171,399 -> 174,395 width=3 black
+fill 177,390 3x37 light-grey
+line 174,395 -> 177,390 width=3 black
+fill 180,384 3x43 light-grey
+line 177,390 -> 180,384 width=3 black
+fill 183,380 3x47 light-grey
+line 180,384 -> 183,380 width=3 black
+fill 186,375 3x52 light-grey
+line 183,380 -> 186,375 width=3 black
+fill 189,370 3x57 light-grey
+line 186,375 -> 189,370 width=3 black
+fill 192,365 3x62 light-grey
+line 189,370 -> 192,365 width=3 black
+fill 195,360 3x67 light-grey
+line 192,365 -> 195,360 width=3 black
+fill 198,355 3x72 light-grey
+line 195,360 -> 198,355 width=3 black
+fill 201,351 3x76 light-grey
+line 198,355 -> 201,351 width=3 black
+fill 204,347 3x80 light-grey
+line 201,351 -> 204,347 width=3 black
+fill 207,343 3x84 light-grey
+line 204,347 -> 207,343 width=3 black
+fill 210,340 3x87 light-grey
+line 207,343 -> 210,340 width=3 black
+fill 213,337 3x90 light-grey
+line 210,340 -> 213,337 width=3 black
+fill 216,334 3x93 light-grey
+line 213,337 -> 216,334 width=3 black
+fill 219,332 3x95 light-grey
+line 216,334 -> 219,332 width=3 black
+fill 222,331 3x96 light-grey
+line 219,332 -> 222,331 width=3 black
+fill 225,330 3x97 light-grey
+line 222,331 -> 225,330 width=3 black
+fill 228,329 3x98 light-grey
+line 225,330 -> 228,329 width=3 black
+fill 231,329 3x98 light-grey
+line 228,329 -> 231,329 width=3 black
+fill 234,330 3x97 light-grey
+line 231,329 -> 234,330 width=3 black
+fill 237,331 3x96 light-grey
+line 234,330 -> 237,331 width=3 black
+fill 240,333 3x94 light-grey
+line 237,331 -> 240,333 width=3 black
+fill 243,335 3x92 light-grey
+line 240,333 -> 243,335 width=3 black
+fill 246,337 3x90 light-grey
+line 243,335 -> 246,337 width=3 black
+fill 249,340 3x87 light-grey
+line 246,337 -> 249,340 width=3 black
+fill 252,344 3x83 light-grey
+line 249,340 -> 252,344 width=3 black
+fill 255,347 3x80 light-grey
+line 252,344 -> 255,347 width=3 black
+fill 258,352 3x75 light-grey
+line 255,347 -> 258,352 width=3 black
+fill 261,356 3x71 light-grey
+line 258,352 -> 261,356 width=3 black
+fill 264,361 3x66 light-grey
+line 261,356 -> 264,361 width=3 black
+fill 267,366 3x61 light-grey
+line 264,361 -> 267,366 width=3 black
+fill 270,371 3x56 light-grey
+line 267,366 -> 270,371 width=3 black
+fill 273,376 3x51 light-grey
+line 270,371 -> 273,376 width=3 black
+fill 276,381 3x46 light-grey
+line 273,376 -> 276,381 width=3 black
+fill 279,386 3x41 light-grey
+line 276,381 -> 279,386 width=3 black
+fill 282,390 3x37 light-grey
+line 279,386 -> 282,390 width=3 black
+fill 285,396 3x31 light-grey
+line 282,390 -> 285,396 width=3 black
+fill 288,400 3x27 light-grey
+line 285,396 -> 288,400 width=3 black
+fill 291,405 3x22 light-grey
+line 288,400 -> 291,405 width=3 black
+fill 294,409 3x18 light-grey
+line 291,405 -> 294,409 width=3 black
+fill 297,413 3x14 light-grey
+line 294,409 -> 297,413 width=3 black
+fill 300,416 3x11 light-grey
+line 297,413 -> 300,416 width=3 black
+fill 303,419 3x8 light-grey
+line 300,416 -> 303,419 width=3 black
+fill 306,422 3x5 light-grey
+line 303,419 -> 306,422 width=3 black
+fill 309,423 3x4 light-grey
+line 306,422 -> 309,423 width=3 black
+fill 312,425 3x2 light-grey
+line 309,423 -> 312,425 width=3 black
+fill 315,426 3x1 light-grey
+line 312,425 -> 315,426 width=3 black
+line 315,426 -> 318,427 width=3 black
+line 318,427 -> 321,427 width=3 black
+line 321,427 -> 324,427 width=3 black
+line 324,427 -> 327,427 width=3 black
+line 327,427 -> 330,427 width=3 black
+line 330,427 -> 333,427 width=3 black
+line 333,427 -> 336,427 width=3 black
+line 336,427 -> 339,427 width=3 black
+line 339,427 -> 342,427 width=3 black
+line 342,427 -> 345,427 width=3 black
+line 345,427 -> 348,427 width=3 black
+line 348,427 -> 351,427 width=3 black
+line 351,427 -> 354,427 width=3 black
+line 354,427 -> 357,427 width=3 black
+line 357,427 -> 360,427 width=3 black
+line 360,427 -> 363,427 width=3 black
+line 363,427 -> 366,427 width=3 black
+line 366,427 -> 369,427 width=3 black
+line 369,427 -> 372,427 width=3 black
+line 372,427 -> 375,427 width=3 black
+line 375,427 -> 378,427 width=3 black
+line 378,427 -> 381,427 width=3 black
+line 381,427 -> 384,427 width=3 black
+line 384,427 -> 387,427 width=3 black
+line 387,427 -> 390,427 width=3 black
+line 390,427 -> 393,427 width=3 black
+line 393,427 -> 396,427 width=3 black
+line 396,427 -> 399,427 width=3 black
+line 399,427 -> 402,427 width=3 black
+line 402,427 -> 405,427 width=3 black
+line 405,427 -> 408,427 width=3 black
+line 408,427 -> 411,427 width=3 black
+line 411,427 -> 414,427 width=3 black
+line 414,427 -> 417,427 width=3 black
+line 417,427 -> 420,427 width=3 black
+line 420,427 -> 423,427 width=3 black
+line 423,427 -> 426,427 width=3 black
+line 426,427 -> 429,427 width=3 black
+line 429,427 -> 432,427 width=3 black
+line 432,427 -> 435,427 width=3 black
+line 435,427 -> 438,427 width=3 black
+line 438,427 -> 441,427 width=3 black
+line 441,427 -> 444,427 width=3 black
+line 444,427 -> 447,427 width=3 black
+line 447,427 -> 450,427 width=3 black
+line 450,427 -> 453,427 width=3 black
+line 453,427 -> 456,427 width=3 black
+line 456,427 -> 459,427 width=3 black
+line 459,427 -> 462,427 width=3 black
+line 462,427 -> 465,427 width=3 black
+line 465,427 -> 468,427 width=3 black
+line 468,427 -> 471,427 width=3 black
+line 471,427 -> 474,427 width=3 black
+line 474,427 -> 477,427 width=3 black
+line 477,427 -> 480,427 width=3 black
+line 184,361 -> 192,369 width=2 black
+line 207,365 -> 215,373 width=2 black
+line 229,361 -> 237,369 width=2 black
+line 251,365 -> 259,373 width=2 black
+line 274,361 -> 282,369 width=2 black
+line 39,359 -> 87,335 width=3 black
+line 87,335 -> 133,319 width=3 black
+line 133,319 -> 179,310 width=3 black
+line 179,310 -> 224,309 width=3 black
+line 224,309 -> 268,316 width=3 black
+line 268,316 -> 312,331 width=3 black
+line 312,331 -> 354,353 width=3 black
+line 354,353 -> 376,368 width=3 black
+fill 35,381 70x46 white
+stroke 35,381 70x46 black width=4 radius=0 corners=15
+fill 37,373 8x10 black
+fill 51,373 8x10 black
+fill 65,373 8x10 black
+fill 79,373 8x10 black
+fill 93,373 7x10 black
+fill 63,411 14x16 black
+fill 58,367 18x18 white
+stroke 58,367 18x18 black width=2 radius=0 corners=15
+fill 58,372 18x8 black
+triangle 57,372 56,372 64,372 black
+triangle 64,372 67,372 70,372 black
+triangle 70,372 78,372 77,372 black
+fill_round 46,367 12x16 white radius=6 corners=15
+stroke 46,367 12x16 black width=3 radius=6 corners=15
+line 50,372 -> 54,372 width=2 black
+line 50,377 -> 54,377 width=2 black
+fill 76,367 9x16 white
+stroke 76,367 9x16 black width=2 radius=0 corners=15
+fill 73,367 4x1 black
+fill 72,368 6x1 black
+fill 72,369 6x1 black
+fill 71,370 8x1 black
+fill 72,371 6x1 black
+fill 72,372 6x1 black
+fill 73,373 4x1 black
+fill 83,367 4x1 black
+fill 82,368 6x1 black
+fill 82,369 6x1 black
+fill 81,370 8x1 black
+fill 82,371 6x1 black
+fill 82,372 6x1 black
+fill 83,373 4x1 black
+fill 73,377 4x1 black
+fill 72,378 6x1 black
+fill 72,379 6x1 black
+fill 71,380 8x1 black
+fill 72,381 6x1 black
+fill 72,382 6x1 black
+fill 73,383 4x1 black
+fill 83,377 4x1 black
+fill 82,378 6x1 black
+fill 82,379 6x1 black
+fill 81,380 8x1 black
+fill 82,381 6x1 black
+fill 82,382 6x1 black
+fill 83,383 4x1 black
+fill 85,367 10x11 white
+stroke 85,367 10x11 black width=2 radius=0 corners=15
+triangle 90,371 89,372 91,372 black
+triangle 90,373 89,372 91,372 black
+line 66,358 -> 66,348 width=2 black
+line 66,353 -> 58,349 width=3 black
+triangle 58,349 66,352 63,358 black
+fill 33,367 13x14 white
+stroke 33,367 13x14 black width=3 radius=0 corners=15
+line 39,374 -> 58,363 width=6 black
+fill 36,370 6x1 black
+fill 35,371 8x1 black
+fill 35,372 8x1 black
+fill 35,373 8x1 black
+fill 34,374 10x1 black
+fill 35,375 8x1 black
+fill 35,376 8x1 black
+fill 35,377 8x1 black
+fill 36,378 6x1 black
+fill 38,373 2x1 white
+fill 37,374 4x1 white
+fill 38,375 2x1 white
+fill 35,369 4x1 black
+fill 35,370 4x1 black
+fill 34,371 6x1 black
+fill 35,372 4x1 black
+fill 35,373 4x1 black
+fill 95,367 12x14 white
+stroke 95,367 12x14 black width=2 radius=0 corners=15
+line 101,374 -> 120,363 width=6 black
+fill 98,370 6x1 black
+fill 97,371 8x1 black
+fill 97,372 8x1 black
+fill 97,373 8x1 black
+fill 96,374 10x1 black
+fill 97,375 8x1 black
+fill 97,376 8x1 black
+fill 97,377 8x1 black
+fill 98,378 6x1 black
+fill 100,373 2x1 white
+fill 99,374 4x1 white
+fill 100,375 2x1 white
+fill 355,381 69x46 white
+stroke 355,381 69x46 black width=4 radius=0 corners=15
+fill 357,373 8x10 black
+fill 371,373 8x10 black
+fill 385,373 8x10 black
+fill 399,373 7x10 black
+fill 412,373 8x10 black
+fill 382,411 15x16 black
+fill 384,367 18x18 white
+stroke 384,367 18x18 black width=2 radius=0 corners=15
+fill 384,372 18x8 black
+triangle 383,372 382,372 390,372 black
+triangle 390,372 393,372 396,372 black
+triangle 396,372 404,372 403,372 black
+fill_round 402,367 12x16 white radius=6 corners=15
+stroke 402,367 12x16 black width=3 radius=6 corners=15
+line 406,372 -> 410,372 width=2 black
+line 406,377 -> 410,377 width=2 black
+line 378,371 -> 380,379 width=3 black
+line 380,371 -> 378,379 width=3 black
+fill 364,367 10x11 white
+stroke 364,367 10x11 black width=2 radius=0 corners=15
+triangle 369,371 368,372 370,372 black
+triangle 369,373 368,372 370,372 black
+line 392,358 -> 392,348 width=2 black
+line 392,353 -> 384,349 width=3 black
+triangle 384,349 392,352 389,358 black
+fill 414,367 13x14 white
+stroke 414,367 13x14 black width=3 radius=0 corners=15
+line 420,374 -> 401,363 width=6 black
+fill 417,370 6x1 black
+fill 416,371 8x1 black
+fill 416,372 8x1 black
+fill 416,373 8x1 black
+fill 415,374 10x1 black
+fill 416,375 8x1 black
+fill 416,376 8x1 black
+fill 416,377 8x1 black
+fill 417,378 6x1 black
+fill 419,373 2x1 white
+fill 418,374 4x1 white
+fill 419,375 2x1 white
+fill 416,369 4x1 black
+fill 416,370 4x1 black
+fill 415,371 6x1 black
+fill 416,372 4x1 black
+fill 416,373 4x1 black
+fill 352,367 12x14 white
+stroke 352,367 12x14 black width=2 radius=0 corners=15
+line 358,374 -> 339,363 width=6 black
+fill 355,370 6x1 black
+fill 354,371 8x1 black
+fill 354,372 8x1 black
+fill 354,373 8x1 black
+fill 353,374 10x1 black
+fill 354,375 8x1 black
+fill 354,376 8x1 black
+fill 354,377 8x1 black
+fill 355,378 6x1 black
+fill 357,373 2x1 white
+fill 356,374 4x1 white
+fill 357,375 2x1 white
+fill 93,270 293x42 white
+stroke 93,270 293x42 black width=2 radius=0 corners=15
+text_box 93,270 293x42 "YOU HIT THE BALLS" font=body align=centre lines=1 flags=0
+fill 0,629 480x3 black
+text_box 14,636 104x42 "CPU TURN" font=small align=left lines=1 flags=0
+text_box 132,636 98x42 "ANGLE 30" font=small align=left lines=1 flags=0
+text_box 244,636 120x42 "POWDER 10" font=small align=left lines=1 flags=0
+text_box 450,636 16x42 "7" font=small align=right lines=1 flags=0
+line 440,657 -> 392,657 width=4 black
+triangle 392,657 406,647 406,667 black
+fill 10,684 70x60 light-grey
+text_box 14,686 62x56 "AIM -" font=small align=centre lines=1 flags=0
+fill 84,684 70x60 light-grey
+text_box 88,686 62x56 "AIM +" font=small align=centre lines=1 flags=0
+fill 158,684 79x60 light-grey
+text_box 162,686 71x56 "PWR -" font=small align=centre lines=1 flags=0
+fill 241,684 79x60 light-grey
+text_box 245,686 71x56 "PWR +" font=small align=centre lines=1 flags=0
+fill 324,684 74x60 light-grey
+text_box 328,686 66x56 "GUN 1" font=small align=centre lines=1 flags=0
+fill 402,684 68x60 light-grey
+text_box 406,686 60x56 "FIRE" font=small align=centre lines=1 flags=0
+button_hints "Menu\nFire\nUp\nDown"
+refresh
+clear
+fill 0,0 480x56 black
+fill 0,60 480x3 black
+fill 0,0 480x56 black
+fill_round 12,4 48x48 black radius=10 corners=15
+stroke 12,4 48x48 white width=1 radius=10 corners=15
+bitmap 20,12 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 66,2 196x51 "CPU WINS" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 206,705 67x25 "DONE" font=small align=centre lines=1 flags=2
+fill 16,628 448x52 black
+text_box 175,641 130x25 "PLAY AGAIN" font=small align=centre lines=1 flags=2
+text_box 16,87 448x72 "THE KING WAS HIT" font=title align=centre lines=1 flags=0
+text_box 16,179 448x42 "VS CPU NORMAL - KEEP" font=body align=centre lines=1 flags=0
+text_box 16,239 448x42 "YOU: 1 SHOT, 1 HIT" font=body align=centre lines=1 flags=0
+text_box 16,283 448x42 "CPU: 1 SHOT, 1 HIT" font=body align=centre lines=1 flags=0
+button_hints "Back\nSelect\nUp\nDown"
+refresh
+clear
+fill 0,0 480x56 black
+fill 0,60 480x3 black
+fill 0,0 480x56 black
+fill_round 12,4 48x48 black radius=10 corners=15
+stroke 12,4 48x48 white width=1 radius=10 corners=15
+bitmap 20,12 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 276,8 188x40 "CPU NORMAL" font=body align=right lines=1 flags=2
+text_box 66,8 197x40 "BALLERBURG" font=body align=left lines=1 flags=3
+fill 0,266 480x171 white
+fill 0,427 480x10 light-grey
+line 0,427 -> 3,427 width=3 black
+line 3,427 -> 6,427 width=3 black
+line 6,427 -> 9,427 width=3 black
+line 9,427 -> 12,427 width=3 black
+line 12,427 -> 15,427 width=3 black
+line 15,427 -> 18,427 width=3 black
+line 18,427 -> 21,427 width=3 black
+line 21,427 -> 24,427 width=3 black
+line 24,427 -> 27,427 width=3 black
+line 27,427 -> 30,427 width=3 black
+line 30,427 -> 33,427 width=3 black
+line 33,427 -> 36,427 width=3 black
+line 36,427 -> 39,427 width=3 black
+line 39,427 -> 42,427 width=3 black
+line 42,427 -> 45,427 width=3 black
+line 45,427 -> 48,427 width=3 black
+line 48,427 -> 51,427 width=3 black
+line 51,427 -> 54,427 width=3 black
+line 54,427 -> 57,427 width=3 black
+line 57,427 -> 60,427 width=3 black
+line 60,427 -> 63,427 width=3 black
+line 63,427 -> 66,427 width=3 black
+line 66,427 -> 69,427 width=3 black
+line 69,427 -> 72,427 width=3 black
+line 72,427 -> 75,427 width=3 black
+line 75,427 -> 78,427 width=3 black
+line 78,427 -> 81,427 width=3 black
+line 81,427 -> 84,427 width=3 black
+line 84,427 -> 87,427 width=3 black
+line 87,427 -> 90,427 width=3 black
+line 90,427 -> 93,427 width=3 black
+line 93,427 -> 96,427 width=3 black
+line 96,427 -> 99,427 width=3 black
+line 99,427 -> 102,427 width=3 black
+line 102,427 -> 105,427 width=3 black
+line 105,427 -> 108,427 width=3 black
+line 108,427 -> 111,427 width=3 black
+line 111,427 -> 114,427 width=3 black
+line 114,427 -> 117,427 width=3 black
+line 117,427 -> 120,427 width=3 black
+line 120,427 -> 123,427 width=3 black
+line 123,427 -> 126,427 width=3 black
+line 126,427 -> 129,427 width=3 black
+line 129,427 -> 132,427 width=3 black
+line 132,427 -> 135,427 width=3 black
+line 135,427 -> 138,427 width=3 black
+line 138,427 -> 141,427 width=3 black
+line 141,427 -> 144,427 width=3 black
+line 144,427 -> 147,427 width=3 black
+line 147,427 -> 150,427 width=3 black
+line 150,427 -> 153,427 width=3 black
+line 153,427 -> 156,427 width=3 black
+line 156,427 -> 159,427 width=3 black
+fill 162,426 3x1 light-grey
+line 159,427 -> 162,426 width=3 black
+fill 165,425 3x2 light-grey
+line 162,426 -> 165,425 width=3 black
+fill 168,423 3x4 light-grey
+line 165,425 -> 168,423 width=3 black
+fill 171,422 3x5 light-grey
+line 168,423 -> 171,422 width=3 black
+fill 174,419 3x8 light-grey
+line 171,422 -> 174,419 width=3 black
+fill 177,416 3x11 light-grey
+line 174,419 -> 177,416 width=3 black
+fill 180,412 3x15 light-grey
+line 177,416 -> 180,412 width=3 black
+fill 183,408 3x19 light-grey
+line 180,412 -> 183,408 width=3 black
+fill 186,404 3x23 light-grey
+line 183,408 -> 186,404 width=3 black
+fill 189,400 3x27 light-grey
+line 186,404 -> 189,400 width=3 black
+fill 192,395 3x32 light-grey
+line 189,400 -> 192,395 width=3 black
+fill 195,390 3x37 light-grey
+line 192,395 -> 195,390 width=3 black
+fill 198,386 3x41 light-grey
+line 195,390 -> 198,386 width=3 black
+fill 201,381 3x46 light-grey
+line 198,386 -> 201,381 width=3 black
+fill 204,376 3x51 light-grey
+line 201,381 -> 204,376 width=3 black
+fill 207,371 3x56 light-grey
+line 204,376 -> 207,371 width=3 black
+fill 210,367 3x60 light-grey
+line 207,371 -> 210,367 width=3 black
+fill 213,363 3x64 light-grey
+line 210,367 -> 213,363 width=3 black
+fill 216,359 3x68 light-grey
+line 213,363 -> 216,359 width=3 black
+fill 219,355 3x72 light-grey
+line 216,359 -> 219,355 width=3 black
+fill 222,352 3x75 light-grey
+line 219,355 -> 222,352 width=3 black
+fill 225,349 3x78 light-grey
+line 222,352 -> 225,349 width=3 black
+fill 228,347 3x80 light-grey
+line 225,349 -> 228,347 width=3 black
+fill 231,345 3x82 light-grey
+line 228,347 -> 231,345 width=3 black
+fill 234,344 3x83 light-grey
+line 231,345 -> 234,344 width=3 black
+fill 237,343 3x84 light-grey
+line 234,344 -> 237,343 width=3 black
+fill 240,343 3x84 light-grey
+line 237,343 -> 240,343 width=3 black
+fill 243,343 3x84 light-grey
+line 240,343 -> 243,343 width=3 black
+fill 246,344 3x83 light-grey
+line 243,343 -> 246,344 width=3 black
+fill 249,345 3x82 light-grey
+line 246,344 -> 249,345 width=3 black
+fill 252,347 3x80 light-grey
+line 249,345 -> 252,347 width=3 black
+fill 255,349 3x78 light-grey
+line 252,347 -> 255,349 width=3 black
+fill 258,352 3x75 light-grey
+line 255,349 -> 258,352 width=3 black
+fill 261,355 3x72 light-grey
+line 258,352 -> 261,355 width=3 black
+fill 264,359 3x68 light-grey
+line 261,355 -> 264,359 width=3 black
+fill 267,363 3x64 light-grey
+line 264,359 -> 267,363 width=3 black
+fill 270,367 3x60 light-grey
+line 267,363 -> 270,367 width=3 black
+fill 273,371 3x56 light-grey
+line 270,367 -> 273,371 width=3 black
+fill 276,376 3x51 light-grey
+line 273,371 -> 276,376 width=3 black
+fill 279,381 3x46 light-grey
+line 276,376 -> 279,381 width=3 black
+fill 282,386 3x41 light-grey
+line 279,381 -> 282,386 width=3 black
+fill 285,390 3x37 light-grey
+line 282,386 -> 285,390 width=3 black
+fill 288,395 3x32 light-grey
+line 285,390 -> 288,395 width=3 black
+fill 291,400 3x27 light-grey
+line 288,395 -> 291,400 width=3 black
+fill 294,404 3x23 light-grey
+line 291,400 -> 294,404 width=3 black
+fill 297,408 3x19 light-grey
+line 294,404 -> 297,408 width=3 black
+fill 300,412 3x15 light-grey
+line 297,408 -> 300,412 width=3 black
+fill 303,416 3x11 light-grey
+line 300,412 -> 303,416 width=3 black
+fill 306,419 3x8 light-grey
+line 303,416 -> 306,419 width=3 black
+fill 309,422 3x5 light-grey
+line 306,419 -> 309,422 width=3 black
+fill 312,423 3x4 light-grey
+line 309,422 -> 312,423 width=3 black
+fill 315,425 3x2 light-grey
+line 312,423 -> 315,425 width=3 black
+fill 318,426 3x1 light-grey
+line 315,425 -> 318,426 width=3 black
+line 318,426 -> 321,427 width=3 black
+line 321,427 -> 324,427 width=3 black
+line 324,427 -> 327,427 width=3 black
+line 327,427 -> 330,427 width=3 black
+line 330,427 -> 333,427 width=3 black
+line 333,427 -> 336,427 width=3 black
+line 336,427 -> 339,427 width=3 black
+line 339,427 -> 342,427 width=3 black
+line 342,427 -> 345,427 width=3 black
+line 345,427 -> 348,427 width=3 black
+line 348,427 -> 351,427 width=3 black
+line 351,427 -> 354,427 width=3 black
+line 354,427 -> 357,427 width=3 black
+line 357,427 -> 360,427 width=3 black
+line 360,427 -> 363,427 width=3 black
+line 363,427 -> 366,427 width=3 black
+line 366,427 -> 369,427 width=3 black
+line 369,427 -> 372,427 width=3 black
+line 372,427 -> 375,427 width=3 black
+line 375,427 -> 378,427 width=3 black
+line 378,427 -> 381,427 width=3 black
+line 381,427 -> 384,427 width=3 black
+line 384,427 -> 387,427 width=3 black
+line 387,427 -> 390,427 width=3 black
+line 390,427 -> 393,427 width=3 black
+line 393,427 -> 396,427 width=3 black
+line 396,427 -> 399,427 width=3 black
+line 399,427 -> 402,427 width=3 black
+line 402,427 -> 405,427 width=3 black
+line 405,427 -> 408,427 width=3 black
+line 408,427 -> 411,427 width=3 black
+line 411,427 -> 414,427 width=3 black
+line 414,427 -> 417,427 width=3 black
+line 417,427 -> 420,427 width=3 black
+line 420,427 -> 423,427 width=3 black
+line 423,427 -> 426,427 width=3 black
+line 426,427 -> 429,427 width=3 black
+line 429,427 -> 432,427 width=3 black
+line 432,427 -> 435,427 width=3 black
+line 435,427 -> 438,427 width=3 black
+line 438,427 -> 441,427 width=3 black
+line 441,427 -> 444,427 width=3 black
+line 444,427 -> 447,427 width=3 black
+line 447,427 -> 450,427 width=3 black
+line 450,427 -> 453,427 width=3 black
+line 453,427 -> 456,427 width=3 black
+line 456,427 -> 459,427 width=3 black
+line 459,427 -> 462,427 width=3 black
+line 462,427 -> 465,427 width=3 black
+line 465,427 -> 468,427 width=3 black
+line 468,427 -> 471,427 width=3 black
+line 471,427 -> 474,427 width=3 black
+line 474,427 -> 477,427 width=3 black
+line 477,427 -> 480,427 width=3 black
+line 199,371 -> 207,379 width=2 black
+line 220,375 -> 228,383 width=2 black
+line 240,371 -> 248,379 width=2 black
+line 260,375 -> 268,383 width=2 black
+line 281,371 -> 289,379 width=2 black
+fill 55,381 69x46 white
+stroke 55,381 69x46 black width=4 radius=0 corners=15
+fill 57,373 8x10 black
+fill 71,373 8x10 black
+fill 85,373 8x10 black
+fill 99,373 7x10 black
+fill 112,373 8x10 black
+fill 82,411 15x16 black
+fill 78,367 18x18 white
+stroke 78,367 18x18 black width=2 radius=0 corners=15
+fill 78,372 18x8 black
+triangle 77,372 76,372 84,372 black
+triangle 84,372 87,372 90,372 black
+triangle 90,372 98,372 97,372 black
+fill_round 66,367 12x16 white radius=6 corners=15
+stroke 66,367 12x16 black width=3 radius=6 corners=15
+line 70,372 -> 74,372 width=2 black
+line 70,377 -> 74,377 width=2 black
+fill 96,367 9x16 white
+stroke 96,367 9x16 black width=2 radius=0 corners=15
+fill 93,367 4x1 black
+fill 92,368 6x1 black
+fill 92,369 6x1 black
+fill 91,370 8x1 black
+fill 92,371 6x1 black
+fill 92,372 6x1 black
+fill 93,373 4x1 black
+fill 103,367 4x1 black
+fill 102,368 6x1 black
+fill 102,369 6x1 black
+fill 101,370 8x1 black
+fill 102,371 6x1 black
+fill 102,372 6x1 black
+fill 103,373 4x1 black
+fill 93,377 4x1 black
+fill 92,378 6x1 black
+fill 92,379 6x1 black
+fill 91,380 8x1 black
+fill 92,381 6x1 black
+fill 92,382 6x1 black
+fill 93,383 4x1 black
+fill 103,377 4x1 black
+fill 102,378 6x1 black
+fill 102,379 6x1 black
+fill 101,380 8x1 black
+fill 102,381 6x1 black
+fill 102,382 6x1 black
+fill 103,383 4x1 black
+fill 105,367 10x11 white
+stroke 105,367 10x11 black width=2 radius=0 corners=15
+triangle 110,371 109,372 111,372 black
+triangle 110,373 109,372 111,372 black
+line 86,358 -> 86,348 width=2 black
+line 86,353 -> 78,349 width=3 black
+triangle 78,349 86,352 83,358 black
+fill 52,367 14x14 white
+stroke 52,367 14x14 black width=3 radius=0 corners=15
+line 59,374 -> 78,363 width=6 black
+fill 56,370 6x1 black
+fill 55,371 8x1 black
+fill 55,372 8x1 black
+fill 55,373 8x1 black
+fill 54,374 10x1 black
+fill 55,375 8x1 black
+fill 55,376 8x1 black
+fill 55,377 8x1 black
+fill 56,378 6x1 black
+fill 58,373 2x1 white
+fill 57,374 4x1 white
+fill 58,375 2x1 white
+fill 54,369 4x1 black
+fill 54,370 4x1 black
+fill 53,371 6x1 black
+fill 54,372 4x1 black
+fill 54,373 4x1 black
+fill 115,367 12x14 white
+stroke 115,367 12x14 black width=2 radius=0 corners=15
+line 121,374 -> 140,363 width=6 black
+fill 118,370 6x1 black
+fill 117,371 8x1 black
+fill 117,372 8x1 black
+fill 117,373 8x1 black
+fill 116,374 10x1 black
+fill 117,375 8x1 black
+fill 117,376 8x1 black
+fill 117,377 8x1 black
+fill 118,378 6x1 black
+fill 120,373 2x1 white
+fill 119,374 4x1 white
+fill 120,375 2x1 white
+fill 361,381 69x46 white
+stroke 361,381 69x46 black width=4 radius=0 corners=15
+fill 363,373 8x10 black
+fill 377,373 8x10 black
+fill 391,373 8x10 black
+fill 405,373 7x10 black
+fill 418,373 8x10 black
+fill 388,411 15x16 black
+fill 390,367 18x18 white
+stroke 390,367 18x18 black width=2 radius=0 corners=15
+fill 390,372 18x8 black
+triangle 389,372 388,372 396,372 black
+triangle 396,372 399,372 402,372 black
+triangle 402,372 410,372 409,372 black
+fill_round 408,367 12x16 white radius=6 corners=15
+stroke 408,367 12x16 black width=3 radius=6 corners=15
+line 412,372 -> 416,372 width=2 black
+line 412,377 -> 416,377 width=2 black
+fill 380,367 10x16 white
+stroke 380,367 10x16 black width=2 radius=0 corners=15
+fill 378,367 4x1 black
+fill 377,368 6x1 black
+fill 377,369 6x1 black
+fill 376,370 8x1 black
+fill 377,371 6x1 black
+fill 377,372 6x1 black
+fill 378,373 4x1 black
+fill 388,367 4x1 black
+fill 387,368 6x1 black
+fill 387,369 6x1 black
+fill 386,370 8x1 black
+fill 387,371 6x1 black
+fill 387,372 6x1 black
+fill 388,373 4x1 black
+fill 378,377 4x1 black
+fill 377,378 6x1 black
+fill 377,379 6x1 black
+fill 376,380 8x1 black
+fill 377,381 6x1 black
+fill 377,382 6x1 black
+fill 378,383 4x1 black
+fill 388,377 4x1 black
+fill 387,378 6x1 black
+fill 387,379 6x1 black
+fill 386,380 8x1 black
+fill 387,381 6x1 black
+fill 387,382 6x1 black
+fill 388,383 4x1 black
+fill 370,367 10x11 white
+stroke 370,367 10x11 black width=2 radius=0 corners=15
+triangle 375,371 374,372 376,372 black
+triangle 375,373 374,372 376,372 black
+line 398,358 -> 398,348 width=2 black
+line 398,353 -> 390,349 width=3 black
+triangle 390,349 398,352 395,358 black
+fill 420,367 13x14 white
+stroke 420,367 13x14 black width=3 radius=0 corners=15
+line 426,374 -> 407,363 width=6 black
+fill 423,370 6x1 black
+fill 422,371 8x1 black
+fill 422,372 8x1 black
+fill 422,373 8x1 black
+fill 421,374 10x1 black
+fill 422,375 8x1 black
+fill 422,376 8x1 black
+fill 422,377 8x1 black
+fill 423,378 6x1 black
+fill 425,373 2x1 white
+fill 424,374 4x1 white
+fill 425,375 2x1 white
+fill 422,369 4x1 black
+fill 422,370 4x1 black
+fill 421,371 6x1 black
+fill 422,372 4x1 black
+fill 422,373 4x1 black
+fill 358,367 12x14 white
+stroke 358,367 12x14 black width=2 radius=0 corners=15
+line 364,374 -> 345,363 width=6 black
+fill 361,370 6x1 black
+fill 360,371 8x1 black
+fill 360,372 8x1 black
+fill 360,373 8x1 black
+fill 359,374 10x1 black
+fill 360,375 8x1 black
+fill 360,376 8x1 black
+fill 360,377 8x1 black
+fill 361,378 6x1 black
+fill 363,373 2x1 white
+fill 362,374 4x1 white
+fill 363,375 2x1 white
+fill 0,629 480x3 black
+text_box 14,636 121x42 "YOUR TURN" font=small align=left lines=1 flags=0
+text_box 149,636 98x42 "ANGLE 30" font=small align=left lines=1 flags=0
+text_box 261,636 120x42 "POWDER 10" font=small align=left lines=1 flags=0
+text_box 450,636 16x42 "8" font=small align=right lines=1 flags=0
+line 440,657 -> 392,657 width=4 black
+triangle 392,657 406,647 406,667 black
+fill 10,684 70x60 black
+text_box 15,701 59x25 "AIM -" font=small align=centre lines=1 flags=2
+fill 84,684 70x60 black
+text_box 88,701 62x25 "AIM +" font=small align=centre lines=1 flags=2
+fill 158,684 79x60 black
+text_box 164,701 66x25 "PWR -" font=small align=centre lines=1 flags=2
+fill 241,684 79x60 black
+text_box 245,701 71x25 "PWR +" font=small align=centre lines=1 flags=2
+fill 324,684 74x60 black
+text_box 328,701 66x25 "GUN 1" font=small align=centre lines=1 flags=2
+fill 402,684 68x60 black
+text_box 410,701 52x25 "FIRE" font=small align=centre lines=1 flags=2
+button_hints "Menu\nFire\nUp\nDown"
+refresh
+clear
+fill 0,0 480x56 black
+fill 0,60 480x3 black
+fill 0,0 480x56 black
+fill_round 12,4 48x48 black radius=10 corners=15
+stroke 12,4 48x48 white width=1 radius=10 corners=15
+bitmap 20,12 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 66,2 181x51 "YOU WIN" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 206,705 67x25 "DONE" font=small align=centre lines=1 flags=2
+fill 16,628 448x52 black
+text_box 175,641 130x25 "PLAY AGAIN" font=small align=centre lines=1 flags=2
+text_box 16,87 448x72 "THE KING WAS HIT" font=title align=centre lines=1 flags=0
+text_box 16,179 448x42 "VS CPU NORMAL - KEEP" font=body align=centre lines=1 flags=0
+text_box 16,239 448x42 "YOU: 1 SHOT, 1 HIT" font=body align=centre lines=1 flags=0
+text_box 16,283 448x42 "CPU: 0 SHOTS, 0 HITS" font=body align=centre lines=1 flags=0
+button_hints "Back\nSelect\nUp\nDown"
+refresh
+clear
+fill 0,0 480x56 black
+fill 0,60 480x3 black
+fill 0,0 480x56 black
+fill_round 12,4 48x48 black radius=10 corners=15
+stroke 12,4 48x48 white width=1 radius=10 corners=15
+bitmap 20,12 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 276,8 188x40 "CPU NORMAL" font=body align=right lines=1 flags=2
+text_box 66,8 197x40 "BALLERBURG" font=body align=left lines=1 flags=3
+text_box 16,99 448x26 "HIT THE KING OR THE MAGAZINE" font=small align=left lines=1 flags=0
+fill 16,131 448x3 black
+fill 16,125 448x62 black
+text_box 28,136 241x40 "PLAY COMPUTER" font=body align=left lines=1 flags=2
+fill 16,191 448x62 white
+stroke 16,191 448x62 black width=1 radius=0 corners=15
+text_box 362,191 90x62 "NORMAL" font=small align=right lines=1 flags=0
+text_box 28,191 324x62 "DIFFICULTY" font=body align=left lines=1 flags=0
+fill 16,257 448x62 white
+stroke 16,257 448x62 black width=1 radius=0 corners=15
+text_box 401,257 51x62 "KEEP" font=small align=right lines=1 flags=0
+text_box 28,257 363x62 "CASTLE" font=body align=left lines=1 flags=0
+fill 16,323 448x62 white
+stroke 16,323 448x62 black width=1 radius=0 corners=15
+text_box 28,323 424x62 "TWO PLAYERS" font=body align=left lines=1 flags=0
+fill 16,389 448x62 white
+stroke 16,389 448x62 black width=1 radius=0 corners=15
+text_box 28,389 424x62 "HOW TO PLAY" font=body align=left lines=1 flags=0
+button_hints "Back\nSelect\nUp\nDown"
+refresh

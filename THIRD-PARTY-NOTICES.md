@@ -1,0 +1,66 @@
+# Third-party notices
+
+CrossDeck Apps is GPL-3.0-or-later (see `LICENSE`). Its apps come from
+CrossRetro, which carries work by others. This is the part of it used here.
+
+## MIT licence
+
+- **CrossPoint Reader and CrossPlay**, which CrossRetro is built on:
+  Copyright (c) 2025 CrossPoint Reader organization,
+  Copyright (c) 2026 Mario Ruiz (CrossPlay).
+- **CrossNext**, by manuelx900, under the same two notices: Flip Discs,
+  Doubling Tiles and The Intercept reached CrossRetro through it.
+- **FreeInkUI**, which draws the screens of the apps with a `ui/` folder:
+  Copyright (c) 2026 FreeInk.
+- **2048** (Doubling Tiles): Copyright (c) 2014 Gabriele Cirulli.
+- **The Intercept**, the story: Copyright (c) 2016 inkle Ltd.
+- **"celtic" chess pieces** (Chess): Copyright (c) Maurizio Monge.
+- **michi** (Go's playout patterns): Copyright (c) 2014 Petr Baudis, encoded as
+  in **ArduGO**, Copyright (c) 2026 Jay Chan. The patterns are from Gelly, Wang,
+  Munos and Teytaud (2006).
+- **Feather**, some of the Lucide icons below: Copyright (c) 2013-present Cole
+  Bemis.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## ISC licence
+
+**Lucide** icons (`common/retro/src/apps_local/ui/ToyboxIcons.h`): Copyright (c)
+2026 Lucide Icons and Contributors.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+## Other
+
+- **Noto Sans Symbols 2**, the suits on playing cards: SIL Open Font License
+  1.1, `common/cards/OFL.txt`.
+- **Mahjong tile faces**, by FluffyStuff: public domain (CC0).
+
+Names of published games, where they appear, belong to their owners. This
+project is not connected with any of them.

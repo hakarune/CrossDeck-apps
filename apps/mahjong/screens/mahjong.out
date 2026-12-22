@@ -1,0 +1,382 @@
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 198x51 "MAHJONG" font=title align=left lines=1 flags=3
+fill 16,466 448x65 black
+text_box 28,466 76x40 "PLAY" font=body align=left lines=1 flags=2
+text_box 28,506 346x25 "YOU AND THREE DEVICE PLAYERS" font=small align=left lines=1 flags=2
+fill 16,535 448x65 white
+stroke 16,535 448x65 black width=1 radius=0 corners=15
+text_box 28,535 424x40 "NEW MATCH" font=body align=left lines=1 flags=0
+text_box 28,575 424x25 "SCORES BACK TO ZERO" font=small align=left lines=1 flags=0
+fill 16,604 448x62 white
+stroke 16,604 448x62 black width=1 radius=0 corners=15
+text_box 362,604 90x62 "NORMAL" font=small align=right lines=1 flags=0
+text_box 28,604 324x62 "LEVEL" font=body align=left lines=1 flags=0
+fill 16,670 448x62 white
+stroke 16,670 448x62 black width=1 radius=0 corners=15
+text_box 28,670 424x62 "HOW TO PLAY" font=body align=left lines=1 flags=0
+fill_round 17,274 30x37 white radius=3 corners=15
+stroke 17,274 30x37 black width=2 radius=3 corners=15
+bitmap 23,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 20,277 14x15 white
+text_box 21,272 14x25 "1" font=small align=left lines=1 flags=0
+fill_round 49,274 30x37 white radius=3 corners=15
+stroke 49,274 30x37 black width=2 radius=3 corners=15
+bitmap 55,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 52,277 14x15 white
+text_box 53,272 14x25 "2" font=small align=left lines=1 flags=0
+fill_round 81,274 30x37 white radius=3 corners=15
+stroke 81,274 30x37 black width=2 radius=3 corners=15
+bitmap 87,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 84,277 14x15 white
+text_box 85,272 14x25 "3" font=small align=left lines=1 flags=0
+fill_round 113,274 30x37 white radius=3 corners=15
+stroke 113,274 30x37 black width=2 radius=3 corners=15
+bitmap 119,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 116,277 14x15 white
+text_box 117,272 14x25 "5" font=small align=left lines=1 flags=0
+fill_round 145,274 30x37 white radius=3 corners=15
+stroke 145,274 30x37 black width=2 radius=3 corners=15
+bitmap 151,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 148,277 14x15 white
+text_box 149,272 14x25 "6" font=small align=left lines=1 flags=0
+fill_round 177,274 30x37 white radius=3 corners=15
+stroke 177,274 30x37 black width=2 radius=3 corners=15
+bitmap 183,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 180,277 14x15 white
+text_box 181,272 14x25 "7" font=small align=left lines=1 flags=0
+fill_round 209,274 30x37 white radius=3 corners=15
+stroke 209,274 30x37 black width=2 radius=3 corners=15
+bitmap 215,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 212,277 14x15 white
+text_box 213,272 14x25 "5" font=small align=left lines=1 flags=0
+fill_round 241,274 30x37 white radius=3 corners=15
+stroke 241,274 30x37 black width=2 radius=3 corners=15
+bitmap 247,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 244,277 14x15 white
+text_box 245,272 14x25 "5" font=small align=left lines=1 flags=0
+fill_round 273,274 30x37 white radius=3 corners=15
+stroke 273,274 30x37 black width=2 radius=3 corners=15
+bitmap 279,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 276,277 14x15 white
+text_box 277,272 14x25 "5" font=small align=left lines=1 flags=0
+fill_round 305,274 30x37 white radius=3 corners=15
+stroke 305,274 30x37 black width=2 radius=3 corners=15
+bitmap 311,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill_round 337,274 30x37 white radius=3 corners=15
+stroke 337,274 30x37 black width=2 radius=3 corners=15
+bitmap 343,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill_round 369,274 30x37 white radius=3 corners=15
+stroke 369,274 30x37 black width=2 radius=3 corners=15
+bitmap 375,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill_round 401,274 30x37 white radius=3 corners=15
+stroke 401,274 30x37 black width=2 radius=3 corners=15
+bitmap 407,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 404,277 14x15 white
+text_box 405,272 14x25 "E" font=small align=left lines=1 flags=0
+fill_round 433,274 30x37 white radius=3 corners=15
+stroke 433,274 30x37 black width=2 radius=3 corners=15
+bitmap 439,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 436,277 14x15 white
+text_box 437,272 14x25 "E" font=small align=left lines=1 flags=0
+stroke 19,469 442x59 white width=2 radius=0 corners=0
+stroke 16,466 448x65 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 346,23 118x40 "WALL 83" font=body align=right lines=1 flags=2
+text_box 86,12 198x51 "MAHJONG" font=title align=left lines=1 flags=3
+text_box 22,122 167x27 "RIGHT S  +0" font=small align=left lines=1 flags=0
+text_box 22,197 167x27 "ACROSS W  +0" font=small align=left lines=1 flags=0
+text_box 22,272 167x27 "LEFT N  +0" font=small align=left lines=1 flags=0
+fill_round 16,383 179x30 black radius=6 corners=15
+text_box 22,387 103x25 "YOU E  +0" font=small align=left lines=1 flags=2
+text_box 16,476 448x26 "YOU DREW 7 DOTS" font=small align=centre lines=1 flags=0
+text_box 16,500 448x25 "PICK A TILE TO DISCARD" font=small align=centre lines=1 flags=0
+fill_round 19,533 58x72 black radius=6 corners=15
+fill_round 16,530 58x72 white radius=6 corners=15
+stroke 16,530 58x72 black width=2 radius=6 corners=15
+bitmap 26,540 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 19,533 14x15 white
+text_box 20,528 14x25 "1" font=small align=left lines=1 flags=0
+fill_round 81,533 58x72 black radius=6 corners=15
+fill_round 78,530 58x72 white radius=6 corners=15
+stroke 78,530 58x72 black width=2 radius=6 corners=15
+bitmap 88,540 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 81,533 14x15 white
+text_box 82,528 14x25 "3" font=small align=left lines=1 flags=0
+fill_round 143,533 58x72 black radius=6 corners=15
+fill_round 140,530 58x72 white radius=6 corners=15
+stroke 140,530 58x72 black width=2 radius=6 corners=15
+bitmap 150,540 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 143,533 14x15 white
+text_box 144,528 14x25 "4" font=small align=left lines=1 flags=0
+fill_round 205,533 58x72 black radius=6 corners=15
+fill_round 202,530 58x72 white radius=6 corners=15
+stroke 202,530 58x72 black width=2 radius=6 corners=15
+bitmap 212,540 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 205,533 14x15 white
+text_box 206,528 14x25 "7" font=small align=left lines=1 flags=0
+fill_round 267,533 58x72 black radius=6 corners=15
+fill_round 264,530 58x72 white radius=6 corners=15
+stroke 264,530 58x72 black width=2 radius=6 corners=15
+bitmap 274,540 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 267,533 14x15 white
+text_box 268,528 14x25 "1" font=small align=left lines=1 flags=0
+fill_round 329,533 58x72 black radius=6 corners=15
+fill_round 326,530 58x72 white radius=6 corners=15
+stroke 326,530 58x72 black width=2 radius=6 corners=15
+bitmap 336,540 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 329,533 14x15 white
+text_box 330,528 14x25 "4" font=small align=left lines=1 flags=0
+fill_round 391,533 58x72 black radius=6 corners=15
+fill_round 388,530 58x72 white radius=6 corners=15
+stroke 388,530 58x72 black width=2 radius=6 corners=15
+bitmap 398,540 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 391,533 14x15 white
+text_box 392,528 14x25 "5" font=small align=left lines=1 flags=0
+fill_round 19,611 58x72 black radius=6 corners=15
+fill_round 16,608 58x72 white radius=6 corners=15
+stroke 16,608 58x72 black width=2 radius=6 corners=15
+bitmap 26,618 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 19,611 14x15 white
+text_box 20,606 14x25 "6" font=small align=left lines=1 flags=0
+fill_round 81,611 58x72 black radius=6 corners=15
+fill_round 78,608 58x72 white radius=6 corners=15
+stroke 78,608 58x72 black width=2 radius=6 corners=15
+bitmap 88,618 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 81,611 14x15 white
+text_box 82,606 14x25 "8" font=small align=left lines=1 flags=0
+fill_round 143,611 58x72 black radius=6 corners=15
+fill_round 140,608 58x72 white radius=6 corners=15
+stroke 140,608 58x72 black width=2 radius=6 corners=15
+bitmap 150,618 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 143,611 14x15 white
+text_box 144,606 14x25 "8" font=small align=left lines=1 flags=0
+fill_round 205,611 58x72 black radius=6 corners=15
+fill_round 202,608 58x72 white radius=6 corners=15
+stroke 202,608 58x72 black width=2 radius=6 corners=15
+bitmap 212,618 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 205,611 22x15 white
+text_box 206,606 22x25 "W" font=small align=left lines=1 flags=0
+fill_round 267,611 58x72 black radius=6 corners=15
+fill_round 264,608 58x72 white radius=6 corners=15
+stroke 264,608 58x72 black width=2 radius=6 corners=15
+bitmap 274,618 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill_round 329,611 58x72 black radius=6 corners=15
+fill_round 326,608 58x72 white radius=6 corners=15
+stroke 326,608 58x72 black width=2 radius=6 corners=15
+stroke 336,623 38x31 black width=2 radius=0 corners=15
+stroke 340,627 30x23 black width=2 radius=0 corners=15
+fill_round 401,611 58x72 black radius=6 corners=15
+fill_round 398,608 58x72 white radius=6 corners=15
+stroke 398,608 58x72 black width=2 radius=6 corners=15
+bitmap 408,618 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 401,611 14x15 white
+text_box 402,606 14x25 "7" font=small align=left lines=1 flags=0
+stroke 19,533 442x144 white width=2 radius=0 corners=0
+stroke 16,530 448x150 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 346,23 118x40 "WALL 83" font=body align=right lines=1 flags=2
+text_box 86,12 198x51 "MAHJONG" font=title align=left lines=1 flags=3
+text_box 22,122 167x27 "RIGHT S  +0" font=small align=left lines=1 flags=0
+text_box 22,197 167x27 "ACROSS W  +0" font=small align=left lines=1 flags=0
+text_box 22,272 167x27 "LEFT N  +0" font=small align=left lines=1 flags=0
+fill_round 16,383 179x30 black radius=6 corners=15
+text_box 22,387 103x25 "YOU E  +0" font=small align=left lines=1 flags=2
+text_box 16,476 448x26 "YOU DREW 7 DOTS" font=small align=centre lines=1 flags=0
+text_box 16,500 448x25 "PICK A TILE TO DISCARD" font=small align=centre lines=1 flags=0
+fill_round 19,533 58x72 black radius=6 corners=15
+fill_round 16,530 58x72 white radius=6 corners=15
+stroke 16,530 58x72 black width=2 radius=6 corners=15
+bitmap 26,540 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 19,533 14x15 white
+text_box 20,528 14x25 "1" font=small align=left lines=1 flags=0
+fill_round 81,533 58x72 black radius=6 corners=15
+fill_round 78,530 58x72 white radius=6 corners=15
+stroke 78,530 58x72 black width=2 radius=6 corners=15
+bitmap 88,540 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 81,533 14x15 white
+text_box 82,528 14x25 "3" font=small align=left lines=1 flags=0
+fill_round 143,533 58x72 black radius=6 corners=15
+fill_round 140,530 58x72 white radius=6 corners=15
+stroke 140,530 58x72 black width=2 radius=6 corners=15
+bitmap 150,540 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 143,533 14x15 white
+text_box 144,528 14x25 "4" font=small align=left lines=1 flags=0
+fill_round 205,533 58x72 black radius=6 corners=15
+fill_round 202,530 58x72 white radius=6 corners=15
+stroke 202,530 58x72 black width=2 radius=6 corners=15
+bitmap 212,540 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 205,533 14x15 white
+text_box 206,528 14x25 "7" font=small align=left lines=1 flags=0
+fill_round 267,533 58x72 black radius=6 corners=15
+fill_round 264,530 58x72 white radius=6 corners=15
+stroke 264,530 58x72 black width=2 radius=6 corners=15
+bitmap 274,540 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 267,533 14x15 white
+text_box 268,528 14x25 "1" font=small align=left lines=1 flags=0
+fill_round 329,533 58x72 black radius=6 corners=15
+fill_round 326,530 58x72 white radius=6 corners=15
+stroke 326,530 58x72 black width=2 radius=6 corners=15
+bitmap 336,540 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 329,533 14x15 white
+text_box 330,528 14x25 "4" font=small align=left lines=1 flags=0
+fill_round 391,533 58x72 black radius=6 corners=15
+fill_round 388,530 58x72 white radius=6 corners=15
+stroke 388,530 58x72 black width=2 radius=6 corners=15
+bitmap 398,540 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 391,533 14x15 white
+text_box 392,528 14x25 "5" font=small align=left lines=1 flags=0
+fill_round 19,611 58x72 black radius=6 corners=15
+fill_round 16,608 58x72 white radius=6 corners=15
+stroke 16,608 58x72 black width=2 radius=6 corners=15
+bitmap 26,618 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 19,611 14x15 white
+text_box 20,606 14x25 "6" font=small align=left lines=1 flags=0
+fill_round 81,611 58x72 black radius=6 corners=15
+fill_round 78,608 58x72 white radius=6 corners=15
+stroke 78,608 58x72 black width=2 radius=6 corners=15
+bitmap 88,618 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 81,611 14x15 white
+text_box 82,606 14x25 "8" font=small align=left lines=1 flags=0
+fill_round 143,611 58x72 black radius=6 corners=15
+fill_round 140,608 58x72 white radius=6 corners=15
+stroke 140,608 58x72 black width=2 radius=6 corners=15
+bitmap 150,618 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 143,611 14x15 white
+text_box 144,606 14x25 "8" font=small align=left lines=1 flags=0
+fill_round 205,611 58x72 black radius=6 corners=15
+fill_round 202,608 58x72 white radius=6 corners=15
+stroke 202,608 58x72 black width=2 radius=6 corners=15
+bitmap 212,618 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 205,611 22x15 white
+text_box 206,606 22x25 "W" font=small align=left lines=1 flags=0
+fill_round 267,611 58x72 black radius=6 corners=15
+fill_round 264,608 58x72 white radius=6 corners=15
+stroke 264,608 58x72 black width=2 radius=6 corners=15
+bitmap 274,618 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill_round 329,611 58x72 black radius=6 corners=15
+fill_round 326,608 58x72 white radius=6 corners=15
+stroke 326,608 58x72 black width=2 radius=6 corners=15
+stroke 336,623 38x31 black width=2 radius=0 corners=15
+stroke 340,627 30x23 black width=2 radius=0 corners=15
+fill_round 401,611 58x72 black radius=6 corners=15
+fill_round 398,608 58x72 white radius=6 corners=15
+stroke 398,608 58x72 black width=2 radius=6 corners=15
+bitmap 408,618 38x52 38x52 format=1 mode=0 color=black rotation=0
+fill 401,611 14x15 white
+text_box 402,606 14x25 "7" font=small align=left lines=1 flags=0
+stroke 19,533 442x144 white width=2 radius=0 corners=0
+stroke 16,530 448x150 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 198x51 "MAHJONG" font=title align=left lines=1 flags=3
+fill 16,466 448x65 black
+text_box 28,466 157x40 "CONTINUE" font=body align=left lines=1 flags=2
+text_box 28,506 167x25 "HAND 1, YOU +0" font=small align=left lines=1 flags=2
+fill 16,535 448x65 white
+stroke 16,535 448x65 black width=1 radius=0 corners=15
+text_box 28,535 424x40 "NEW MATCH" font=body align=left lines=1 flags=0
+text_box 28,575 424x25 "SCORES BACK TO ZERO" font=small align=left lines=1 flags=0
+fill 16,604 448x62 white
+stroke 16,604 448x62 black width=1 radius=0 corners=15
+text_box 362,604 90x62 "NORMAL" font=small align=right lines=1 flags=0
+text_box 28,604 324x62 "LEVEL" font=body align=left lines=1 flags=0
+fill 16,670 448x62 white
+stroke 16,670 448x62 black width=1 radius=0 corners=15
+text_box 28,670 424x62 "HOW TO PLAY" font=body align=left lines=1 flags=0
+fill_round 17,274 30x37 white radius=3 corners=15
+stroke 17,274 30x37 black width=2 radius=3 corners=15
+bitmap 23,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 20,277 14x15 white
+text_box 21,272 14x25 "1" font=small align=left lines=1 flags=0
+fill_round 49,274 30x37 white radius=3 corners=15
+stroke 49,274 30x37 black width=2 radius=3 corners=15
+bitmap 55,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 52,277 14x15 white
+text_box 53,272 14x25 "2" font=small align=left lines=1 flags=0
+fill_round 81,274 30x37 white radius=3 corners=15
+stroke 81,274 30x37 black width=2 radius=3 corners=15
+bitmap 87,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 84,277 14x15 white
+text_box 85,272 14x25 "3" font=small align=left lines=1 flags=0
+fill_round 113,274 30x37 white radius=3 corners=15
+stroke 113,274 30x37 black width=2 radius=3 corners=15
+bitmap 119,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 116,277 14x15 white
+text_box 117,272 14x25 "5" font=small align=left lines=1 flags=0
+fill_round 145,274 30x37 white radius=3 corners=15
+stroke 145,274 30x37 black width=2 radius=3 corners=15
+bitmap 151,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 148,277 14x15 white
+text_box 149,272 14x25 "6" font=small align=left lines=1 flags=0
+fill_round 177,274 30x37 white radius=3 corners=15
+stroke 177,274 30x37 black width=2 radius=3 corners=15
+bitmap 183,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 180,277 14x15 white
+text_box 181,272 14x25 "7" font=small align=left lines=1 flags=0
+fill_round 209,274 30x37 white radius=3 corners=15
+stroke 209,274 30x37 black width=2 radius=3 corners=15
+bitmap 215,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 212,277 14x15 white
+text_box 213,272 14x25 "5" font=small align=left lines=1 flags=0
+fill_round 241,274 30x37 white radius=3 corners=15
+stroke 241,274 30x37 black width=2 radius=3 corners=15
+bitmap 247,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 244,277 14x15 white
+text_box 245,272 14x25 "5" font=small align=left lines=1 flags=0
+fill_round 273,274 30x37 white radius=3 corners=15
+stroke 273,274 30x37 black width=2 radius=3 corners=15
+bitmap 279,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 276,277 14x15 white
+text_box 277,272 14x25 "5" font=small align=left lines=1 flags=0
+fill_round 305,274 30x37 white radius=3 corners=15
+stroke 305,274 30x37 black width=2 radius=3 corners=15
+bitmap 311,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill_round 337,274 30x37 white radius=3 corners=15
+stroke 337,274 30x37 black width=2 radius=3 corners=15
+bitmap 343,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill_round 369,274 30x37 white radius=3 corners=15
+stroke 369,274 30x37 black width=2 radius=3 corners=15
+bitmap 375,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill_round 401,274 30x37 white radius=3 corners=15
+stroke 401,274 30x37 black width=2 radius=3 corners=15
+bitmap 407,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 404,277 14x15 white
+text_box 405,272 14x25 "E" font=small align=left lines=1 flags=0
+fill_round 433,274 30x37 white radius=3 corners=15
+stroke 433,274 30x37 black width=2 radius=3 corners=15
+bitmap 439,280 18x25 14x19 format=1 mode=0 color=black rotation=0
+fill 436,277 14x15 white
+text_box 437,272 14x25 "E" font=small align=left lines=1 flags=0
+stroke 19,607 442x56 white width=2 radius=0 corners=0
+stroke 16,604 448x62 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh

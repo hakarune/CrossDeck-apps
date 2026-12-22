@@ -1,0 +1,154 @@
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 291x51 "THE INTERCEPT" font=title align=left lines=1 flags=3
+fill 16,534 448x62 black
+text_box 28,545 97x40 "BEGIN" font=body align=left lines=1 flags=2
+fill 16,600 448x62 white
+stroke 16,600 448x62 black width=1 radius=0 corners=15
+text_box 28,600 424x62 "START OVER" font=body align=left lines=1 flags=0
+fill 16,666 448x62 white
+stroke 16,666 448x62 black width=1 radius=0 corners=15
+text_box 28,666 424x62 "ABOUT" font=body align=left lines=1 flags=0
+text_box 16,131 448x200 "BLETCHLEY PARK, 1942. A PART IS MISSING FROM THE BOMBE, AND YOU ARE THE ONE THEY ARE WAITING TO QUESTION. AN INTERACTIVE STORY BY INKLE." font=body align=centre lines=6 flags=0
+stroke 19,537 442x56 white width=2 radius=0 corners=0
+stroke 16,534 448x62 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 138x51 "HUT 14" font=title align=left lines=1 flags=3
+fill 16,680 448x64 black
+text_box 20,682 440x60 "Search your coat" font=small align=centre lines=2 flags=2
+fill 16,604 448x64 black
+text_box 20,606 440x60 "Wait for the interviewer" font=small align=centre lines=2 flags=2
+fill 16,528 448x64 black
+text_box 20,530 440x60 "Think through the accusation" font=small align=centre lines=2 flags=2
+text_box 16,119 448x397 "Bletchley Park, 1942. They are keeping you waiting behind a locked door. A component from the calculating machine has vanished. The morning intercept rustles in your coat pocket. Outside, footsteps stop." font=body align=left lines=9 flags=0
+stroke 19,531 442x58 white width=2 radius=0 corners=0
+stroke 16,528 448x64 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 335x51 "THE ACCUSATION" font=title align=left lines=1 flags=3
+fill 16,680 448x64 black
+text_box 20,682 440x60 "Hear what they know" font=small align=centre lines=2 flags=2
+fill 16,604 448x64 black
+text_box 20,606 440x60 "Choose a strategy" font=small align=centre lines=2 flags=2
+text_box 16,119 448x473 "They suspect treason. You solve figures, crosswords and chess positions for a living. This room is another problem: contradict yourself, and your credibility may be the first casualty." font=body align=left lines=11 flags=0
+stroke 19,607 442x58 white width=2 radius=0 corners=0
+stroke 16,604 448x64 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 331x51 "A WINNING PLAY" font=title align=left lines=1 flags=3
+fill 16,680 448x64 black
+text_box 20,682 440x60 "Examine the window" font=small align=centre lines=2 flags=2
+fill 16,604 448x64 black
+text_box 20,606 440x60 "Invent an alibi" font=small align=centre lines=2 flags=2
+fill 16,528 448x64 black
+text_box 20,530 440x60 "Cooperate" font=small align=centre lines=2 flags=2
+text_box 16,119 448x397 "Cooperation could preserve your credibility. A convincing lie could buy time. Escape would trade a locked room for the guards outside. None of these moves can be taken back." font=body align=left lines=9 flags=0
+stroke 19,607 442x58 white width=2 radius=0 corners=0
+stroke 16,604 448x64 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 331x51 "A WINNING PLAY" font=title align=left lines=1 flags=3
+fill 16,680 448x64 black
+text_box 20,682 440x60 "Examine the window" font=small align=centre lines=2 flags=2
+fill 16,604 448x64 black
+text_box 20,606 440x60 "Invent an alibi" font=small align=centre lines=2 flags=2
+fill 16,528 448x64 black
+text_box 20,530 440x60 "Cooperate" font=small align=centre lines=2 flags=2
+text_box 16,119 448x397 "Cooperation could preserve your credibility. A convincing lie could buy time. Escape would trade a locked room for the guards outside. None of these moves can be taken back." font=body align=left lines=9 flags=0
+stroke 19,683 442x58 white width=2 radius=0 corners=0
+stroke 16,680 448x64 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 264x51 "THE WINDOW" font=title align=left lines=1 flags=3
+fill 16,680 448x64 black
+text_box 20,682 440x60 "Return to the interview" font=small align=centre lines=2 flags=2
+fill 16,604 448x64 black
+text_box 20,606 440x60 "Study the path outside" font=small align=centre lines=2 flags=2
+fill 16,528 448x64 black
+text_box 20,530 440x60 "Break the glass" font=small align=centre lines=2 flags=2
+text_box 16,119 448x397 "The window is high and the glass is thick. Beyond it, the path leads past another hut. Breaking it would be loud; waiting here has its own dangers." font=body align=left lines=9 flags=0
+stroke 19,683 442x58 white width=2 radius=0 corners=0
+stroke 16,680 448x64 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 350x51 "THE MISSING REEL" font=title align=left lines=1 flags=3
+fill 16,680 448x64 black
+text_box 20,682 440x60 "Accuse Hooper" font=small align=centre lines=2 flags=2
+fill 16,604 448x64 black
+text_box 20,606 440x60 "Explain the blackmail" font=small align=centre lines=2 flags=2
+text_box 16,119 448x473 "Harris wants a direct answer. Did you take the component? You can tell him what is in your coat, explain the pressure Hooper applied, or try to point the accusation elsewhere." font=body align=left lines=11 flags=0
+stroke 19,683 442x58 white width=2 radius=0 corners=0
+stroke 16,680 448x64 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 291x51 "THE INTERCEPT" font=title align=left lines=1 flags=3
+fill 16,534 448x65 black
+text_box 28,534 157x40 "CONTINUE" font=body align=left lines=1 flags=2
+text_box 28,574 191x25 "THE MISSING REEL" font=small align=left lines=1 flags=2
+fill 16,603 448x62 white
+stroke 16,603 448x62 black width=1 radius=0 corners=15
+text_box 28,603 424x62 "START OVER" font=body align=left lines=1 flags=0
+fill 16,669 448x62 white
+stroke 16,669 448x62 black width=1 radius=0 corners=15
+text_box 28,669 424x62 "ABOUT" font=body align=left lines=1 flags=0
+text_box 16,131 448x200 "BLETCHLEY PARK, 1942. A PART IS MISSING FROM THE BOMBE, AND YOU ARE THE ONE THEY ARE WAITING TO QUESTION. AN INTERACTIVE STORY BY INKLE." font=body align=centre lines=6 flags=0
+stroke 19,672 442x56 white width=2 radius=0 corners=0
+stroke 16,669 448x62 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+exit 0

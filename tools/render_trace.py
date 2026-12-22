@@ -90,7 +90,7 @@ def draw(screen, size, buttons=False):
             d.line([n[0], n[1], n[2], n[3]], fill=0, width=n[4] if len(n) > 4 else 1)
         elif word == "triangle":
             n = list(map(int, re.findall(NUM, line)[:6]))
-            d.polygon([(n[0], n[1]), (n[2], n[3]), (n[4], n[5])], fill=0)
+            d.polygon([(n[0], n[1]), (n[2], n[3]), (n[4], n[5])], fill=COLORS.get(line.split()[-1], 0))
         elif word == "bitmap" and m:
             x, y, w, h = map(int, m.groups())
             for k in range(0, w + h, 6):

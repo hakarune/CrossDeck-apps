@@ -1,0 +1,857 @@
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 403,23 61x40 "0/64" font=body align=right lines=1 flags=2
+text_box 86,12 306x51 "DUNGEON GRID" font=title align=left lines=1 flags=3
+bitmap 16,637 32x32 36x36 format=0 mode=1 color=black rotation=0
+fill_round 328,626 136x54 white radius=20 corners=15
+stroke 328,626 136x54 black width=1 radius=20 corners=15
+text_box 332,628 128x50 "TUTORIAL" font=small align=centre lines=1 flags=0
+text_box 60,626 256x54 "FOUNDRY OF EMPTY BARRELS" font=small align=left lines=2 flags=0
+text_box 16,95 448x25 "PICK A DUNGEON, THEN PLAY" font=small align=centre lines=1 flags=0
+stroke 49,165 47x47 black width=1 radius=0 corners=15
+bitmap 56,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+fill 44,160 12x4 black
+fill 44,160 4x12 black
+fill 89,160 12x4 black
+fill 97,160 4x12 black
+fill 44,213 12x4 black
+fill 44,205 4x12 black
+fill 89,213 12x4 black
+fill 97,205 4x12 black
+stroke 101,165 47x47 black width=1 radius=0 corners=15
+bitmap 108,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,165 47x47 black width=1 radius=0 corners=15
+bitmap 160,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,165 47x47 black width=1 radius=0 corners=15
+bitmap 212,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,165 47x47 black width=1 radius=0 corners=15
+bitmap 264,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,165 47x47 black width=1 radius=0 corners=15
+bitmap 316,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,165 47x47 black width=1 radius=0 corners=15
+bitmap 368,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,165 47x47 black width=1 radius=0 corners=15
+bitmap 420,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,167 24x42 "1" font=body align=centre lines=1 flags=0
+stroke 49,217 47x47 black width=1 radius=0 corners=15
+bitmap 56,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,217 47x47 black width=1 radius=0 corners=15
+bitmap 108,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,217 47x47 black width=1 radius=0 corners=15
+bitmap 160,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,217 47x47 black width=1 radius=0 corners=15
+bitmap 212,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,217 47x47 black width=1 radius=0 corners=15
+bitmap 264,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,217 47x47 black width=1 radius=0 corners=15
+bitmap 316,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,217 47x47 black width=1 radius=0 corners=15
+bitmap 368,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,217 47x47 black width=1 radius=0 corners=15
+bitmap 420,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,219 24x42 "2" font=body align=centre lines=1 flags=0
+stroke 49,269 47x47 black width=1 radius=0 corners=15
+bitmap 56,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,269 47x47 black width=1 radius=0 corners=15
+bitmap 108,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,269 47x47 black width=1 radius=0 corners=15
+bitmap 160,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,269 47x47 black width=1 radius=0 corners=15
+bitmap 212,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,269 47x47 black width=1 radius=0 corners=15
+bitmap 264,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,269 47x47 black width=1 radius=0 corners=15
+bitmap 316,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,269 47x47 black width=1 radius=0 corners=15
+bitmap 368,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,269 47x47 black width=1 radius=0 corners=15
+bitmap 420,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,271 24x42 "3" font=body align=centre lines=1 flags=0
+stroke 49,321 47x47 black width=1 radius=0 corners=15
+bitmap 56,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,321 47x47 black width=1 radius=0 corners=15
+bitmap 108,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,321 47x47 black width=1 radius=0 corners=15
+bitmap 160,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,321 47x47 black width=1 radius=0 corners=15
+bitmap 212,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,321 47x47 black width=1 radius=0 corners=15
+bitmap 264,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,321 47x47 black width=1 radius=0 corners=15
+bitmap 316,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,321 47x47 black width=1 radius=0 corners=15
+bitmap 368,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,321 47x47 black width=1 radius=0 corners=15
+bitmap 420,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,323 24x42 "4" font=body align=centre lines=1 flags=0
+stroke 49,373 47x47 black width=1 radius=0 corners=15
+bitmap 56,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,373 47x47 black width=1 radius=0 corners=15
+bitmap 108,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,373 47x47 black width=1 radius=0 corners=15
+bitmap 160,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,373 47x47 black width=1 radius=0 corners=15
+bitmap 212,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,373 47x47 black width=1 radius=0 corners=15
+bitmap 264,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,373 47x47 black width=1 radius=0 corners=15
+bitmap 316,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,373 47x47 black width=1 radius=0 corners=15
+bitmap 368,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,373 47x47 black width=1 radius=0 corners=15
+bitmap 420,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,375 24x42 "5" font=body align=centre lines=1 flags=0
+stroke 49,425 47x47 black width=1 radius=0 corners=15
+bitmap 56,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,425 47x47 black width=1 radius=0 corners=15
+bitmap 108,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,425 47x47 black width=1 radius=0 corners=15
+bitmap 160,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,425 47x47 black width=1 radius=0 corners=15
+bitmap 212,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,425 47x47 black width=1 radius=0 corners=15
+bitmap 264,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,425 47x47 black width=1 radius=0 corners=15
+bitmap 316,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,425 47x47 black width=1 radius=0 corners=15
+bitmap 368,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,425 47x47 black width=1 radius=0 corners=15
+bitmap 420,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,427 24x42 "6" font=body align=centre lines=1 flags=0
+stroke 49,477 47x47 black width=1 radius=0 corners=15
+bitmap 56,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,477 47x47 black width=1 radius=0 corners=15
+bitmap 108,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,477 47x47 black width=1 radius=0 corners=15
+bitmap 160,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,477 47x47 black width=1 radius=0 corners=15
+bitmap 212,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,477 47x47 black width=1 radius=0 corners=15
+bitmap 264,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,477 47x47 black width=1 radius=0 corners=15
+bitmap 316,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,477 47x47 black width=1 radius=0 corners=15
+bitmap 368,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,477 47x47 black width=1 radius=0 corners=15
+bitmap 420,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,479 24x42 "7" font=body align=centre lines=1 flags=0
+stroke 49,529 47x47 black width=1 radius=0 corners=15
+bitmap 56,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,529 47x47 black width=1 radius=0 corners=15
+bitmap 108,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,529 47x47 black width=1 radius=0 corners=15
+bitmap 160,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,529 47x47 black width=1 radius=0 corners=15
+bitmap 212,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,529 47x47 black width=1 radius=0 corners=15
+bitmap 264,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,529 47x47 black width=1 radius=0 corners=15
+bitmap 316,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,529 47x47 black width=1 radius=0 corners=15
+bitmap 368,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,529 47x47 black width=1 radius=0 corners=15
+bitmap 420,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,531 24x42 "8" font=body align=centre lines=1 flags=0
+fill_round 16,692 448x52 black radius=20 corners=15
+text_box 210,705 60x25 "PLAY" font=small align=centre lines=1 flags=2
+stroke 331,629 130x48 white width=2 radius=0 corners=0
+stroke 328,626 136x54 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 403,23 61x40 "0/64" font=body align=right lines=1 flags=2
+text_box 86,12 306x51 "DUNGEON GRID" font=title align=left lines=1 flags=3
+bitmap 16,637 32x32 36x36 format=0 mode=1 color=black rotation=0
+fill_round 328,626 136x54 white radius=20 corners=15
+stroke 328,626 136x54 black width=1 radius=20 corners=15
+text_box 332,628 128x50 "TUTORIAL" font=small align=centre lines=1 flags=0
+text_box 60,626 256x54 "FOUNDRY OF EMPTY BARRELS" font=small align=left lines=2 flags=0
+text_box 16,95 448x25 "PICK A DUNGEON, THEN PLAY" font=small align=centre lines=1 flags=0
+stroke 49,165 47x47 black width=1 radius=0 corners=15
+bitmap 56,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+fill 44,160 12x4 black
+fill 44,160 4x12 black
+fill 89,160 12x4 black
+fill 97,160 4x12 black
+fill 44,213 12x4 black
+fill 44,205 4x12 black
+fill 89,213 12x4 black
+fill 97,205 4x12 black
+stroke 101,165 47x47 black width=1 radius=0 corners=15
+bitmap 108,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,165 47x47 black width=1 radius=0 corners=15
+bitmap 160,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,165 47x47 black width=1 radius=0 corners=15
+bitmap 212,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,165 47x47 black width=1 radius=0 corners=15
+bitmap 264,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,165 47x47 black width=1 radius=0 corners=15
+bitmap 316,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,165 47x47 black width=1 radius=0 corners=15
+bitmap 368,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,165 47x47 black width=1 radius=0 corners=15
+bitmap 420,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,167 24x42 "1" font=body align=centre lines=1 flags=0
+stroke 49,217 47x47 black width=1 radius=0 corners=15
+bitmap 56,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,217 47x47 black width=1 radius=0 corners=15
+bitmap 108,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,217 47x47 black width=1 radius=0 corners=15
+bitmap 160,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,217 47x47 black width=1 radius=0 corners=15
+bitmap 212,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,217 47x47 black width=1 radius=0 corners=15
+bitmap 264,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,217 47x47 black width=1 radius=0 corners=15
+bitmap 316,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,217 47x47 black width=1 radius=0 corners=15
+bitmap 368,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,217 47x47 black width=1 radius=0 corners=15
+bitmap 420,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,219 24x42 "2" font=body align=centre lines=1 flags=0
+stroke 49,269 47x47 black width=1 radius=0 corners=15
+bitmap 56,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,269 47x47 black width=1 radius=0 corners=15
+bitmap 108,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,269 47x47 black width=1 radius=0 corners=15
+bitmap 160,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,269 47x47 black width=1 radius=0 corners=15
+bitmap 212,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,269 47x47 black width=1 radius=0 corners=15
+bitmap 264,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,269 47x47 black width=1 radius=0 corners=15
+bitmap 316,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,269 47x47 black width=1 radius=0 corners=15
+bitmap 368,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,269 47x47 black width=1 radius=0 corners=15
+bitmap 420,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,271 24x42 "3" font=body align=centre lines=1 flags=0
+stroke 49,321 47x47 black width=1 radius=0 corners=15
+bitmap 56,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,321 47x47 black width=1 radius=0 corners=15
+bitmap 108,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,321 47x47 black width=1 radius=0 corners=15
+bitmap 160,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,321 47x47 black width=1 radius=0 corners=15
+bitmap 212,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,321 47x47 black width=1 radius=0 corners=15
+bitmap 264,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,321 47x47 black width=1 radius=0 corners=15
+bitmap 316,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,321 47x47 black width=1 radius=0 corners=15
+bitmap 368,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,321 47x47 black width=1 radius=0 corners=15
+bitmap 420,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,323 24x42 "4" font=body align=centre lines=1 flags=0
+stroke 49,373 47x47 black width=1 radius=0 corners=15
+bitmap 56,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,373 47x47 black width=1 radius=0 corners=15
+bitmap 108,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,373 47x47 black width=1 radius=0 corners=15
+bitmap 160,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,373 47x47 black width=1 radius=0 corners=15
+bitmap 212,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,373 47x47 black width=1 radius=0 corners=15
+bitmap 264,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,373 47x47 black width=1 radius=0 corners=15
+bitmap 316,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,373 47x47 black width=1 radius=0 corners=15
+bitmap 368,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,373 47x47 black width=1 radius=0 corners=15
+bitmap 420,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,375 24x42 "5" font=body align=centre lines=1 flags=0
+stroke 49,425 47x47 black width=1 radius=0 corners=15
+bitmap 56,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,425 47x47 black width=1 radius=0 corners=15
+bitmap 108,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,425 47x47 black width=1 radius=0 corners=15
+bitmap 160,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,425 47x47 black width=1 radius=0 corners=15
+bitmap 212,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,425 47x47 black width=1 radius=0 corners=15
+bitmap 264,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,425 47x47 black width=1 radius=0 corners=15
+bitmap 316,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,425 47x47 black width=1 radius=0 corners=15
+bitmap 368,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,425 47x47 black width=1 radius=0 corners=15
+bitmap 420,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,427 24x42 "6" font=body align=centre lines=1 flags=0
+stroke 49,477 47x47 black width=1 radius=0 corners=15
+bitmap 56,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,477 47x47 black width=1 radius=0 corners=15
+bitmap 108,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,477 47x47 black width=1 radius=0 corners=15
+bitmap 160,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,477 47x47 black width=1 radius=0 corners=15
+bitmap 212,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,477 47x47 black width=1 radius=0 corners=15
+bitmap 264,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,477 47x47 black width=1 radius=0 corners=15
+bitmap 316,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,477 47x47 black width=1 radius=0 corners=15
+bitmap 368,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,477 47x47 black width=1 radius=0 corners=15
+bitmap 420,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,479 24x42 "7" font=body align=centre lines=1 flags=0
+stroke 49,529 47x47 black width=1 radius=0 corners=15
+bitmap 56,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,529 47x47 black width=1 radius=0 corners=15
+bitmap 108,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,529 47x47 black width=1 radius=0 corners=15
+bitmap 160,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,529 47x47 black width=1 radius=0 corners=15
+bitmap 212,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,529 47x47 black width=1 radius=0 corners=15
+bitmap 264,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,529 47x47 black width=1 radius=0 corners=15
+bitmap 316,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,529 47x47 black width=1 radius=0 corners=15
+bitmap 368,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,529 47x47 black width=1 radius=0 corners=15
+bitmap 420,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,531 24x42 "8" font=body align=centre lines=1 flags=0
+fill_round 16,692 448x52 black radius=20 corners=15
+text_box 210,705 60x25 "PLAY" font=small align=centre lines=1 flags=2
+stroke 19,695 442x46 white width=2 radius=0 corners=0
+stroke 16,692 448x52 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 403,23 61x40 "0/64" font=body align=right lines=1 flags=2
+text_box 86,12 306x51 "DUNGEON GRID" font=title align=left lines=1 flags=3
+text_box 16,90 448x42 "FOUNDRY OF EMPTY BARRELS" font=body align=centre lines=1 flags=0
+text_box 65,175 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 0,240 56x63 "4" font=title align=centre lines=1 flags=0
+fill 117,184 48x46 black
+text_box 126,181 30x51 "0" font=title align=centre lines=1 flags=2
+text_box 0,288 56x63 "1" font=title align=centre lines=1 flags=0
+text_box 161,175 56x63 "5" font=title align=centre lines=1 flags=0
+text_box 0,336 56x63 "5" font=title align=centre lines=1 flags=0
+text_box 209,175 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 0,384 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 257,175 56x63 "2" font=title align=centre lines=1 flags=0
+text_box 0,432 56x63 "6" font=title align=centre lines=1 flags=0
+text_box 305,175 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 0,480 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 353,175 56x63 "6" font=title align=centre lines=1 flags=0
+text_box 0,528 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 401,175 56x63 "7" font=title align=centre lines=1 flags=0
+text_box 0,576 56x63 "3" font=title align=centre lines=1 flags=0
+stroke 60,239 402x402 black width=9 radius=0 corners=15
+fill 117,248 1x384 black
+fill 69,296 384x1 black
+fill 165,248 1x384 black
+fill 69,344 384x1 black
+fill 213,248 1x384 black
+fill 69,392 384x1 black
+fill 261,248 1x384 black
+fill 69,440 384x1 black
+fill 309,248 1x384 black
+fill 69,488 384x1 black
+fill 357,248 1x384 black
+fill 69,536 384x1 black
+fill 405,248 1x384 black
+fill 69,584 384x1 black
+bitmap 75,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 267,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 363,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 411,302 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,350 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 315,350 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 267,398 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,446 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 315,494 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,542 36x36 36x36 format=0 mode=0 color=black rotation=0
+fill_round 16,692 218x52 black radius=20 corners=15
+text_box 88,705 73x25 "CLEAR" font=small align=centre lines=1 flags=2
+fill_round 246,692 218x52 black radius=20 corners=15
+text_box 293,705 123x25 "DUNGEONS" font=small align=centre lines=1 flags=2
+stroke 216,587 42x42 white width=2 radius=0 corners=0
+stroke 213,584 48x48 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 403,23 61x40 "0/64" font=body align=right lines=1 flags=2
+text_box 86,12 306x51 "DUNGEON GRID" font=title align=left lines=1 flags=3
+text_box 16,90 448x42 "FOUNDRY OF EMPTY BARRELS" font=body align=centre lines=1 flags=0
+text_box 65,175 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 0,240 56x63 "4" font=title align=centre lines=1 flags=0
+fill 117,184 48x46 black
+text_box 126,181 30x51 "0" font=title align=centre lines=1 flags=2
+text_box 0,288 56x63 "1" font=title align=centre lines=1 flags=0
+text_box 161,175 56x63 "5" font=title align=centre lines=1 flags=0
+text_box 0,336 56x63 "5" font=title align=centre lines=1 flags=0
+text_box 209,175 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 0,384 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 257,175 56x63 "2" font=title align=centre lines=1 flags=0
+text_box 0,432 56x63 "6" font=title align=centre lines=1 flags=0
+text_box 305,175 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 0,480 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 353,175 56x63 "6" font=title align=centre lines=1 flags=0
+text_box 0,528 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 401,175 56x63 "7" font=title align=centre lines=1 flags=0
+text_box 0,576 56x63 "3" font=title align=centre lines=1 flags=0
+stroke 60,239 402x402 black width=9 radius=0 corners=15
+fill 117,248 1x384 black
+fill 69,296 384x1 black
+fill 165,248 1x384 black
+fill 69,344 384x1 black
+fill 213,248 1x384 black
+fill 69,392 384x1 black
+fill 261,248 1x384 black
+fill 69,440 384x1 black
+fill 309,248 1x384 black
+fill 69,488 384x1 black
+fill 357,248 1x384 black
+fill 69,536 384x1 black
+fill 405,248 1x384 black
+fill 69,584 384x1 black
+bitmap 75,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 267,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 363,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 411,302 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,350 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 315,350 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 267,398 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,446 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 315,494 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,542 36x36 36x36 format=0 mode=0 color=black rotation=0
+fill 213,584 48x48 black
+fill_round 16,692 218x52 black radius=20 corners=15
+text_box 88,705 73x25 "CLEAR" font=small align=centre lines=1 flags=2
+fill_round 246,692 218x52 black radius=20 corners=15
+text_box 293,705 123x25 "DUNGEONS" font=small align=centre lines=1 flags=2
+stroke 216,587 42x42 white width=2 radius=0 corners=0
+stroke 213,584 48x48 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 403,23 61x40 "0/64" font=body align=right lines=1 flags=2
+text_box 86,12 306x51 "DUNGEON GRID" font=title align=left lines=1 flags=3
+text_box 16,90 448x42 "FOUNDRY OF EMPTY BARRELS" font=body align=centre lines=1 flags=0
+text_box 65,175 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 0,240 56x63 "4" font=title align=centre lines=1 flags=0
+fill 117,184 48x46 black
+text_box 126,181 30x51 "0" font=title align=centre lines=1 flags=2
+text_box 0,288 56x63 "1" font=title align=centre lines=1 flags=0
+text_box 161,175 56x63 "5" font=title align=centre lines=1 flags=0
+text_box 0,336 56x63 "5" font=title align=centre lines=1 flags=0
+text_box 209,175 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 0,384 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 257,175 56x63 "2" font=title align=centre lines=1 flags=0
+text_box 0,432 56x63 "6" font=title align=centre lines=1 flags=0
+text_box 305,175 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 0,480 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 353,175 56x63 "6" font=title align=centre lines=1 flags=0
+text_box 0,528 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 401,175 56x63 "7" font=title align=centre lines=1 flags=0
+text_box 0,576 56x63 "3" font=title align=centre lines=1 flags=0
+stroke 60,239 402x402 black width=9 radius=0 corners=15
+fill 117,248 1x384 black
+fill 69,296 384x1 black
+fill 165,248 1x384 black
+fill 69,344 384x1 black
+fill 213,248 1x384 black
+fill 69,392 384x1 black
+fill 261,248 1x384 black
+fill 69,440 384x1 black
+fill 309,248 1x384 black
+fill 69,488 384x1 black
+fill 357,248 1x384 black
+fill 69,536 384x1 black
+fill 405,248 1x384 black
+fill 69,584 384x1 black
+bitmap 75,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 267,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 363,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 411,302 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,350 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 315,350 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 267,398 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,446 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 315,494 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,542 36x36 36x36 format=0 mode=0 color=black rotation=0
+fill 213,584 48x48 black
+fill_round 16,692 218x52 black radius=20 corners=15
+text_box 88,705 73x25 "CLEAR" font=small align=centre lines=1 flags=2
+fill_round 246,692 218x52 black radius=20 corners=15
+text_box 293,705 123x25 "DUNGEONS" font=small align=centre lines=1 flags=2
+stroke 19,695 212x46 white width=2 radius=0 corners=0
+stroke 16,692 218x52 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 403,23 61x40 "0/64" font=body align=right lines=1 flags=2
+text_box 86,12 306x51 "DUNGEON GRID" font=title align=left lines=1 flags=3
+text_box 16,90 448x42 "FOUNDRY OF EMPTY BARRELS" font=body align=centre lines=1 flags=0
+text_box 65,175 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 0,240 56x63 "4" font=title align=centre lines=1 flags=0
+fill 117,184 48x46 black
+text_box 126,181 30x51 "0" font=title align=centre lines=1 flags=2
+text_box 0,288 56x63 "1" font=title align=centre lines=1 flags=0
+text_box 161,175 56x63 "5" font=title align=centre lines=1 flags=0
+text_box 0,336 56x63 "5" font=title align=centre lines=1 flags=0
+text_box 209,175 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 0,384 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 257,175 56x63 "2" font=title align=centre lines=1 flags=0
+text_box 0,432 56x63 "6" font=title align=centre lines=1 flags=0
+text_box 305,175 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 0,480 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 353,175 56x63 "6" font=title align=centre lines=1 flags=0
+text_box 0,528 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 401,175 56x63 "7" font=title align=centre lines=1 flags=0
+text_box 0,576 56x63 "3" font=title align=centre lines=1 flags=0
+stroke 60,239 402x402 black width=9 radius=0 corners=15
+fill 117,248 1x384 black
+fill 69,296 384x1 black
+fill 165,248 1x384 black
+fill 69,344 384x1 black
+fill 213,248 1x384 black
+fill 69,392 384x1 black
+fill 261,248 1x384 black
+fill 69,440 384x1 black
+fill 309,248 1x384 black
+fill 69,488 384x1 black
+fill 357,248 1x384 black
+fill 69,536 384x1 black
+fill 405,248 1x384 black
+fill 69,584 384x1 black
+bitmap 75,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 267,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 363,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 411,302 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,350 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 315,350 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 267,398 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,446 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 315,494 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,542 36x36 36x36 format=0 mode=0 color=black rotation=0
+fill_round 16,692 218x52 black radius=20 corners=15
+text_box 88,705 73x25 "CLEAR" font=small align=centre lines=1 flags=2
+fill_round 246,692 218x52 black radius=20 corners=15
+text_box 293,705 123x25 "DUNGEONS" font=small align=centre lines=1 flags=2
+stroke 19,695 212x46 white width=2 radius=0 corners=0
+stroke 16,692 218x52 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 403,23 61x40 "0/64" font=body align=right lines=1 flags=2
+text_box 86,12 306x51 "DUNGEON GRID" font=title align=left lines=1 flags=3
+text_box 16,90 448x42 "FOUNDRY OF EMPTY BARRELS" font=body align=centre lines=1 flags=0
+text_box 65,175 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 0,240 56x63 "4" font=title align=centre lines=1 flags=0
+fill 117,184 48x46 black
+text_box 126,181 30x51 "0" font=title align=centre lines=1 flags=2
+text_box 0,288 56x63 "1" font=title align=centre lines=1 flags=0
+text_box 161,175 56x63 "5" font=title align=centre lines=1 flags=0
+text_box 0,336 56x63 "5" font=title align=centre lines=1 flags=0
+text_box 209,175 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 0,384 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 257,175 56x63 "2" font=title align=centre lines=1 flags=0
+text_box 0,432 56x63 "6" font=title align=centre lines=1 flags=0
+text_box 305,175 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 0,480 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 353,175 56x63 "6" font=title align=centre lines=1 flags=0
+text_box 0,528 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 401,175 56x63 "7" font=title align=centre lines=1 flags=0
+text_box 0,576 56x63 "3" font=title align=centre lines=1 flags=0
+stroke 60,239 402x402 black width=9 radius=0 corners=15
+fill 117,248 1x384 black
+fill 69,296 384x1 black
+fill 165,248 1x384 black
+fill 69,344 384x1 black
+fill 213,248 1x384 black
+fill 69,392 384x1 black
+fill 261,248 1x384 black
+fill 69,440 384x1 black
+fill 309,248 1x384 black
+fill 69,488 384x1 black
+fill 357,248 1x384 black
+fill 69,536 384x1 black
+fill 405,248 1x384 black
+fill 69,584 384x1 black
+bitmap 75,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 267,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 363,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 411,302 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,350 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 315,350 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 267,398 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,446 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 315,494 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,542 36x36 36x36 format=0 mode=0 color=black rotation=0
+fill_round 16,692 218x52 black radius=20 corners=15
+text_box 88,705 73x25 "CLEAR" font=small align=centre lines=1 flags=2
+fill_round 246,692 218x52 black radius=20 corners=15
+text_box 293,705 123x25 "DUNGEONS" font=small align=centre lines=1 flags=2
+stroke 19,695 212x46 white width=2 radius=0 corners=0
+stroke 16,692 218x52 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 403,23 61x40 "0/64" font=body align=right lines=1 flags=2
+text_box 86,12 306x51 "DUNGEON GRID" font=title align=left lines=1 flags=3
+text_box 16,90 448x42 "FOUNDRY OF EMPTY BARRELS" font=body align=centre lines=1 flags=0
+text_box 65,175 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 0,240 56x63 "4" font=title align=centre lines=1 flags=0
+fill 117,184 48x46 black
+text_box 126,181 30x51 "0" font=title align=centre lines=1 flags=2
+text_box 0,288 56x63 "1" font=title align=centre lines=1 flags=0
+text_box 161,175 56x63 "5" font=title align=centre lines=1 flags=0
+text_box 0,336 56x63 "5" font=title align=centre lines=1 flags=0
+text_box 209,175 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 0,384 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 257,175 56x63 "2" font=title align=centre lines=1 flags=0
+text_box 0,432 56x63 "6" font=title align=centre lines=1 flags=0
+text_box 305,175 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 0,480 56x63 "4" font=title align=centre lines=1 flags=0
+text_box 353,175 56x63 "6" font=title align=centre lines=1 flags=0
+text_box 0,528 56x63 "3" font=title align=centre lines=1 flags=0
+text_box 401,175 56x63 "7" font=title align=centre lines=1 flags=0
+text_box 0,576 56x63 "3" font=title align=centre lines=1 flags=0
+stroke 60,239 402x402 black width=9 radius=0 corners=15
+fill 117,248 1x384 black
+fill 69,296 384x1 black
+fill 165,248 1x384 black
+fill 69,344 384x1 black
+fill 213,248 1x384 black
+fill 69,392 384x1 black
+fill 261,248 1x384 black
+fill 69,440 384x1 black
+fill 309,248 1x384 black
+fill 69,488 384x1 black
+fill 357,248 1x384 black
+fill 69,536 384x1 black
+fill 405,248 1x384 black
+fill 69,584 384x1 black
+bitmap 75,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 267,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 363,254 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 411,302 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,350 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 315,350 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 267,398 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,446 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 315,494 36x36 36x36 format=0 mode=0 color=black rotation=0
+bitmap 75,542 36x36 36x36 format=0 mode=0 color=black rotation=0
+fill_round 16,692 218x52 black radius=20 corners=15
+text_box 88,705 73x25 "CLEAR" font=small align=centre lines=1 flags=2
+fill_round 246,692 218x52 black radius=20 corners=15
+text_box 293,705 123x25 "DUNGEONS" font=small align=centre lines=1 flags=2
+stroke 19,695 212x46 white width=2 radius=0 corners=0
+stroke 16,692 218x52 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 403,23 61x40 "0/64" font=body align=right lines=1 flags=2
+text_box 86,12 306x51 "DUNGEON GRID" font=title align=left lines=1 flags=3
+bitmap 16,637 32x32 36x36 format=0 mode=1 color=black rotation=0
+fill_round 328,626 136x54 white radius=20 corners=15
+stroke 328,626 136x54 black width=1 radius=20 corners=15
+text_box 332,628 128x50 "TUTORIAL" font=small align=centre lines=1 flags=0
+text_box 60,626 256x54 "FOUNDRY OF EMPTY BARRELS" font=small align=left lines=2 flags=0
+text_box 16,95 448x25 "PICK A DUNGEON, THEN PLAY" font=small align=centre lines=1 flags=0
+stroke 49,165 47x47 black width=1 radius=0 corners=15
+bitmap 56,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+fill 44,160 12x4 black
+fill 44,160 4x12 black
+fill 89,160 12x4 black
+fill 97,160 4x12 black
+fill 44,213 12x4 black
+fill 44,205 4x12 black
+fill 89,213 12x4 black
+fill 97,205 4x12 black
+stroke 101,165 47x47 black width=1 radius=0 corners=15
+bitmap 108,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,165 47x47 black width=1 radius=0 corners=15
+bitmap 160,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,165 47x47 black width=1 radius=0 corners=15
+bitmap 212,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,165 47x47 black width=1 radius=0 corners=15
+bitmap 264,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,165 47x47 black width=1 radius=0 corners=15
+bitmap 316,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,165 47x47 black width=1 radius=0 corners=15
+bitmap 368,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,165 47x47 black width=1 radius=0 corners=15
+bitmap 420,172 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,167 24x42 "1" font=body align=centre lines=1 flags=0
+stroke 49,217 47x47 black width=1 radius=0 corners=15
+bitmap 56,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,217 47x47 black width=1 radius=0 corners=15
+bitmap 108,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,217 47x47 black width=1 radius=0 corners=15
+bitmap 160,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,217 47x47 black width=1 radius=0 corners=15
+bitmap 212,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,217 47x47 black width=1 radius=0 corners=15
+bitmap 264,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,217 47x47 black width=1 radius=0 corners=15
+bitmap 316,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,217 47x47 black width=1 radius=0 corners=15
+bitmap 368,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,217 47x47 black width=1 radius=0 corners=15
+bitmap 420,224 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,219 24x42 "2" font=body align=centre lines=1 flags=0
+stroke 49,269 47x47 black width=1 radius=0 corners=15
+bitmap 56,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,269 47x47 black width=1 radius=0 corners=15
+bitmap 108,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,269 47x47 black width=1 radius=0 corners=15
+bitmap 160,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,269 47x47 black width=1 radius=0 corners=15
+bitmap 212,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,269 47x47 black width=1 radius=0 corners=15
+bitmap 264,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,269 47x47 black width=1 radius=0 corners=15
+bitmap 316,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,269 47x47 black width=1 radius=0 corners=15
+bitmap 368,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,269 47x47 black width=1 radius=0 corners=15
+bitmap 420,276 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,271 24x42 "3" font=body align=centre lines=1 flags=0
+stroke 49,321 47x47 black width=1 radius=0 corners=15
+bitmap 56,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,321 47x47 black width=1 radius=0 corners=15
+bitmap 108,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,321 47x47 black width=1 radius=0 corners=15
+bitmap 160,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,321 47x47 black width=1 radius=0 corners=15
+bitmap 212,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,321 47x47 black width=1 radius=0 corners=15
+bitmap 264,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,321 47x47 black width=1 radius=0 corners=15
+bitmap 316,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,321 47x47 black width=1 radius=0 corners=15
+bitmap 368,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,321 47x47 black width=1 radius=0 corners=15
+bitmap 420,328 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,323 24x42 "4" font=body align=centre lines=1 flags=0
+stroke 49,373 47x47 black width=1 radius=0 corners=15
+bitmap 56,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,373 47x47 black width=1 radius=0 corners=15
+bitmap 108,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,373 47x47 black width=1 radius=0 corners=15
+bitmap 160,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,373 47x47 black width=1 radius=0 corners=15
+bitmap 212,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,373 47x47 black width=1 radius=0 corners=15
+bitmap 264,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,373 47x47 black width=1 radius=0 corners=15
+bitmap 316,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,373 47x47 black width=1 radius=0 corners=15
+bitmap 368,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,373 47x47 black width=1 radius=0 corners=15
+bitmap 420,380 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,375 24x42 "5" font=body align=centre lines=1 flags=0
+stroke 49,425 47x47 black width=1 radius=0 corners=15
+bitmap 56,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,425 47x47 black width=1 radius=0 corners=15
+bitmap 108,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,425 47x47 black width=1 radius=0 corners=15
+bitmap 160,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,425 47x47 black width=1 radius=0 corners=15
+bitmap 212,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,425 47x47 black width=1 radius=0 corners=15
+bitmap 264,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,425 47x47 black width=1 radius=0 corners=15
+bitmap 316,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,425 47x47 black width=1 radius=0 corners=15
+bitmap 368,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,425 47x47 black width=1 radius=0 corners=15
+bitmap 420,432 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,427 24x42 "6" font=body align=centre lines=1 flags=0
+stroke 49,477 47x47 black width=1 radius=0 corners=15
+bitmap 56,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,477 47x47 black width=1 radius=0 corners=15
+bitmap 108,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,477 47x47 black width=1 radius=0 corners=15
+bitmap 160,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,477 47x47 black width=1 radius=0 corners=15
+bitmap 212,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,477 47x47 black width=1 radius=0 corners=15
+bitmap 264,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,477 47x47 black width=1 radius=0 corners=15
+bitmap 316,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,477 47x47 black width=1 radius=0 corners=15
+bitmap 368,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,477 47x47 black width=1 radius=0 corners=15
+bitmap 420,484 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,479 24x42 "7" font=body align=centre lines=1 flags=0
+stroke 49,529 47x47 black width=1 radius=0 corners=15
+bitmap 56,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 101,529 47x47 black width=1 radius=0 corners=15
+bitmap 108,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 153,529 47x47 black width=1 radius=0 corners=15
+bitmap 160,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 205,529 47x47 black width=1 radius=0 corners=15
+bitmap 212,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 257,529 47x47 black width=1 radius=0 corners=15
+bitmap 264,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 309,529 47x47 black width=1 radius=0 corners=15
+bitmap 316,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 361,529 47x47 black width=1 radius=0 corners=15
+bitmap 368,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+stroke 413,529 47x47 black width=1 radius=0 corners=15
+bitmap 420,536 32x32 36x36 format=0 mode=1 color=black rotation=0
+text_box 19,531 24x42 "8" font=body align=centre lines=1 flags=0
+fill_round 16,692 448x52 black radius=20 corners=15
+text_box 210,705 60x25 "PLAY" font=small align=centre lines=1 flags=2
+stroke 19,695 442x46 white width=2 radius=0 corners=0
+stroke 16,692 448x52 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh

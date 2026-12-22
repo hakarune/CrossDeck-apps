@@ -1,0 +1,10 @@
+{
+  "title": "Mahjong Solitaire",
+  "description": "Clear the board by matching free pairs of tiles. Three layouts, undo and hints, and every deal can be won.",
+  "id": "io.github.hakarune.crossdeck.mahjongsolitaire",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "puzzle"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mahjongsolitaire",
+  "deck": {"min_runtime": "1.0"}
+}

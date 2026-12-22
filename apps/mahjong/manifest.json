@@ -1,0 +1,10 @@
+{
+  "title": "Mahjong",
+  "description": "Four-player mahjong with casual Hong Kong rules, against three device players.",
+  "id": "io.github.hakarune.crossdeck.mahjong",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "cards"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mahjong",
+  "deck": {"min_runtime": "1.0"}
+}

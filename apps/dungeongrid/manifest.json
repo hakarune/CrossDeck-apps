@@ -1,0 +1,10 @@
+{
+  "title": "Dungeon Grid",
+  "description": "Find the walls of 64 small dungeons from the numbers round the edge, the monsters and the treasure.",
+  "id": "io.github.hakarune.crossdeck.dungeongrid",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "puzzle"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/dungeongrid",
+  "deck": {"min_runtime": "1.0"}
+}

@@ -8,7 +8,8 @@ X4 and X4 Pro. The apps are ported from CrossRetro's own apps.
 ## Licence
 
 GPL-3.0-or-later. See `LICENSE`. Portions are ported from CrossRetro,
-Copyright the CrossRetro authors, also GPL-3.0-or-later.
+Copyright the CrossRetro authors, also GPL-3.0-or-later. Work by others that
+came with them is listed in `THIRD-PARTY-NOTICES.md`.
 
 ## Layout
 
@@ -18,6 +19,12 @@ Copyright the CrossRetro authors, also GPL-3.0-or-later.
   rules), and
   `screens/<name>.in` / `.out` (desktop-runner screen test trace and expected
   output).
+- `apps/<name>/ui/`: in the apps that keep CrossRetro's own screens, its
+  activity and screen code; the rules beside it are the only part the host test
+  builds. `app_mem` and `app_stack` files set an app's memory.
+- `common/retro/`: what those screens stand on: small versions of CrossRetro's
+  renderer, input, storage and Toybox helpers over the runtime SDK, and the
+  frame that moves between buttons on a reader without touch. See its README.
 - `common/`: headers shared by the C++ apps. `deckpp.h` has text, layout and
   save-file helpers; `common/kids/` has the menu, levels, how-to pages,
   pass-and-play and result screens every kids game shares, plus CrossRetro's
@@ -32,6 +39,7 @@ Copyright the CrossRetro authors, also GPL-3.0-or-later.
 - `tools/render_trace.py`: draws a screen of desktop-runner output as a PNG,
   to check a layout by eye (needs Pillow).
 - `tools/sudoku/make_bank.cpp`: makes Sudoku's puzzle bank.
+- `tools/make_dungeons.cpp`: makes Dungeon Grid's levels.
 - `tools/make_catalog.py`: builds release zips in `dist/` and refreshes the
   catalog entries with the real size and SHA-256.
 - `tests/run_screens.py`: runs every screen trace in the desktop runner, with
@@ -130,6 +138,29 @@ test and a desktop-runner screen trace. Ported so far:
   across three rounds against the device.
 - **Insider** (`apps/insider`): a party game of questions, a secret insider
   and a hidden word for four to eight players on one device.
+- **Chess** (`apps/chess`): every rule, take-back and hints; the device at
+  three strengths, pass and play, or face to face.
+- **Go** (`apps/go`): 9, 13 or 19 lines, handicaps, ko and superko, and a count
+  you agree on. A small playout search stands in for CrossRetro's michi engine,
+  which needs more memory than an app may have, so it is a weaker player.
+- **Shogi** (`apps/shogi`): the full 9 by 9 game with drops and promotion;
+  three levels or two players.
+- **Mahjong** (`apps/mahjong`): casual Hong Kong rules against three device
+  players.
+- **Mahjong Solitaire** (`apps/mahjongsolitaire`): three layouts, undo, hints,
+  and deals that can always be won.
+- **Seashore** (`apps/seashore`): a two-player card game of pairs, collections
+  and nerve against the device.
+- **Whodunit** (`apps/whodunit`): a new murder each time, solved on a logic
+  grid; four levels.
+- **Dungeon Grid** (`apps/dungeongrid`): find the walls of 64 dungeons. The
+  levels are this repo's own (`tools/make_dungeons.cpp`), not CrossRetro's.
+- **Train Tracks** (`apps/traintracks`): lay one track between two stations
+  from the row and column counts; three levels.
+- **The Intercept** (`apps/theintercept`): inkle's short interactive story
+  (MIT), in CrossNext's adaptation.
+- **Artillery** (`apps/artillery`): two castles, a hill and the wind.
+- **Ballerburg** (`apps/ballerburg`): castle against castle over a mountain.
 - **Timer** (`apps/timer`): a focus timer of any length, in large figures
   inside a ring that empties.
 - **Reading Stats** (`apps/readingstats`): this week's reading, the streak, two
@@ -137,12 +168,13 @@ test and a desktop-runner screen trace. Ported so far:
 
 ### Still to port from CrossRetro
 
-- **Games:** Chess, Go, Shogi, Mahjong, Mahjong Solitaire, Artillery,
-  Ballerburg, Train Tracks, Trivia, The Intercept, Four Groups, Whodunit,
-  Dungeon Grid and Seashore. Toy Battle and Underhand are in CrossRetro's
-  source but not on its shelf.
+- **Games:** Trivia and Four Groups. Toy Battle and Underhand are in
+  CrossRetro's source but not on its shelf.
 - **Apps:** Calculator, Notes, Drawing, Sign, Flashcards, Study, Encyclopedia,
   Bible, RSS, Weather, Wallpaper Finder, Pet and Reading Quest.
+
+CrossRetro's games between two readers are not in these ports: an app cannot use
+the radio.
 
 The emulators (Game Boy, Apple II) and the Z-machine stay out of the runtime.
 

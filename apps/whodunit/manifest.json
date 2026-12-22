@@ -1,0 +1,10 @@
+{
+  "title": "Whodunit",
+  "description": "A new murder to solve every time. Rule out suspects, weapons and places on the grid, then accuse.",
+  "id": "io.github.hakarune.crossdeck.whodunit",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "puzzle"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/whodunit",
+  "deck": {"min_runtime": "1.0"}
+}

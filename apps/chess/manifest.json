@@ -1,0 +1,10 @@
+{
+  "title": "Chess",
+  "description": "Full chess against the device at three strengths, or two players passing the reader or facing each other across it.",
+  "id": "io.github.hakarune.crossdeck.chess",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "board"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/chess",
+  "deck": {"min_runtime": "1.0"}
+}

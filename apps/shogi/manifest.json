@@ -1,0 +1,10 @@
+{
+  "title": "Shogi",
+  "description": "Japanese chess on the full nine by nine board. Captured pieces change sides. The device at three levels, or two players.",
+  "id": "io.github.hakarune.crossdeck.shogi",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "board"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/shogi",
+  "deck": {"min_runtime": "1.0"}
+}

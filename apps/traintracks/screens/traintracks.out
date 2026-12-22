@@ -1,0 +1,786 @@
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 243x51 "NEW PUZZLE" font=title align=left lines=1 flags=3
+fill 16,692 448x52 white
+stroke 16,692 448x52 black width=1 radius=0 corners=15
+text_box 20,694 440x48 "HOW TO PLAY" font=body align=centre lines=1 flags=0
+fill 16,612 448x72 light-grey
+stroke 16,612 448x72 dark-grey width=1 radius=0 corners=15
+text_box 20,614 440x68 "LAYING TRACK" font=body align=centre lines=1 flags=0
+fill 16,552 144x52 black
+text_box 50,558 75x40 "EASY" font=body align=centre lines=1 flags=2
+fill 168,552 144x52 white
+stroke 168,552 144x52 black width=1 radius=0 corners=15
+text_box 172,554 136x48 "MEDIUM" font=body align=centre lines=1 flags=0
+fill 320,552 144x52 white
+stroke 320,552 144x52 black width=1 radius=0 corners=15
+text_box 324,554 136x48 "HARD" font=body align=centre lines=1 flags=0
+fill 44,133 392x392 black
+fill 48,137 384x384 white
+fill 112,137 1x384 black
+fill 48,201 384x1 black
+fill 176,137 1x384 black
+fill 48,265 384x1 black
+fill 240,137 1x384 black
+fill 48,329 384x1 black
+fill 304,137 1x384 black
+fill 48,393 384x1 black
+fill 368,137 1x384 black
+fill 48,457 384x1 black
+stroke 19,695 442x62 white width=2 radius=0 corners=0
+stroke 16,692 448x68 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 243x51 "NEW PUZZLE" font=title align=left lines=1 flags=3
+fill 16,692 448x52 white
+stroke 16,692 448x52 black width=1 radius=0 corners=15
+text_box 20,694 440x48 "HOW TO PLAY" font=body align=centre lines=1 flags=0
+fill 16,612 448x72 black
+text_box 146,628 188x40 "PLAY PUZZLE" font=body align=centre lines=1 flags=2
+fill 16,552 144x52 black
+text_box 50,558 75x40 "EASY" font=body align=centre lines=1 flags=2
+fill 168,552 144x52 white
+stroke 168,552 144x52 black width=1 radius=0 corners=15
+text_box 172,554 136x48 "MEDIUM" font=body align=centre lines=1 flags=0
+fill 320,552 144x52 white
+stroke 320,552 144x52 black width=1 radius=0 corners=15
+text_box 324,554 136x48 "HARD" font=body align=centre lines=1 flags=0
+fill 44,133 392x392 black
+fill 48,137 384x384 white
+fill 112,201 64x64 light-grey
+line 144,201 -> 146,209 width=3 black
+line 146,209 -> 149,217 width=3 black
+line 149,217 -> 154,223 width=3 black
+line 154,223 -> 160,228 width=3 black
+line 160,228 -> 168,231 width=3 black
+line 168,231 -> 176,233 width=3 black
+line 161,210 -> 137,224 width=3 black
+line 167,216 -> 153,240 width=3 black
+fill 240,329 64x64 light-grey
+line 272,329 -> 272,393 width=3 black
+fill 258,344 28x3 black
+fill 258,376 28x3 black
+fill 112,393 64x64 light-grey
+line 144,457 -> 142,449 width=3 black
+line 142,449 -> 139,441 width=3 black
+line 139,441 -> 134,435 width=3 black
+line 134,435 -> 128,430 width=3 black
+line 128,430 -> 120,427 width=3 black
+line 120,427 -> 112,425 width=3 black
+line 127,448 -> 151,434 width=3 black
+line 121,442 -> 135,418 width=3 black
+fill 176,393 64x64 light-grey
+line 208,393 -> 210,401 width=3 black
+line 210,401 -> 213,409 width=3 black
+line 213,409 -> 218,415 width=3 black
+line 218,415 -> 224,420 width=3 black
+line 224,420 -> 232,423 width=3 black
+line 232,423 -> 240,425 width=3 black
+line 225,402 -> 201,416 width=3 black
+line 231,408 -> 217,432 width=3 black
+fill 240,393 64x64 light-grey
+line 272,393 -> 270,401 width=3 black
+line 270,401 -> 267,409 width=3 black
+line 267,409 -> 262,415 width=3 black
+line 262,415 -> 256,420 width=3 black
+line 256,420 -> 248,423 width=3 black
+line 248,423 -> 240,425 width=3 black
+line 255,402 -> 279,416 width=3 black
+line 249,408 -> 263,432 width=3 black
+fill 112,137 1x384 black
+fill 48,201 384x1 black
+fill 176,137 1x384 black
+fill 48,265 384x1 black
+fill 240,137 1x384 black
+fill 48,329 384x1 black
+fill 304,137 1x384 black
+fill 48,393 384x1 black
+fill 368,137 1x384 black
+fill 48,457 384x1 black
+fill 192,521 32x4 white
+fill_round 197,512 23x23 black radius=11 corners=15
+fill_round 201,516 15x15 white radius=7 corners=15
+fill 44,217 4x32 white
+fill_round 35,222 23x23 black radius=11 corners=15
+fill_round 39,226 15x15 white radius=7 corners=15
+stroke 19,695 442x62 white width=2 radius=0 corners=0
+stroke 16,692 448x68 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 424,23 40x40 "1/4" font=body align=right lines=1 flags=2
+text_box 86,12 267x51 "HOW TO PLAY" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 200,698 80x40 "NEXT" font=body align=centre lines=1 flags=2
+text_box 16,130 448x42 "CONNECT THE STATIONS" font=body align=centre lines=1 flags=0
+text_box 16,172 448x42 "WITH A CONTINUOUS SET" font=body align=centre lines=1 flags=0
+text_box 16,214 448x42 "OF TRAIN TRACKS" font=body align=centre lines=1 flags=0
+text_box 16,595 448x42 "NUMBERS INDICATE TRACKS" font=body align=centre lines=1 flags=0
+text_box 16,637 448x42 "PER COLUMN OR ROW" font=body align=centre lines=1 flags=0
+fill 129,313 260x260 black
+fill 133,317 252x252 white
+line 258,348 -> 250,350 width=3 black
+line 250,350 -> 243,353 width=3 black
+line 243,353 -> 237,358 width=3 black
+line 237,358 -> 232,364 width=3 black
+line 232,364 -> 229,371 width=3 black
+line 229,371 -> 227,379 width=3 black
+line 250,365 -> 236,341 width=3 black
+line 244,371 -> 220,357 width=3 black
+line 290,379 -> 288,371 width=3 black
+line 288,371 -> 285,364 width=3 black
+line 285,364 -> 280,358 width=3 black
+line 280,358 -> 274,353 width=3 black
+line 274,353 -> 267,350 width=3 black
+line 267,350 -> 259,348 width=3 black
+line 273,371 -> 297,357 width=3 black
+line 267,365 -> 281,341 width=3 black
+line 195,411 -> 133,411 width=3 black
+fill 178,397 3x28 black
+fill 148,397 3x28 black
+fill 196,380 63x63 light-grey
+line 227,380 -> 225,388 width=3 black
+line 225,388 -> 222,395 width=3 black
+line 222,395 -> 217,401 width=3 black
+line 217,401 -> 211,406 width=3 black
+line 211,406 -> 204,409 width=3 black
+line 204,409 -> 196,411 width=3 black
+line 210,388 -> 234,402 width=3 black
+line 204,394 -> 218,418 width=3 black
+line 290,380 -> 290,442 width=3 black
+fill 276,395 28x3 black
+fill 276,425 28x3 black
+line 290,443 -> 292,451 width=3 black
+line 292,451 -> 295,458 width=3 black
+line 295,458 -> 300,464 width=3 black
+line 300,464 -> 306,469 width=3 black
+line 306,469 -> 313,472 width=3 black
+line 313,472 -> 321,474 width=3 black
+line 307,451 -> 283,465 width=3 black
+line 313,457 -> 299,481 width=3 black
+line 384,474 -> 322,474 width=3 black
+fill 367,460 3x28 black
+fill 337,460 3x28 black
+fill 196,317 1x252 black
+fill 133,380 252x1 black
+fill 259,317 1x252 black
+fill 133,443 252x1 black
+fill 322,317 1x252 black
+fill 133,506 252x1 black
+fill 129,396 4x31 white
+fill_round 120,400 23x23 black radius=11 corners=15
+fill_round 124,404 15x15 white radius=7 corners=15
+fill 384,459 4x31 white
+fill_round 375,463 23x23 black radius=11 corners=15
+fill_round 379,467 15x15 white radius=7 corners=15
+stroke 84,332 32x33 black width=2 radius=0 corners=15
+text_box 81,328 38x42 "2" font=body align=centre lines=1 flags=0
+stroke 148,269 32x33 black width=2 radius=0 corners=15
+text_box 133,265 63x42 "1" font=body align=centre lines=1 flags=0
+stroke 84,395 32x33 black width=2 radius=0 corners=15
+text_box 81,391 38x42 "3" font=body align=centre lines=1 flags=0
+stroke 211,269 32x33 black width=2 radius=0 corners=15
+text_box 196,265 63x42 "2" font=body align=centre lines=1 flags=0
+stroke 84,458 32x33 black width=2 radius=0 corners=15
+text_box 81,454 38x42 "2" font=body align=centre lines=1 flags=0
+stroke 274,269 32x33 black width=2 radius=0 corners=15
+text_box 259,265 63x42 "3" font=body align=centre lines=1 flags=0
+stroke 84,521 32x33 black width=2 radius=0 corners=15
+text_box 81,517 38x42 "0" font=body align=centre lines=1 flags=0
+stroke 337,269 32x33 black width=2 radius=0 corners=15
+text_box 322,265 63x42 "1" font=body align=centre lines=1 flags=0
+stroke 19,695 442x62 white width=2 radius=0 corners=0
+stroke 16,692 448x68 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 420,23 44x40 "2/4" font=body align=right lines=1 flags=2
+text_box 86,12 267x51 "HOW TO PLAY" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 200,698 80x40 "NEXT" font=body align=centre lines=1 flags=2
+text_box 16,130 448x42 "TAP TO LAY TRACK," font=body align=centre lines=1 flags=0
+text_box 16,172 448x42 "AGAIN TO CHANGE IT" font=body align=centre lines=1 flags=0
+text_box 16,595 448x42 "HOLD TO CLEAR" font=body align=centre lines=1 flags=0
+fill 129,313 260x260 black
+fill 133,317 252x252 white
+line 258,348 -> 250,350 width=3 black
+line 250,350 -> 243,353 width=3 black
+line 243,353 -> 237,358 width=3 black
+line 237,358 -> 232,364 width=3 black
+line 232,364 -> 229,371 width=3 black
+line 229,371 -> 227,379 width=3 black
+line 250,365 -> 236,341 width=3 black
+line 244,371 -> 220,357 width=3 black
+line 290,379 -> 288,371 width=3 black
+line 288,371 -> 285,364 width=3 black
+line 285,364 -> 280,358 width=3 black
+line 280,358 -> 274,353 width=3 black
+line 274,353 -> 267,350 width=3 black
+line 267,350 -> 259,348 width=3 black
+line 273,371 -> 297,357 width=3 black
+line 267,365 -> 281,341 width=3 black
+line 195,411 -> 133,411 width=3 black
+fill 178,397 3x28 black
+fill 148,397 3x28 black
+fill 196,380 63x63 light-grey
+line 227,380 -> 225,388 width=3 black
+line 225,388 -> 222,395 width=3 black
+line 222,395 -> 217,401 width=3 black
+line 217,401 -> 211,406 width=3 black
+line 211,406 -> 204,409 width=3 black
+line 204,409 -> 196,411 width=3 black
+line 210,388 -> 234,402 width=3 black
+line 204,394 -> 218,418 width=3 black
+fill 196,317 1x252 black
+fill 133,380 252x1 black
+fill 259,317 1x252 black
+fill 133,443 252x1 black
+fill 322,317 1x252 black
+fill 133,506 252x1 black
+fill 129,396 4x31 white
+fill_round 120,400 23x23 black radius=11 corners=15
+fill_round 124,404 15x15 white radius=7 corners=15
+fill 384,459 4x31 white
+fill_round 375,463 23x23 black radius=11 corners=15
+fill_round 379,467 15x15 white radius=7 corners=15
+stroke 84,332 32x33 black width=2 radius=0 corners=15
+text_box 81,328 38x42 "2" font=body align=centre lines=1 flags=0
+stroke 148,269 32x33 black width=2 radius=0 corners=15
+text_box 133,265 63x42 "1" font=body align=centre lines=1 flags=0
+text_box 81,391 38x42 "3" font=body align=centre lines=1 flags=0
+stroke 211,269 32x33 black width=2 radius=0 corners=15
+text_box 196,265 63x42 "2" font=body align=centre lines=1 flags=0
+text_box 81,454 38x42 "2" font=body align=centre lines=1 flags=0
+text_box 259,265 63x42 "3" font=body align=centre lines=1 flags=0
+stroke 84,521 32x33 black width=2 radius=0 corners=15
+text_box 81,517 38x42 "0" font=body align=centre lines=1 flags=0
+text_box 322,265 63x42 "1" font=body align=centre lines=1 flags=0
+stroke 19,695 442x62 white width=2 radius=0 corners=0
+stroke 16,692 448x68 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 420,23 44x40 "2/4" font=body align=right lines=1 flags=2
+text_box 86,12 267x51 "HOW TO PLAY" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 200,698 80x40 "NEXT" font=body align=centre lines=1 flags=2
+text_box 16,130 448x42 "TAP TO LAY TRACK," font=body align=centre lines=1 flags=0
+text_box 16,172 448x42 "AGAIN TO CHANGE IT" font=body align=centre lines=1 flags=0
+text_box 16,595 448x42 "HOLD TO CLEAR" font=body align=centre lines=1 flags=0
+fill 129,313 260x260 black
+fill 133,317 252x252 white
+line 258,348 -> 250,350 width=3 black
+line 250,350 -> 243,353 width=3 black
+line 243,353 -> 237,358 width=3 black
+line 237,358 -> 232,364 width=3 black
+line 232,364 -> 229,371 width=3 black
+line 229,371 -> 227,379 width=3 black
+line 250,365 -> 236,341 width=3 black
+line 244,371 -> 220,357 width=3 black
+line 290,379 -> 288,371 width=3 black
+line 288,371 -> 285,364 width=3 black
+line 285,364 -> 280,358 width=3 black
+line 280,358 -> 274,353 width=3 black
+line 274,353 -> 267,350 width=3 black
+line 267,350 -> 259,348 width=3 black
+line 273,371 -> 297,357 width=3 black
+line 267,365 -> 281,341 width=3 black
+line 195,411 -> 133,411 width=3 black
+fill 178,397 3x28 black
+fill 148,397 3x28 black
+fill 196,380 63x63 light-grey
+line 227,380 -> 225,388 width=3 black
+line 225,388 -> 222,395 width=3 black
+line 222,395 -> 217,401 width=3 black
+line 217,401 -> 211,406 width=3 black
+line 211,406 -> 204,409 width=3 black
+line 204,409 -> 196,411 width=3 black
+line 210,388 -> 234,402 width=3 black
+line 204,394 -> 218,418 width=3 black
+fill 196,317 1x252 black
+fill 133,380 252x1 black
+fill 259,317 1x252 black
+fill 133,443 252x1 black
+fill 322,317 1x252 black
+fill 133,506 252x1 black
+fill 129,396 4x31 white
+fill_round 120,400 23x23 black radius=11 corners=15
+fill_round 124,404 15x15 white radius=7 corners=15
+fill 384,459 4x31 white
+fill_round 375,463 23x23 black radius=11 corners=15
+fill_round 379,467 15x15 white radius=7 corners=15
+stroke 84,332 32x33 black width=2 radius=0 corners=15
+text_box 81,328 38x42 "2" font=body align=centre lines=1 flags=0
+stroke 148,269 32x33 black width=2 radius=0 corners=15
+text_box 133,265 63x42 "1" font=body align=centre lines=1 flags=0
+text_box 81,391 38x42 "3" font=body align=centre lines=1 flags=0
+stroke 211,269 32x33 black width=2 radius=0 corners=15
+text_box 196,265 63x42 "2" font=body align=centre lines=1 flags=0
+text_box 81,454 38x42 "2" font=body align=centre lines=1 flags=0
+text_box 259,265 63x42 "3" font=body align=centre lines=1 flags=0
+stroke 84,521 32x33 black width=2 radius=0 corners=15
+text_box 81,517 38x42 "0" font=body align=centre lines=1 flags=0
+text_box 322,265 63x42 "1" font=body align=centre lines=1 flags=0
+stroke 19,695 442x62 white width=2 radius=0 corners=0
+stroke 16,692 448x68 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 420,23 44x40 "3/4" font=body align=right lines=1 flags=2
+text_box 86,12 267x51 "HOW TO PLAY" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 200,698 80x40 "NEXT" font=body align=centre lines=1 flags=2
+text_box 16,130 448x42 "HOLD EMPTY BOX" font=body align=centre lines=1 flags=0
+text_box 16,172 448x42 "TO CROSS OUT" font=body align=centre lines=1 flags=0
+text_box 16,595 448x42 "TAP AGAIN TO MARK ?" font=body align=centre lines=1 flags=0
+text_box 16,637 448x42 "AS POSSIBLE TRACK" font=body align=centre lines=1 flags=0
+fill 129,313 260x260 black
+fill 133,317 252x252 white
+line 154,338 -> 174,358 width=5 black
+line 154,358 -> 174,338 width=5 black
+text_box 196,327 63x42 "?" font=body align=centre lines=1 flags=0
+line 290,379 -> 288,371 width=3 black
+line 288,371 -> 285,364 width=3 black
+line 285,364 -> 280,358 width=3 black
+line 280,358 -> 274,353 width=3 black
+line 274,353 -> 267,350 width=3 black
+line 267,350 -> 259,348 width=3 black
+line 273,371 -> 297,357 width=3 black
+line 267,365 -> 281,341 width=3 black
+line 195,411 -> 133,411 width=3 black
+fill 178,397 3x28 black
+fill 148,397 3x28 black
+fill 196,380 63x63 light-grey
+line 227,380 -> 225,388 width=3 black
+line 225,388 -> 222,395 width=3 black
+line 222,395 -> 217,401 width=3 black
+line 217,401 -> 211,406 width=3 black
+line 211,406 -> 204,409 width=3 black
+line 204,409 -> 196,411 width=3 black
+line 210,388 -> 234,402 width=3 black
+line 204,394 -> 218,418 width=3 black
+text_box 259,390 63x42 "?" font=body align=centre lines=1 flags=0
+line 154,464 -> 174,484 width=5 black
+line 154,484 -> 174,464 width=5 black
+line 154,527 -> 174,547 width=5 black
+line 154,547 -> 174,527 width=5 black
+line 217,527 -> 237,547 width=5 black
+line 217,547 -> 237,527 width=5 black
+line 280,527 -> 300,547 width=5 black
+line 280,547 -> 300,527 width=5 black
+line 343,527 -> 363,547 width=5 black
+line 343,547 -> 363,527 width=5 black
+fill 196,317 1x252 black
+fill 133,380 252x1 black
+fill 259,317 1x252 black
+fill 133,443 252x1 black
+fill 322,317 1x252 black
+fill 133,506 252x1 black
+fill 129,396 4x31 white
+fill_round 120,400 23x23 black radius=11 corners=15
+fill_round 124,404 15x15 white radius=7 corners=15
+fill 384,459 4x31 white
+fill_round 375,463 23x23 black radius=11 corners=15
+fill_round 379,467 15x15 white radius=7 corners=15
+stroke 84,332 32x33 black width=2 radius=0 corners=15
+text_box 81,328 38x42 "2" font=body align=centre lines=1 flags=0
+stroke 148,269 32x33 black width=2 radius=0 corners=15
+text_box 133,265 63x42 "1" font=body align=centre lines=1 flags=0
+stroke 84,395 32x33 black width=2 radius=0 corners=15
+text_box 81,391 38x42 "3" font=body align=centre lines=1 flags=0
+stroke 211,269 32x33 black width=2 radius=0 corners=15
+text_box 196,265 63x42 "2" font=body align=centre lines=1 flags=0
+text_box 81,454 38x42 "2" font=body align=centre lines=1 flags=0
+text_box 259,265 63x42 "3" font=body align=centre lines=1 flags=0
+stroke 84,521 32x33 black width=2 radius=0 corners=15
+text_box 81,517 38x42 "0" font=body align=centre lines=1 flags=0
+text_box 322,265 63x42 "1" font=body align=centre lines=1 flags=0
+stroke 19,695 442x62 white width=2 radius=0 corners=0
+stroke 16,692 448x68 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 420,23 44x40 "4/4" font=body align=right lines=1 flags=2
+text_box 86,12 267x51 "HOW TO PLAY" font=title align=left lines=1 flags=3
+fill 16,692 448x52 black
+text_box 189,698 102x40 "GOT IT" font=body align=centre lines=1 flags=2
+text_box 16,130 448x42 "OUTLINED NUMBER" font=body align=centre lines=1 flags=0
+text_box 16,172 448x42 "MEANS MET" font=body align=centre lines=1 flags=0
+text_box 16,595 448x42 "FILLED NUMBER" font=body align=centre lines=1 flags=0
+text_box 16,637 448x42 "MEANS TOO MANY" font=body align=centre lines=1 flags=0
+fill 129,313 260x260 black
+fill 133,317 252x252 white
+line 258,348 -> 250,350 width=3 black
+line 250,350 -> 243,353 width=3 black
+line 243,353 -> 237,358 width=3 black
+line 237,358 -> 232,364 width=3 black
+line 232,364 -> 229,371 width=3 black
+line 229,371 -> 227,379 width=3 black
+line 250,365 -> 236,341 width=3 black
+line 244,371 -> 220,357 width=3 black
+line 290,379 -> 288,371 width=3 black
+line 288,371 -> 285,364 width=3 black
+line 285,364 -> 280,358 width=3 black
+line 280,358 -> 274,353 width=3 black
+line 274,353 -> 267,350 width=3 black
+line 267,350 -> 259,348 width=3 black
+line 273,371 -> 297,357 width=3 black
+line 267,365 -> 281,341 width=3 black
+line 195,411 -> 133,411 width=3 black
+fill 178,397 3x28 black
+fill 148,397 3x28 black
+fill 196,380 63x63 light-grey
+line 227,380 -> 225,388 width=3 black
+line 225,388 -> 222,395 width=3 black
+line 222,395 -> 217,401 width=3 black
+line 217,401 -> 211,406 width=3 black
+line 211,406 -> 204,409 width=3 black
+line 204,409 -> 196,411 width=3 black
+line 210,388 -> 234,402 width=3 black
+line 204,394 -> 218,418 width=3 black
+line 290,380 -> 290,442 width=3 black
+fill 276,395 28x3 black
+fill 276,425 28x3 black
+line 258,537 -> 196,537 width=3 black
+fill 241,523 3x28 black
+fill 211,523 3x28 black
+fill 196,317 1x252 black
+fill 133,380 252x1 black
+fill 259,317 1x252 black
+fill 133,443 252x1 black
+fill 322,317 1x252 black
+fill 133,506 252x1 black
+fill 129,396 4x31 white
+fill_round 120,400 23x23 black radius=11 corners=15
+fill_round 124,404 15x15 white radius=7 corners=15
+fill 384,459 4x31 white
+fill_round 375,463 23x23 black radius=11 corners=15
+fill_round 379,467 15x15 white radius=7 corners=15
+stroke 84,332 32x33 black width=2 radius=0 corners=15
+text_box 81,328 38x42 "2" font=body align=centre lines=1 flags=0
+stroke 148,269 32x33 black width=2 radius=0 corners=15
+text_box 133,265 63x42 "1" font=body align=centre lines=1 flags=0
+stroke 84,395 32x33 black width=2 radius=0 corners=15
+text_box 81,391 38x42 "3" font=body align=centre lines=1 flags=0
+fill 211,269 32x33 black
+text_box 215,266 24x40 "2" font=body align=centre lines=1 flags=2
+text_box 81,454 38x42 "2" font=body align=centre lines=1 flags=0
+text_box 259,265 63x42 "3" font=body align=centre lines=1 flags=0
+fill 84,521 32x33 black
+text_box 87,518 25x40 "0" font=body align=centre lines=1 flags=2
+text_box 322,265 63x42 "1" font=body align=centre lines=1 flags=0
+stroke 19,695 442x62 white width=2 radius=0 corners=0
+stroke 16,692 448x68 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 243x51 "NEW PUZZLE" font=title align=left lines=1 flags=3
+fill 16,692 448x52 white
+stroke 16,692 448x52 black width=1 radius=0 corners=15
+text_box 20,694 440x48 "HOW TO PLAY" font=body align=centre lines=1 flags=0
+fill 16,612 448x72 black
+text_box 146,628 188x40 "PLAY PUZZLE" font=body align=centre lines=1 flags=2
+fill 16,552 144x52 black
+text_box 50,558 75x40 "EASY" font=body align=centre lines=1 flags=2
+fill 168,552 144x52 white
+stroke 168,552 144x52 black width=1 radius=0 corners=15
+text_box 172,554 136x48 "MEDIUM" font=body align=centre lines=1 flags=0
+fill 320,552 144x52 white
+stroke 320,552 144x52 black width=1 radius=0 corners=15
+text_box 324,554 136x48 "HARD" font=body align=centre lines=1 flags=0
+fill 44,133 392x392 black
+fill 48,137 384x384 white
+fill 112,201 64x64 light-grey
+line 144,201 -> 146,209 width=3 black
+line 146,209 -> 149,217 width=3 black
+line 149,217 -> 154,223 width=3 black
+line 154,223 -> 160,228 width=3 black
+line 160,228 -> 168,231 width=3 black
+line 168,231 -> 176,233 width=3 black
+line 161,210 -> 137,224 width=3 black
+line 167,216 -> 153,240 width=3 black
+fill 240,329 64x64 light-grey
+line 272,329 -> 272,393 width=3 black
+fill 258,344 28x3 black
+fill 258,376 28x3 black
+fill 112,393 64x64 light-grey
+line 144,457 -> 142,449 width=3 black
+line 142,449 -> 139,441 width=3 black
+line 139,441 -> 134,435 width=3 black
+line 134,435 -> 128,430 width=3 black
+line 128,430 -> 120,427 width=3 black
+line 120,427 -> 112,425 width=3 black
+line 127,448 -> 151,434 width=3 black
+line 121,442 -> 135,418 width=3 black
+fill 176,393 64x64 light-grey
+line 208,393 -> 210,401 width=3 black
+line 210,401 -> 213,409 width=3 black
+line 213,409 -> 218,415 width=3 black
+line 218,415 -> 224,420 width=3 black
+line 224,420 -> 232,423 width=3 black
+line 232,423 -> 240,425 width=3 black
+line 225,402 -> 201,416 width=3 black
+line 231,408 -> 217,432 width=3 black
+fill 240,393 64x64 light-grey
+line 272,393 -> 270,401 width=3 black
+line 270,401 -> 267,409 width=3 black
+line 267,409 -> 262,415 width=3 black
+line 262,415 -> 256,420 width=3 black
+line 256,420 -> 248,423 width=3 black
+line 248,423 -> 240,425 width=3 black
+line 255,402 -> 279,416 width=3 black
+line 249,408 -> 263,432 width=3 black
+fill 112,137 1x384 black
+fill 48,201 384x1 black
+fill 176,137 1x384 black
+fill 48,265 384x1 black
+fill 240,137 1x384 black
+fill 48,329 384x1 black
+fill 304,137 1x384 black
+fill 48,393 384x1 black
+fill 368,137 1x384 black
+fill 48,457 384x1 black
+fill 192,521 32x4 white
+fill_round 197,512 23x23 black radius=11 corners=15
+fill_round 201,516 15x15 white radius=7 corners=15
+fill 44,217 4x32 white
+fill_round 35,222 23x23 black radius=11 corners=15
+fill_round 39,226 15x15 white radius=7 corners=15
+stroke 19,695 442x62 white width=2 radius=0 corners=0
+stroke 16,692 448x68 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 243x51 "NEW PUZZLE" font=title align=left lines=1 flags=3
+fill 16,692 448x52 white
+stroke 16,692 448x52 black width=1 radius=0 corners=15
+text_box 20,694 440x48 "HOW TO PLAY" font=body align=centre lines=1 flags=0
+fill 16,612 448x72 black
+text_box 146,628 188x40 "PLAY PUZZLE" font=body align=centre lines=1 flags=2
+fill 16,552 144x52 black
+text_box 50,558 75x40 "EASY" font=body align=centre lines=1 flags=2
+fill 168,552 144x52 white
+stroke 168,552 144x52 black width=1 radius=0 corners=15
+text_box 172,554 136x48 "MEDIUM" font=body align=centre lines=1 flags=0
+fill 320,552 144x52 white
+stroke 320,552 144x52 black width=1 radius=0 corners=15
+text_box 324,554 136x48 "HARD" font=body align=centre lines=1 flags=0
+fill 44,133 392x392 black
+fill 48,137 384x384 white
+fill 112,201 64x64 light-grey
+line 144,201 -> 146,209 width=3 black
+line 146,209 -> 149,217 width=3 black
+line 149,217 -> 154,223 width=3 black
+line 154,223 -> 160,228 width=3 black
+line 160,228 -> 168,231 width=3 black
+line 168,231 -> 176,233 width=3 black
+line 161,210 -> 137,224 width=3 black
+line 167,216 -> 153,240 width=3 black
+fill 240,329 64x64 light-grey
+line 272,329 -> 272,393 width=3 black
+fill 258,344 28x3 black
+fill 258,376 28x3 black
+fill 112,393 64x64 light-grey
+line 144,457 -> 142,449 width=3 black
+line 142,449 -> 139,441 width=3 black
+line 139,441 -> 134,435 width=3 black
+line 134,435 -> 128,430 width=3 black
+line 128,430 -> 120,427 width=3 black
+line 120,427 -> 112,425 width=3 black
+line 127,448 -> 151,434 width=3 black
+line 121,442 -> 135,418 width=3 black
+fill 176,393 64x64 light-grey
+line 208,393 -> 210,401 width=3 black
+line 210,401 -> 213,409 width=3 black
+line 213,409 -> 218,415 width=3 black
+line 218,415 -> 224,420 width=3 black
+line 224,420 -> 232,423 width=3 black
+line 232,423 -> 240,425 width=3 black
+line 225,402 -> 201,416 width=3 black
+line 231,408 -> 217,432 width=3 black
+fill 240,393 64x64 light-grey
+line 272,393 -> 270,401 width=3 black
+line 270,401 -> 267,409 width=3 black
+line 267,409 -> 262,415 width=3 black
+line 262,415 -> 256,420 width=3 black
+line 256,420 -> 248,423 width=3 black
+line 248,423 -> 240,425 width=3 black
+line 255,402 -> 279,416 width=3 black
+line 249,408 -> 263,432 width=3 black
+fill 112,137 1x384 black
+fill 48,201 384x1 black
+fill 176,137 1x384 black
+fill 48,265 384x1 black
+fill 240,137 1x384 black
+fill 48,329 384x1 black
+fill 304,137 1x384 black
+fill 48,393 384x1 black
+fill 368,137 1x384 black
+fill 48,457 384x1 black
+fill 192,521 32x4 white
+fill_round 197,512 23x23 black radius=11 corners=15
+fill_round 201,516 15x15 white radius=7 corners=15
+fill 44,217 4x32 white
+fill_round 35,222 23x23 black radius=11 corners=15
+fill_round 39,226 15x15 white radius=7 corners=15
+stroke 19,555 138x46 white width=2 radius=0 corners=0
+stroke 16,552 144x52 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 243x51 "NEW PUZZLE" font=title align=left lines=1 flags=3
+fill 16,692 448x52 white
+stroke 16,692 448x52 black width=1 radius=0 corners=15
+text_box 20,694 440x48 "HOW TO PLAY" font=body align=centre lines=1 flags=0
+fill 16,612 448x72 light-grey
+stroke 16,612 448x72 dark-grey width=1 radius=0 corners=15
+text_box 20,614 440x68 "LAYING TRACK" font=body align=centre lines=1 flags=0
+fill 16,552 144x52 black
+text_box 50,558 75x40 "EASY" font=body align=centre lines=1 flags=2
+fill 168,552 144x52 white
+stroke 168,552 144x52 black width=1 radius=0 corners=15
+text_box 172,554 136x48 "MEDIUM" font=body align=centre lines=1 flags=0
+fill 320,552 144x52 white
+stroke 320,552 144x52 black width=1 radius=0 corners=15
+text_box 324,554 136x48 "HARD" font=body align=centre lines=1 flags=0
+fill 44,133 392x392 black
+fill 48,137 384x384 white
+fill 112,137 1x384 black
+fill 48,201 384x1 black
+fill 176,137 1x384 black
+fill 48,265 384x1 black
+fill 240,137 1x384 black
+fill 48,329 384x1 black
+fill 304,137 1x384 black
+fill 48,393 384x1 black
+fill 368,137 1x384 black
+fill 48,457 384x1 black
+stroke 19,555 138x46 white width=2 radius=0 corners=0
+stroke 16,552 144x52 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 243x51 "NEW PUZZLE" font=title align=left lines=1 flags=3
+fill 16,692 448x52 white
+stroke 16,692 448x52 black width=1 radius=0 corners=15
+text_box 20,694 440x48 "HOW TO PLAY" font=body align=centre lines=1 flags=0
+fill 16,612 448x72 black
+text_box 146,628 188x40 "PLAY PUZZLE" font=body align=centre lines=1 flags=2
+fill 16,552 144x52 black
+text_box 50,558 75x40 "EASY" font=body align=centre lines=1 flags=2
+fill 168,552 144x52 white
+stroke 168,552 144x52 black width=1 radius=0 corners=15
+text_box 172,554 136x48 "MEDIUM" font=body align=centre lines=1 flags=0
+fill 320,552 144x52 white
+stroke 320,552 144x52 black width=1 radius=0 corners=15
+text_box 324,554 136x48 "HARD" font=body align=centre lines=1 flags=0
+fill 44,133 392x392 black
+fill 48,137 384x384 white
+fill 304,265 64x64 light-grey
+line 336,265 -> 336,329 width=3 black
+fill 322,280 28x3 black
+fill 322,312 28x3 black
+fill 48,329 64x64 light-grey
+line 112,361 -> 104,363 width=3 black
+line 104,363 -> 96,366 width=3 black
+line 96,366 -> 90,371 width=3 black
+line 90,371 -> 85,377 width=3 black
+line 85,377 -> 82,385 width=3 black
+line 82,385 -> 80,393 width=3 black
+line 103,378 -> 89,354 width=3 black
+line 97,384 -> 73,370 width=3 black
+fill 176,393 64x64 light-grey
+line 208,393 -> 208,457 width=3 black
+fill 194,408 28x3 black
+fill 194,440 28x3 black
+fill 304,393 64x64 light-grey
+line 336,393 -> 336,457 width=3 black
+fill 322,408 28x3 black
+fill 322,440 28x3 black
+fill 112,137 1x384 black
+fill 48,201 384x1 black
+fill 176,137 1x384 black
+fill 48,265 384x1 black
+fill 240,137 1x384 black
+fill 48,329 384x1 black
+fill 304,137 1x384 black
+fill 48,393 384x1 black
+fill 368,137 1x384 black
+fill 48,457 384x1 black
+fill 128,521 32x4 white
+fill_round 133,512 23x23 black radius=11 corners=15
+fill_round 137,516 15x15 white radius=7 corners=15
+fill 320,133 32x4 white
+fill_round 325,124 23x23 black radius=11 corners=15
+fill_round 329,128 15x15 white radius=7 corners=15
+stroke 19,555 138x46 white width=2 radius=0 corners=0
+stroke 16,552 144x52 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+exit 0
