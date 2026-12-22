@@ -1,0 +1,200 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "TRIVIA" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,96 432x180 "There are no questions on the card yet. Get some from Open Trivia DB over Wi-Fi." font=body align=centre lines=4 flags=0
+fill_round 24,292 432x84 black radius=12 corners=15
+text_box 34,300 412x68 "GET QUESTIONS" font=body align=centre lines=2 flags=2
+stroke 24,392 432x84 black width=2 radius=12 corners=15
+text_box 34,400 412x68 "ABOUT" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "TRIVIA" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "TRIVIA" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "0 QUESTIONS SO FAR. Getting more, fifty at a time. Back stops and keeps them." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "TRIVIA" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "4 QUESTIONS SO FAR. Getting more, fifty at a time. Back stops and keeps them." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "TRIVIA" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "OK" font=body align=centre lines=2 flags=2
+text_box 24,88 432x618 "4 new questions are on the card." font=body align=centre lines=12 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 388,12 68x48 "4 LEFT" font=small align=right lines=1 flags=0
+text_box 64,8 316x58 "TRIVIA" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,96 432x84 black radius=12 corners=15
+text_box 34,104 412x68 "SOLO: FOUR ANSWERS" font=body align=centre lines=2 flags=2
+fill_round 24,196 432x84 black radius=12 corners=15
+text_box 34,204 412x68 "QUIZMASTER: READ IT OUT" font=body align=centre lines=2 flags=2
+stroke 24,296 432x84 black width=2 radius=12 corners=15
+text_box 34,304 412x68 "LEVEL: ANY LEVEL" font=body align=centre lines=2 flags=0
+stroke 24,396 432x84 black width=2 radius=12 corners=15
+text_box 34,404 412x68 "GET MORE QUESTIONS" font=body align=centre lines=2 flags=0
+stroke 24,496 432x84 black width=2 radius=12 corners=15
+text_box 34,504 412x68 "ABOUT" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 410,12 46x48 "0 / 0" font=small align=right lines=1 flags=0
+text_box 64,8 338x58 "SOLO" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,80 432x28 "Science: Mathematics" font=small align=left lines=1 flags=0
+text_box 24,112 432x338 "How many sides does a dodecagon have?" font=body align=left lines=12 flags=0
+stroke 24,460 432x74 black width=2 radius=0 corners=0
+text_box 38,465 404x64 "Twenty" font=body align=left lines=2 flags=0
+stroke 24,542 432x74 black width=2 radius=0 corners=0
+text_box 38,547 404x64 "Twelve" font=body align=left lines=2 flags=0
+stroke 24,624 432x74 black width=2 radius=0 corners=0
+text_box 38,629 404x64 "Eleven" font=body align=left lines=2 flags=0
+stroke 24,706 432x74 black width=2 radius=0 corners=0
+text_box 38,711 404x64 "Ten" font=body align=left lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 410,12 46x48 "0 / 1" font=small align=right lines=1 flags=0
+text_box 64,8 338x58 "SOLO" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,80 432x28 "Science: Mathematics" font=small align=left lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "NEXT" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "HIDE" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "END" font=body align=centre lines=2 flags=0
+text_box 24,112 432x264 "How many sides does a dodecagon have?" font=body align=left lines=12 flags=0
+stroke 24,386 432x74 black width=2 radius=0 corners=0
+text_box 38,391 294x64 "Twenty" font=body align=left lines=2 flags=0
+text_box 336,391 110x64 "YOUR PICK" font=small align=right lines=1 flags=0
+fill 24,468 432x74 black
+text_box 38,473 404x64 "Twelve" font=body align=left lines=2 flags=2
+stroke 24,550 432x74 black width=2 radius=0 corners=0
+text_box 38,555 404x64 "Eleven" font=body align=left lines=2 flags=0
+stroke 24,632 432x74 black width=2 radius=0 corners=0
+text_box 38,637 404x64 "Ten" font=body align=left lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 410,12 46x48 "0 / 1" font=small align=right lines=1 flags=0
+text_box 64,8 338x58 "SOLO" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,80 432x28 "Entertainment: Books" font=small align=left lines=1 flags=0
+text_box 24,112 432x338 "Which of Jane Austen's novels has a heroine named Fanny Price, who is sent to live with her rich relations?" font=body align=left lines=12 flags=0
+stroke 24,460 432x74 black width=2 radius=0 corners=0
+text_box 38,465 404x64 "Emma" font=body align=left lines=2 flags=0
+stroke 24,542 432x74 black width=2 radius=0 corners=0
+text_box 38,547 404x64 "Persuasion" font=body align=left lines=2 flags=0
+stroke 24,624 432x74 black width=2 radius=0 corners=0
+text_box 38,629 404x64 "Northanger Abbey" font=body align=left lines=2 flags=0
+stroke 24,706 432x74 black width=2 radius=0 corners=0
+text_box 38,711 404x64 "Mansfield Park" font=body align=left lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 410,12 46x48 "0 / 1" font=small align=right lines=1 flags=0
+text_box 64,8 338x58 "SOLO" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,80 432x28 "Entertainment: Books" font=small align=left lines=1 flags=0
+text_box 24,112 432x338 "Which of Jane Austen's novels has a heroine named Fanny Price, who is sent to live with her rich relations?" font=body align=left lines=12 flags=0
+stroke 24,460 432x74 black width=2 radius=0 corners=0
+text_box 38,465 404x64 "Emma" font=body align=left lines=2 flags=0
+stroke 24,542 432x74 black width=2 radius=0 corners=0
+text_box 38,547 404x64 "Persuasion" font=body align=left lines=2 flags=0
+stroke 24,624 432x74 black width=2 radius=0 corners=0
+text_box 38,629 404x64 "Northanger Abbey" font=body align=left lines=2 flags=0
+stroke 24,706 432x74 black width=2 radius=0 corners=0
+text_box 38,711 404x64 "Mansfield Park" font=body align=left lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 410,12 46x48 "0 / 2" font=small align=right lines=1 flags=0
+text_box 64,8 338x58 "SOLO" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,80 432x28 "Entertainment: Books" font=small align=left lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "NEXT" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "HIDE" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "END" font=body align=centre lines=2 flags=0
+text_box 24,112 432x264 "Which of Jane Austen's novels has a heroine named Fanny Price, who is sent to live with her rich relations?" font=body align=left lines=12 flags=0
+stroke 24,386 432x74 black width=2 radius=0 corners=0
+text_box 38,391 404x64 "Emma" font=body align=left lines=2 flags=0
+stroke 24,468 432x74 black width=2 radius=0 corners=0
+text_box 38,473 294x64 "Persuasion" font=body align=left lines=2 flags=0
+text_box 336,473 110x64 "YOUR PICK" font=small align=right lines=1 flags=0
+stroke 24,550 432x74 black width=2 radius=0 corners=0
+text_box 38,555 404x64 "Northanger Abbey" font=body align=left lines=2 flags=0
+fill 24,632 432x74 black
+text_box 38,637 404x64 "Mansfield Park" font=body align=left lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 388,12 68x48 "2 LEFT" font=small align=right lines=1 flags=0
+text_box 64,8 316x58 "TRIVIA" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,96 432x84 black radius=12 corners=15
+text_box 34,104 412x68 "SOLO: FOUR ANSWERS" font=body align=centre lines=2 flags=2
+fill_round 24,196 432x84 black radius=12 corners=15
+text_box 34,204 412x68 "QUIZMASTER: READ IT OUT" font=body align=centre lines=2 flags=2
+stroke 24,296 432x84 black width=2 radius=12 corners=15
+text_box 34,304 412x68 "LEVEL: ANY LEVEL" font=body align=centre lines=2 flags=0
+stroke 24,396 432x84 black width=2 radius=12 corners=15
+text_box 34,404 412x68 "GET MORE QUESTIONS" font=body align=centre lines=2 flags=0
+stroke 24,496 432x84 black width=2 radius=12 corners=15
+text_box 34,504 412x68 "ABOUT" font=body align=centre lines=2 flags=0
+text_box 24,756 432x30 "SOLO SO FAR: 0 RIGHT OF 2" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+exit 0

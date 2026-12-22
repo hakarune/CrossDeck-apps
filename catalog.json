@@ -830,6 +830,77 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/ballerburg"
     },
     {
+      "id": "io.github.hakarune.crossdeck.fourgroups",
+      "title": "Four Groups",
+      "description": "Sixteen words, four hidden groups of four. Forty puzzles written for this app.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "word"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 13546,
+      "sha256": "e854abd7b140ebe51b4b0a6586c0a64626b4aff4db57a4499fbdbb3337f1eab3",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fourgroups-1.0.0/fourgroups.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fourgroups"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.trivia",
+      "title": "Trivia",
+      "description": "Questions from Open Trivia DB, kept on the card. Answer alone from four choices, or read them out to the room.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "word",
+        "wifi"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 9196,
+      "sha256": "f1b321531a32ca0a4539163fe40ebceee99e6caa6f69a2117dfcac18caeb5a8c",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/trivia-1.0.0/trivia.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/trivia"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.calculator",
+      "title": "Calculator",
+      "description": "A pocket calculator with exact decimal arithmetic: 0.1 + 0.2 is 0.3.",
+      "version": "1.0.0",
+      "tags": [
+        "tool"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 7730,
+      "sha256": "a43ebbf6fd73ac1ac55c4764f47d963e2b170b85dcb5713f54ed3af2bd4b6f20",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/calculator-1.0.0/calculator.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/calculator"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.sign",
+      "title": "Sign",
+      "description": "One short message across the whole screen, for a desk or a door.",
+      "version": "1.0.0",
+      "tags": [
+        "tool"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 6281,
+      "sha256": "4271be888fc5a46ce2563cbc4c4f1f242f48e338294c7a22e2161358f75a6a5f",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/sign-1.0.0/sign.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/sign"
+    },
+    {
       "id": "io.github.hakarune.crossdeck.timer",
       "title": "Timer",
       "description": "A focus timer: 15, 25 or 60 minutes or any length you type, counted down in large figures inside a ring that empties.",
@@ -846,6 +917,24 @@
       "sha256": "82df414f032ed5d7fe219fbfac2a273690fd5c3834ec794eedf9f97628e5b75f",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/timer-1.0.0/timer.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/timer"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.weather",
+      "title": "Weather",
+      "description": "Now and the week ahead for one place, from Open-Meteo. The last forecast stays on the card.",
+      "version": "1.0.0",
+      "tags": [
+        "tool",
+        "wifi"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 13274,
+      "sha256": "02f7a7c5601fab97872bab79cfad9551018a35f03f4ff366af58d32eb46097f7",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/weather-1.0.0/weather.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/weather"
     },
     {
       "id": "io.github.hakarune.crossdeck.readingstats",

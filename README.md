@@ -25,6 +25,8 @@ came with them is listed in `THIRD-PARTY-NOTICES.md`.
 - `common/retro/`: what those screens stand on: small versions of CrossRetro's
   renderer, input, storage and Toybox helpers over the runtime SDK, and the
   frame that moves between buttons on a reader without touch. See its README.
+- `common/kit.h` and `common/json.h`: the screens, Wi-Fi and JSON reading of the
+  list and text apps.
 - `common/`: headers shared by the C++ apps. `deckpp.h` has text, layout and
   save-file helpers; `common/kids/` has the menu, levels, how-to pages,
   pass-and-play and result screens every kids game shares, plus CrossRetro's
@@ -165,13 +167,20 @@ test and a desktop-runner screen trace. Ported so far:
   inside a ring that empties.
 - **Reading Stats** (`apps/readingstats`): this week's reading, the streak, two
   weeks of minutes and the year's finished books, from the reader's own log.
+- **Four Groups** (`apps/fourgroups`): sort sixteen words into four groups.
+  Its forty puzzles are this repo's own.
+- **Trivia** (`apps/trivia`): questions from Open Trivia DB, alone or as
+  quizmaster. It fetches its own; CrossRetro's question packs are not read.
+- **Calculator** (`apps/calculator`): exact decimal arithmetic.
+- **Weather** (`apps/weather`): now and the week ahead from Open-Meteo.
+- **Sign** (`apps/sign`): a short message across the whole screen.
 
 ### Still to port from CrossRetro
 
-- **Games:** Trivia and Four Groups. Toy Battle and Underhand are in
-  CrossRetro's source but not on its shelf.
-- **Apps:** Calculator, Notes, Drawing, Sign, Flashcards, Study, Encyclopedia,
-  Bible, RSS, Weather, Wallpaper Finder, Pet and Reading Quest.
+- **Games:** none on CrossRetro's shelf. Toy Battle and Underhand are in its
+  source but not on the shelf.
+- **Apps:** Notes, Drawing, Flashcards, Study, Encyclopedia, Bible, RSS,
+  Wallpaper Finder, Pet and Reading Quest.
 
 CrossRetro's games between two readers are not in these ports: an app cannot use
 the radio.

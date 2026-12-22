@@ -41,7 +41,8 @@ SOFTWARE.
 
 ## ISC licence
 
-**Lucide** icons (`common/retro/src/apps_local/ui/ToyboxIcons.h`): Copyright (c)
+**Lucide** icons (`common/retro/src/apps_local/ui/ToyboxIcons.h`,
+`apps/weather/icons.h`): Copyright (c)
 2026 Lucide Icons and Contributors.
 
 Permission to use, copy, modify, and/or distribute this software for any
@@ -61,6 +62,11 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 - **Noto Sans Symbols 2**, the suits on playing cards: SIL Open Font License
   1.1, `common/cards/OFL.txt`.
 - **Mahjong tile faces**, by FluffyStuff: public domain (CC0).
+
+## Read over Wi-Fi, not included
+
+- **Open Trivia DB** (opentdb.com), Trivia's questions: CC BY-SA 4.0.
+- **Open-Meteo** (open-meteo.com), Weather's forecasts and places: CC BY 4.0.
 
 Names of published games, where they appear, belong to their owners. This
 project is not connected with any of them.

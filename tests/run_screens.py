@@ -11,7 +11,7 @@ from pathlib import Path
 
 
 def prepare(screens, card, env):
-    """An app's own test card (screens/card) and clock (screens/time.txt, Unix time).
+    """An app's own test card (screens/card), web (screens/net) and clock (screens/time.txt, Unix time).
 
     Apps with CrossRetro's own screens (a ui/ folder) are played with buttons only:
     their moving frame is drawn only on a reader without touch.
@@ -20,6 +20,8 @@ def prepare(screens, card, env):
         env["DECK_TOUCH"] = "0"
     if (screens / "card").is_dir():
         shutil.copytree(screens / "card", card, dirs_exist_ok=True)
+    if (screens / "net").is_dir():
+        env["DECK_NET_ROOT"] = str((screens / "net").resolve())
     if (screens / "time.txt").is_file():
         env["DECK_TIME"] = (screens / "time.txt").read_text(encoding="utf-8").strip()
 

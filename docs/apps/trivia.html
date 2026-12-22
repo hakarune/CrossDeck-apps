@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trivia · CrossDeck Apps</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../">CrossDeck Apps</a></header>
+<main>
+<h1>Trivia</h1>
+<p>A quiz that works without a connection once the questions are on the card.</p>
+<h2>How to play</h2>
+<p><b>Get questions</b> reads up to 400 at a time over Wi-Fi. The service asks for five seconds between requests, so that takes about a minute; Back stops early and keeps what arrived. The card holds up to 2,000.</p>
+<p><b>Solo</b> shows four answers and keeps your score. <b>Quizmaster</b> shows a question to read out, then the answer. Choose easy, medium or hard, or any level.</p>
+<p>No question comes back until you clear the card, and <b>Hide</b> drops one you do not like.</p>
+<h2>Where the questions come from</h2>
+<p>Open Trivia DB (opentdb.com), whose writers share them under CC BY-SA 4.0. The reader must already know your Wi-Fi network. CrossRetro's own question packs do not work here.</p>
+<h2>Files</h2>
+<p><code>questions0.json</code> and so on: the questions. <code>trivia.sav</code>: which ones you have seen, and your score.</p>
+
+<h2>Where it lives</h2>
+<p>The store installs it in <code>/plugins/io.github.hakarune.crossdeck.trivia/</code> on the SD card: <code>app.bin</code> and <code>manifest.json</code>, and any files listed above, which the app writes there itself. Updating the app keeps them; removing it deletes the folder.</p>
+<p class="note">Version 1.0.0. <a href="https://github.com/hakarune/CrossDeck-apps/tree/main/apps/trivia">Source</a>.</p>
+<footer>CrossDeck Apps, GPL-3.0-or-later. Ported from CrossRetro.
+<a href="https://github.com/hakarune/CrossDeck-apps">Source on GitHub</a>.</footer>
+</main>
+</body>
+</html>

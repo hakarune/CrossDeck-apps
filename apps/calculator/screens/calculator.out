@@ -1,0 +1,358 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CALCULATOR" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,80 432x40 "" font=body align=right lines=1 flags=0
+text_box 24,124 432x64 "0" font=title align=right lines=1 flags=1
+fill 24,196 432x3 black
+stroke 24,212 100x107 black width=2 radius=12 corners=15
+text_box 34,220 80x91 "AC" font=title align=centre lines=2 flags=0
+stroke 134,212 100x107 black width=2 radius=12 corners=15
+text_box 144,220 80x91 "DEL" font=title align=centre lines=2 flags=0
+stroke 244,212 100x107 black width=2 radius=12 corners=15
+text_box 254,220 80x91 "%" font=title align=centre lines=2 flags=0
+stroke 354,212 100x107 black width=2 radius=12 corners=15
+text_box 364,220 80x91 "÷" font=title align=centre lines=2 flags=0
+stroke 24,329 100x107 black width=2 radius=12 corners=15
+text_box 34,337 80x91 "7" font=title align=centre lines=2 flags=0
+stroke 134,329 100x107 black width=2 radius=12 corners=15
+text_box 144,337 80x91 "8" font=title align=centre lines=2 flags=0
+stroke 244,329 100x107 black width=2 radius=12 corners=15
+text_box 254,337 80x91 "9" font=title align=centre lines=2 flags=0
+stroke 354,329 100x107 black width=2 radius=12 corners=15
+text_box 364,337 80x91 "×" font=title align=centre lines=2 flags=0
+stroke 24,446 100x107 black width=2 radius=12 corners=15
+text_box 34,454 80x91 "4" font=title align=centre lines=2 flags=0
+stroke 134,446 100x107 black width=2 radius=12 corners=15
+text_box 144,454 80x91 "5" font=title align=centre lines=2 flags=0
+stroke 244,446 100x107 black width=2 radius=12 corners=15
+text_box 254,454 80x91 "6" font=title align=centre lines=2 flags=0
+stroke 354,446 100x107 black width=2 radius=12 corners=15
+text_box 364,454 80x91 "-" font=title align=centre lines=2 flags=0
+stroke 24,563 100x107 black width=2 radius=12 corners=15
+text_box 34,571 80x91 "1" font=title align=centre lines=2 flags=0
+stroke 134,563 100x107 black width=2 radius=12 corners=15
+text_box 144,571 80x91 "2" font=title align=centre lines=2 flags=0
+stroke 244,563 100x107 black width=2 radius=12 corners=15
+text_box 254,571 80x91 "3" font=title align=centre lines=2 flags=0
+stroke 354,563 100x107 black width=2 radius=12 corners=15
+text_box 364,571 80x91 "+" font=title align=centre lines=2 flags=0
+stroke 24,680 100x107 black width=2 radius=12 corners=15
+text_box 34,688 80x91 "+/-" font=title align=centre lines=2 flags=0
+stroke 134,680 100x107 black width=2 radius=12 corners=15
+text_box 144,688 80x91 "0" font=title align=centre lines=2 flags=0
+stroke 244,680 100x107 black width=2 radius=12 corners=15
+text_box 254,688 80x91 "." font=title align=centre lines=2 flags=0
+fill_round 354,680 100x107 black radius=12 corners=15
+text_box 364,688 80x91 "=" font=title align=centre lines=2 flags=2
+button_hints "Back\nPress\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CALCULATOR" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,80 432x40 "" font=body align=right lines=1 flags=0
+text_box 24,124 432x64 "5" font=title align=right lines=1 flags=1
+fill 24,196 432x3 black
+stroke 24,212 100x107 black width=2 radius=12 corners=15
+text_box 34,220 80x91 "AC" font=title align=centre lines=2 flags=0
+stroke 134,212 100x107 black width=2 radius=12 corners=15
+text_box 144,220 80x91 "DEL" font=title align=centre lines=2 flags=0
+stroke 244,212 100x107 black width=2 radius=12 corners=15
+text_box 254,220 80x91 "%" font=title align=centre lines=2 flags=0
+stroke 354,212 100x107 black width=2 radius=12 corners=15
+text_box 364,220 80x91 "÷" font=title align=centre lines=2 flags=0
+stroke 24,329 100x107 black width=2 radius=12 corners=15
+text_box 34,337 80x91 "7" font=title align=centre lines=2 flags=0
+stroke 134,329 100x107 black width=2 radius=12 corners=15
+text_box 144,337 80x91 "8" font=title align=centre lines=2 flags=0
+stroke 244,329 100x107 black width=2 radius=12 corners=15
+text_box 254,337 80x91 "9" font=title align=centre lines=2 flags=0
+stroke 354,329 100x107 black width=2 radius=12 corners=15
+text_box 364,337 80x91 "×" font=title align=centre lines=2 flags=0
+stroke 24,446 100x107 black width=2 radius=12 corners=15
+text_box 34,454 80x91 "4" font=title align=centre lines=2 flags=0
+stroke 134,446 100x107 black width=2 radius=12 corners=15
+text_box 144,454 80x91 "5" font=title align=centre lines=2 flags=0
+stroke 244,446 100x107 black width=2 radius=12 corners=15
+text_box 254,454 80x91 "6" font=title align=centre lines=2 flags=0
+stroke 354,446 100x107 black width=2 radius=12 corners=15
+text_box 364,454 80x91 "-" font=title align=centre lines=2 flags=0
+stroke 24,563 100x107 black width=2 radius=12 corners=15
+text_box 34,571 80x91 "1" font=title align=centre lines=2 flags=0
+stroke 134,563 100x107 black width=2 radius=12 corners=15
+text_box 144,571 80x91 "2" font=title align=centre lines=2 flags=0
+stroke 244,563 100x107 black width=2 radius=12 corners=15
+text_box 254,571 80x91 "3" font=title align=centre lines=2 flags=0
+stroke 354,563 100x107 black width=2 radius=12 corners=15
+text_box 364,571 80x91 "+" font=title align=centre lines=2 flags=0
+stroke 24,680 100x107 black width=2 radius=12 corners=15
+text_box 34,688 80x91 "+/-" font=title align=centre lines=2 flags=0
+stroke 134,680 100x107 black width=2 radius=12 corners=15
+text_box 144,688 80x91 "0" font=title align=centre lines=2 flags=0
+stroke 244,680 100x107 black width=2 radius=12 corners=15
+text_box 254,688 80x91 "." font=title align=centre lines=2 flags=0
+fill_round 354,680 100x107 black radius=12 corners=15
+text_box 364,688 80x91 "=" font=title align=centre lines=2 flags=2
+button_hints "Back\nPress\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CALCULATOR" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,80 432x40 "" font=body align=right lines=1 flags=0
+text_box 24,124 432x64 "5" font=title align=right lines=1 flags=1
+fill 24,196 432x3 black
+stroke 24,212 100x107 black width=2 radius=12 corners=15
+text_box 34,220 80x91 "AC" font=title align=centre lines=2 flags=0
+stroke 134,212 100x107 black width=2 radius=12 corners=15
+text_box 144,220 80x91 "DEL" font=title align=centre lines=2 flags=0
+stroke 244,212 100x107 black width=2 radius=12 corners=15
+text_box 254,220 80x91 "%" font=title align=centre lines=2 flags=0
+stroke 354,212 100x107 black width=2 radius=12 corners=15
+text_box 364,220 80x91 "÷" font=title align=centre lines=2 flags=0
+stroke 24,329 100x107 black width=2 radius=12 corners=15
+text_box 34,337 80x91 "7" font=title align=centre lines=2 flags=0
+stroke 134,329 100x107 black width=2 radius=12 corners=15
+text_box 144,337 80x91 "8" font=title align=centre lines=2 flags=0
+stroke 244,329 100x107 black width=2 radius=12 corners=15
+text_box 254,337 80x91 "9" font=title align=centre lines=2 flags=0
+stroke 354,329 100x107 black width=2 radius=12 corners=15
+text_box 364,337 80x91 "×" font=title align=centre lines=2 flags=0
+stroke 24,446 100x107 black width=2 radius=12 corners=15
+text_box 34,454 80x91 "4" font=title align=centre lines=2 flags=0
+stroke 134,446 100x107 black width=2 radius=12 corners=15
+text_box 144,454 80x91 "5" font=title align=centre lines=2 flags=0
+stroke 244,446 100x107 black width=2 radius=12 corners=15
+text_box 254,454 80x91 "6" font=title align=centre lines=2 flags=0
+stroke 354,446 100x107 black width=2 radius=12 corners=15
+text_box 364,454 80x91 "-" font=title align=centre lines=2 flags=0
+stroke 24,563 100x107 black width=2 radius=12 corners=15
+text_box 34,571 80x91 "1" font=title align=centre lines=2 flags=0
+stroke 134,563 100x107 black width=2 radius=12 corners=15
+text_box 144,571 80x91 "2" font=title align=centre lines=2 flags=0
+stroke 244,563 100x107 black width=2 radius=12 corners=15
+text_box 254,571 80x91 "3" font=title align=centre lines=2 flags=0
+stroke 354,563 100x107 black width=2 radius=12 corners=15
+text_box 364,571 80x91 "+" font=title align=centre lines=2 flags=0
+stroke 24,680 100x107 black width=2 radius=12 corners=15
+text_box 34,688 80x91 "+/-" font=title align=centre lines=2 flags=0
+stroke 134,680 100x107 black width=2 radius=12 corners=15
+text_box 144,688 80x91 "0" font=title align=centre lines=2 flags=0
+stroke 244,680 100x107 black width=2 radius=12 corners=15
+text_box 254,688 80x91 "." font=title align=centre lines=2 flags=0
+fill_round 354,680 100x107 black radius=12 corners=15
+text_box 364,688 80x91 "=" font=title align=centre lines=2 flags=2
+button_hints "Back\nPress\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CALCULATOR" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,80 432x40 "" font=body align=right lines=1 flags=0
+text_box 24,124 432x64 "52" font=title align=right lines=1 flags=1
+fill 24,196 432x3 black
+stroke 24,212 100x107 black width=2 radius=12 corners=15
+text_box 34,220 80x91 "AC" font=title align=centre lines=2 flags=0
+stroke 134,212 100x107 black width=2 radius=12 corners=15
+text_box 144,220 80x91 "DEL" font=title align=centre lines=2 flags=0
+stroke 244,212 100x107 black width=2 radius=12 corners=15
+text_box 254,220 80x91 "%" font=title align=centre lines=2 flags=0
+stroke 354,212 100x107 black width=2 radius=12 corners=15
+text_box 364,220 80x91 "÷" font=title align=centre lines=2 flags=0
+stroke 24,329 100x107 black width=2 radius=12 corners=15
+text_box 34,337 80x91 "7" font=title align=centre lines=2 flags=0
+stroke 134,329 100x107 black width=2 radius=12 corners=15
+text_box 144,337 80x91 "8" font=title align=centre lines=2 flags=0
+stroke 244,329 100x107 black width=2 radius=12 corners=15
+text_box 254,337 80x91 "9" font=title align=centre lines=2 flags=0
+stroke 354,329 100x107 black width=2 radius=12 corners=15
+text_box 364,337 80x91 "×" font=title align=centre lines=2 flags=0
+stroke 24,446 100x107 black width=2 radius=12 corners=15
+text_box 34,454 80x91 "4" font=title align=centre lines=2 flags=0
+stroke 134,446 100x107 black width=2 radius=12 corners=15
+text_box 144,454 80x91 "5" font=title align=centre lines=2 flags=0
+stroke 244,446 100x107 black width=2 radius=12 corners=15
+text_box 254,454 80x91 "6" font=title align=centre lines=2 flags=0
+stroke 354,446 100x107 black width=2 radius=12 corners=15
+text_box 364,454 80x91 "-" font=title align=centre lines=2 flags=0
+stroke 24,563 100x107 black width=2 radius=12 corners=15
+text_box 34,571 80x91 "1" font=title align=centre lines=2 flags=0
+stroke 134,563 100x107 black width=2 radius=12 corners=15
+text_box 144,571 80x91 "2" font=title align=centre lines=2 flags=0
+stroke 244,563 100x107 black width=2 radius=12 corners=15
+text_box 254,571 80x91 "3" font=title align=centre lines=2 flags=0
+stroke 354,563 100x107 black width=2 radius=12 corners=15
+text_box 364,571 80x91 "+" font=title align=centre lines=2 flags=0
+stroke 24,680 100x107 black width=2 radius=12 corners=15
+text_box 34,688 80x91 "+/-" font=title align=centre lines=2 flags=0
+stroke 134,680 100x107 black width=2 radius=12 corners=15
+text_box 144,688 80x91 "0" font=title align=centre lines=2 flags=0
+stroke 244,680 100x107 black width=2 radius=12 corners=15
+text_box 254,688 80x91 "." font=title align=centre lines=2 flags=0
+fill_round 354,680 100x107 black radius=12 corners=15
+text_box 364,688 80x91 "=" font=title align=centre lines=2 flags=2
+button_hints "Back\nPress\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CALCULATOR" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,80 432x40 "" font=body align=right lines=1 flags=0
+text_box 24,124 432x64 "52" font=title align=right lines=1 flags=1
+fill 24,196 432x3 black
+stroke 24,212 100x107 black width=2 radius=12 corners=15
+text_box 34,220 80x91 "AC" font=title align=centre lines=2 flags=0
+stroke 134,212 100x107 black width=2 radius=12 corners=15
+text_box 144,220 80x91 "DEL" font=title align=centre lines=2 flags=0
+stroke 244,212 100x107 black width=2 radius=12 corners=15
+text_box 254,220 80x91 "%" font=title align=centre lines=2 flags=0
+stroke 354,212 100x107 black width=2 radius=12 corners=15
+text_box 364,220 80x91 "÷" font=title align=centre lines=2 flags=0
+stroke 24,329 100x107 black width=2 radius=12 corners=15
+text_box 34,337 80x91 "7" font=title align=centre lines=2 flags=0
+stroke 134,329 100x107 black width=2 radius=12 corners=15
+text_box 144,337 80x91 "8" font=title align=centre lines=2 flags=0
+stroke 244,329 100x107 black width=2 radius=12 corners=15
+text_box 254,337 80x91 "9" font=title align=centre lines=2 flags=0
+stroke 354,329 100x107 black width=2 radius=12 corners=15
+text_box 364,337 80x91 "×" font=title align=centre lines=2 flags=0
+stroke 24,446 100x107 black width=2 radius=12 corners=15
+text_box 34,454 80x91 "4" font=title align=centre lines=2 flags=0
+stroke 134,446 100x107 black width=2 radius=12 corners=15
+text_box 144,454 80x91 "5" font=title align=centre lines=2 flags=0
+stroke 244,446 100x107 black width=2 radius=12 corners=15
+text_box 254,454 80x91 "6" font=title align=centre lines=2 flags=0
+stroke 354,446 100x107 black width=2 radius=12 corners=15
+text_box 364,454 80x91 "-" font=title align=centre lines=2 flags=0
+stroke 24,563 100x107 black width=2 radius=12 corners=15
+text_box 34,571 80x91 "1" font=title align=centre lines=2 flags=0
+stroke 134,563 100x107 black width=2 radius=12 corners=15
+text_box 144,571 80x91 "2" font=title align=centre lines=2 flags=0
+stroke 244,563 100x107 black width=2 radius=12 corners=15
+text_box 254,571 80x91 "3" font=title align=centre lines=2 flags=0
+stroke 354,563 100x107 black width=2 radius=12 corners=15
+text_box 364,571 80x91 "+" font=title align=centre lines=2 flags=0
+stroke 24,680 100x107 black width=2 radius=12 corners=15
+text_box 34,688 80x91 "+/-" font=title align=centre lines=2 flags=0
+stroke 134,680 100x107 black width=2 radius=12 corners=15
+text_box 144,688 80x91 "0" font=title align=centre lines=2 flags=0
+stroke 244,680 100x107 black width=2 radius=12 corners=15
+text_box 254,688 80x91 "." font=title align=centre lines=2 flags=0
+fill_round 354,680 100x107 black radius=12 corners=15
+text_box 364,688 80x91 "=" font=title align=centre lines=2 flags=2
+button_hints "Back\nPress\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CALCULATOR" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,80 432x40 "" font=body align=right lines=1 flags=0
+text_box 24,124 432x64 "52" font=title align=right lines=1 flags=1
+fill 24,196 432x3 black
+stroke 24,212 100x107 black width=2 radius=12 corners=15
+text_box 34,220 80x91 "AC" font=title align=centre lines=2 flags=0
+stroke 134,212 100x107 black width=2 radius=12 corners=15
+text_box 144,220 80x91 "DEL" font=title align=centre lines=2 flags=0
+stroke 244,212 100x107 black width=2 radius=12 corners=15
+text_box 254,220 80x91 "%" font=title align=centre lines=2 flags=0
+stroke 354,212 100x107 black width=2 radius=12 corners=15
+text_box 364,220 80x91 "÷" font=title align=centre lines=2 flags=0
+stroke 24,329 100x107 black width=2 radius=12 corners=15
+text_box 34,337 80x91 "7" font=title align=centre lines=2 flags=0
+stroke 134,329 100x107 black width=2 radius=12 corners=15
+text_box 144,337 80x91 "8" font=title align=centre lines=2 flags=0
+stroke 244,329 100x107 black width=2 radius=12 corners=15
+text_box 254,337 80x91 "9" font=title align=centre lines=2 flags=0
+stroke 354,329 100x107 black width=2 radius=12 corners=15
+text_box 364,337 80x91 "×" font=title align=centre lines=2 flags=0
+stroke 24,446 100x107 black width=2 radius=12 corners=15
+text_box 34,454 80x91 "4" font=title align=centre lines=2 flags=0
+stroke 134,446 100x107 black width=2 radius=12 corners=15
+text_box 144,454 80x91 "5" font=title align=centre lines=2 flags=0
+stroke 244,446 100x107 black width=2 radius=12 corners=15
+text_box 254,454 80x91 "6" font=title align=centre lines=2 flags=0
+stroke 354,446 100x107 black width=2 radius=12 corners=15
+text_box 364,454 80x91 "-" font=title align=centre lines=2 flags=0
+stroke 24,563 100x107 black width=2 radius=12 corners=15
+text_box 34,571 80x91 "1" font=title align=centre lines=2 flags=0
+stroke 134,563 100x107 black width=2 radius=12 corners=15
+text_box 144,571 80x91 "2" font=title align=centre lines=2 flags=0
+stroke 244,563 100x107 black width=2 radius=12 corners=15
+text_box 254,571 80x91 "3" font=title align=centre lines=2 flags=0
+stroke 354,563 100x107 black width=2 radius=12 corners=15
+text_box 364,571 80x91 "+" font=title align=centre lines=2 flags=0
+stroke 24,680 100x107 black width=2 radius=12 corners=15
+text_box 34,688 80x91 "+/-" font=title align=centre lines=2 flags=0
+stroke 134,680 100x107 black width=2 radius=12 corners=15
+text_box 144,688 80x91 "0" font=title align=centre lines=2 flags=0
+stroke 244,680 100x107 black width=2 radius=12 corners=15
+text_box 254,688 80x91 "." font=title align=centre lines=2 flags=0
+fill_round 354,680 100x107 black radius=12 corners=15
+text_box 364,688 80x91 "=" font=title align=centre lines=2 flags=2
+button_hints "Back\nPress\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CALCULATOR" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,80 432x40 "" font=body align=right lines=1 flags=0
+text_box 24,124 432x64 "0" font=title align=right lines=1 flags=1
+fill 24,196 432x3 black
+stroke 24,212 100x107 black width=2 radius=12 corners=15
+text_box 34,220 80x91 "AC" font=title align=centre lines=2 flags=0
+stroke 134,212 100x107 black width=2 radius=12 corners=15
+text_box 144,220 80x91 "DEL" font=title align=centre lines=2 flags=0
+stroke 244,212 100x107 black width=2 radius=12 corners=15
+text_box 254,220 80x91 "%" font=title align=centre lines=2 flags=0
+stroke 354,212 100x107 black width=2 radius=12 corners=15
+text_box 364,220 80x91 "÷" font=title align=centre lines=2 flags=0
+stroke 24,329 100x107 black width=2 radius=12 corners=15
+text_box 34,337 80x91 "7" font=title align=centre lines=2 flags=0
+stroke 134,329 100x107 black width=2 radius=12 corners=15
+text_box 144,337 80x91 "8" font=title align=centre lines=2 flags=0
+stroke 244,329 100x107 black width=2 radius=12 corners=15
+text_box 254,337 80x91 "9" font=title align=centre lines=2 flags=0
+stroke 354,329 100x107 black width=2 radius=12 corners=15
+text_box 364,337 80x91 "×" font=title align=centre lines=2 flags=0
+stroke 24,446 100x107 black width=2 radius=12 corners=15
+text_box 34,454 80x91 "4" font=title align=centre lines=2 flags=0
+stroke 134,446 100x107 black width=2 radius=12 corners=15
+text_box 144,454 80x91 "5" font=title align=centre lines=2 flags=0
+stroke 244,446 100x107 black width=2 radius=12 corners=15
+text_box 254,454 80x91 "6" font=title align=centre lines=2 flags=0
+stroke 354,446 100x107 black width=2 radius=12 corners=15
+text_box 364,454 80x91 "-" font=title align=centre lines=2 flags=0
+stroke 24,563 100x107 black width=2 radius=12 corners=15
+text_box 34,571 80x91 "1" font=title align=centre lines=2 flags=0
+stroke 134,563 100x107 black width=2 radius=12 corners=15
+text_box 144,571 80x91 "2" font=title align=centre lines=2 flags=0
+stroke 244,563 100x107 black width=2 radius=12 corners=15
+text_box 254,571 80x91 "3" font=title align=centre lines=2 flags=0
+stroke 354,563 100x107 black width=2 radius=12 corners=15
+text_box 364,571 80x91 "+" font=title align=centre lines=2 flags=0
+stroke 24,680 100x107 black width=2 radius=12 corners=15
+text_box 34,688 80x91 "+/-" font=title align=centre lines=2 flags=0
+stroke 134,680 100x107 black width=2 radius=12 corners=15
+text_box 144,688 80x91 "0" font=title align=centre lines=2 flags=0
+stroke 244,680 100x107 black width=2 radius=12 corners=15
+text_box 254,688 80x91 "." font=title align=centre lines=2 flags=0
+fill_round 354,680 100x107 black radius=12 corners=15
+text_box 364,688 80x91 "=" font=title align=centre lines=2 flags=2
+button_hints "Back\nPress\nPrev\nNext"
+refresh
+exit 0

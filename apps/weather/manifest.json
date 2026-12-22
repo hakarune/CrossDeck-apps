@@ -1,0 +1,10 @@
+{
+  "title": "Weather",
+  "description": "Now and the week ahead for one place, from Open-Meteo. The last forecast stays on the card.",
+  "id": "io.github.hakarune.crossdeck.weather",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["tool", "wifi"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/weather",
+  "deck": {"min_runtime": "1.0"}
+}

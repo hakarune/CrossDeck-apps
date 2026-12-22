@@ -1,0 +1,408 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 398,12 58x48 "0 / 40" font=small align=right lines=1 flags=0
+text_box 64,8 326x58 "FOUR GROUPS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,110 432x200 "Sixteen words hide four groups of four. Find what each four have in common." font=body align=centre lines=5 flags=0
+fill_round 24,350 432x84 black radius=12 corners=15
+text_box 34,358 412x68 "PLAY PUZZLE 1" font=body align=centre lines=2 flags=2
+stroke 24,450 432x84 black width=2 radius=12 corners=15
+text_box 34,458 412x68 "ALL PUZZLES" font=body align=centre lines=2 flags=0
+stroke 24,550 432x84 black width=2 radius=12 corners=15
+text_box 34,558 412x68 "HOW TO PLAY" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "PUZZLE 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,76 432x34 "4 MISTAKES LEFT" font=small align=centre lines=1 flags=0
+stroke 24,117 212x69 black width=1 radius=0 corners=0
+text_box 30,119 200x65 "RUBY" font=body align=centre lines=1 flags=0
+stroke 244,117 212x69 black width=1 radius=0 corners=0
+text_box 250,119 200x65 "PEAR" font=body align=centre lines=1 flags=0
+stroke 24,192 212x69 black width=1 radius=0 corners=0
+text_box 30,194 200x65 "PALM" font=body align=centre lines=1 flags=0
+stroke 244,192 212x69 black width=1 radius=0 corners=0
+text_box 250,194 200x65 "FAMILY" font=body align=centre lines=1 flags=0
+stroke 24,267 212x69 black width=1 radius=0 corners=0
+text_box 30,269 200x65 "CHERRY" font=body align=centre lines=1 flags=0
+stroke 244,267 212x69 black width=1 radius=0 corners=0
+text_box 250,269 200x65 "SHOE" font=body align=centre lines=1 flags=0
+stroke 24,342 212x69 black width=1 radius=0 corners=0
+text_box 30,344 200x65 "SCARLET" font=body align=centre lines=1 flags=0
+stroke 244,342 212x69 black width=1 radius=0 corners=0
+text_box 250,344 200x65 "PITTA" font=body align=centre lines=1 flags=0
+stroke 24,417 212x69 black width=1 radius=0 corners=0
+text_box 30,419 200x65 "BRICK" font=body align=centre lines=1 flags=0
+stroke 244,417 212x69 black width=1 radius=0 corners=0
+text_box 250,419 200x65 "BAGEL" font=body align=centre lines=1 flags=0
+stroke 24,492 212x69 black width=1 radius=0 corners=0
+text_box 30,494 200x65 "NAAN" font=body align=centre lines=1 flags=0
+stroke 244,492 212x69 black width=1 radius=0 corners=0
+text_box 250,494 200x65 "RYE" font=body align=centre lines=1 flags=0
+stroke 24,567 212x69 black width=1 radius=0 corners=0
+text_box 30,569 200x65 "CRIMSON" font=body align=centre lines=1 flags=0
+stroke 244,567 212x69 black width=1 radius=0 corners=0
+text_box 250,569 200x65 "BANANA" font=body align=centre lines=1 flags=0
+stroke 24,642 212x69 black width=1 radius=0 corners=0
+text_box 30,644 200x65 "APPLE" font=body align=centre lines=1 flags=0
+stroke 244,642 212x69 black width=1 radius=0 corners=0
+text_box 250,644 200x65 "CHRISTMAS" font=body align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "SUBMIT" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "CLEAR" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "SHUFFLE" font=small align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "PUZZLE 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,76 432x34 "4 MISTAKES LEFT" font=small align=centre lines=1 flags=0
+fill 24,117 212x69 black
+text_box 30,119 200x65 "RUBY" font=body align=centre lines=1 flags=2
+stroke 244,117 212x69 black width=1 radius=0 corners=0
+text_box 250,119 200x65 "PEAR" font=body align=centre lines=1 flags=0
+stroke 24,192 212x69 black width=1 radius=0 corners=0
+text_box 30,194 200x65 "PALM" font=body align=centre lines=1 flags=0
+stroke 244,192 212x69 black width=1 radius=0 corners=0
+text_box 250,194 200x65 "FAMILY" font=body align=centre lines=1 flags=0
+stroke 24,267 212x69 black width=1 radius=0 corners=0
+text_box 30,269 200x65 "CHERRY" font=body align=centre lines=1 flags=0
+stroke 244,267 212x69 black width=1 radius=0 corners=0
+text_box 250,269 200x65 "SHOE" font=body align=centre lines=1 flags=0
+stroke 24,342 212x69 black width=1 radius=0 corners=0
+text_box 30,344 200x65 "SCARLET" font=body align=centre lines=1 flags=0
+stroke 244,342 212x69 black width=1 radius=0 corners=0
+text_box 250,344 200x65 "PITTA" font=body align=centre lines=1 flags=0
+stroke 24,417 212x69 black width=1 radius=0 corners=0
+text_box 30,419 200x65 "BRICK" font=body align=centre lines=1 flags=0
+stroke 244,417 212x69 black width=1 radius=0 corners=0
+text_box 250,419 200x65 "BAGEL" font=body align=centre lines=1 flags=0
+stroke 24,492 212x69 black width=1 radius=0 corners=0
+text_box 30,494 200x65 "NAAN" font=body align=centre lines=1 flags=0
+stroke 244,492 212x69 black width=1 radius=0 corners=0
+text_box 250,494 200x65 "RYE" font=body align=centre lines=1 flags=0
+stroke 24,567 212x69 black width=1 radius=0 corners=0
+text_box 30,569 200x65 "CRIMSON" font=body align=centre lines=1 flags=0
+stroke 244,567 212x69 black width=1 radius=0 corners=0
+text_box 250,569 200x65 "BANANA" font=body align=centre lines=1 flags=0
+stroke 24,642 212x69 black width=1 radius=0 corners=0
+text_box 30,644 200x65 "APPLE" font=body align=centre lines=1 flags=0
+stroke 244,642 212x69 black width=1 radius=0 corners=0
+text_box 250,644 200x65 "CHRISTMAS" font=body align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "SUBMIT" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "CLEAR" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "SHUFFLE" font=small align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "PUZZLE 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,76 432x34 "4 MISTAKES LEFT" font=small align=centre lines=1 flags=0
+fill 24,117 212x69 black
+text_box 30,119 200x65 "RUBY" font=body align=centre lines=1 flags=2
+stroke 244,117 212x69 black width=1 radius=0 corners=0
+text_box 250,119 200x65 "PEAR" font=body align=centre lines=1 flags=0
+stroke 24,192 212x69 black width=1 radius=0 corners=0
+text_box 30,194 200x65 "PALM" font=body align=centre lines=1 flags=0
+stroke 244,192 212x69 black width=1 radius=0 corners=0
+text_box 250,194 200x65 "FAMILY" font=body align=centre lines=1 flags=0
+stroke 24,267 212x69 black width=1 radius=0 corners=0
+text_box 30,269 200x65 "CHERRY" font=body align=centre lines=1 flags=0
+stroke 244,267 212x69 black width=1 radius=0 corners=0
+text_box 250,269 200x65 "SHOE" font=body align=centre lines=1 flags=0
+stroke 24,342 212x69 black width=1 radius=0 corners=0
+text_box 30,344 200x65 "SCARLET" font=body align=centre lines=1 flags=0
+stroke 244,342 212x69 black width=1 radius=0 corners=0
+text_box 250,344 200x65 "PITTA" font=body align=centre lines=1 flags=0
+stroke 24,417 212x69 black width=1 radius=0 corners=0
+text_box 30,419 200x65 "BRICK" font=body align=centre lines=1 flags=0
+stroke 244,417 212x69 black width=1 radius=0 corners=0
+text_box 250,419 200x65 "BAGEL" font=body align=centre lines=1 flags=0
+stroke 24,492 212x69 black width=1 radius=0 corners=0
+text_box 30,494 200x65 "NAAN" font=body align=centre lines=1 flags=0
+stroke 244,492 212x69 black width=1 radius=0 corners=0
+text_box 250,494 200x65 "RYE" font=body align=centre lines=1 flags=0
+stroke 24,567 212x69 black width=1 radius=0 corners=0
+text_box 30,569 200x65 "CRIMSON" font=body align=centre lines=1 flags=0
+stroke 244,567 212x69 black width=1 radius=0 corners=0
+text_box 250,569 200x65 "BANANA" font=body align=centre lines=1 flags=0
+stroke 24,642 212x69 black width=1 radius=0 corners=0
+text_box 30,644 200x65 "APPLE" font=body align=centre lines=1 flags=0
+stroke 244,642 212x69 black width=1 radius=0 corners=0
+text_box 250,644 200x65 "CHRISTMAS" font=body align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "SUBMIT" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "CLEAR" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "SHUFFLE" font=small align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "PUZZLE 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,76 432x34 "4 MISTAKES LEFT" font=small align=centre lines=1 flags=0
+fill 24,117 212x69 black
+text_box 30,119 200x65 "RUBY" font=body align=centre lines=1 flags=2
+stroke 244,117 212x69 black width=1 radius=0 corners=0
+text_box 250,119 200x65 "PEAR" font=body align=centre lines=1 flags=0
+stroke 24,192 212x69 black width=1 radius=0 corners=0
+text_box 30,194 200x65 "PALM" font=body align=centre lines=1 flags=0
+stroke 244,192 212x69 black width=1 radius=0 corners=0
+text_box 250,194 200x65 "FAMILY" font=body align=centre lines=1 flags=0
+stroke 24,267 212x69 black width=1 radius=0 corners=0
+text_box 30,269 200x65 "CHERRY" font=body align=centre lines=1 flags=0
+stroke 244,267 212x69 black width=1 radius=0 corners=0
+text_box 250,269 200x65 "SHOE" font=body align=centre lines=1 flags=0
+stroke 24,342 212x69 black width=1 radius=0 corners=0
+text_box 30,344 200x65 "SCARLET" font=body align=centre lines=1 flags=0
+stroke 244,342 212x69 black width=1 radius=0 corners=0
+text_box 250,344 200x65 "PITTA" font=body align=centre lines=1 flags=0
+stroke 24,417 212x69 black width=1 radius=0 corners=0
+text_box 30,419 200x65 "BRICK" font=body align=centre lines=1 flags=0
+stroke 244,417 212x69 black width=1 radius=0 corners=0
+text_box 250,419 200x65 "BAGEL" font=body align=centre lines=1 flags=0
+stroke 24,492 212x69 black width=1 radius=0 corners=0
+text_box 30,494 200x65 "NAAN" font=body align=centre lines=1 flags=0
+stroke 244,492 212x69 black width=1 radius=0 corners=0
+text_box 250,494 200x65 "RYE" font=body align=centre lines=1 flags=0
+stroke 24,567 212x69 black width=1 radius=0 corners=0
+text_box 30,569 200x65 "CRIMSON" font=body align=centre lines=1 flags=0
+stroke 244,567 212x69 black width=1 radius=0 corners=0
+text_box 250,569 200x65 "BANANA" font=body align=centre lines=1 flags=0
+stroke 24,642 212x69 black width=1 radius=0 corners=0
+text_box 30,644 200x65 "APPLE" font=body align=centre lines=1 flags=0
+stroke 244,642 212x69 black width=1 radius=0 corners=0
+text_box 250,644 200x65 "CHRISTMAS" font=body align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "SUBMIT" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "CLEAR" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "SHUFFLE" font=small align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "PUZZLE 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,76 432x34 "4 MISTAKES LEFT" font=small align=centre lines=1 flags=0
+fill 24,117 212x69 black
+text_box 30,119 200x65 "RUBY" font=body align=centre lines=1 flags=2
+stroke 244,117 212x69 black width=1 radius=0 corners=0
+text_box 250,119 200x65 "PEAR" font=body align=centre lines=1 flags=0
+stroke 24,192 212x69 black width=1 radius=0 corners=0
+text_box 30,194 200x65 "PALM" font=body align=centre lines=1 flags=0
+stroke 244,192 212x69 black width=1 radius=0 corners=0
+text_box 250,194 200x65 "FAMILY" font=body align=centre lines=1 flags=0
+stroke 24,267 212x69 black width=1 radius=0 corners=0
+text_box 30,269 200x65 "CHERRY" font=body align=centre lines=1 flags=0
+stroke 244,267 212x69 black width=1 radius=0 corners=0
+text_box 250,269 200x65 "SHOE" font=body align=centre lines=1 flags=0
+stroke 24,342 212x69 black width=1 radius=0 corners=0
+text_box 30,344 200x65 "SCARLET" font=body align=centre lines=1 flags=0
+stroke 244,342 212x69 black width=1 radius=0 corners=0
+text_box 250,344 200x65 "PITTA" font=body align=centre lines=1 flags=0
+stroke 24,417 212x69 black width=1 radius=0 corners=0
+text_box 30,419 200x65 "BRICK" font=body align=centre lines=1 flags=0
+stroke 244,417 212x69 black width=1 radius=0 corners=0
+text_box 250,419 200x65 "BAGEL" font=body align=centre lines=1 flags=0
+stroke 24,492 212x69 black width=1 radius=0 corners=0
+text_box 30,494 200x65 "NAAN" font=body align=centre lines=1 flags=0
+stroke 244,492 212x69 black width=1 radius=0 corners=0
+text_box 250,494 200x65 "RYE" font=body align=centre lines=1 flags=0
+stroke 24,567 212x69 black width=1 radius=0 corners=0
+text_box 30,569 200x65 "CRIMSON" font=body align=centre lines=1 flags=0
+stroke 244,567 212x69 black width=1 radius=0 corners=0
+text_box 250,569 200x65 "BANANA" font=body align=centre lines=1 flags=0
+stroke 24,642 212x69 black width=1 radius=0 corners=0
+text_box 30,644 200x65 "APPLE" font=body align=centre lines=1 flags=0
+stroke 244,642 212x69 black width=1 radius=0 corners=0
+text_box 250,644 200x65 "CHRISTMAS" font=body align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "SUBMIT" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "CLEAR" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "SHUFFLE" font=small align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "PUZZLE 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,76 432x34 "4 MISTAKES LEFT" font=small align=centre lines=1 flags=0
+fill 24,117 212x69 black
+text_box 30,119 200x65 "RUBY" font=body align=centre lines=1 flags=2
+stroke 244,117 212x69 black width=1 radius=0 corners=0
+text_box 250,119 200x65 "PEAR" font=body align=centre lines=1 flags=0
+stroke 24,192 212x69 black width=1 radius=0 corners=0
+text_box 30,194 200x65 "PALM" font=body align=centre lines=1 flags=0
+stroke 244,192 212x69 black width=1 radius=0 corners=0
+text_box 250,194 200x65 "FAMILY" font=body align=centre lines=1 flags=0
+fill 24,267 212x69 black
+text_box 30,269 200x65 "CHERRY" font=body align=centre lines=1 flags=2
+stroke 244,267 212x69 black width=1 radius=0 corners=0
+text_box 250,269 200x65 "SHOE" font=body align=centre lines=1 flags=0
+stroke 24,342 212x69 black width=1 radius=0 corners=0
+text_box 30,344 200x65 "SCARLET" font=body align=centre lines=1 flags=0
+stroke 244,342 212x69 black width=1 radius=0 corners=0
+text_box 250,344 200x65 "PITTA" font=body align=centre lines=1 flags=0
+stroke 24,417 212x69 black width=1 radius=0 corners=0
+text_box 30,419 200x65 "BRICK" font=body align=centre lines=1 flags=0
+stroke 244,417 212x69 black width=1 radius=0 corners=0
+text_box 250,419 200x65 "BAGEL" font=body align=centre lines=1 flags=0
+stroke 24,492 212x69 black width=1 radius=0 corners=0
+text_box 30,494 200x65 "NAAN" font=body align=centre lines=1 flags=0
+stroke 244,492 212x69 black width=1 radius=0 corners=0
+text_box 250,494 200x65 "RYE" font=body align=centre lines=1 flags=0
+stroke 24,567 212x69 black width=1 radius=0 corners=0
+text_box 30,569 200x65 "CRIMSON" font=body align=centre lines=1 flags=0
+stroke 244,567 212x69 black width=1 radius=0 corners=0
+text_box 250,569 200x65 "BANANA" font=body align=centre lines=1 flags=0
+stroke 24,642 212x69 black width=1 radius=0 corners=0
+text_box 30,644 200x65 "APPLE" font=body align=centre lines=1 flags=0
+stroke 244,642 212x69 black width=1 radius=0 corners=0
+text_box 250,644 200x65 "CHRISTMAS" font=body align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "SUBMIT" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "CLEAR" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "SHUFFLE" font=small align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "PUZZLE 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,76 432x34 "4 MISTAKES LEFT" font=small align=centre lines=1 flags=0
+fill 24,117 212x69 black
+text_box 30,119 200x65 "RUBY" font=body align=centre lines=1 flags=2
+stroke 244,117 212x69 black width=1 radius=0 corners=0
+text_box 250,119 200x65 "PEAR" font=body align=centre lines=1 flags=0
+stroke 24,192 212x69 black width=1 radius=0 corners=0
+text_box 30,194 200x65 "PALM" font=body align=centre lines=1 flags=0
+stroke 244,192 212x69 black width=1 radius=0 corners=0
+text_box 250,194 200x65 "FAMILY" font=body align=centre lines=1 flags=0
+fill 24,267 212x69 black
+text_box 30,269 200x65 "CHERRY" font=body align=centre lines=1 flags=2
+stroke 244,267 212x69 black width=1 radius=0 corners=0
+text_box 250,269 200x65 "SHOE" font=body align=centre lines=1 flags=0
+stroke 24,342 212x69 black width=1 radius=0 corners=0
+text_box 30,344 200x65 "SCARLET" font=body align=centre lines=1 flags=0
+stroke 244,342 212x69 black width=1 radius=0 corners=0
+text_box 250,344 200x65 "PITTA" font=body align=centre lines=1 flags=0
+stroke 24,417 212x69 black width=1 radius=0 corners=0
+text_box 30,419 200x65 "BRICK" font=body align=centre lines=1 flags=0
+stroke 244,417 212x69 black width=1 radius=0 corners=0
+text_box 250,419 200x65 "BAGEL" font=body align=centre lines=1 flags=0
+stroke 24,492 212x69 black width=1 radius=0 corners=0
+text_box 30,494 200x65 "NAAN" font=body align=centre lines=1 flags=0
+stroke 244,492 212x69 black width=1 radius=0 corners=0
+text_box 250,494 200x65 "RYE" font=body align=centre lines=1 flags=0
+stroke 24,567 212x69 black width=1 radius=0 corners=0
+text_box 30,569 200x65 "CRIMSON" font=body align=centre lines=1 flags=0
+stroke 244,567 212x69 black width=1 radius=0 corners=0
+text_box 250,569 200x65 "BANANA" font=body align=centre lines=1 flags=0
+stroke 24,642 212x69 black width=1 radius=0 corners=0
+text_box 30,644 200x65 "APPLE" font=body align=centre lines=1 flags=0
+stroke 244,642 212x69 black width=1 radius=0 corners=0
+text_box 250,644 200x65 "CHRISTMAS" font=body align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "SUBMIT" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "CLEAR" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "SHUFFLE" font=small align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "PUZZLE 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,76 432x34 "4 MISTAKES LEFT" font=small align=centre lines=1 flags=0
+fill 24,117 212x69 black
+text_box 30,119 200x65 "RUBY" font=body align=centre lines=1 flags=2
+stroke 244,117 212x69 black width=1 radius=0 corners=0
+text_box 250,119 200x65 "PEAR" font=body align=centre lines=1 flags=0
+stroke 24,192 212x69 black width=1 radius=0 corners=0
+text_box 30,194 200x65 "PALM" font=body align=centre lines=1 flags=0
+stroke 244,192 212x69 black width=1 radius=0 corners=0
+text_box 250,194 200x65 "FAMILY" font=body align=centre lines=1 flags=0
+fill 24,267 212x69 black
+text_box 30,269 200x65 "CHERRY" font=body align=centre lines=1 flags=2
+stroke 244,267 212x69 black width=1 radius=0 corners=0
+text_box 250,269 200x65 "SHOE" font=body align=centre lines=1 flags=0
+fill 24,342 212x69 black
+text_box 30,344 200x65 "SCARLET" font=body align=centre lines=1 flags=2
+stroke 244,342 212x69 black width=1 radius=0 corners=0
+text_box 250,344 200x65 "PITTA" font=body align=centre lines=1 flags=0
+stroke 24,417 212x69 black width=1 radius=0 corners=0
+text_box 30,419 200x65 "BRICK" font=body align=centre lines=1 flags=0
+stroke 244,417 212x69 black width=1 radius=0 corners=0
+text_box 250,419 200x65 "BAGEL" font=body align=centre lines=1 flags=0
+stroke 24,492 212x69 black width=1 radius=0 corners=0
+text_box 30,494 200x65 "NAAN" font=body align=centre lines=1 flags=0
+stroke 244,492 212x69 black width=1 radius=0 corners=0
+text_box 250,494 200x65 "RYE" font=body align=centre lines=1 flags=0
+stroke 24,567 212x69 black width=1 radius=0 corners=0
+text_box 30,569 200x65 "CRIMSON" font=body align=centre lines=1 flags=0
+stroke 244,567 212x69 black width=1 radius=0 corners=0
+text_box 250,569 200x65 "BANANA" font=body align=centre lines=1 flags=0
+stroke 24,642 212x69 black width=1 radius=0 corners=0
+text_box 30,644 200x65 "APPLE" font=body align=centre lines=1 flags=0
+stroke 244,642 212x69 black width=1 radius=0 corners=0
+text_box 250,644 200x65 "CHRISTMAS" font=body align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "SUBMIT" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "CLEAR" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "SHUFFLE" font=small align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 398,12 58x48 "0 / 40" font=small align=right lines=1 flags=0
+text_box 64,8 326x58 "FOUR GROUPS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,110 432x200 "Sixteen words hide four groups of four. Find what each four have in common." font=body align=centre lines=5 flags=0
+fill_round 24,350 432x84 black radius=12 corners=15
+text_box 34,358 412x68 "CONTINUE PUZZLE 1" font=body align=centre lines=2 flags=2
+stroke 24,450 432x84 black width=2 radius=12 corners=15
+text_box 34,458 412x68 "ALL PUZZLES" font=body align=centre lines=2 flags=0
+stroke 24,550 432x84 black width=2 radius=12 corners=15
+text_box 34,558 412x68 "HOW TO PLAY" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh

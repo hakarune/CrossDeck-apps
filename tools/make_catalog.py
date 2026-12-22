@@ -66,7 +66,7 @@ def main():
             raise SystemExit(f"missing build/{app_dir.name}/app.bin; run make first")
         entries[app_dir.name] = build_entry(app_dir, build, dist)
     # Roadmap phase 5 order; any other apps follow alphabetically.
-    order = ['tictactoe', 'nim', 'dotsandboxes', 'doublingtiles', 'minesweeper', 'sudoku', 'solitaire', 'freecell', 'checkers', 'matchingpairs', 'mazes', 'colouring', 'dottodot', 'lights', 'jigsaw', 'gofish', 'oldmaid', 'war', 'snakes', 'fourinarow', 'mancala', 'flipdiscs', 'knucklebones', 'hangman', 'nonograms', 'hex', 'forehead', 'spectrumguess', 'fiveletters', 'fivedice', 'fleethunt', 'hearts', 'camelmarket', 'insider', 'chess', 'go', 'shogi', 'mahjong', 'mahjongsolitaire', 'seashore', 'whodunit', 'dungeongrid', 'traintracks', 'theintercept', 'artillery', 'ballerburg', 'timer', 'readingstats']
+    order = ['tictactoe', 'nim', 'dotsandboxes', 'doublingtiles', 'minesweeper', 'sudoku', 'solitaire', 'freecell', 'checkers', 'matchingpairs', 'mazes', 'colouring', 'dottodot', 'lights', 'jigsaw', 'gofish', 'oldmaid', 'war', 'snakes', 'fourinarow', 'mancala', 'flipdiscs', 'knucklebones', 'hangman', 'nonograms', 'hex', 'forehead', 'spectrumguess', 'fiveletters', 'fivedice', 'fleethunt', 'hearts', 'camelmarket', 'insider', 'chess', 'go', 'shogi', 'mahjong', 'mahjongsolitaire', 'seashore', 'whodunit', 'dungeongrid', 'traintracks', 'theintercept', 'artillery', 'ballerburg', 'fourgroups', 'trivia', 'calculator', 'sign', 'timer', 'weather', 'readingstats']
     names = [n for n in order if n in entries] + sorted(n for n in entries if n not in order)
     catalog["apps"] = [entries[n] for n in names]
     catalog_path.write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8")

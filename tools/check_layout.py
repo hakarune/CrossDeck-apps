@@ -57,7 +57,8 @@ def ink(m, text, font, align, flags, table):
 
 def look(screen, buttons, table):
     """Problems on one screen of runner output."""
-    limit = H - HINTS if buttons else H
+    bare = any(line.startswith('button_hints "\\n\\n\\n"') for line in screen)
+    limit = H - HINTS if buttons and not bare else H
     texts = []
     for line in screen:
         m = RECT.match(line)

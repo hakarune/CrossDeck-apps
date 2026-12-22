@@ -1,0 +1,361 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SIGN" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,86 211x100 black radius=12 corners=15
+text_box 34,94 191x84 "BUSY" font=body align=centre lines=2 flags=2
+fill_round 245,86 211x100 black radius=12 corners=15
+text_box 255,94 191x84 "MEETING" font=body align=centre lines=2 flags=2
+fill_round 24,196 211x100 black radius=12 corners=15
+text_box 34,204 191x84 "ON CALL" font=body align=centre lines=2 flags=2
+stroke 245,196 211x100 black width=2 radius=12 corners=15
+text_box 255,204 191x84 "OPEN TO TALK" font=body align=centre lines=2 flags=0
+stroke 24,306 211x100 black width=2 radius=12 corners=15
+text_box 34,314 191x84 "AWAY" font=body align=centre lines=2 flags=0
+stroke 245,306 211x100 black width=2 radius=12 corners=15
+text_box 255,314 191x84 "BACK AT..." font=body align=centre lines=2 flags=0
+stroke 24,416 211x100 black width=2 radius=12 corners=15
+text_box 34,424 191x84 "WRITE ONE" font=body align=centre lines=2 flags=0
+stroke 245,416 211x100 black width=2 radius=12 corners=15
+text_box 255,424 191x84 "UPRIGHT" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x800 black
+fill 33,337 18x126 white
+fill 51,337 18x18 white
+fill 51,391 18x18 white
+fill 51,445 18x18 white
+fill 69,337 18x18 white
+fill 69,391 18x18 white
+fill 69,445 18x18 white
+fill 87,337 18x18 white
+fill 87,391 18x18 white
+fill 87,445 18x18 white
+fill 105,355 18x36 white
+fill 105,409 18x36 white
+fill 141,337 18x108 white
+fill 159,445 18x18 white
+fill 177,445 18x18 white
+fill 195,445 18x18 white
+fill 213,337 18x108 white
+fill 249,355 18x36 white
+fill 249,445 18x18 white
+fill 267,337 18x18 white
+fill 267,391 18x18 white
+fill 267,445 18x18 white
+fill 285,337 18x18 white
+fill 285,391 18x18 white
+fill 285,445 18x18 white
+fill 303,337 18x18 white
+fill 303,391 18x18 white
+fill 303,445 18x18 white
+fill 321,337 18x18 white
+fill 321,409 18x36 white
+fill 357,337 18x54 white
+fill 375,391 18x18 white
+fill 393,409 18x54 white
+fill 411,391 18x18 white
+fill 429,337 18x54 white
+back_button 0,0 480x800
+button_hints "\n\n\n"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SIGN" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,86 211x100 black radius=12 corners=15
+text_box 34,94 191x84 "BUSY" font=body align=centre lines=2 flags=2
+fill_round 245,86 211x100 black radius=12 corners=15
+text_box 255,94 191x84 "MEETING" font=body align=centre lines=2 flags=2
+fill_round 24,196 211x100 black radius=12 corners=15
+text_box 34,204 191x84 "ON CALL" font=body align=centre lines=2 flags=2
+stroke 245,196 211x100 black width=2 radius=12 corners=15
+text_box 255,204 191x84 "OPEN TO TALK" font=body align=centre lines=2 flags=0
+stroke 24,306 211x100 black width=2 radius=12 corners=15
+text_box 34,314 191x84 "AWAY" font=body align=centre lines=2 flags=0
+stroke 245,306 211x100 black width=2 radius=12 corners=15
+text_box 255,314 191x84 "BACK AT..." font=body align=centre lines=2 flags=0
+stroke 24,416 211x100 black width=2 radius=12 corners=15
+text_box 34,424 191x84 "WRITE ONE" font=body align=centre lines=2 flags=0
+stroke 245,416 211x100 black width=2 radius=12 corners=15
+text_box 255,424 191x84 "UPRIGHT" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SIGN" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,86 211x100 black radius=12 corners=15
+text_box 34,94 191x84 "BUSY" font=body align=centre lines=2 flags=2
+fill_round 245,86 211x100 black radius=12 corners=15
+text_box 255,94 191x84 "MEETING" font=body align=centre lines=2 flags=2
+fill_round 24,196 211x100 black radius=12 corners=15
+text_box 34,204 191x84 "ON CALL" font=body align=centre lines=2 flags=2
+stroke 245,196 211x100 black width=2 radius=12 corners=15
+text_box 255,204 191x84 "OPEN TO TALK" font=body align=centre lines=2 flags=0
+stroke 24,306 211x100 black width=2 radius=12 corners=15
+text_box 34,314 191x84 "AWAY" font=body align=centre lines=2 flags=0
+stroke 245,306 211x100 black width=2 radius=12 corners=15
+text_box 255,314 191x84 "BACK AT..." font=body align=centre lines=2 flags=0
+stroke 24,416 211x100 black width=2 radius=12 corners=15
+text_box 34,424 191x84 "WRITE ONE" font=body align=centre lines=2 flags=0
+stroke 245,416 211x100 black width=2 radius=12 corners=15
+text_box 255,424 191x84 "UPRIGHT" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SIGN" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,86 211x100 black radius=12 corners=15
+text_box 34,94 191x84 "BUSY" font=body align=centre lines=2 flags=2
+fill_round 245,86 211x100 black radius=12 corners=15
+text_box 255,94 191x84 "MEETING" font=body align=centre lines=2 flags=2
+fill_round 24,196 211x100 black radius=12 corners=15
+text_box 34,204 191x84 "ON CALL" font=body align=centre lines=2 flags=2
+stroke 245,196 211x100 black width=2 radius=12 corners=15
+text_box 255,204 191x84 "OPEN TO TALK" font=body align=centre lines=2 flags=0
+stroke 24,306 211x100 black width=2 radius=12 corners=15
+text_box 34,314 191x84 "AWAY" font=body align=centre lines=2 flags=0
+stroke 245,306 211x100 black width=2 radius=12 corners=15
+text_box 255,314 191x84 "BACK AT..." font=body align=centre lines=2 flags=0
+stroke 24,416 211x100 black width=2 radius=12 corners=15
+text_box 34,424 191x84 "WRITE ONE" font=body align=centre lines=2 flags=0
+stroke 245,416 211x100 black width=2 radius=12 corners=15
+text_box 255,424 191x84 "UPRIGHT" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SIGN" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,86 211x100 black radius=12 corners=15
+text_box 34,94 191x84 "BUSY" font=body align=centre lines=2 flags=2
+fill_round 245,86 211x100 black radius=12 corners=15
+text_box 255,94 191x84 "MEETING" font=body align=centre lines=2 flags=2
+fill_round 24,196 211x100 black radius=12 corners=15
+text_box 34,204 191x84 "ON CALL" font=body align=centre lines=2 flags=2
+stroke 245,196 211x100 black width=2 radius=12 corners=15
+text_box 255,204 191x84 "OPEN TO TALK" font=body align=centre lines=2 flags=0
+stroke 24,306 211x100 black width=2 radius=12 corners=15
+text_box 34,314 191x84 "AWAY" font=body align=centre lines=2 flags=0
+stroke 245,306 211x100 black width=2 radius=12 corners=15
+text_box 255,314 191x84 "BACK AT..." font=body align=centre lines=2 flags=0
+stroke 24,416 211x100 black width=2 radius=12 corners=15
+text_box 34,424 191x84 "WRITE ONE" font=body align=centre lines=2 flags=0
+stroke 245,416 211x100 black width=2 radius=12 corners=15
+text_box 255,424 191x84 "UPRIGHT" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SIGN" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,86 211x100 black radius=12 corners=15
+text_box 34,94 191x84 "BUSY" font=body align=centre lines=2 flags=2
+fill_round 245,86 211x100 black radius=12 corners=15
+text_box 255,94 191x84 "MEETING" font=body align=centre lines=2 flags=2
+fill_round 24,196 211x100 black radius=12 corners=15
+text_box 34,204 191x84 "ON CALL" font=body align=centre lines=2 flags=2
+stroke 245,196 211x100 black width=2 radius=12 corners=15
+text_box 255,204 191x84 "OPEN TO TALK" font=body align=centre lines=2 flags=0
+stroke 24,306 211x100 black width=2 radius=12 corners=15
+text_box 34,314 191x84 "AWAY" font=body align=centre lines=2 flags=0
+stroke 245,306 211x100 black width=2 radius=12 corners=15
+text_box 255,314 191x84 "BACK AT..." font=body align=centre lines=2 flags=0
+stroke 24,416 211x100 black width=2 radius=12 corners=15
+text_box 34,424 191x84 "WRITE ONE" font=body align=centre lines=2 flags=0
+stroke 245,416 211x100 black width=2 radius=12 corners=15
+text_box 255,424 191x84 "UPRIGHT" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x800 black
+fill 33,337 18x126 white
+fill 51,337 18x18 white
+fill 51,391 18x18 white
+fill 51,445 18x18 white
+fill 69,337 18x18 white
+fill 69,391 18x18 white
+fill 69,445 18x18 white
+fill 87,337 18x18 white
+fill 87,391 18x18 white
+fill 87,445 18x18 white
+fill 105,355 18x36 white
+fill 105,409 18x36 white
+fill 141,337 18x108 white
+fill 159,445 18x18 white
+fill 177,445 18x18 white
+fill 195,445 18x18 white
+fill 213,337 18x108 white
+fill 249,355 18x36 white
+fill 249,445 18x18 white
+fill 267,337 18x18 white
+fill 267,391 18x18 white
+fill 267,445 18x18 white
+fill 285,337 18x18 white
+fill 285,391 18x18 white
+fill 285,445 18x18 white
+fill 303,337 18x18 white
+fill 303,391 18x18 white
+fill 303,445 18x18 white
+fill 321,337 18x18 white
+fill 321,409 18x36 white
+fill 357,337 18x54 white
+fill 375,391 18x18 white
+fill 393,409 18x54 white
+fill 411,391 18x18 white
+fill 429,337 18x54 white
+back_button 0,0 480x800
+button_hints "\n\n\n"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SIGN" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,86 211x100 black radius=12 corners=15
+text_box 34,94 191x84 "BUSY" font=body align=centre lines=2 flags=2
+fill_round 245,86 211x100 black radius=12 corners=15
+text_box 255,94 191x84 "MEETING" font=body align=centre lines=2 flags=2
+fill_round 24,196 211x100 black radius=12 corners=15
+text_box 34,204 191x84 "ON CALL" font=body align=centre lines=2 flags=2
+stroke 245,196 211x100 black width=2 radius=12 corners=15
+text_box 255,204 191x84 "OPEN TO TALK" font=body align=centre lines=2 flags=0
+stroke 24,306 211x100 black width=2 radius=12 corners=15
+text_box 34,314 191x84 "AWAY" font=body align=centre lines=2 flags=0
+stroke 245,306 211x100 black width=2 radius=12 corners=15
+text_box 255,314 191x84 "BACK AT..." font=body align=centre lines=2 flags=0
+stroke 24,416 211x100 black width=2 radius=12 corners=15
+text_box 34,424 191x84 "WRITE ONE" font=body align=centre lines=2 flags=0
+stroke 245,416 211x100 black width=2 radius=12 corners=15
+text_box 255,424 191x84 "UPRIGHT" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x800 black
+fill 33,337 18x126 white
+fill 51,337 18x18 white
+fill 51,391 18x18 white
+fill 51,445 18x18 white
+fill 69,337 18x18 white
+fill 69,391 18x18 white
+fill 69,445 18x18 white
+fill 87,337 18x18 white
+fill 87,391 18x18 white
+fill 87,445 18x18 white
+fill 105,355 18x36 white
+fill 105,409 18x36 white
+fill 141,337 18x108 white
+fill 159,445 18x18 white
+fill 177,445 18x18 white
+fill 195,445 18x18 white
+fill 213,337 18x108 white
+fill 249,355 18x36 white
+fill 249,445 18x18 white
+fill 267,337 18x18 white
+fill 267,391 18x18 white
+fill 267,445 18x18 white
+fill 285,337 18x18 white
+fill 285,391 18x18 white
+fill 285,445 18x18 white
+fill 303,337 18x18 white
+fill 303,391 18x18 white
+fill 303,445 18x18 white
+fill 321,337 18x18 white
+fill 321,409 18x36 white
+fill 357,337 18x54 white
+fill 375,391 18x18 white
+fill 393,409 18x54 white
+fill 411,391 18x18 white
+fill 429,337 18x54 white
+back_button 0,0 480x800
+button_hints "\n\n\n"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SIGN" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,86 211x100 black radius=12 corners=15
+text_box 34,94 191x84 "BUSY" font=body align=centre lines=2 flags=2
+fill_round 245,86 211x100 black radius=12 corners=15
+text_box 255,94 191x84 "MEETING" font=body align=centre lines=2 flags=2
+fill_round 24,196 211x100 black radius=12 corners=15
+text_box 34,204 191x84 "ON CALL" font=body align=centre lines=2 flags=2
+stroke 245,196 211x100 black width=2 radius=12 corners=15
+text_box 255,204 191x84 "OPEN TO TALK" font=body align=centre lines=2 flags=0
+stroke 24,306 211x100 black width=2 radius=12 corners=15
+text_box 34,314 191x84 "AWAY" font=body align=centre lines=2 flags=0
+stroke 245,306 211x100 black width=2 radius=12 corners=15
+text_box 255,314 191x84 "BACK AT..." font=body align=centre lines=2 flags=0
+stroke 24,416 211x100 black width=2 radius=12 corners=15
+text_box 34,424 191x84 "WRITE ONE" font=body align=centre lines=2 flags=0
+stroke 245,416 211x100 black width=2 radius=12 corners=15
+text_box 255,424 191x84 "UPRIGHT" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SIGN" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,86 211x100 black radius=12 corners=15
+text_box 34,94 191x84 "BUSY" font=body align=centre lines=2 flags=2
+fill_round 245,86 211x100 black radius=12 corners=15
+text_box 255,94 191x84 "MEETING" font=body align=centre lines=2 flags=2
+fill_round 24,196 211x100 black radius=12 corners=15
+text_box 34,204 191x84 "ON CALL" font=body align=centre lines=2 flags=2
+stroke 245,196 211x100 black width=2 radius=12 corners=15
+text_box 255,204 191x84 "OPEN TO TALK" font=body align=centre lines=2 flags=0
+stroke 24,306 211x100 black width=2 radius=12 corners=15
+text_box 34,314 191x84 "AWAY" font=body align=centre lines=2 flags=0
+stroke 245,306 211x100 black width=2 radius=12 corners=15
+text_box 255,314 191x84 "BACK AT..." font=body align=centre lines=2 flags=0
+stroke 24,416 211x100 black width=2 radius=12 corners=15
+text_box 34,424 191x84 "WRITE ONE" font=body align=centre lines=2 flags=0
+stroke 245,416 211x100 black width=2 radius=12 corners=15
+text_box 255,424 191x84 "UPRIGHT" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SIGN" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,86 211x100 black radius=12 corners=15
+text_box 34,94 191x84 "BUSY" font=body align=centre lines=2 flags=2
+fill_round 245,86 211x100 black radius=12 corners=15
+text_box 255,94 191x84 "MEETING" font=body align=centre lines=2 flags=2
+fill_round 24,196 211x100 black radius=12 corners=15
+text_box 34,204 191x84 "ON CALL" font=body align=centre lines=2 flags=2
+stroke 245,196 211x100 black width=2 radius=12 corners=15
+text_box 255,204 191x84 "OPEN TO TALK" font=body align=centre lines=2 flags=0
+stroke 24,306 211x100 black width=2 radius=12 corners=15
+text_box 34,314 191x84 "AWAY" font=body align=centre lines=2 flags=0
+stroke 245,306 211x100 black width=2 radius=12 corners=15
+text_box 255,314 191x84 "BACK AT..." font=body align=centre lines=2 flags=0
+stroke 24,416 211x100 black width=2 radius=12 corners=15
+text_box 34,424 191x84 "WRITE ONE" font=body align=centre lines=2 flags=0
+stroke 245,416 211x100 black width=2 radius=12 corners=15
+text_box 255,424 191x84 "TURNED RIGHT" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+exit 0

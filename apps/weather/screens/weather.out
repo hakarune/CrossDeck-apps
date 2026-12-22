@@ -1,0 +1,345 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 363,12 93x48 "MENU" font=small align=centre lines=1 flags=0
+stroke 363,12 93x48 black width=2 radius=8 corners=15
+text_box 64,8 291x58 "Springfield" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,78 432x28 "Illinois, United States" font=small align=left lines=1 flags=0
+bitmap 24,120 100x100 88x88 format=1 mode=0 color=black rotation=0
+text_box 144,114 150x60 "54°" font=title align=left lines=1 flags=1
+text_box 144,174 312x44 "Overcast" font=body align=left lines=1 flags=0
+text_box 254,114 202x30 "High 62°  Low 51°" font=small align=right lines=1 flags=0
+text_box 254,144 202x30 "Rain 18%" font=small align=right lines=1 flags=0
+fill 24,234 432x2 black
+text_box 24,238 70x87 "Wed" font=body align=left lines=1 flags=0
+bitmap 98,265 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,238 62x87 "91%" font=small align=right lines=1 flags=0
+text_box 200,238 56x87 "27°" font=small align=right lines=1 flags=0
+text_box 400,238 56x87 "61°" font=small align=right lines=1 flags=0
+fill 266,280 128x2 light-grey
+fill_round 271,276 123x10 black radius=5 corners=15
+text_box 24,325 70x87 "Thu" font=body align=left lines=1 flags=0
+bitmap 98,352 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,325 62x87 "27%" font=small align=right lines=1 flags=0
+text_box 200,325 56x87 "25°" font=small align=right lines=1 flags=0
+text_box 400,325 56x87 "31°" font=small align=right lines=1 flags=0
+fill 266,367 128x2 light-grey
+fill_round 266,363 29x10 black radius=5 corners=15
+text_box 24,412 70x87 "Fri" font=body align=left lines=1 flags=0
+bitmap 98,439 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 200,412 56x87 "26°" font=small align=right lines=1 flags=0
+text_box 400,412 56x87 "46°" font=small align=right lines=1 flags=0
+fill 266,454 128x2 light-grey
+fill_round 267,450 78x10 black radius=5 corners=15
+text_box 24,499 70x87 "Sat" font=body align=left lines=1 flags=0
+bitmap 98,526 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,499 62x87 "5%" font=small align=right lines=1 flags=0
+text_box 200,499 56x87 "32°" font=small align=right lines=1 flags=0
+text_box 400,499 56x87 "47°" font=small align=right lines=1 flags=0
+fill 266,541 128x2 light-grey
+fill_round 289,537 57x10 black radius=5 corners=15
+text_box 24,586 70x87 "Sun" font=body align=left lines=1 flags=0
+bitmap 98,613 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,586 62x87 "6%" font=small align=right lines=1 flags=0
+text_box 200,586 56x87 "29°" font=small align=right lines=1 flags=0
+text_box 400,586 56x87 "45°" font=small align=right lines=1 flags=0
+fill 266,628 128x2 light-grey
+fill_round 277,624 65x10 black radius=5 corners=15
+text_box 24,673 70x87 "Mon" font=body align=left lines=1 flags=0
+bitmap 98,700 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,673 62x87 "8%" font=small align=right lines=1 flags=0
+text_box 200,673 56x87 "32°" font=small align=right lines=1 flags=0
+text_box 400,673 56x87 "40°" font=small align=right lines=1 flags=0
+fill 266,715 128x2 light-grey
+fill_round 289,711 34x10 black radius=5 corners=15
+text_box 24,766 432x28 "Read on 22 Dec at 2:30, from Open-Meteo" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "WEATHER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,96 432x84 black radius=12 corners=15
+text_box 34,104 412x68 "UPDATE NOW" font=body align=centre lines=2 flags=2
+stroke 24,196 432x84 black width=2 radius=12 corners=15
+text_box 34,204 412x68 "CHANGE THE PLACE" font=body align=centre lines=2 flags=0
+stroke 24,296 432x84 black width=2 radius=12 corners=15
+text_box 34,304 412x68 "DEGREES: FAHRENHEIT" font=body align=centre lines=2 flags=0
+stroke 24,396 432x84 black width=2 radius=12 corners=15
+text_box 34,404 412x68 "ABOUT" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "WEATHER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "WEATHER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Reading the forecast..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 363,12 93x48 "MENU" font=small align=centre lines=1 flags=0
+stroke 363,12 93x48 black width=2 radius=8 corners=15
+text_box 64,8 291x58 "Springfield" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,78 432x28 "Illinois, United States" font=small align=left lines=1 flags=0
+bitmap 24,120 100x100 88x88 format=1 mode=0 color=black rotation=0
+text_box 144,114 150x60 "54°" font=title align=left lines=1 flags=1
+text_box 144,174 312x44 "Overcast" font=body align=left lines=1 flags=0
+text_box 254,114 202x30 "High 62°  Low 51°" font=small align=right lines=1 flags=0
+text_box 254,144 202x30 "Rain 18%" font=small align=right lines=1 flags=0
+fill 24,234 432x2 black
+text_box 24,238 70x87 "Wed" font=body align=left lines=1 flags=0
+bitmap 98,265 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,238 62x87 "91%" font=small align=right lines=1 flags=0
+text_box 200,238 56x87 "27°" font=small align=right lines=1 flags=0
+text_box 400,238 56x87 "61°" font=small align=right lines=1 flags=0
+fill 266,280 128x2 light-grey
+fill_round 271,276 123x10 black radius=5 corners=15
+text_box 24,325 70x87 "Thu" font=body align=left lines=1 flags=0
+bitmap 98,352 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,325 62x87 "27%" font=small align=right lines=1 flags=0
+text_box 200,325 56x87 "25°" font=small align=right lines=1 flags=0
+text_box 400,325 56x87 "31°" font=small align=right lines=1 flags=0
+fill 266,367 128x2 light-grey
+fill_round 266,363 29x10 black radius=5 corners=15
+text_box 24,412 70x87 "Fri" font=body align=left lines=1 flags=0
+bitmap 98,439 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 200,412 56x87 "26°" font=small align=right lines=1 flags=0
+text_box 400,412 56x87 "46°" font=small align=right lines=1 flags=0
+fill 266,454 128x2 light-grey
+fill_round 267,450 78x10 black radius=5 corners=15
+text_box 24,499 70x87 "Sat" font=body align=left lines=1 flags=0
+bitmap 98,526 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,499 62x87 "5%" font=small align=right lines=1 flags=0
+text_box 200,499 56x87 "32°" font=small align=right lines=1 flags=0
+text_box 400,499 56x87 "47°" font=small align=right lines=1 flags=0
+fill 266,541 128x2 light-grey
+fill_round 289,537 57x10 black radius=5 corners=15
+text_box 24,586 70x87 "Sun" font=body align=left lines=1 flags=0
+bitmap 98,613 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,586 62x87 "6%" font=small align=right lines=1 flags=0
+text_box 200,586 56x87 "29°" font=small align=right lines=1 flags=0
+text_box 400,586 56x87 "45°" font=small align=right lines=1 flags=0
+fill 266,628 128x2 light-grey
+fill_round 277,624 65x10 black radius=5 corners=15
+text_box 24,673 70x87 "Mon" font=body align=left lines=1 flags=0
+bitmap 98,700 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,673 62x87 "8%" font=small align=right lines=1 flags=0
+text_box 200,673 56x87 "32°" font=small align=right lines=1 flags=0
+text_box 400,673 56x87 "40°" font=small align=right lines=1 flags=0
+fill 266,715 128x2 light-grey
+fill_round 289,711 34x10 black radius=5 corners=15
+text_box 24,766 432x28 "Read on 22 Dec at 2:30, from Open-Meteo" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 363,12 93x48 "MENU" font=small align=centre lines=1 flags=0
+stroke 363,12 93x48 black width=2 radius=8 corners=15
+text_box 64,8 291x58 "Springfield" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,78 432x28 "Illinois, United States" font=small align=left lines=1 flags=0
+bitmap 24,120 100x100 88x88 format=1 mode=0 color=black rotation=0
+text_box 144,114 150x60 "54°" font=title align=left lines=1 flags=1
+text_box 144,174 312x44 "Overcast" font=body align=left lines=1 flags=0
+text_box 254,114 202x30 "High 62°  Low 51°" font=small align=right lines=1 flags=0
+text_box 254,144 202x30 "Rain 18%" font=small align=right lines=1 flags=0
+fill 24,234 432x2 black
+text_box 24,238 70x87 "Wed" font=body align=left lines=1 flags=0
+bitmap 98,265 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,238 62x87 "91%" font=small align=right lines=1 flags=0
+text_box 200,238 56x87 "27°" font=small align=right lines=1 flags=0
+text_box 400,238 56x87 "61°" font=small align=right lines=1 flags=0
+fill 266,280 128x2 light-grey
+fill_round 271,276 123x10 black radius=5 corners=15
+text_box 24,325 70x87 "Thu" font=body align=left lines=1 flags=0
+bitmap 98,352 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,325 62x87 "27%" font=small align=right lines=1 flags=0
+text_box 200,325 56x87 "25°" font=small align=right lines=1 flags=0
+text_box 400,325 56x87 "31°" font=small align=right lines=1 flags=0
+fill 266,367 128x2 light-grey
+fill_round 266,363 29x10 black radius=5 corners=15
+text_box 24,412 70x87 "Fri" font=body align=left lines=1 flags=0
+bitmap 98,439 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 200,412 56x87 "26°" font=small align=right lines=1 flags=0
+text_box 400,412 56x87 "46°" font=small align=right lines=1 flags=0
+fill 266,454 128x2 light-grey
+fill_round 267,450 78x10 black radius=5 corners=15
+text_box 24,499 70x87 "Sat" font=body align=left lines=1 flags=0
+bitmap 98,526 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,499 62x87 "5%" font=small align=right lines=1 flags=0
+text_box 200,499 56x87 "32°" font=small align=right lines=1 flags=0
+text_box 400,499 56x87 "47°" font=small align=right lines=1 flags=0
+fill 266,541 128x2 light-grey
+fill_round 289,537 57x10 black radius=5 corners=15
+text_box 24,586 70x87 "Sun" font=body align=left lines=1 flags=0
+bitmap 98,613 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,586 62x87 "6%" font=small align=right lines=1 flags=0
+text_box 200,586 56x87 "29°" font=small align=right lines=1 flags=0
+text_box 400,586 56x87 "45°" font=small align=right lines=1 flags=0
+fill 266,628 128x2 light-grey
+fill_round 277,624 65x10 black radius=5 corners=15
+text_box 24,673 70x87 "Mon" font=body align=left lines=1 flags=0
+bitmap 98,700 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,673 62x87 "8%" font=small align=right lines=1 flags=0
+text_box 200,673 56x87 "32°" font=small align=right lines=1 flags=0
+text_box 400,673 56x87 "40°" font=small align=right lines=1 flags=0
+fill 266,715 128x2 light-grey
+fill_round 289,711 34x10 black radius=5 corners=15
+text_box 24,766 432x28 "Read on 22 Dec at 2:30, from Open-Meteo" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 363,12 93x48 "MENU" font=small align=centre lines=1 flags=0
+stroke 363,12 93x48 black width=2 radius=8 corners=15
+text_box 64,8 291x58 "Springfield" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,78 432x28 "Illinois, United States" font=small align=left lines=1 flags=0
+bitmap 24,120 100x100 88x88 format=1 mode=0 color=black rotation=0
+text_box 144,114 150x60 "54°" font=title align=left lines=1 flags=1
+text_box 144,174 312x44 "Overcast" font=body align=left lines=1 flags=0
+text_box 254,114 202x30 "High 62°  Low 51°" font=small align=right lines=1 flags=0
+text_box 254,144 202x30 "Rain 18%" font=small align=right lines=1 flags=0
+fill 24,234 432x2 black
+text_box 24,238 70x87 "Wed" font=body align=left lines=1 flags=0
+bitmap 98,265 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,238 62x87 "91%" font=small align=right lines=1 flags=0
+text_box 200,238 56x87 "27°" font=small align=right lines=1 flags=0
+text_box 400,238 56x87 "61°" font=small align=right lines=1 flags=0
+fill 266,280 128x2 light-grey
+fill_round 271,276 123x10 black radius=5 corners=15
+text_box 24,325 70x87 "Thu" font=body align=left lines=1 flags=0
+bitmap 98,352 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,325 62x87 "27%" font=small align=right lines=1 flags=0
+text_box 200,325 56x87 "25°" font=small align=right lines=1 flags=0
+text_box 400,325 56x87 "31°" font=small align=right lines=1 flags=0
+fill 266,367 128x2 light-grey
+fill_round 266,363 29x10 black radius=5 corners=15
+text_box 24,412 70x87 "Fri" font=body align=left lines=1 flags=0
+bitmap 98,439 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 200,412 56x87 "26°" font=small align=right lines=1 flags=0
+text_box 400,412 56x87 "46°" font=small align=right lines=1 flags=0
+fill 266,454 128x2 light-grey
+fill_round 267,450 78x10 black radius=5 corners=15
+text_box 24,499 70x87 "Sat" font=body align=left lines=1 flags=0
+bitmap 98,526 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,499 62x87 "5%" font=small align=right lines=1 flags=0
+text_box 200,499 56x87 "32°" font=small align=right lines=1 flags=0
+text_box 400,499 56x87 "47°" font=small align=right lines=1 flags=0
+fill 266,541 128x2 light-grey
+fill_round 289,537 57x10 black radius=5 corners=15
+text_box 24,586 70x87 "Sun" font=body align=left lines=1 flags=0
+bitmap 98,613 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,586 62x87 "6%" font=small align=right lines=1 flags=0
+text_box 200,586 56x87 "29°" font=small align=right lines=1 flags=0
+text_box 400,586 56x87 "45°" font=small align=right lines=1 flags=0
+fill 266,628 128x2 light-grey
+fill_round 277,624 65x10 black radius=5 corners=15
+text_box 24,673 70x87 "Mon" font=body align=left lines=1 flags=0
+bitmap 98,700 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,673 62x87 "8%" font=small align=right lines=1 flags=0
+text_box 200,673 56x87 "32°" font=small align=right lines=1 flags=0
+text_box 400,673 56x87 "40°" font=small align=right lines=1 flags=0
+fill 266,715 128x2 light-grey
+fill_round 289,711 34x10 black radius=5 corners=15
+text_box 24,766 432x28 "Read on 22 Dec at 2:30, from Open-Meteo" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "WEATHER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,96 432x84 black radius=12 corners=15
+text_box 34,104 412x68 "UPDATE NOW" font=body align=centre lines=2 flags=2
+stroke 24,196 432x84 black width=2 radius=12 corners=15
+text_box 34,204 412x68 "CHANGE THE PLACE" font=body align=centre lines=2 flags=0
+stroke 24,296 432x84 black width=2 radius=12 corners=15
+text_box 34,304 412x68 "DEGREES: FAHRENHEIT" font=body align=centre lines=2 flags=0
+stroke 24,396 432x84 black width=2 radius=12 corners=15
+text_box 34,404 412x68 "ABOUT" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 363,12 93x48 "MENU" font=small align=centre lines=1 flags=0
+stroke 363,12 93x48 black width=2 radius=8 corners=15
+text_box 64,8 291x58 "Springfield" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,78 432x28 "Illinois, United States" font=small align=left lines=1 flags=0
+bitmap 24,120 100x100 88x88 format=1 mode=0 color=black rotation=0
+text_box 144,114 150x60 "54°" font=title align=left lines=1 flags=1
+text_box 144,174 312x44 "Overcast" font=body align=left lines=1 flags=0
+text_box 254,114 202x30 "High 62°  Low 51°" font=small align=right lines=1 flags=0
+text_box 254,144 202x30 "Rain 18%" font=small align=right lines=1 flags=0
+fill 24,234 432x2 black
+text_box 24,238 70x87 "Wed" font=body align=left lines=1 flags=0
+bitmap 98,265 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,238 62x87 "91%" font=small align=right lines=1 flags=0
+text_box 200,238 56x87 "27°" font=small align=right lines=1 flags=0
+text_box 400,238 56x87 "61°" font=small align=right lines=1 flags=0
+fill 266,280 128x2 light-grey
+fill_round 271,276 123x10 black radius=5 corners=15
+text_box 24,325 70x87 "Thu" font=body align=left lines=1 flags=0
+bitmap 98,352 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,325 62x87 "27%" font=small align=right lines=1 flags=0
+text_box 200,325 56x87 "25°" font=small align=right lines=1 flags=0
+text_box 400,325 56x87 "31°" font=small align=right lines=1 flags=0
+fill 266,367 128x2 light-grey
+fill_round 266,363 29x10 black radius=5 corners=15
+text_box 24,412 70x87 "Fri" font=body align=left lines=1 flags=0
+bitmap 98,439 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 200,412 56x87 "26°" font=small align=right lines=1 flags=0
+text_box 400,412 56x87 "46°" font=small align=right lines=1 flags=0
+fill 266,454 128x2 light-grey
+fill_round 267,450 78x10 black radius=5 corners=15
+text_box 24,499 70x87 "Sat" font=body align=left lines=1 flags=0
+bitmap 98,526 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,499 62x87 "5%" font=small align=right lines=1 flags=0
+text_box 200,499 56x87 "32°" font=small align=right lines=1 flags=0
+text_box 400,499 56x87 "47°" font=small align=right lines=1 flags=0
+fill 266,541 128x2 light-grey
+fill_round 289,537 57x10 black radius=5 corners=15
+text_box 24,586 70x87 "Sun" font=body align=left lines=1 flags=0
+bitmap 98,613 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,586 62x87 "6%" font=small align=right lines=1 flags=0
+text_box 200,586 56x87 "29°" font=small align=right lines=1 flags=0
+text_box 400,586 56x87 "45°" font=small align=right lines=1 flags=0
+fill 266,628 128x2 light-grey
+fill_round 277,624 65x10 black radius=5 corners=15
+text_box 24,673 70x87 "Mon" font=body align=left lines=1 flags=0
+bitmap 98,700 32x32 32x32 format=1 mode=0 color=black rotation=0
+text_box 134,673 62x87 "8%" font=small align=right lines=1 flags=0
+text_box 200,673 56x87 "32°" font=small align=right lines=1 flags=0
+text_box 400,673 56x87 "40°" font=small align=right lines=1 flags=0
+fill 266,715 128x2 light-grey
+fill_round 289,711 34x10 black radius=5 corners=15
+text_box 24,766 432x28 "Read on 22 Dec at 2:30, from Open-Meteo" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
