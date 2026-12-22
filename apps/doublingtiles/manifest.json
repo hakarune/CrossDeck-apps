@@ -1,0 +1,10 @@
+{
+  "title": "Doubling Tiles",
+  "description": "2048: slide the tiles and join the pairs, by swipe or by arrow.",
+  "id": "io.github.hakarune.crossdeck.doublingtiles",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "kids"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/doublingtiles",
+  "deck": { "min_runtime": "1.0" }
+}

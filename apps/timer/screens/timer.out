@@ -1,0 +1,2435 @@
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,72 432x40 "FOCUS FOR" font=body align=centre lines=1 flags=0
+fill 114,120 48x8 black
+fill 154,120 8x52 black
+fill 114,208 48x8 black
+fill 114,164 8x52 black
+fill 114,164 48x8 black
+fill 174,120 48x8 black
+fill 214,164 8x52 black
+fill 174,208 48x8 black
+fill 174,120 8x52 black
+fill 174,164 48x8 black
+fill 236,148 8x8 black
+fill 236,180 8x8 black
+fill 258,120 48x8 black
+fill 298,120 8x52 black
+fill 298,164 8x52 black
+fill 258,208 48x8 black
+fill 258,164 8x52 black
+fill 258,120 8x52 black
+fill 318,120 48x8 black
+fill 358,120 8x52 black
+fill 358,164 8x52 black
+fill 318,208 48x8 black
+fill 318,164 8x52 black
+fill 318,120 8x52 black
+describe "25:00"
+fill 24,232 432x3 black
+stroke 24,250 432x101 black width=2 radius=8 corners=15
+text_box 24,250 432x101 "15 MIN" font=title align=centre lines=1 flags=1
+fill_round 24,363 432x101 black radius=8 corners=15
+text_box 24,363 432x101 "25 MIN" font=title align=centre lines=1 flags=3
+stroke 24,476 432x101 black width=2 radius=8 corners=15
+text_box 24,476 432x101 "60 MIN" font=title align=centre lines=1 flags=1
+stroke 24,589 432x101 black width=2 radius=8 corners=15
+text_box 24,589 432x101 "CUSTOM" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "START" font=title align=centre lines=1 flags=3
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+triangle 247,183 277,186 245,219 black
+triangle 245,219 277,186 270,221 black
+triangle 277,186 306,194 270,221 black
+triangle 270,221 306,194 294,228 black
+triangle 306,194 333,206 294,228 black
+triangle 294,228 333,206 317,238 black
+triangle 346,213 370,231 326,243 black
+triangle 326,243 370,231 346,258 black
+triangle 370,231 391,252 346,258 black
+triangle 346,258 391,252 364,276 black
+triangle 391,252 409,276 364,276 black
+triangle 364,276 409,276 379,296 black
+triangle 416,289 428,316 384,305 black
+triangle 384,305 428,316 394,328 black
+triangle 428,316 436,345 394,328 black
+triangle 394,328 436,345 401,352 black
+triangle 436,345 439,375 401,352 black
+triangle 401,352 439,375 403,377 black
+triangle 439,389 436,419 403,387 black
+triangle 403,387 436,419 401,412 black
+triangle 436,419 428,448 401,412 black
+triangle 401,412 428,448 394,436 black
+triangle 428,448 416,475 394,436 black
+triangle 394,436 416,475 384,459 black
+triangle 409,488 391,512 379,468 black
+triangle 379,468 391,512 364,488 black
+triangle 391,512 370,533 364,488 black
+triangle 364,488 370,533 346,506 black
+triangle 370,533 346,551 346,506 black
+triangle 346,506 346,551 326,521 black
+triangle 333,558 306,570 317,526 black
+triangle 317,526 306,570 294,536 black
+triangle 306,570 277,578 294,536 black
+triangle 294,536 277,578 270,543 black
+triangle 277,578 247,581 270,543 black
+triangle 270,543 247,581 245,545 black
+triangle 233,581 203,578 235,545 black
+triangle 235,545 203,578 210,543 black
+triangle 203,578 174,570 210,543 black
+triangle 210,543 174,570 186,536 black
+triangle 174,570 147,558 186,536 black
+triangle 186,536 147,558 163,526 black
+triangle 134,551 110,533 154,521 black
+triangle 154,521 110,533 134,506 black
+triangle 110,533 89,512 134,506 black
+triangle 134,506 89,512 116,488 black
+triangle 89,512 71,488 116,488 black
+triangle 116,488 71,488 101,468 black
+triangle 64,475 52,448 96,459 black
+triangle 96,459 52,448 86,436 black
+triangle 52,448 44,419 86,436 black
+triangle 86,436 44,419 79,412 black
+triangle 44,419 41,389 79,412 black
+triangle 79,412 41,389 77,387 black
+triangle 41,375 44,345 77,377 black
+triangle 77,377 44,345 79,352 black
+triangle 44,345 52,316 79,352 black
+triangle 79,352 52,316 86,328 black
+triangle 52,316 64,289 86,328 black
+triangle 86,328 64,289 96,305 black
+triangle 71,276 89,252 101,296 black
+triangle 101,296 89,252 116,276 black
+triangle 89,252 110,231 116,276 black
+triangle 116,276 110,231 134,258 black
+triangle 110,231 134,213 134,258 black
+triangle 134,258 134,213 154,243 black
+triangle 147,206 174,194 163,238 black
+triangle 163,238 174,194 186,228 black
+triangle 174,194 203,186 186,228 black
+triangle 186,228 203,186 210,221 black
+triangle 203,186 233,183 210,221 black
+triangle 210,221 233,183 235,219 black
+text_box 158,284 164x40 "FOCUS" font=body align=centre lines=1 flags=0
+fill 114,334 48x8 black
+fill 154,334 8x52 black
+fill 114,422 48x8 black
+fill 114,378 8x52 black
+fill 114,378 48x8 black
+fill 174,334 48x8 black
+fill 214,378 8x52 black
+fill 174,422 48x8 black
+fill 174,334 8x52 black
+fill 174,378 48x8 black
+fill 236,362 8x8 black
+fill 236,394 8x8 black
+fill 258,334 48x8 black
+fill 298,334 8x52 black
+fill 298,378 8x52 black
+fill 258,422 48x8 black
+fill 258,378 8x52 black
+fill 258,334 8x52 black
+fill 318,334 48x8 black
+fill 358,334 8x52 black
+fill 358,378 8x52 black
+fill 318,422 48x8 black
+fill 318,378 8x52 black
+fill 318,334 8x52 black
+describe "25:00"
+text_box 117,440 246x50 "NO CLOCK SET: THE TIME IS ROUGH" font=small align=centre lines=2 flags=0
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "PAUSE" font=title align=centre lines=1 flags=3
+button_hints "End\nPause\n\n"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+triangle 247,183 277,186 245,219 black
+triangle 245,219 277,186 270,221 black
+triangle 277,186 306,194 270,221 black
+triangle 270,221 306,194 294,228 black
+triangle 306,194 333,206 294,228 black
+triangle 294,228 333,206 317,238 black
+triangle 346,213 370,231 326,243 black
+triangle 326,243 370,231 346,258 black
+triangle 370,231 391,252 346,258 black
+triangle 346,258 391,252 364,276 black
+triangle 391,252 409,276 364,276 black
+triangle 364,276 409,276 379,296 black
+triangle 416,289 428,316 384,305 black
+triangle 384,305 428,316 394,328 black
+triangle 428,316 436,345 394,328 black
+triangle 394,328 436,345 401,352 black
+triangle 436,345 439,375 401,352 black
+triangle 401,352 439,375 403,377 black
+triangle 439,389 436,419 403,387 black
+triangle 403,387 436,419 401,412 black
+triangle 436,419 428,448 401,412 black
+triangle 401,412 428,448 394,436 black
+triangle 428,448 416,475 394,436 black
+triangle 394,436 416,475 384,459 black
+triangle 409,488 391,512 379,468 black
+triangle 379,468 391,512 364,488 black
+triangle 391,512 370,533 364,488 black
+triangle 364,488 370,533 346,506 black
+triangle 370,533 346,551 346,506 black
+triangle 346,506 346,551 326,521 black
+triangle 333,558 306,570 317,526 black
+triangle 317,526 306,570 294,536 black
+triangle 306,570 277,578 294,536 black
+triangle 294,536 277,578 270,543 black
+triangle 277,578 247,581 270,543 black
+triangle 270,543 247,581 245,545 black
+triangle 233,581 203,578 235,545 black
+triangle 235,545 203,578 210,543 black
+triangle 203,578 174,570 210,543 black
+triangle 210,543 174,570 186,536 black
+triangle 174,570 147,558 186,536 black
+triangle 186,536 147,558 163,526 black
+triangle 134,551 110,533 154,521 black
+triangle 154,521 110,533 134,506 black
+triangle 110,533 89,512 134,506 black
+triangle 134,506 89,512 116,488 black
+triangle 89,512 71,488 116,488 black
+triangle 116,488 71,488 101,468 black
+triangle 64,475 52,448 96,459 black
+triangle 96,459 52,448 86,436 black
+triangle 52,448 44,419 86,436 black
+triangle 86,436 44,419 79,412 black
+triangle 44,419 41,389 79,412 black
+triangle 79,412 41,389 77,387 black
+triangle 41,375 44,345 77,377 black
+triangle 77,377 44,345 79,352 black
+triangle 44,345 52,316 79,352 black
+triangle 79,352 52,316 86,328 black
+triangle 52,316 64,289 86,328 black
+triangle 86,328 64,289 96,305 black
+triangle 71,276 89,252 101,296 black
+triangle 101,296 89,252 116,276 black
+triangle 89,252 110,231 116,276 black
+triangle 116,276 110,231 134,258 black
+triangle 110,231 134,213 134,258 black
+triangle 134,258 134,213 154,243 black
+triangle 147,206 174,194 163,238 black
+triangle 163,238 174,194 186,228 black
+triangle 174,194 203,186 186,228 black
+triangle 186,228 203,186 210,221 black
+triangle 203,186 233,183 210,221 black
+triangle 210,221 233,183 235,219 black
+text_box 158,284 164x40 "FOCUS" font=body align=centre lines=1 flags=0
+fill 114,334 48x8 black
+fill 154,334 8x52 black
+fill 114,422 48x8 black
+fill 114,378 8x52 black
+fill 114,378 48x8 black
+fill 214,334 8x52 black
+fill 214,378 8x52 black
+fill 174,334 8x52 black
+fill 174,378 48x8 black
+fill 236,362 8x8 black
+fill 236,394 8x8 black
+fill 258,334 48x8 black
+fill 298,378 8x52 black
+fill 258,422 48x8 black
+fill 258,334 8x52 black
+fill 258,378 48x8 black
+fill 318,334 48x8 black
+fill 358,378 8x52 black
+fill 318,422 48x8 black
+fill 318,334 8x52 black
+fill 318,378 48x8 black
+describe "24:55"
+text_box 117,440 246x50 "NO CLOCK SET: THE TIME IS ROUGH" font=small align=centre lines=2 flags=0
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "PAUSE" font=title align=centre lines=1 flags=3
+button_hints "End\nPause\n\n"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+triangle 247,183 277,186 245,219 black
+triangle 245,219 277,186 270,221 black
+triangle 277,186 306,194 270,221 black
+triangle 270,221 306,194 294,228 black
+triangle 306,194 333,206 294,228 black
+triangle 294,228 333,206 317,238 black
+triangle 346,213 370,231 326,243 black
+triangle 326,243 370,231 346,258 black
+triangle 370,231 391,252 346,258 black
+triangle 346,258 391,252 364,276 black
+triangle 391,252 409,276 364,276 black
+triangle 364,276 409,276 379,296 black
+triangle 416,289 428,316 384,305 black
+triangle 384,305 428,316 394,328 black
+triangle 428,316 436,345 394,328 black
+triangle 394,328 436,345 401,352 black
+triangle 436,345 439,375 401,352 black
+triangle 401,352 439,375 403,377 black
+triangle 439,389 436,419 403,387 black
+triangle 403,387 436,419 401,412 black
+triangle 436,419 428,448 401,412 black
+triangle 401,412 428,448 394,436 black
+triangle 428,448 416,475 394,436 black
+triangle 394,436 416,475 384,459 black
+triangle 409,488 391,512 379,468 black
+triangle 379,468 391,512 364,488 black
+triangle 391,512 370,533 364,488 black
+triangle 364,488 370,533 346,506 black
+triangle 370,533 346,551 346,506 black
+triangle 346,506 346,551 326,521 black
+triangle 333,558 306,570 317,526 black
+triangle 317,526 306,570 294,536 black
+triangle 306,570 277,578 294,536 black
+triangle 294,536 277,578 270,543 black
+triangle 277,578 247,581 270,543 black
+triangle 270,543 247,581 245,545 black
+triangle 233,581 203,578 235,545 black
+triangle 235,545 203,578 210,543 black
+triangle 203,578 174,570 210,543 black
+triangle 210,543 174,570 186,536 black
+triangle 174,570 147,558 186,536 black
+triangle 186,536 147,558 163,526 black
+triangle 134,551 110,533 154,521 black
+triangle 154,521 110,533 134,506 black
+triangle 110,533 89,512 134,506 black
+triangle 134,506 89,512 116,488 black
+triangle 89,512 71,488 116,488 black
+triangle 116,488 71,488 101,468 black
+triangle 64,475 52,448 96,459 black
+triangle 96,459 52,448 86,436 black
+triangle 52,448 44,419 86,436 black
+triangle 86,436 44,419 79,412 black
+triangle 44,419 41,389 79,412 black
+triangle 79,412 41,389 77,387 black
+triangle 41,375 44,345 77,377 black
+triangle 77,377 44,345 79,352 black
+triangle 44,345 52,316 79,352 black
+triangle 79,352 52,316 86,328 black
+triangle 52,316 64,289 86,328 black
+triangle 86,328 64,289 96,305 black
+triangle 71,276 89,252 101,296 black
+triangle 101,296 89,252 116,276 black
+triangle 89,252 110,231 116,276 black
+triangle 116,276 110,231 134,258 black
+triangle 110,231 134,213 134,258 black
+triangle 134,258 134,213 154,243 black
+triangle 147,206 174,194 163,238 black
+triangle 163,238 174,194 186,228 black
+triangle 174,194 203,186 186,228 black
+triangle 186,228 203,186 210,221 black
+triangle 203,186 233,183 210,221 black
+triangle 210,221 233,183 235,219 black
+text_box 158,284 164x40 "PAUSED" font=body align=centre lines=1 flags=0
+fill 114,334 48x8 black
+fill 154,334 8x52 black
+fill 114,422 48x8 black
+fill 114,378 8x52 black
+fill 114,378 48x8 black
+fill 214,334 8x52 black
+fill 214,378 8x52 black
+fill 174,334 8x52 black
+fill 174,378 48x8 black
+fill 236,362 8x8 black
+fill 236,394 8x8 black
+fill 258,334 48x8 black
+fill 298,378 8x52 black
+fill 258,422 48x8 black
+fill 258,334 8x52 black
+fill 258,378 48x8 black
+fill 318,334 48x8 black
+fill 358,378 8x52 black
+fill 318,422 48x8 black
+fill 318,334 8x52 black
+fill 318,378 48x8 black
+describe "24:55"
+stroke 24,704 210x84 black width=2 radius=8 corners=15
+text_box 24,704 210x84 "END" font=title align=centre lines=1 flags=1
+fill_round 246,704 210x84 black radius=8 corners=15
+text_box 246,704 210x84 "RESUME" font=title align=centre lines=1 flags=3
+button_hints "End\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+triangle 247,183 277,186 245,219 black
+triangle 245,219 277,186 270,221 black
+triangle 277,186 306,194 270,221 black
+triangle 270,221 306,194 294,228 black
+triangle 306,194 333,206 294,228 black
+triangle 294,228 333,206 317,238 black
+triangle 346,213 370,231 326,243 black
+triangle 326,243 370,231 346,258 black
+triangle 370,231 391,252 346,258 black
+triangle 346,258 391,252 364,276 black
+triangle 391,252 409,276 364,276 black
+triangle 364,276 409,276 379,296 black
+triangle 416,289 428,316 384,305 black
+triangle 384,305 428,316 394,328 black
+triangle 428,316 436,345 394,328 black
+triangle 394,328 436,345 401,352 black
+triangle 436,345 439,375 401,352 black
+triangle 401,352 439,375 403,377 black
+triangle 439,389 436,419 403,387 black
+triangle 403,387 436,419 401,412 black
+triangle 436,419 428,448 401,412 black
+triangle 401,412 428,448 394,436 black
+triangle 428,448 416,475 394,436 black
+triangle 394,436 416,475 384,459 black
+triangle 409,488 391,512 379,468 black
+triangle 379,468 391,512 364,488 black
+triangle 391,512 370,533 364,488 black
+triangle 364,488 370,533 346,506 black
+triangle 370,533 346,551 346,506 black
+triangle 346,506 346,551 326,521 black
+triangle 333,558 306,570 317,526 black
+triangle 317,526 306,570 294,536 black
+triangle 306,570 277,578 294,536 black
+triangle 294,536 277,578 270,543 black
+triangle 277,578 247,581 270,543 black
+triangle 270,543 247,581 245,545 black
+triangle 233,581 203,578 235,545 black
+triangle 235,545 203,578 210,543 black
+triangle 203,578 174,570 210,543 black
+triangle 210,543 174,570 186,536 black
+triangle 174,570 147,558 186,536 black
+triangle 186,536 147,558 163,526 black
+triangle 134,551 110,533 154,521 black
+triangle 154,521 110,533 134,506 black
+triangle 110,533 89,512 134,506 black
+triangle 134,506 89,512 116,488 black
+triangle 89,512 71,488 116,488 black
+triangle 116,488 71,488 101,468 black
+triangle 64,475 52,448 96,459 black
+triangle 96,459 52,448 86,436 black
+triangle 52,448 44,419 86,436 black
+triangle 86,436 44,419 79,412 black
+triangle 44,419 41,389 79,412 black
+triangle 79,412 41,389 77,387 black
+triangle 41,375 44,345 77,377 black
+triangle 77,377 44,345 79,352 black
+triangle 44,345 52,316 79,352 black
+triangle 79,352 52,316 86,328 black
+triangle 52,316 64,289 86,328 black
+triangle 86,328 64,289 96,305 black
+triangle 71,276 89,252 101,296 black
+triangle 101,296 89,252 116,276 black
+triangle 89,252 110,231 116,276 black
+triangle 116,276 110,231 134,258 black
+triangle 110,231 134,213 134,258 black
+triangle 134,258 134,213 154,243 black
+triangle 147,206 174,194 163,238 black
+triangle 163,238 174,194 186,228 black
+triangle 174,194 203,186 186,228 black
+triangle 186,228 203,186 210,221 black
+triangle 203,186 233,183 210,221 black
+triangle 210,221 233,183 235,219 black
+text_box 158,284 164x40 "PAUSED" font=body align=centre lines=1 flags=0
+fill 114,334 48x8 black
+fill 154,334 8x52 black
+fill 114,422 48x8 black
+fill 114,378 8x52 black
+fill 114,378 48x8 black
+fill 214,334 8x52 black
+fill 214,378 8x52 black
+fill 174,334 8x52 black
+fill 174,378 48x8 black
+fill 236,362 8x8 black
+fill 236,394 8x8 black
+fill 258,334 48x8 black
+fill 298,378 8x52 black
+fill 258,422 48x8 black
+fill 258,334 8x52 black
+fill 258,378 48x8 black
+fill 318,334 48x8 black
+fill 358,378 8x52 black
+fill 318,422 48x8 black
+fill 318,334 8x52 black
+fill 318,378 48x8 black
+describe "24:55"
+stroke 24,704 210x84 black width=2 radius=8 corners=15
+text_box 24,704 210x84 "END" font=title align=centre lines=1 flags=1
+fill_round 246,704 210x84 black radius=8 corners=15
+text_box 246,704 210x84 "RESUME" font=title align=centre lines=1 flags=3
+button_hints "End\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+triangle 247,183 277,186 245,219 black
+triangle 245,219 277,186 270,221 black
+triangle 277,186 306,194 270,221 black
+triangle 270,221 306,194 294,228 black
+triangle 306,194 333,206 294,228 black
+triangle 294,228 333,206 317,238 black
+triangle 346,213 370,231 326,243 black
+triangle 326,243 370,231 346,258 black
+triangle 370,231 391,252 346,258 black
+triangle 346,258 391,252 364,276 black
+triangle 391,252 409,276 364,276 black
+triangle 364,276 409,276 379,296 black
+triangle 416,289 428,316 384,305 black
+triangle 384,305 428,316 394,328 black
+triangle 428,316 436,345 394,328 black
+triangle 394,328 436,345 401,352 black
+triangle 436,345 439,375 401,352 black
+triangle 401,352 439,375 403,377 black
+triangle 439,389 436,419 403,387 black
+triangle 403,387 436,419 401,412 black
+triangle 436,419 428,448 401,412 black
+triangle 401,412 428,448 394,436 black
+triangle 428,448 416,475 394,436 black
+triangle 394,436 416,475 384,459 black
+triangle 409,488 391,512 379,468 black
+triangle 379,468 391,512 364,488 black
+triangle 391,512 370,533 364,488 black
+triangle 364,488 370,533 346,506 black
+triangle 370,533 346,551 346,506 black
+triangle 346,506 346,551 326,521 black
+triangle 333,558 306,570 317,526 black
+triangle 317,526 306,570 294,536 black
+triangle 306,570 277,578 294,536 black
+triangle 294,536 277,578 270,543 black
+triangle 277,578 247,581 270,543 black
+triangle 270,543 247,581 245,545 black
+triangle 233,581 203,578 235,545 black
+triangle 235,545 203,578 210,543 black
+triangle 203,578 174,570 210,543 black
+triangle 210,543 174,570 186,536 black
+triangle 174,570 147,558 186,536 black
+triangle 186,536 147,558 163,526 black
+triangle 134,551 110,533 154,521 black
+triangle 154,521 110,533 134,506 black
+triangle 110,533 89,512 134,506 black
+triangle 134,506 89,512 116,488 black
+triangle 89,512 71,488 116,488 black
+triangle 116,488 71,488 101,468 black
+triangle 64,475 52,448 96,459 black
+triangle 96,459 52,448 86,436 black
+triangle 52,448 44,419 86,436 black
+triangle 86,436 44,419 79,412 black
+triangle 44,419 41,389 79,412 black
+triangle 79,412 41,389 77,387 black
+triangle 41,375 44,345 77,377 black
+triangle 77,377 44,345 79,352 black
+triangle 44,345 52,316 79,352 black
+triangle 79,352 52,316 86,328 black
+triangle 52,316 64,289 86,328 black
+triangle 86,328 64,289 96,305 black
+triangle 71,276 89,252 101,296 black
+triangle 101,296 89,252 116,276 black
+triangle 89,252 110,231 116,276 black
+triangle 116,276 110,231 134,258 black
+triangle 110,231 134,213 134,258 black
+triangle 134,258 134,213 154,243 black
+triangle 147,206 174,194 163,238 black
+triangle 163,238 174,194 186,228 black
+triangle 174,194 203,186 186,228 black
+triangle 186,228 203,186 210,221 black
+triangle 203,186 233,183 210,221 black
+triangle 210,221 233,183 235,219 black
+text_box 158,284 164x40 "PAUSED" font=body align=centre lines=1 flags=0
+fill 114,334 48x8 black
+fill 154,334 8x52 black
+fill 114,422 48x8 black
+fill 114,378 8x52 black
+fill 114,378 48x8 black
+fill 214,334 8x52 black
+fill 214,378 8x52 black
+fill 174,334 8x52 black
+fill 174,378 48x8 black
+fill 236,362 8x8 black
+fill 236,394 8x8 black
+fill 258,334 48x8 black
+fill 298,378 8x52 black
+fill 258,422 48x8 black
+fill 258,334 8x52 black
+fill 258,378 48x8 black
+fill 318,334 48x8 black
+fill 358,378 8x52 black
+fill 318,422 48x8 black
+fill 318,334 8x52 black
+fill 318,378 48x8 black
+describe "24:55"
+stroke 24,704 210x84 black width=2 radius=8 corners=15
+text_box 24,704 210x84 "END" font=title align=centre lines=1 flags=1
+fill_round 246,704 210x84 black radius=8 corners=15
+text_box 246,704 210x84 "RESUME" font=title align=centre lines=1 flags=3
+button_hints "End\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+triangle 247,183 277,186 245,219 black
+triangle 245,219 277,186 270,221 black
+triangle 277,186 306,194 270,221 black
+triangle 270,221 306,194 294,228 black
+triangle 306,194 333,206 294,228 black
+triangle 294,228 333,206 317,238 black
+triangle 346,213 370,231 326,243 black
+triangle 326,243 370,231 346,258 black
+triangle 370,231 391,252 346,258 black
+triangle 346,258 391,252 364,276 black
+triangle 391,252 409,276 364,276 black
+triangle 364,276 409,276 379,296 black
+triangle 416,289 428,316 384,305 black
+triangle 384,305 428,316 394,328 black
+triangle 428,316 436,345 394,328 black
+triangle 394,328 436,345 401,352 black
+triangle 436,345 439,375 401,352 black
+triangle 401,352 439,375 403,377 black
+triangle 439,389 436,419 403,387 black
+triangle 403,387 436,419 401,412 black
+triangle 436,419 428,448 401,412 black
+triangle 401,412 428,448 394,436 black
+triangle 428,448 416,475 394,436 black
+triangle 394,436 416,475 384,459 black
+triangle 409,488 391,512 379,468 black
+triangle 379,468 391,512 364,488 black
+triangle 391,512 370,533 364,488 black
+triangle 364,488 370,533 346,506 black
+triangle 370,533 346,551 346,506 black
+triangle 346,506 346,551 326,521 black
+triangle 333,558 306,570 317,526 black
+triangle 317,526 306,570 294,536 black
+triangle 306,570 277,578 294,536 black
+triangle 294,536 277,578 270,543 black
+triangle 277,578 247,581 270,543 black
+triangle 270,543 247,581 245,545 black
+triangle 233,581 203,578 235,545 black
+triangle 235,545 203,578 210,543 black
+triangle 203,578 174,570 210,543 black
+triangle 210,543 174,570 186,536 black
+triangle 174,570 147,558 186,536 black
+triangle 186,536 147,558 163,526 black
+triangle 134,551 110,533 154,521 black
+triangle 154,521 110,533 134,506 black
+triangle 110,533 89,512 134,506 black
+triangle 134,506 89,512 116,488 black
+triangle 89,512 71,488 116,488 black
+triangle 116,488 71,488 101,468 black
+triangle 64,475 52,448 96,459 black
+triangle 96,459 52,448 86,436 black
+triangle 52,448 44,419 86,436 black
+triangle 86,436 44,419 79,412 black
+triangle 44,419 41,389 79,412 black
+triangle 79,412 41,389 77,387 black
+triangle 41,375 44,345 77,377 black
+triangle 77,377 44,345 79,352 black
+triangle 44,345 52,316 79,352 black
+triangle 79,352 52,316 86,328 black
+triangle 52,316 64,289 86,328 black
+triangle 86,328 64,289 96,305 black
+triangle 71,276 89,252 101,296 black
+triangle 101,296 89,252 116,276 black
+triangle 89,252 110,231 116,276 black
+triangle 116,276 110,231 134,258 black
+triangle 110,231 134,213 134,258 black
+triangle 134,258 134,213 154,243 black
+triangle 147,206 174,194 163,238 black
+triangle 163,238 174,194 186,228 black
+triangle 174,194 203,186 186,228 black
+triangle 186,228 203,186 210,221 black
+triangle 203,186 233,183 210,221 black
+triangle 210,221 233,183 235,219 black
+text_box 158,284 164x40 "FOCUS" font=body align=centre lines=1 flags=0
+fill 114,334 48x8 black
+fill 154,334 8x52 black
+fill 114,422 48x8 black
+fill 114,378 8x52 black
+fill 114,378 48x8 black
+fill 214,334 8x52 black
+fill 214,378 8x52 black
+fill 174,334 8x52 black
+fill 174,378 48x8 black
+fill 236,362 8x8 black
+fill 236,394 8x8 black
+fill 258,334 48x8 black
+fill 298,378 8x52 black
+fill 258,422 48x8 black
+fill 258,334 8x52 black
+fill 258,378 48x8 black
+fill 318,334 48x8 black
+fill 358,378 8x52 black
+fill 318,422 48x8 black
+fill 318,334 8x52 black
+fill 318,378 48x8 black
+describe "24:55"
+text_box 117,440 246x50 "NO CLOCK SET: THE TIME IS ROUGH" font=small align=centre lines=2 flags=0
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "PAUSE" font=title align=centre lines=1 flags=3
+button_hints "End\nPause\n\n"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+triangle 247,183 277,186 245,219 black
+triangle 245,219 277,186 270,221 black
+triangle 277,186 306,194 270,221 black
+triangle 270,221 306,194 294,228 black
+triangle 306,194 333,206 294,228 black
+triangle 294,228 333,206 317,238 black
+triangle 346,213 370,231 326,243 black
+triangle 326,243 370,231 346,258 black
+triangle 370,231 391,252 346,258 black
+triangle 346,258 391,252 364,276 black
+triangle 391,252 409,276 364,276 black
+triangle 364,276 409,276 379,296 black
+triangle 416,289 428,316 384,305 black
+triangle 384,305 428,316 394,328 black
+triangle 428,316 436,345 394,328 black
+triangle 394,328 436,345 401,352 black
+triangle 436,345 439,375 401,352 black
+triangle 401,352 439,375 403,377 black
+triangle 439,389 436,419 403,387 black
+triangle 403,387 436,419 401,412 black
+triangle 436,419 428,448 401,412 black
+triangle 401,412 428,448 394,436 black
+triangle 428,448 416,475 394,436 black
+triangle 394,436 416,475 384,459 black
+triangle 409,488 391,512 379,468 black
+triangle 379,468 391,512 364,488 black
+triangle 391,512 370,533 364,488 black
+triangle 364,488 370,533 346,506 black
+triangle 370,533 346,551 346,506 black
+triangle 346,506 346,551 326,521 black
+triangle 333,558 306,570 317,526 black
+triangle 317,526 306,570 294,536 black
+triangle 306,570 277,578 294,536 black
+triangle 294,536 277,578 270,543 black
+triangle 277,578 247,581 270,543 black
+triangle 270,543 247,581 245,545 black
+triangle 233,581 203,578 235,545 black
+triangle 235,545 203,578 210,543 black
+triangle 203,578 174,570 210,543 black
+triangle 210,543 174,570 186,536 black
+triangle 174,570 147,558 186,536 black
+triangle 186,536 147,558 163,526 black
+triangle 134,551 110,533 154,521 black
+triangle 154,521 110,533 134,506 black
+triangle 110,533 89,512 134,506 black
+triangle 134,506 89,512 116,488 black
+triangle 89,512 71,488 116,488 black
+triangle 116,488 71,488 101,468 black
+triangle 64,475 52,448 96,459 black
+triangle 96,459 52,448 86,436 black
+triangle 52,448 44,419 86,436 black
+triangle 86,436 44,419 79,412 black
+triangle 44,419 41,389 79,412 black
+triangle 79,412 41,389 77,387 black
+triangle 41,375 44,345 77,377 black
+triangle 77,377 44,345 79,352 black
+triangle 44,345 52,316 79,352 black
+triangle 79,352 52,316 86,328 black
+triangle 52,316 64,289 86,328 black
+triangle 86,328 64,289 96,305 black
+triangle 71,276 89,252 101,296 black
+triangle 101,296 89,252 116,276 black
+triangle 89,252 110,231 116,276 black
+triangle 116,276 110,231 134,258 black
+triangle 110,231 134,213 134,258 black
+triangle 134,258 134,213 154,243 black
+triangle 147,206 174,194 163,238 black
+triangle 163,238 174,194 186,228 black
+triangle 174,194 203,186 186,228 black
+triangle 186,228 203,186 210,221 black
+triangle 203,186 233,183 210,221 black
+triangle 210,221 233,183 235,219 black
+text_box 158,284 164x40 "FOCUS" font=body align=centre lines=1 flags=0
+fill 114,334 48x8 black
+fill 154,334 8x52 black
+fill 114,422 48x8 black
+fill 114,378 8x52 black
+fill 114,378 48x8 black
+fill 214,334 8x52 black
+fill 214,378 8x52 black
+fill 174,334 8x52 black
+fill 174,378 48x8 black
+fill 236,362 8x8 black
+fill 236,394 8x8 black
+fill 258,334 48x8 black
+fill 298,378 8x52 black
+fill 258,422 48x8 black
+fill 258,334 8x52 black
+fill 258,378 48x8 black
+fill 318,334 48x8 black
+fill 358,334 8x52 black
+fill 358,378 8x52 black
+fill 318,422 48x8 black
+fill 318,378 8x52 black
+fill 318,334 8x52 black
+describe "24:50"
+text_box 117,440 246x50 "NO CLOCK SET: THE TIME IS ROUGH" font=small align=centre lines=2 flags=0
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "PAUSE" font=title align=centre lines=1 flags=3
+button_hints "End\nPause\n\n"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+triangle 247,183 277,186 245,219 black
+triangle 245,219 277,186 270,221 black
+triangle 277,186 306,194 270,221 black
+triangle 270,221 306,194 294,228 black
+triangle 306,194 333,206 294,228 black
+triangle 294,228 333,206 317,238 black
+triangle 346,213 370,231 326,243 black
+triangle 326,243 370,231 346,258 black
+triangle 370,231 391,252 346,258 black
+triangle 346,258 391,252 364,276 black
+triangle 391,252 409,276 364,276 black
+triangle 364,276 409,276 379,296 black
+triangle 416,289 428,316 384,305 black
+triangle 384,305 428,316 394,328 black
+triangle 428,316 436,345 394,328 black
+triangle 394,328 436,345 401,352 black
+triangle 436,345 439,375 401,352 black
+triangle 401,352 439,375 403,377 black
+triangle 439,389 436,419 403,387 black
+triangle 403,387 436,419 401,412 black
+triangle 436,419 428,448 401,412 black
+triangle 401,412 428,448 394,436 black
+triangle 428,448 416,475 394,436 black
+triangle 394,436 416,475 384,459 black
+triangle 409,488 391,512 379,468 black
+triangle 379,468 391,512 364,488 black
+triangle 391,512 370,533 364,488 black
+triangle 364,488 370,533 346,506 black
+triangle 370,533 346,551 346,506 black
+triangle 346,506 346,551 326,521 black
+triangle 333,558 306,570 317,526 black
+triangle 317,526 306,570 294,536 black
+triangle 306,570 277,578 294,536 black
+triangle 294,536 277,578 270,543 black
+triangle 277,578 247,581 270,543 black
+triangle 270,543 247,581 245,545 black
+triangle 233,581 203,578 235,545 black
+triangle 235,545 203,578 210,543 black
+triangle 203,578 174,570 210,543 black
+triangle 210,543 174,570 186,536 black
+triangle 174,570 147,558 186,536 black
+triangle 186,536 147,558 163,526 black
+triangle 134,551 110,533 154,521 black
+triangle 154,521 110,533 134,506 black
+triangle 110,533 89,512 134,506 black
+triangle 134,506 89,512 116,488 black
+triangle 89,512 71,488 116,488 black
+triangle 116,488 71,488 101,468 black
+triangle 64,475 52,448 96,459 black
+triangle 96,459 52,448 86,436 black
+triangle 52,448 44,419 86,436 black
+triangle 86,436 44,419 79,412 black
+triangle 44,419 41,389 79,412 black
+triangle 79,412 41,389 77,387 black
+triangle 41,375 44,345 77,377 black
+triangle 77,377 44,345 79,352 black
+triangle 44,345 52,316 79,352 black
+triangle 79,352 52,316 86,328 black
+triangle 52,316 64,289 86,328 black
+triangle 86,328 64,289 96,305 black
+triangle 71,276 89,252 101,296 black
+triangle 101,296 89,252 116,276 black
+triangle 89,252 110,231 116,276 black
+triangle 116,276 110,231 134,258 black
+triangle 110,231 134,213 134,258 black
+triangle 134,258 134,213 154,243 black
+triangle 147,206 174,194 163,238 black
+triangle 163,238 174,194 186,228 black
+triangle 174,194 203,186 186,228 black
+triangle 186,228 203,186 210,221 black
+triangle 203,186 233,183 210,221 black
+triangle 210,221 233,183 235,219 black
+text_box 158,284 164x40 "FOCUS" font=body align=centre lines=1 flags=0
+fill 114,334 48x8 black
+fill 154,334 8x52 black
+fill 114,422 48x8 black
+fill 114,378 8x52 black
+fill 114,378 48x8 black
+fill 214,334 8x52 black
+fill 214,378 8x52 black
+fill 174,334 8x52 black
+fill 174,378 48x8 black
+fill 236,362 8x8 black
+fill 236,394 8x8 black
+fill 298,334 8x52 black
+fill 298,378 8x52 black
+fill 258,334 8x52 black
+fill 258,378 48x8 black
+fill 318,334 48x8 black
+fill 358,378 8x52 black
+fill 318,422 48x8 black
+fill 318,334 8x52 black
+fill 318,378 48x8 black
+describe "24:45"
+text_box 117,440 246x50 "NO CLOCK SET: THE TIME IS ROUGH" font=small align=centre lines=2 flags=0
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "PAUSE" font=title align=centre lines=1 flags=3
+button_hints "End\nPause\n\n"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,72 432x40 "FOCUS FOR" font=body align=centre lines=1 flags=0
+fill 114,120 48x8 black
+fill 154,120 8x52 black
+fill 114,208 48x8 black
+fill 114,164 8x52 black
+fill 114,164 48x8 black
+fill 174,120 48x8 black
+fill 214,164 8x52 black
+fill 174,208 48x8 black
+fill 174,120 8x52 black
+fill 174,164 48x8 black
+fill 236,148 8x8 black
+fill 236,180 8x8 black
+fill 258,120 48x8 black
+fill 298,120 8x52 black
+fill 298,164 8x52 black
+fill 258,208 48x8 black
+fill 258,164 8x52 black
+fill 258,120 8x52 black
+fill 318,120 48x8 black
+fill 358,120 8x52 black
+fill 358,164 8x52 black
+fill 318,208 48x8 black
+fill 318,164 8x52 black
+fill 318,120 8x52 black
+describe "25:00"
+fill 24,232 432x3 black
+stroke 24,250 432x101 black width=2 radius=8 corners=15
+text_box 24,250 432x101 "15 MIN" font=title align=centre lines=1 flags=1
+fill_round 24,363 432x101 black radius=8 corners=15
+text_box 24,363 432x101 "25 MIN" font=title align=centre lines=1 flags=3
+stroke 24,476 432x101 black width=2 radius=8 corners=15
+text_box 24,476 432x101 "60 MIN" font=title align=centre lines=1 flags=1
+stroke 24,589 432x101 black width=2 radius=8 corners=15
+text_box 24,589 432x101 "CUSTOM" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "START" font=title align=centre lines=1 flags=3
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,72 432x40 "FOCUS FOR" font=body align=centre lines=1 flags=0
+fill 114,120 48x8 black
+fill 154,120 8x52 black
+fill 114,208 48x8 black
+fill 114,164 8x52 black
+fill 114,164 48x8 black
+fill 174,120 48x8 black
+fill 214,164 8x52 black
+fill 174,208 48x8 black
+fill 174,120 8x52 black
+fill 174,164 48x8 black
+fill 236,148 8x8 black
+fill 236,180 8x8 black
+fill 258,120 48x8 black
+fill 298,120 8x52 black
+fill 298,164 8x52 black
+fill 258,208 48x8 black
+fill 258,164 8x52 black
+fill 258,120 8x52 black
+fill 318,120 48x8 black
+fill 358,120 8x52 black
+fill 358,164 8x52 black
+fill 318,208 48x8 black
+fill 318,164 8x52 black
+fill 318,120 8x52 black
+describe "25:00"
+fill 24,232 432x3 black
+stroke 24,250 432x101 black width=2 radius=8 corners=15
+text_box 24,250 432x101 "15 MIN" font=title align=centre lines=1 flags=1
+fill_round 24,363 432x101 black radius=8 corners=15
+text_box 24,363 432x101 "25 MIN" font=title align=centre lines=1 flags=3
+stroke 24,476 432x101 black width=2 radius=8 corners=15
+text_box 24,476 432x101 "60 MIN" font=title align=centre lines=1 flags=1
+stroke 24,589 432x101 black width=2 radius=8 corners=15
+text_box 24,589 432x101 "CUSTOM" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "START" font=title align=centre lines=1 flags=3
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "25" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "25" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "25" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "25" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "25" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "25" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "25" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "25" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "25" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "25" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 172,80 136x76 black radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=3
+stroke 320,80 136x76 black width=2 radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 172,80 136x76 black width=2 radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 320,80 136x76 black radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=3
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 172,80 136x76 black width=2 radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 320,80 136x76 black radius=8 corners=15
+text_box 320,80 136x76 "00" font=title align=centre lines=1 flags=3
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 172,80 136x76 black width=2 radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 320,80 136x76 black radius=8 corners=15
+text_box 320,80 136x76 "01" font=title align=centre lines=1 flags=3
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 172,80 136x76 black width=2 radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 320,80 136x76 black radius=8 corners=15
+text_box 320,80 136x76 "01" font=title align=centre lines=1 flags=3
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 172,80 136x76 black width=2 radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 320,80 136x76 black radius=8 corners=15
+text_box 320,80 136x76 "12" font=title align=centre lines=1 flags=3
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 172,80 136x76 black width=2 radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 320,80 136x76 black radius=8 corners=15
+text_box 320,80 136x76 "12" font=title align=centre lines=1 flags=3
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 172,80 136x76 black width=2 radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 320,80 136x76 black radius=8 corners=15
+text_box 320,80 136x76 "12" font=title align=centre lines=1 flags=3
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 172,80 136x76 black width=2 radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 320,80 136x76 black radius=8 corners=15
+text_box 320,80 136x76 "12" font=title align=centre lines=1 flags=3
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 172,80 136x76 black width=2 radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 320,80 136x76 black radius=8 corners=15
+text_box 320,80 136x76 "12" font=title align=centre lines=1 flags=3
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,161 136x25 "HRS" font=small align=centre lines=1 flags=0
+text_box 172,161 136x25 "MIN" font=small align=centre lines=1 flags=0
+text_box 320,161 136x25 "SEC" font=small align=centre lines=1 flags=0
+stroke 24,80 136x76 black width=2 radius=8 corners=15
+text_box 24,80 136x76 "00" font=title align=centre lines=1 flags=1
+stroke 172,80 136x76 black width=2 radius=8 corners=15
+text_box 172,80 136x76 "00" font=title align=centre lines=1 flags=1
+fill_round 320,80 136x76 black radius=8 corners=15
+text_box 320,80 136x76 "12" font=title align=centre lines=1 flags=3
+stroke 24,190 136x116 black width=2 radius=8 corners=15
+text_box 24,190 136x116 "1" font=title align=centre lines=1 flags=1
+stroke 172,190 136x116 black width=2 radius=8 corners=15
+text_box 172,190 136x116 "2" font=title align=centre lines=1 flags=1
+stroke 320,190 136x116 black width=2 radius=8 corners=15
+text_box 320,190 136x116 "3" font=title align=centre lines=1 flags=1
+stroke 24,318 136x116 black width=2 radius=8 corners=15
+text_box 24,318 136x116 "4" font=title align=centre lines=1 flags=1
+stroke 172,318 136x116 black width=2 radius=8 corners=15
+text_box 172,318 136x116 "5" font=title align=centre lines=1 flags=1
+stroke 320,318 136x116 black width=2 radius=8 corners=15
+text_box 320,318 136x116 "6" font=title align=centre lines=1 flags=1
+stroke 24,446 136x116 black width=2 radius=8 corners=15
+text_box 24,446 136x116 "7" font=title align=centre lines=1 flags=1
+stroke 172,446 136x116 black width=2 radius=8 corners=15
+text_box 172,446 136x116 "8" font=title align=centre lines=1 flags=1
+stroke 320,446 136x116 black width=2 radius=8 corners=15
+text_box 320,446 136x116 "9" font=title align=centre lines=1 flags=1
+stroke 24,574 136x116 black width=2 radius=8 corners=15
+text_box 24,574 136x116 "CLR" font=title align=centre lines=1 flags=1
+stroke 172,574 136x116 black width=2 radius=8 corners=15
+text_box 172,574 136x116 "0" font=title align=centre lines=1 flags=1
+stroke 320,574 136x116 black width=2 radius=8 corners=15
+text_box 320,574 136x116 "DEL" font=title align=centre lines=1 flags=1
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "USE THIS TIME" font=title align=centre lines=1 flags=3
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,72 432x40 "FOCUS FOR" font=body align=centre lines=1 flags=0
+fill 114,120 48x8 black
+fill 154,120 8x52 black
+fill 154,164 8x52 black
+fill 114,208 48x8 black
+fill 114,164 8x52 black
+fill 114,120 8x52 black
+fill 174,120 48x8 black
+fill 214,120 8x52 black
+fill 214,164 8x52 black
+fill 174,208 48x8 black
+fill 174,164 8x52 black
+fill 174,120 8x52 black
+fill 236,148 8x8 black
+fill 236,180 8x8 black
+fill 298,120 8x52 black
+fill 298,164 8x52 black
+fill 318,120 48x8 black
+fill 358,120 8x52 black
+fill 318,208 48x8 black
+fill 318,164 8x52 black
+fill 318,164 48x8 black
+describe "00:12"
+fill 24,232 432x3 black
+stroke 24,250 432x101 black width=2 radius=8 corners=15
+text_box 24,250 432x101 "15 MIN" font=title align=centre lines=1 flags=1
+stroke 24,363 432x101 black width=2 radius=8 corners=15
+text_box 24,363 432x101 "25 MIN" font=title align=centre lines=1 flags=1
+stroke 24,476 432x101 black width=2 radius=8 corners=15
+text_box 24,476 432x101 "60 MIN" font=title align=centre lines=1 flags=1
+fill_round 24,589 432x101 black radius=8 corners=15
+text_box 24,589 432x101 "CUSTOM" font=title align=centre lines=1 flags=3
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "START" font=title align=centre lines=1 flags=3
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+triangle 247,183 277,186 245,219 black
+triangle 245,219 277,186 270,221 black
+triangle 277,186 306,194 270,221 black
+triangle 270,221 306,194 294,228 black
+triangle 306,194 333,206 294,228 black
+triangle 294,228 333,206 317,238 black
+triangle 346,213 370,231 326,243 black
+triangle 326,243 370,231 346,258 black
+triangle 370,231 391,252 346,258 black
+triangle 346,258 391,252 364,276 black
+triangle 391,252 409,276 364,276 black
+triangle 364,276 409,276 379,296 black
+triangle 416,289 428,316 384,305 black
+triangle 384,305 428,316 394,328 black
+triangle 428,316 436,345 394,328 black
+triangle 394,328 436,345 401,352 black
+triangle 436,345 439,375 401,352 black
+triangle 401,352 439,375 403,377 black
+triangle 439,389 436,419 403,387 black
+triangle 403,387 436,419 401,412 black
+triangle 436,419 428,448 401,412 black
+triangle 401,412 428,448 394,436 black
+triangle 428,448 416,475 394,436 black
+triangle 394,436 416,475 384,459 black
+triangle 409,488 391,512 379,468 black
+triangle 379,468 391,512 364,488 black
+triangle 391,512 370,533 364,488 black
+triangle 364,488 370,533 346,506 black
+triangle 370,533 346,551 346,506 black
+triangle 346,506 346,551 326,521 black
+triangle 333,558 306,570 317,526 black
+triangle 317,526 306,570 294,536 black
+triangle 306,570 277,578 294,536 black
+triangle 294,536 277,578 270,543 black
+triangle 277,578 247,581 270,543 black
+triangle 270,543 247,581 245,545 black
+triangle 233,581 203,578 235,545 black
+triangle 235,545 203,578 210,543 black
+triangle 203,578 174,570 210,543 black
+triangle 210,543 174,570 186,536 black
+triangle 174,570 147,558 186,536 black
+triangle 186,536 147,558 163,526 black
+triangle 134,551 110,533 154,521 black
+triangle 154,521 110,533 134,506 black
+triangle 110,533 89,512 134,506 black
+triangle 134,506 89,512 116,488 black
+triangle 89,512 71,488 116,488 black
+triangle 116,488 71,488 101,468 black
+triangle 64,475 52,448 96,459 black
+triangle 96,459 52,448 86,436 black
+triangle 52,448 44,419 86,436 black
+triangle 86,436 44,419 79,412 black
+triangle 44,419 41,389 79,412 black
+triangle 79,412 41,389 77,387 black
+triangle 41,375 44,345 77,377 black
+triangle 77,377 44,345 79,352 black
+triangle 44,345 52,316 79,352 black
+triangle 79,352 52,316 86,328 black
+triangle 52,316 64,289 86,328 black
+triangle 86,328 64,289 96,305 black
+triangle 71,276 89,252 101,296 black
+triangle 101,296 89,252 116,276 black
+triangle 89,252 110,231 116,276 black
+triangle 116,276 110,231 134,258 black
+triangle 110,231 134,213 134,258 black
+triangle 134,258 134,213 154,243 black
+triangle 147,206 174,194 163,238 black
+triangle 163,238 174,194 186,228 black
+triangle 174,194 203,186 186,228 black
+triangle 186,228 203,186 210,221 black
+triangle 203,186 233,183 210,221 black
+triangle 210,221 233,183 235,219 black
+text_box 158,284 164x40 "FOCUS" font=body align=centre lines=1 flags=0
+fill 114,334 48x8 black
+fill 154,334 8x52 black
+fill 154,378 8x52 black
+fill 114,422 48x8 black
+fill 114,378 8x52 black
+fill 114,334 8x52 black
+fill 174,334 48x8 black
+fill 214,334 8x52 black
+fill 214,378 8x52 black
+fill 174,422 48x8 black
+fill 174,378 8x52 black
+fill 174,334 8x52 black
+fill 236,362 8x8 black
+fill 236,394 8x8 black
+fill 298,334 8x52 black
+fill 298,378 8x52 black
+fill 318,334 48x8 black
+fill 358,334 8x52 black
+fill 318,422 48x8 black
+fill 318,378 8x52 black
+fill 318,378 48x8 black
+describe "00:12"
+text_box 117,440 246x50 "NO CLOCK SET: THE TIME IS ROUGH" font=small align=centre lines=2 flags=0
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "PAUSE" font=title align=centre lines=1 flags=3
+button_hints "End\nPause\n\n"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+line 247,183 -> 277,186 width=2 black
+line 245,219 -> 270,221 width=2 black
+line 277,186 -> 306,194 width=2 black
+line 270,221 -> 294,228 width=2 black
+line 306,194 -> 333,206 width=2 black
+line 294,228 -> 317,238 width=2 black
+line 247,183 -> 245,219 width=2 black
+line 333,206 -> 317,238 width=2 black
+line 346,213 -> 370,231 width=2 black
+line 326,243 -> 346,258 width=2 black
+line 370,231 -> 391,252 width=2 black
+line 346,258 -> 364,276 width=2 black
+line 391,252 -> 409,276 width=2 black
+line 364,276 -> 379,296 width=2 black
+line 346,213 -> 326,243 width=2 black
+line 409,276 -> 379,296 width=2 black
+triangle 416,289 428,316 384,305 black
+triangle 384,305 428,316 394,328 black
+triangle 428,316 436,345 394,328 black
+triangle 394,328 436,345 401,352 black
+triangle 436,345 439,375 401,352 black
+triangle 401,352 439,375 403,377 black
+triangle 439,389 436,419 403,387 black
+triangle 403,387 436,419 401,412 black
+triangle 436,419 428,448 401,412 black
+triangle 401,412 428,448 394,436 black
+triangle 428,448 416,475 394,436 black
+triangle 394,436 416,475 384,459 black
+triangle 409,488 391,512 379,468 black
+triangle 379,468 391,512 364,488 black
+triangle 391,512 370,533 364,488 black
+triangle 364,488 370,533 346,506 black
+triangle 370,533 346,551 346,506 black
+triangle 346,506 346,551 326,521 black
+triangle 333,558 306,570 317,526 black
+triangle 317,526 306,570 294,536 black
+triangle 306,570 277,578 294,536 black
+triangle 294,536 277,578 270,543 black
+triangle 277,578 247,581 270,543 black
+triangle 270,543 247,581 245,545 black
+triangle 233,581 203,578 235,545 black
+triangle 235,545 203,578 210,543 black
+triangle 203,578 174,570 210,543 black
+triangle 210,543 174,570 186,536 black
+triangle 174,570 147,558 186,536 black
+triangle 186,536 147,558 163,526 black
+triangle 134,551 110,533 154,521 black
+triangle 154,521 110,533 134,506 black
+triangle 110,533 89,512 134,506 black
+triangle 134,506 89,512 116,488 black
+triangle 89,512 71,488 116,488 black
+triangle 116,488 71,488 101,468 black
+triangle 64,475 52,448 96,459 black
+triangle 96,459 52,448 86,436 black
+triangle 52,448 44,419 86,436 black
+triangle 86,436 44,419 79,412 black
+triangle 44,419 41,389 79,412 black
+triangle 79,412 41,389 77,387 black
+triangle 41,375 44,345 77,377 black
+triangle 77,377 44,345 79,352 black
+triangle 44,345 52,316 79,352 black
+triangle 79,352 52,316 86,328 black
+triangle 52,316 64,289 86,328 black
+triangle 86,328 64,289 96,305 black
+triangle 71,276 89,252 101,296 black
+triangle 101,296 89,252 116,276 black
+triangle 89,252 110,231 116,276 black
+triangle 116,276 110,231 134,258 black
+triangle 110,231 134,213 134,258 black
+triangle 134,258 134,213 154,243 black
+triangle 147,206 174,194 163,238 black
+triangle 163,238 174,194 186,228 black
+triangle 174,194 203,186 186,228 black
+triangle 186,228 203,186 210,221 black
+triangle 203,186 233,183 210,221 black
+triangle 210,221 233,183 235,219 black
+text_box 158,284 164x40 "FOCUS" font=body align=centre lines=1 flags=0
+fill 114,334 48x8 black
+fill 154,334 8x52 black
+fill 154,378 8x52 black
+fill 114,422 48x8 black
+fill 114,378 8x52 black
+fill 114,334 8x52 black
+fill 174,334 48x8 black
+fill 214,334 8x52 black
+fill 214,378 8x52 black
+fill 174,422 48x8 black
+fill 174,378 8x52 black
+fill 174,334 8x52 black
+fill 236,362 8x8 black
+fill 236,394 8x8 black
+fill 298,334 8x52 black
+fill 298,378 8x52 black
+fill 318,334 48x8 black
+fill 358,334 8x52 black
+fill 358,378 8x52 black
+fill 318,422 48x8 black
+fill 318,378 8x52 black
+fill 318,334 8x52 black
+describe "00:10"
+text_box 117,440 246x50 "NO CLOCK SET: THE TIME IS ROUGH" font=small align=centre lines=2 flags=0
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "PAUSE" font=title align=centre lines=1 flags=3
+button_hints "End\nPause\n\n"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+line 247,183 -> 277,186 width=2 black
+line 245,219 -> 270,221 width=2 black
+line 277,186 -> 306,194 width=2 black
+line 270,221 -> 294,228 width=2 black
+line 306,194 -> 333,206 width=2 black
+line 294,228 -> 317,238 width=2 black
+line 247,183 -> 245,219 width=2 black
+line 333,206 -> 317,238 width=2 black
+line 346,213 -> 370,231 width=2 black
+line 326,243 -> 346,258 width=2 black
+line 370,231 -> 391,252 width=2 black
+line 346,258 -> 364,276 width=2 black
+line 391,252 -> 409,276 width=2 black
+line 364,276 -> 379,296 width=2 black
+line 346,213 -> 326,243 width=2 black
+line 409,276 -> 379,296 width=2 black
+line 416,289 -> 428,316 width=2 black
+line 384,305 -> 394,328 width=2 black
+line 428,316 -> 436,345 width=2 black
+line 394,328 -> 401,352 width=2 black
+line 436,345 -> 439,375 width=2 black
+line 401,352 -> 403,377 width=2 black
+line 416,289 -> 384,305 width=2 black
+line 439,375 -> 403,377 width=2 black
+line 439,389 -> 436,419 width=2 black
+line 403,387 -> 401,412 width=2 black
+line 436,419 -> 428,448 width=2 black
+line 401,412 -> 394,436 width=2 black
+line 428,448 -> 416,475 width=2 black
+line 394,436 -> 384,459 width=2 black
+line 439,389 -> 403,387 width=2 black
+line 416,475 -> 384,459 width=2 black
+line 409,488 -> 391,512 width=2 black
+line 379,468 -> 364,488 width=2 black
+line 391,512 -> 370,533 width=2 black
+line 364,488 -> 346,506 width=2 black
+line 370,533 -> 346,551 width=2 black
+line 346,506 -> 326,521 width=2 black
+line 409,488 -> 379,468 width=2 black
+line 346,551 -> 326,521 width=2 black
+line 333,558 -> 306,570 width=2 black
+line 317,526 -> 294,536 width=2 black
+line 306,570 -> 277,578 width=2 black
+line 294,536 -> 270,543 width=2 black
+line 277,578 -> 247,581 width=2 black
+line 270,543 -> 245,545 width=2 black
+line 333,558 -> 317,526 width=2 black
+line 247,581 -> 245,545 width=2 black
+line 233,581 -> 203,578 width=2 black
+line 235,545 -> 210,543 width=2 black
+line 203,578 -> 174,570 width=2 black
+line 210,543 -> 186,536 width=2 black
+line 174,570 -> 147,558 width=2 black
+line 186,536 -> 163,526 width=2 black
+line 233,581 -> 235,545 width=2 black
+line 147,558 -> 163,526 width=2 black
+triangle 134,551 110,533 154,521 black
+triangle 154,521 110,533 134,506 black
+triangle 110,533 89,512 134,506 black
+triangle 134,506 89,512 116,488 black
+triangle 89,512 71,488 116,488 black
+triangle 116,488 71,488 101,468 black
+triangle 64,475 52,448 96,459 black
+triangle 96,459 52,448 86,436 black
+triangle 52,448 44,419 86,436 black
+triangle 86,436 44,419 79,412 black
+triangle 44,419 41,389 79,412 black
+triangle 79,412 41,389 77,387 black
+triangle 41,375 44,345 77,377 black
+triangle 77,377 44,345 79,352 black
+triangle 44,345 52,316 79,352 black
+triangle 79,352 52,316 86,328 black
+triangle 52,316 64,289 86,328 black
+triangle 86,328 64,289 96,305 black
+triangle 71,276 89,252 101,296 black
+triangle 101,296 89,252 116,276 black
+triangle 89,252 110,231 116,276 black
+triangle 116,276 110,231 134,258 black
+triangle 110,231 134,213 134,258 black
+triangle 134,258 134,213 154,243 black
+triangle 147,206 174,194 163,238 black
+triangle 163,238 174,194 186,228 black
+triangle 174,194 203,186 186,228 black
+triangle 186,228 203,186 210,221 black
+triangle 203,186 233,183 210,221 black
+triangle 210,221 233,183 235,219 black
+text_box 158,284 164x40 "FOCUS" font=body align=centre lines=1 flags=0
+fill 114,334 48x8 black
+fill 154,334 8x52 black
+fill 154,378 8x52 black
+fill 114,422 48x8 black
+fill 114,378 8x52 black
+fill 114,334 8x52 black
+fill 174,334 48x8 black
+fill 214,334 8x52 black
+fill 214,378 8x52 black
+fill 174,422 48x8 black
+fill 174,378 8x52 black
+fill 174,334 8x52 black
+fill 236,362 8x8 black
+fill 236,394 8x8 black
+fill 258,334 48x8 black
+fill 298,334 8x52 black
+fill 298,378 8x52 black
+fill 258,422 48x8 black
+fill 258,378 8x52 black
+fill 258,334 8x52 black
+fill 318,334 48x8 black
+fill 358,378 8x52 black
+fill 318,422 48x8 black
+fill 318,334 8x52 black
+fill 318,378 48x8 black
+describe "00:05"
+text_box 117,440 246x50 "NO CLOCK SET: THE TIME IS ROUGH" font=small align=centre lines=2 flags=0
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "PAUSE" font=title align=centre lines=1 flags=3
+button_hints "End\nPause\n\n"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+fill_round 24,132 432x512 black radius=12 corners=15
+fill_round 48,156 384x464 white radius=8 corners=15
+text_box 48,288 384x60 "TIME'S UP" font=title align=centre lines=1 flags=1
+fill 114,368 48x8 black
+fill 154,368 8x52 black
+fill 154,412 8x52 black
+fill 114,456 48x8 black
+fill 114,412 8x52 black
+fill 114,368 8x52 black
+fill 174,368 48x8 black
+fill 214,368 8x52 black
+fill 214,412 8x52 black
+fill 174,456 48x8 black
+fill 174,412 8x52 black
+fill 174,368 8x52 black
+fill 236,396 8x8 black
+fill 236,428 8x8 black
+fill 298,368 8x52 black
+fill 298,412 8x52 black
+fill 318,368 48x8 black
+fill 358,368 8x52 black
+fill 318,456 48x8 black
+fill 318,412 8x52 black
+fill 318,412 48x8 black
+describe "00:12"
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "DONE" font=title align=centre lines=1 flags=3
+button_hints "Back\nDone\n\n"
+refresh
+clear
+text_box 0,10 480x52 "TIMER" font=title align=centre lines=1 flags=0
+text_box 24,72 432x40 "FOCUS FOR" font=body align=centre lines=1 flags=0
+fill 114,120 48x8 black
+fill 154,120 8x52 black
+fill 154,164 8x52 black
+fill 114,208 48x8 black
+fill 114,164 8x52 black
+fill 114,120 8x52 black
+fill 174,120 48x8 black
+fill 214,120 8x52 black
+fill 214,164 8x52 black
+fill 174,208 48x8 black
+fill 174,164 8x52 black
+fill 174,120 8x52 black
+fill 236,148 8x8 black
+fill 236,180 8x8 black
+fill 298,120 8x52 black
+fill 298,164 8x52 black
+fill 318,120 48x8 black
+fill 358,120 8x52 black
+fill 318,208 48x8 black
+fill 318,164 8x52 black
+fill 318,164 48x8 black
+describe "00:12"
+fill 24,232 432x3 black
+stroke 24,250 432x101 black width=2 radius=8 corners=15
+text_box 24,250 432x101 "15 MIN" font=title align=centre lines=1 flags=1
+stroke 24,363 432x101 black width=2 radius=8 corners=15
+text_box 24,363 432x101 "25 MIN" font=title align=centre lines=1 flags=1
+stroke 24,476 432x101 black width=2 radius=8 corners=15
+text_box 24,476 432x101 "60 MIN" font=title align=centre lines=1 flags=1
+fill_round 24,589 432x101 black radius=8 corners=15
+text_box 24,589 432x101 "CUSTOM" font=title align=centre lines=1 flags=3
+fill_round 24,704 432x84 black radius=8 corners=15
+text_box 24,704 432x84 "START" font=title align=centre lines=1 flags=3
+button_hints "Exit\nSelect\nPrev\nNext"
+refresh
+exit 0

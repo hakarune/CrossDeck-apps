@@ -117,7 +117,7 @@ struct Game {
   // says nothing about how it was reached, and over a link that is the one
   // thing a player cannot see for themselves: their opponent's hand is hidden,
   // so "THEY SOLD 3 SPICE FOR 11" is the only account of it they get. Same
-  // reason Sea Battle's lastShot rides along in its state.
+  // reason Fleet Hunt's lastShot rides along in its state.
   //
   // Four bytes, not six, and the two flags ride in spare bits: this struct is
   // memcmp'd and shipped as raw bytes, so a size that is not a multiple of its

@@ -59,9 +59,9 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/dotsandboxes"
     },
     {
-      "id": "io.github.hakarune.crossdeck.game2048",
-      "title": "2048",
-      "description": "Slide and join the tiles to make 2048.",
+      "id": "io.github.hakarune.crossdeck.doublingtiles",
+      "title": "Doubling Tiles",
+      "description": "2048: slide the tiles and join the pairs, by swipe or by arrow.",
       "version": "1.0.0",
       "tags": [
         "game",
@@ -71,10 +71,10 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 2316,
-      "sha256": "84d02b1ba646b94bb3f28fbf0fc1f35e7dd357e666536de371e67d3767ceafbb",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/game2048-1.0.0/game2048.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/game2048"
+      "size": 2348,
+      "sha256": "89a32a474ab53fa8621945c48d6f8abe20ee0b921bb5b6a000a707e771d91d60",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/doublingtiles-1.0.0/doublingtiles.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/doublingtiles"
     },
     {
       "id": "io.github.hakarune.crossdeck.minesweeper",
@@ -382,9 +382,9 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mancala"
     },
     {
-      "id": "io.github.hakarune.crossdeck.reversi",
-      "title": "Reversi",
-      "description": "Reversi on the eight by eight board against the device at three strengths, or two players passing it between them.",
+      "id": "io.github.hakarune.crossdeck.flipdiscs",
+      "title": "Flip Discs",
+      "description": "Othello, also called Reversi, on the eight by eight board against the device at three strengths, or two players passing it between them.",
       "version": "1.0.0",
       "tags": [
         "game",
@@ -394,10 +394,10 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 7408,
-      "sha256": "b889204c66aa30c484f132d4c684473bbdb60f99c176c0d26a609e2455ce6255",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/reversi-1.0.0/reversi.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/reversi"
+      "size": 7433,
+      "sha256": "abbcec3700fcdde75ec059e6108cb2853789976becb18969837d44cb717f3ecc",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/flipdiscs-1.0.0/flipdiscs.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/flipdiscs"
     },
     {
       "id": "io.github.hakarune.crossdeck.knucklebones",
@@ -544,8 +544,8 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fivedice"
     },
     {
-      "id": "io.github.hakarune.crossdeck.seabattle",
-      "title": "Sea Battle",
+      "id": "io.github.hakarune.crossdeck.fleethunt",
+      "title": "Fleet Hunt",
       "description": "Hunt and sink the other fleet on a ten by ten grid. Play the device at three strengths, or pass the reader between two players.",
       "version": "1.0.0",
       "tags": [
@@ -556,10 +556,10 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 11802,
-      "sha256": "2adf8e11bb105a40f8771b562373fe067a3cc3ca72a6f32f7ebbd6d423ad61a6",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/seabattle-1.0.0/seabattle.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/seabattle"
+      "size": 11799,
+      "sha256": "3673146fc5c38fb4a6194dc47a30fc858acc9e54165399421573fdffdd563a63",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fleethunt-1.0.0/fleethunt.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fleethunt"
     },
     {
       "id": "io.github.hakarune.crossdeck.hearts",
@@ -598,10 +598,10 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/camelmarket"
     },
     {
-      "id": "io.github.hakarune.crossdeck.whoknew",
-      "title": "Who Knew",
+      "id": "io.github.hakarune.crossdeck.insider",
+      "title": "Insider",
       "description": "A party game for four to eight players on one reader. One Master and one Insider share a secret word; ask yes-or-no questions, then vote on who the Insider was.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tags": [
         "game",
         "party"
@@ -610,14 +610,14 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 14872,
-      "sha256": "d93853161c2356c9e4b6e54bbf8faeb07ad28c8f2e4a25684d436364229c71da",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/whoknew-1.0.0/whoknew.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/whoknew"
+      "size": 14856,
+      "sha256": "72701a243fd297bfb95aa4befee5474645ddc9a7c4429dc8e2135a222167ce10",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/insider-1.0.1/insider.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/insider"
     },
     {
-      "id": "io.github.hakarune.crossdeck.focustimer",
-      "title": "Focus Timer",
+      "id": "io.github.hakarune.crossdeck.timer",
+      "title": "Timer",
       "description": "A focus timer: 15, 25 or 60 minutes or any length you type, counted down in large figures inside a ring that empties.",
       "version": "1.0.0",
       "tags": [
@@ -628,10 +628,10 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 7152,
-      "sha256": "4672b22c0b6d731d96c631bc3e22cf0899e5068745a826b2759d8b45a0bcdf05",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/focustimer-1.0.0/focustimer.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/focustimer"
+      "size": 7140,
+      "sha256": "82df414f032ed5d7fe219fbfac2a273690fd5c3834ec794eedf9f97628e5b75f",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/timer-1.0.0/timer.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/timer"
     },
     {
       "id": "io.github.hakarune.crossdeck.readingstats",

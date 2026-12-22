@@ -63,7 +63,7 @@ Apps follow the roadmap order, one port per commit, each with a host logic
 test and a desktop-runner screen trace. Ported so far:
 
 - **Tic Tac Toe** (`apps/tictactoe`): two players or the perfect-play device.
-- **2048** (`apps/game2048`): swipes and keys, win and lose banners.
+- **Doubling Tiles** (`apps/doublingtiles`): 2048, with swipes and keys, win and lose banners.
 - **Minesweeper** (`apps/minesweeper`): 8 x 10, ten mines, first tap safe,
   hold Confirm or long-press to flag.
 - **Nim** (`apps/nim`): who takes the last apple; the device, or pass and
@@ -104,7 +104,7 @@ test and a desktop-runner screen trace. Ported so far:
   against the device at three levels or two players.
 - **Mancala** (`apps/mancala`): sow the seeds round the board into your store;
   three levels or two players.
-- **Reversi** (`apps/reversi`): flip the line you outflank, against the device
+- **Flip Discs** (`apps/flipdiscs`): Othello, also called Reversi: flip the line you outflank, against the device
   at three levels or pass and play.
 - **Knucklebones** (`apps/knucklebones`): roll dice and place them in three
   columns, matching values multiply, against the device or two players.
@@ -122,15 +122,15 @@ test and a desktop-runner screen trace. Ported so far:
   an archive, stats and optional word lists on the card.
 - **Five Dice** (`apps/fivedice`): roll five dice, hold and reroll, fill the
   thirteen-box scorecard against the device.
-- **Sea Battle** (`apps/seabattle`): place your fleet and hunt the device's
+- **Fleet Hunt** (`apps/fleethunt`): place your fleet and hunt the device's
   at three levels, or pass and play.
 - **Hearts** (`apps/hearts`): four-player Hearts with passing, tricks and
   shooting the moon, against the device or around the table.
 - **Camel Market** (`apps/camelmarket`): trade, take camels and sell goods for rupees
   across three rounds against the device.
-- **Who Knew** (`apps/whoknew`): a party game of questions, a secret insider
+- **Insider** (`apps/insider`): a party game of questions, a secret insider
   and a hidden word for four to eight players on one device.
-- **Focus Timer** (`apps/focustimer`): a focus timer of any length, in large figures
+- **Timer** (`apps/timer`): a focus timer of any length, in large figures
   inside a ring that empties.
 - **Reading Stats** (`apps/readingstats`): this week's reading, the streak, two
   weeks of minutes and the year's finished books, from the reader's own log.
@@ -138,10 +138,10 @@ test and a desktop-runner screen trace. Ported so far:
 ### Still to port from CrossRetro
 
 - **Games:** Chess, Go, Shogi, Mahjong, Mahjong Solitaire, Artillery,
-  Ballerburg, Train Tracks, Trivia, The Intercept, a word-grouping puzzle,
-  murder-mystery logic puzzles, D&Diagrams and a sea-themed card game. Toy Battle and Underhand are in CrossRetro's source
-  but not on its shelf.
-- **Apps:** Calculator, Notes, Sketchpad, Sign, Flashcards, Study, Wikipedia,
+  Ballerburg, Train Tracks, Trivia, The Intercept, Four Groups, Whodunit,
+  Dungeon Grid and Seashore. Toy Battle and Underhand are in CrossRetro's
+  source but not on its shelf.
+- **Apps:** Calculator, Notes, Drawing, Sign, Flashcards, Study, Encyclopedia,
   Bible, RSS, Weather, Wallpaper Finder, Pet and Reading Quest.
 
 The emulators (Game Boy, Apple II) and the Z-machine stay out of the runtime.
