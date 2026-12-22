@@ -953,6 +953,24 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/bible"
     },
     {
+      "id": "io.github.hakarune.crossdeck.encyclopedia",
+      "title": "Encyclopedia",
+      "description": "Reads Wikipedia with no internet, from a pack you make once on a computer.",
+      "version": "1.0.0",
+      "tags": [
+        "reading",
+        "tool"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 26441,
+      "sha256": "81b04396788c36142f87163d4f0e1bcc393298340f0e63f304339f2d8b8da962",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/encyclopedia-1.0.0/encyclopedia.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/encyclopedia"
+    },
+    {
       "id": "io.github.hakarune.crossdeck.timer",
       "title": "Timer",
       "description": "A focus timer: 15, 25 or 60 minutes or any length you type, counted down in large figures inside a ring that empties.",

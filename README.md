@@ -182,12 +182,15 @@ test and a desktop-runner screen trace. Ported so far:
   black and white.
 - **Bible** (`apps/bible`): SWORD Bible modules from the card. No Bible text is
   included.
+- **Encyclopedia** (`apps/encyclopedia`): Wikipedia with no internet, from a
+  pack made with CrossRetro's converter. The packs are too large for the X4's
+  memory, so they are unpacked and read in pieces from the card.
 
 ### Still to port from CrossRetro
 
 - **Games:** none on CrossRetro's shelf. Toy Battle and Underhand are in its
   source but not on the shelf.
-- **Apps:** Drawing, Study, Encyclopedia, Pet and Reading Quest.
+- **Apps:** Drawing, Study, Pet and Reading Quest.
 
 CrossRetro's games between two readers are not in these ports: an app cannot use
 the radio.

@@ -1,0 +1,12 @@
+<p>Wikipedia on the card, read with no internet: search by title, follow links, look through a random article. It comes with no articles. You download a file from <a href="https://www.kiwix.org/">Kiwix</a>, turn it into a pack on a computer, and copy that to the card.</p>
+<h2>Make a pack</h2>
+<p>1. Download a ZIM file from <a href="https://download.kiwix.org/zim/wikipedia/">download.kiwix.org/zim/wikipedia</a>. Take one with <b>nopic</b> in its name, since the reader shows text only. <code>wikipedia_en_top_nopic</code>, the most-read English articles, is the one to try first. Leave out the ones named <code>all</code>: they are too large for the converter.</p>
+<p>2. The converter is in the <a href="https://github.com/hakarune/CrossRetro">CrossRetro repository</a>; its packs work here unchanged. With Python 3.14 (or an older one and the <code>zstd</code> tool), run this in a copy of it:</p>
+<pre>python tools_local/wikipedia/build_pack.py --zim wikipedia_en_top_nopic_2026-10.zim --out wikipedia</pre>
+<p>3. Copy the <code>wikipedia</code> folder to the top of the card. A second language goes in a folder inside it, named by its code: <code>--out wikipedia/de</code>.</p>
+<h2>How to use it</h2>
+<p><b>Search</b> takes the beginning of a title; capitals and accents do not matter. In an article, Prev and Next turn pages. <b>Contents</b> lists its sections and <b>Links</b> the articles named on this page; on a touch screen, tap an underlined name. Back returns to the article you came from. The first page lists what you read lately, and each opens where you stopped.</p>
+<p>Opening an article takes a few seconds: the reader unpacks a piece of the pack onto the card and reads it from there. The next one from the same piece opens at once.</p>
+<h2>Files</h2>
+<p>In this app's folder: <code>main.sav</code>, and one for each other language, with what you read lately; <code>last.sav</code>, the language; and <code>unpacked.*</code>, the piece last opened.</p>
+<p>Wikipedia's articles are under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>

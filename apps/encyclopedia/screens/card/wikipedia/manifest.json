@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "pack": "en",
+  "snapshot": "2026-09-01",
+  "built": "2026-12-22T18:30:45Z",
+  "articles": 25,
+  "entries": 28,
+  "blocks": 7,
+  "dict": {
+    "file": "dict.zst",
+    "bytes": 6000,
+    "sha256": "5478948d483e79ed2868c5f878314b506f08589833c2f24ffd27a7fbb925622a"
+  },
+  "blocksdir": {
+    "file": "blocks.dir",
+    "bytes": 124,
+    "sha256": "acfc44bc67cb503123a969f441007d8d1ed22eaaf6e112d8c6f8c9858c581fb9"
+  },
+  "titles": [
+    {
+      "file": "titles.0.idx",
+      "tier": 0,
+      "entries": 11,
+      "bytes": 4141,
+      "sha256": "6ebf4403fd4253012ec0d42a5b18621160287724cd96dc6992f0ed12a531e95c"
+    },
+    {
+      "file": "titles.1.idx",
+      "tier": 1,
+      "entries": 17,
+      "bytes": 4150,
+      "sha256": "191f21547f10217ec46a38bccdb9a380cf65dcb9f0a6b1967b83d2accd2faf1c"
+    }
+  ],
+  "shards": [
+    {
+      "file": "shards/000.blk",
+      "tier": 0,
+      "bytes": 2860,
+      "sha256": "1a30fa7331db322acdcea13d22dd617c281711d922f6be2b41594e8ed5a7b7d1",
+      "firstBlock": 0,
+      "blocks": 2
+    },
+    {
+      "file": "shards/001.blk",
+      "tier": 1,
+      "bytes": 8922,
+      "sha256": "89ca6624f7187d7790dc9cb11b2c237bc2445014a4ad7de3e8ab7c9291086b17",
+      "firstBlock": 2,
+      "blocks": 5
+    }
+  ],
+  "tiers": [
+    {
+      "name": "essentials",
+      "shards": 1,
+      "articles": 9,
+      "bytes": 13125
+    },
+    {
+      "name": "all",
+      "shards": 2,
+      "articles": 25,
+      "bytes": 26197
+    }
+  ]
+}

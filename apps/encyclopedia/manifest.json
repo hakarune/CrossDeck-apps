@@ -1,0 +1,10 @@
+{
+  "title": "Encyclopedia",
+  "description": "Reads Wikipedia with no internet, from a pack you make once on a computer.",
+  "id": "io.github.hakarune.crossdeck.encyclopedia",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["reading", "tool"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/encyclopedia",
+  "deck": {"min_runtime": "1.0"}
+}

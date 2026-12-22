@@ -1,0 +1,232 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "ENCYCLOPEDIA" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Looking at the card..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 313,12 143x48 "LANGUAGE" font=small align=centre lines=1 flags=0
+stroke 313,12 143x48 black width=2 radius=8 corners=15
+text_box 64,8 241x58 "ENCYCLOPEDIA" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,88 210x68 black radius=12 corners=15
+text_box 34,96 190x52 "SEARCH" font=body align=centre lines=2 flags=2
+stroke 246,88 210x68 black width=2 radius=12 corners=15
+text_box 256,96 190x52 "RANDOM" font=body align=centre lines=2 flags=0
+text_box 24,192 432x160 "Search for an article by the beginning of its title." font=body align=centre lines=4 flags=0
+text_box 24,762 432x32 "English: 25 articles, September 2026" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 313,12 143x48 "LANGUAGE" font=small align=centre lines=1 flags=0
+stroke 313,12 143x48 black width=2 radius=8 corners=15
+text_box 64,8 241x58 "ENCYCLOPEDIA" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,88 210x68 black radius=12 corners=15
+text_box 34,96 190x52 "SEARCH" font=body align=centre lines=2 flags=2
+stroke 246,88 210x68 black width=2 radius=12 corners=15
+text_box 256,96 190x52 "RANDOM" font=body align=centre lines=2 flags=0
+text_box 24,192 432x160 "Search for an article by the beginning of its title." font=body align=centre lines=4 flags=0
+text_box 24,762 432x32 "English: 25 articles, September 2026" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "ENCYCLOPEDIA" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Opening an article..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 391,12 65x48 "1 (0%)" font=small align=right lines=1 flags=0
+text_box 64,8 319x58 "Copper Bridge" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "CONTENTS" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "LINKS" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "HOME" font=small align=centre lines=2 flags=0
+text_box 24,84 278x51 "Copper Bridge" font=title align=left lines=1 flags=1
+text_box 24,155 227x40 "Copper Bridge " font=body align=left lines=1 flags=1
+text_box 239,155 188x40 "is a made-up" font=body align=left lines=1 flags=0
+text_box 24,195 280x40 "place in a made-up " font=body align=left lines=1 flags=0
+text_box 292,195 90x40 "valley" font=body align=left lines=1 flags=0
+fill 292,232 78x1 black
+text_box 370,195 20x40 "," font=body align=left lines=1 flags=0
+text_box 24,235 370x40 "written to try this app out." font=body align=left lines=1 flags=0
+text_box 24,295 411x40 "Copper morning field market" font=body align=left lines=1 flags=0
+text_box 24,335 420x40 "river cloud cloud engine quiet" font=body align=left lines=1 flags=0
+text_box 24,375 395x40 "seven. Harbour north signal" font=body align=left lines=1 flags=0
+text_box 24,415 379x40 "grain quiet salt valley lamp" font=body align=left lines=1 flags=0
+text_box 24,455 378x40 "market north. Seven seven" font=body align=left lines=1 flags=0
+text_box 24,495 425x40 "north quiet morning lamp salt" font=body align=left lines=1 flags=0
+text_box 24,535 399x40 "valley bread copper & more." font=body align=left lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 379,12 77x48 "2 (17%)" font=small align=right lines=1 flags=0
+text_box 64,8 307x58 "Copper Bridge" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "CONTENTS" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "LINKS" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "HOME" font=small align=centre lines=2 flags=0
+text_box 24,84 221x51 "Quick facts" font=title align=left lines=1 flags=1
+text_box 24,155 137x40 "Country " font=body align=left lines=1 flags=1
+text_box 149,155 138x40 "Nowhere" font=body align=left lines=1 flags=0
+text_box 24,195 118x40 "People " font=body align=left lines=1 flags=1
+text_box 130,195 90x40 "43571" font=body align=left lines=1 flags=0
+text_box 24,235 170x40 "Known for " font=body align=left lines=1 flags=1
+text_box 182,235 168x40 "field, paper" font=body align=left lines=1 flags=0
+text_box 24,309 149x51 "History" font=title align=left lines=1 flags=1
+text_box 24,380 348x40 "Hill morning light bridge" font=body align=left lines=1 flags=0
+text_box 24,420 400x40 "morning light letter harbour" font=body align=left lines=1 flags=0
+text_box 24,460 389x40 "garden house house seven." font=body align=left lines=1 flags=0
+text_box 24,500 423x40 "Garden hill morning travellers" font=body align=left lines=1 flags=0
+text_box 24,540 401x40 "stone house morning winter" font=body align=left lines=1 flags=0
+text_box 24,580 419x40 "winter market hill lamp signal" font=body align=left lines=1 flags=0
+text_box 24,620 391x40 "paper winter. Seven market" font=body align=left lines=1 flags=0
+text_box 24,660 352x40 "light paper garden north" font=body align=left lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 379,12 77x48 "3 (37%)" font=small align=right lines=1 flags=0
+text_box 64,8 307x58 "Copper Bridge" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "CONTENTS" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "LINKS" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "HOME" font=small align=centre lines=2 flags=0
+text_box 24,84 403x40 "shepherd lamp signal winter" font=body align=left lines=1 flags=0
+text_box 24,124 431x40 "bridge river quiet north bridge" font=body align=left lines=1 flags=0
+text_box 24,164 189x40 "garden near " font=body align=left lines=1 flags=0
+text_box 201,164 235x40 "the letter bridge" font=body align=left lines=1 flags=0
+fill 201,201 223x1 black
+text_box 424,164 41x40 " &" font=body align=left lines=1 flags=0
+text_box 24,204 423x40 "more. Bread lamp seven lamp" font=body align=left lines=1 flags=0
+text_box 24,244 298x40 "salt harbour & more." font=body align=left lines=1 flags=0
+text_box 24,310 159x40 "Early days" font=body align=left lines=1 flags=1
+text_box 24,370 443x40 "Seven window lamp engine salt" font=body align=left lines=1 flags=0
+text_box 24,410 422x40 "paper morning bridge garden" font=body align=left lines=1 flags=0
+text_box 24,450 439x40 "house bread market. Travellers" font=body align=left lines=1 flags=0
+text_box 24,490 402x40 "road bridge window window" font=body align=left lines=1 flags=0
+text_box 24,530 371x40 "light copper garden seven" font=body align=left lines=1 flags=0
+text_box 24,570 420x40 "signal window garden garden" font=body align=left lines=1 flags=0
+text_box 24,610 415x40 "paper & more. Harbour letter" font=body align=left lines=1 flags=0
+text_box 24,650 393x40 "seven market hill light near " font=body align=left lines=1 flags=0
+text_box 405,650 57x40 "the" font=body align=left lines=1 flags=0
+fill 405,687 45x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 379,12 77x48 "3 (37%)" font=small align=right lines=1 flags=0
+text_box 64,8 307x58 "Copper Bridge" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "CONTENTS" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "LINKS" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "HOME" font=small align=centre lines=2 flags=0
+text_box 24,84 403x40 "shepherd lamp signal winter" font=body align=left lines=1 flags=0
+text_box 24,124 431x40 "bridge river quiet north bridge" font=body align=left lines=1 flags=0
+text_box 24,164 189x40 "garden near " font=body align=left lines=1 flags=0
+text_box 201,164 235x40 "the letter bridge" font=body align=left lines=1 flags=0
+fill 201,201 223x1 black
+text_box 424,164 41x40 " &" font=body align=left lines=1 flags=0
+text_box 24,204 423x40 "more. Bread lamp seven lamp" font=body align=left lines=1 flags=0
+text_box 24,244 298x40 "salt harbour & more." font=body align=left lines=1 flags=0
+text_box 24,310 159x40 "Early days" font=body align=left lines=1 flags=1
+text_box 24,370 443x40 "Seven window lamp engine salt" font=body align=left lines=1 flags=0
+text_box 24,410 422x40 "paper morning bridge garden" font=body align=left lines=1 flags=0
+text_box 24,450 439x40 "house bread market. Travellers" font=body align=left lines=1 flags=0
+text_box 24,490 402x40 "road bridge window window" font=body align=left lines=1 flags=0
+text_box 24,530 371x40 "light copper garden seven" font=body align=left lines=1 flags=0
+text_box 24,570 420x40 "signal window garden garden" font=body align=left lines=1 flags=0
+text_box 24,610 415x40 "paper & more. Harbour letter" font=body align=left lines=1 flags=0
+text_box 24,650 393x40 "seven market hill light near " font=body align=left lines=1 flags=0
+text_box 405,650 57x40 "the" font=body align=left lines=1 flags=0
+fill 405,687 45x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 379,12 77x48 "3 (37%)" font=small align=right lines=1 flags=0
+text_box 64,8 307x58 "Copper Bridge" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "CONTENTS" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "LINKS" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "HOME" font=small align=centre lines=2 flags=0
+text_box 24,84 403x40 "shepherd lamp signal winter" font=body align=left lines=1 flags=0
+text_box 24,124 431x40 "bridge river quiet north bridge" font=body align=left lines=1 flags=0
+text_box 24,164 189x40 "garden near " font=body align=left lines=1 flags=0
+text_box 201,164 235x40 "the letter bridge" font=body align=left lines=1 flags=0
+fill 201,201 223x1 black
+text_box 424,164 41x40 " &" font=body align=left lines=1 flags=0
+text_box 24,204 423x40 "more. Bread lamp seven lamp" font=body align=left lines=1 flags=0
+text_box 24,244 298x40 "salt harbour & more." font=body align=left lines=1 flags=0
+text_box 24,310 159x40 "Early days" font=body align=left lines=1 flags=1
+text_box 24,370 443x40 "Seven window lamp engine salt" font=body align=left lines=1 flags=0
+text_box 24,410 422x40 "paper morning bridge garden" font=body align=left lines=1 flags=0
+text_box 24,450 439x40 "house bread market. Travellers" font=body align=left lines=1 flags=0
+text_box 24,490 402x40 "road bridge window window" font=body align=left lines=1 flags=0
+text_box 24,530 371x40 "light copper garden seven" font=body align=left lines=1 flags=0
+text_box 24,570 420x40 "signal window garden garden" font=body align=left lines=1 flags=0
+text_box 24,610 415x40 "paper & more. Harbour letter" font=body align=left lines=1 flags=0
+text_box 24,650 393x40 "seven market hill light near " font=body align=left lines=1 flags=0
+text_box 405,650 57x40 "the" font=body align=left lines=1 flags=0
+fill 405,687 45x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 313,12 143x48 "LANGUAGE" font=small align=centre lines=1 flags=0
+stroke 313,12 143x48 black width=2 radius=8 corners=15
+text_box 64,8 241x58 "ENCYCLOPEDIA" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,88 210x68 black radius=12 corners=15
+text_box 34,96 190x52 "SEARCH" font=body align=centre lines=2 flags=2
+stroke 246,88 210x68 black width=2 radius=12 corners=15
+text_box 256,96 190x52 "RANDOM" font=body align=centre lines=2 flags=0
+text_box 24,172 432x30 "READ LATELY" font=small align=left lines=1 flags=0
+text_box 32,210 416x54 "Copper Bridge" font=body align=left lines=2 flags=0
+fill 24,269 432x1 black
+text_box 24,762 432x32 "English: 25 articles, September 2026" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+exit 0

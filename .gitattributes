@@ -4,3 +4,7 @@
 *.png binary
 *.zip binary
 *.bz? binary
+*.blk binary
+*.idx binary
+*.dir binary
+*.zst binary

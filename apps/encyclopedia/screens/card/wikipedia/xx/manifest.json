@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "pack": "xx",
+  "snapshot": "2026-11-05",
+  "built": "2026-12-22T18:30:45Z",
+  "articles": 10,
+  "entries": 10,
+  "blocks": 2,
+  "dict": {
+    "file": "dict.zst",
+    "bytes": 3000,
+    "sha256": "06eb09905dc375def48ce9108129b6e5d83f14e0faff0c4e2f0b2eb9731736d8"
+  },
+  "blocksdir": {
+    "file": "blocks.dir",
+    "bytes": 44,
+    "sha256": "3398d5c280dbda569ff25167b69b2e9d8e4a9a90fcbeb6f89aeab8a030f6c0c6"
+  },
+  "titles": [
+    {
+      "file": "titles.0.idx",
+      "tier": 0,
+      "entries": 10,
+      "bytes": 4145,
+      "sha256": "e652f202cf3d8c3616ff2e297b9740dbbbf042e564637f5d04c2381e54081be8"
+    }
+  ],
+  "shards": [
+    {
+      "file": "shards/000.blk",
+      "tier": 0,
+      "bytes": 3351,
+      "sha256": "3dc832d9d238a73c6c3a8ddca46222bfd0c816e9b19c2cb68ea0cab97aac341f",
+      "firstBlock": 0,
+      "blocks": 2
+    }
+  ],
+  "tiers": [
+    {
+      "name": "all",
+      "shards": 1,
+      "articles": 10,
+      "bytes": 10540
+    }
+  ],
+  "lang": "xx",
+  "name": "Second sample",
+  "facts": "Quick facts",
+  "source": "made up"
+}
