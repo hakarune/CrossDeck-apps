@@ -66,6 +66,8 @@ class HalStorage {
   // Reads up to cap - 1 bytes and ends them with a NUL; returns how many.
   size_t readFileToBuffer(const char* path, char* buffer, size_t cap);
   bool writeFile(const char* path, const std::string& content);
+  // Without the copy an open file makes.
+  bool writeFile(const char* path, const uint8_t* data, size_t size);
   // The names in a folder; a folder's own name ends in '/'.
   std::vector<std::string> names(const char* path);
 

@@ -1,0 +1,10 @@
+{
+  "title": "Reading Quest",
+  "description": "A story of twelve books of monsters. The minutes you read are the blows you strike.",
+  "id": "io.github.hakarune.crossdeck.readingquest",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "reading"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readingquest",
+  "deck": {"min_runtime": "1.1"}
+}

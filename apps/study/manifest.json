@@ -1,0 +1,10 @@
+{
+  "title": "Study",
+  "description": "Your Anki decks on the reader: the same FSRS schedule, and every review goes back to Anki.",
+  "id": "io.github.hakarune.crossdeck.study",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["tool", "reading"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/study",
+  "deck": {"min_runtime": "1.1"}
+}

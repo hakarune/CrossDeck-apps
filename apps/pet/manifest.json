@@ -1,0 +1,10 @@
+{
+  "title": "Pet",
+  "description": "A companion that hatches and grows as you read. Feed it, play with it and furnish its room.",
+  "id": "io.github.hakarune.crossdeck.pet",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "reading"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/pet",
+  "deck": {"min_runtime": "1.1"}
+}

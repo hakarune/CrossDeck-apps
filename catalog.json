@@ -1059,6 +1059,79 @@
       "sha256": "f5fe9d91c566f488967b59c45f0fe1ecc1a35dff6f73edfe8872a19a3da93414",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readingstats-1.0.0/readingstats.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readingstats"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.study",
+      "title": "Study",
+      "description": "Your Anki decks on the reader: the same FSRS schedule, and every review goes back to Anki.",
+      "version": "1.0.0",
+      "tags": [
+        "tool",
+        "reading"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.1",
+      "size": 66643,
+      "sha256": "16d9a185527bf21255ea2f83b2997e77d1bf36fa9a324ae22fefdcfb37ac8457",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/study-1.0.0/study.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/study"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.drawing",
+      "title": "Drawing",
+      "description": "Draw with a finger: pen, eraser, undo, and up to 99 drawings kept as pictures on the card. Needs a touch screen.",
+      "version": "1.0.0",
+      "tags": [
+        "tool",
+        "drawing"
+      ],
+      "requires": [
+        "touch",
+        "psram"
+      ],
+      "min_runtime": "1.1",
+      "size": 10956,
+      "sha256": "26c76b74b136d64b9b315fe035f74fab4c6167e6a74a9d67ba5c851399e91073",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/drawing-1.0.0/drawing.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/drawing"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.pet",
+      "title": "Pet",
+      "description": "A companion that hatches and grows as you read. Feed it, play with it and furnish its room.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "reading"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.1",
+      "size": 2107482,
+      "sha256": "3fcedda35228f990f5f88cf02a63fe8c2e255fe51d82ec17f45b097e552ffbf6",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/pet-1.0.0/pet.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/pet"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.readingquest",
+      "title": "Reading Quest",
+      "description": "A story of twelve books of monsters. The minutes you read are the blows you strike.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "reading"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.1",
+      "size": 6618806,
+      "sha256": "cb4ecbbcdd43051179eedea159e24b58abe92eae205e3fdad8203863db1536b6",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readingquest-1.0.0/readingquest.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readingquest"
     }
   ]
 }

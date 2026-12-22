@@ -463,6 +463,12 @@ bool HalStorage::writeFile(const char* path, const std::string& content) {
                       static_cast<uint32_t>(content.size())) == static_cast<int>(content.size());
 }
 
+bool HalStorage::writeFile(const char* path, const uint8_t* data, const size_t size) {
+  const std::string p = mapped(path);
+  return dsn_fs_write(p.c_str(), static_cast<uint32_t>(p.size()), data, static_cast<uint32_t>(size)) ==
+         static_cast<int>(size);
+}
+
 std::vector<std::string> HalStorage::names(const char* path) {
   std::vector<std::string> out;
   const std::string p = mapped(path);
@@ -634,6 +640,14 @@ Size GfxRendererTarget::measureText(const FontId font, const char* text, const T
 int16_t GfxRendererTarget::lineHeight(const FontId font) const {
   return static_cast<int16_t>(dsn_line_height(slot(font)));
 }
+
+#ifdef RETRO_CLIP
+bool GfxRendererTarget::setClipRect(const Rect r) {
+  clip_ = r;
+  dsn_set_clip(r.x, r.y, r.width, r.height);
+  return true;
+}
+#endif
 
 void GfxRendererTarget::fill(const Rect r, const Paint paint, const uint8_t radius, const uint8_t corners) {
   if (paint.kind == PaintKind::None || r.empty() || paint.color == Color::Transparent) return;

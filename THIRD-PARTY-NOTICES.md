@@ -9,7 +9,9 @@ CrossRetro, which carries work by others. This is the part of it used here.
   Copyright (c) 2025 CrossPoint Reader organization,
   Copyright (c) 2026 Mario Ruiz (CrossPlay).
 - **CrossNext**, by manuelx900, under the same two notices: Flip Discs,
-  Doubling Tiles and The Intercept reached CrossRetro through it.
+  Doubling Tiles, The Intercept, Pet and Reading Quest reached CrossRetro
+  through it, the last two with their pictures, and Study's long cards follow
+  its page turns.
 - **FreeInkUI**, which draws the screens of the apps with a `ui/` folder:
   Copyright (c) 2026 FreeInk.
 - **2048** (Doubling Tiles): Copyright (c) 2014 Gabriele Cirulli.
@@ -42,7 +44,8 @@ SOFTWARE.
 ## ISC licence
 
 **Lucide** icons (`common/retro/src/apps_local/ui/ToyboxIcons.h`,
-`apps/weather/icons.h`): Copyright (c)
+`apps/weather/icons.h`, `apps/study/ui/StudyIcons.h`, and some in Pet and
+Reading Quest): Copyright (c)
 2026 Lucide Icons and Contributors.
 
 Permission to use, copy, modify, and/or distribute this software for any

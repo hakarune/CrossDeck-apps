@@ -1,0 +1,20 @@
+<p>Study reviews decks from <a href="https://apps.ankiweb.net">Anki</a>. A card due in three weeks in Anki is due in three weeks here: it keeps Anki's schedule, with the same method (FSRS) and your own settings, and what you answer goes back into Anki.</p>
+<h2>Putting a deck on the card</h2>
+<ol>
+<li>In Anki, choose <b>File &gt; Export</b> and save your deck as an .apkg file, with its scheduling.</li>
+<li>Open <a href="https://hakarune.github.io/CrossRetro/study/">hakarune.github.io/CrossRetro/study</a> and drop the file on the page. It turns the deck into the files Study reads. This happens in your browser and nothing is uploaded.</li>
+<li>Copy the result to the card. Each deck is a folder in <code>/study</code>, such as <code>/study/spanish</code>.</li>
+</ol>
+<p>English, Chinese, Japanese and Korean decks work, and so do cloze cards. Chinese, Japanese and Korean need a typeface of their own, which the page or the command line tool builds for your deck; Japanese readings are set above the words. Arabic and Hebrew decks do not work.</p>
+<h2>Reviewing</h2>
+<p>Tap the card or <b>SHOW ANSWER</b> to see the answer, then <b>AGAIN</b>, <b>HARD</b>, <b>GOOD</b> or <b>EASY</b>. The time above each is when the card comes back. On a reader with buttons, the frame starts on SHOW ANSWER and then on GOOD, so Select twice is a card you knew.</p>
+<p><b>UNDO</b> takes back the last answer. <b>PHOTO</b> shows the card's picture. A card too long for the screen has pages, turned with the arrows under it, the page keys or a swipe. Every answer is saved as you give it.</p>
+<p>The first screen shows what is due, the last two weeks and the next two. With several decks on the card, <b>CHANGE DECK</b> goes through them.</p>
+<h2>Sending reviews to Anki</h2>
+<p>This is done on the computer, with the card in it and Anki closed, by the tool in <a href="https://github.com/hakarune/CrossRetro">CrossRetro</a>'s repository:</p>
+<pre>python tools_local/study/study.py sync</pre>
+<p>It backs up your collection first. Add <code>--ankiweb</code> to send them on to AnkiWeb, and <code>--reconvert</code> to bring new cards back to the reader. CrossRetro's sync over Wi-Fi is not in this version.</p>
+<h2>If it says WRONG DATE</h2>
+<p>The reader's clock is not set, or is behind your last review, and answers would be dated wrongly in Anki. Set the clock from the reader's Settings, then open Study again.</p>
+<h2>Files</h2>
+<p>In <code>/study/&lt;deck&gt;</code>: <code>deck.dat</code> has the cards' text, <code>meta.dat</code> the deck's settings, <code>cards.dat</code> each card's schedule, <code>revlog.dat</code> your answers, <code>images.dat</code> the photos and <code>fonts</code> the deck's typefaces. The same folder works in CrossRetro.</p>

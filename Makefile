@@ -30,7 +30,10 @@ APPS := $(notdir $(wildcard apps/*))
 
 # Apps that keep CrossRetro's own screens (a ui/ folder): the C++ library
 # built without compressed instructions, FreeInkUI from CrossDeck's
-# freeink-sdk, and common/retro. app_mem and app_stack set their memory.
+# freeink-sdk, and common/retro. app_mem and app_stack set their memory,
+# app_flags its compiler flags. An app with an app_cache file is a paged image
+# (CrossDeck's docs/runtime/spec.md, 1.6): its code stays on the card, and
+# app_cache is the memory for the pages being used.
 RETRO := common/retro
 FREEINK ?= $(CROSSDECK)/freeink-sdk/libs
 RETRO_LIB = $(dir $(shell $(RISCV_GCC) -march=rv32i_zicsr_zifencei -mabi=ilp32 -print-file-name=libstdc++.a))
@@ -38,8 +41,11 @@ RETRO_CXXFLAGS = -march=rv32im -mabi=ilp32 -Os -flto -ffunction-sections -fdata-
          -fno-exceptions -fno-rtti -fno-threadsafe-statics -I$(SDK) -Icommon -I$(RETRO)/include \
          -I$(RETRO)/src/apps_local/link -I$(RETRO)/lib/GfxRenderer -isystem $(FREEINK)/ui/FreeInkUI/include \
          -isystem $(FREEINK)/assets/Icons/include
-RETRO_LDFLAGS = -nostdlib -nostartfiles -T $(RETRO)/retro.ld -Wl,--gc-sections -Wl,--build-id=none -Wl,--no-warn-rwx-segments
+RETRO_LDFLAGS = -nostdlib -nostartfiles -Wl,--gc-sections -Wl,--build-id=none -Wl,--no-warn-rwx-segments
 RETRO_LIBS = -L$(RETRO_LIB) -Wl,--start-group -lstdc++ -lc -lm $(LIBGCC) -Wl,--end-group
+
+RETRO_SOURCES = $(wildcard $(FREEINK)/ui/FreeInkUI/src/*.cpp) $(filter-out apps/$*/test_logic.cpp,$(wildcard apps/$*/*.cpp)) \
+         $(wildcard apps/$*/ui/*.cpp apps/$*/ui/*/*.cpp)
 
 .SECONDEXPANSION:
 
@@ -47,20 +53,20 @@ all: $(foreach app,$(APPS),build/$(app)/app.bin)
 
 SDK_DEPS := $(SDK)/start.S $(SDK)/app.ld $(SDK)/deck.h $(SDK)/deck_calls.h $(SDK)/deck_types.h $(SDK)/deck_util.h
 COMMON := $(wildcard common/*.h common/*.cpp common/*/*.h)
-RETRO_DEPS := $(RETRO)/runtime.cpp $(RETRO)/retro.ld $(shell find $(RETRO) -name '*.h')
+RETRO_DEPS := $(RETRO)/runtime.cpp $(RETRO)/retro.ld $(RETRO)/paged.ld $(shell find $(RETRO) -name '*.h')
 
 # An app is app.c (C) or app.cpp (C++), with its rules in logic.h and their
 # host test in test_logic.c or test_logic.cpp. A C++ app's other .cpp files are
 # built into both the app and its host test.
-build/%/app.bin: $$(wildcard apps/%/*.c apps/%/*.cpp apps/%/*.h apps/%/ui/*) $(SDK_DEPS) $(COMMON) $$(if $$(wildcard apps/%/ui),$(RETRO_DEPS))
+build/%/app.bin: $$(wildcard apps/%/*.c apps/%/*.cpp apps/%/*.h apps/%/ui/* apps/%/ui/*/*) $(SDK_DEPS) $(COMMON) $$(if $$(wildcard apps/%/ui),$(RETRO_DEPS))
 	@mkdir -p build/$*
 	@if [ -d apps/$*/ui ]; then \
 	  echo "$(RISCV_GXX) apps/$*/ui"; \
-	  $(RISCV_GXX) $(RETRO_CXXFLAGS) -Iapps/$* $(RETRO_LDFLAGS) \
+	  $(RISCV_GXX) $(RETRO_CXXFLAGS) $(if $(wildcard apps/$*/app_flags),$(shell cat apps/$*/app_flags)) -Iapps/$* $(RETRO_LDFLAGS) \
+	    $(if $(wildcard apps/$*/app_cache),-DDECK_PAGED -T $(RETRO)/paged.ld -Xlinker --defsym=APP_CACHE=$(shell cat apps/$*/app_cache),-T $(RETRO)/retro.ld) \
 	    $(if $(wildcard apps/$*/app_mem),-Xlinker --defsym=APP_MEM=$(shell cat apps/$*/app_mem)) \
 	    $(if $(wildcard apps/$*/app_stack),-Xlinker --defsym=APP_STACK=$(shell cat apps/$*/app_stack)) \
-	    $(SDK)/start.S $(RETRO)/runtime.cpp $(wildcard $(FREEINK)/ui/FreeInkUI/src/*.cpp) $(filter-out apps/$*/test_logic.cpp,$(wildcard apps/$*/*.cpp)) \
-	    $(wildcard apps/$*/ui/*.cpp) $(RETRO_LIBS) -o build/$*/app.elf || exit 1; \
+	    $(SDK)/start.S $(RETRO)/runtime.cpp $(RETRO_SOURCES) $(RETRO_LIBS) -o build/$*/app.elf || exit 1; \
 	elif [ -f apps/$*/app.cpp ]; then \
 	  echo "$(RISCV_GXX) apps/$*/app.cpp"; \
 	  $(RISCV_GXX) $(CXXFLAGS) $(LDFLAGS) $(if $(wildcard apps/$*/app_mem),-Xlinker --defsym=APP_MEM=$(shell cat apps/$*/app_mem)) $(SDK)/start.S common/libc.cpp \
@@ -80,9 +86,17 @@ build/tests/%: $$(wildcard apps/%/test_logic.c apps/%/test_logic.cpp apps/%/*.h)
 	  $(HOST_CC) $(HOST_CFLAGS) -Iapps/$* apps/$*/test_logic.c -o $@ || exit 1; \
 	fi
 
-test-logic: $(foreach app,$(APPS),build/tests/$(app))
-	@for app in $(APPS); do echo "logic $$app"; ./build/tests/$$app || exit 1; done
+# An app with a tests folder has several test programs (tools/run_host_tests.py).
+SUITES := $(patsubst apps/%/tests,%,$(wildcard apps/*/tests))
+SINGLE := $(filter-out $(SUITES),$(APPS))
+
+test-logic: $(foreach app,$(SINGLE),build/tests/$(app)) $(foreach app,$(SUITES),test-suite-$(app))
+	@for app in $(SINGLE); do echo "logic $$app"; ./build/tests/$$app || exit 1; done
 	@echo "logic tests: passed"
+
+test-suite-%:
+	$(PYTHON) tools/run_host_tests.py --app $* --cxx "$(HOST_CXX) $(HOST_CXXFLAGS) -std=gnu++20 -Iapps/$*/ui -Iapps/$*/ui/include -iquote apps/$*/tests/stubs -I$(if $(wildcard apps/$*/tests/stubs),apps/$*/tests/stubs,.) -idirafter $(RETRO)/include \
+	  -isystem $(FREEINK)/ui/FreeInkUI/include -isystem $(FREEINK)/assets/Icons/include"
 
 test-screens: all
 	$(PYTHON) tests/run_screens.py --runner "$(DECK_RUN)" --build build --apps $(APPS)

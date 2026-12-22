@@ -1,0 +1,10 @@
+{
+  "title": "Drawing",
+  "description": "Draw with a finger: pen, eraser, undo, and up to 99 drawings kept as pictures on the card. Needs a touch screen.",
+  "id": "io.github.hakarune.crossdeck.drawing",
+  "version": "1.0.0",
+  "requires": ["touch", "psram"],
+  "tags": ["tool", "drawing"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/drawing",
+  "deck": {"min_runtime": "1.1"}
+}

@@ -1,0 +1,412 @@
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 130x51 "STUDY" font=title align=left lines=1 flags=3
+text_box 16,119 448x60 "23 TO GO" font=title align=left lines=1 flags=0
+text_box 16,172 448x42 "9 DUE   14 NEW" font=body align=left lines=1 flags=0
+fill 16,227 448x3 black
+text_box 16,241 448x25 "FIXTURE   23 CARDS" font=small align=left lines=1 flags=0
+fill 16,311 32x4 black
+fill 16,311 4x32 black
+fill 16,551 32x4 black
+fill 16,523 4x32 black
+fill 432,311 32x4 black
+fill 460,311 4x32 black
+fill 432,551 32x4 black
+fill 460,523 4x32 black
+text_box 46,412 388x25 "NOTHING RECORDED YET" font=small align=centre lines=1 flags=0
+text_box 16,563 448x30 "2 WEEKS BACK   TODAY   0 DUE AHEAD" font=small align=centre lines=1 flags=0
+fill 16,682 448x62 white
+stroke 16,682 448x62 black width=1 radius=0 corners=15
+bitmap 32,697 32x32 32x32 format=0 mode=0 color=black rotation=0
+text_box 80,682 368x62 "START REVIEWING" font=body align=left lines=1 flags=0
+stroke 19,685 442x56 white width=2 radius=0 corners=0
+stroke 16,682 448x62 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 144x51 "23 LEFT" font=title align=left lines=1 flags=3
+text_box 181,91 120x51 "dearth" font=title align=left lines=1 flags=0
+fill 0,632 480x3 black
+text_box 133,677 215x40 "SHOW ANSWER" font=body align=left lines=1 flags=0
+stroke 3,638 474x119 white width=2 radius=0 corners=0
+stroke 0,635 480x125 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 144x51 "23 LEFT" font=title align=left lines=1 flags=3
+fill_round 327,21 137x34 white radius=17 corners=15
+text_box 345,18 103x40 "PHOTO" font=body align=left lines=1 flags=0
+text_box 181,91 120x51 "dearth" font=title align=left lines=1 flags=0
+text_box 81,150 319x40 "a scarcity of something" font=body align=left lines=1 flags=0
+fill 16,210 448x1 black
+text_box 38,230 405x40 "There is a dearth of evidence." font=body align=left lines=1 flags=0
+fill 178,268 91x1 black
+text_box 103,591 275x25 "SEEN 1   LAPSED 0   NOW 3d" font=small align=left lines=1 flags=0
+fill 0,632 480x3 black
+text_box 45,649 32x25 "1m" font=small align=left lines=1 flags=0
+text_box 14,697 93x40 "AGAIN" font=body align=left lines=1 flags=0
+fill 120,635 1x125 black
+text_box 159,649 43x25 "15m" font=small align=left lines=1 flags=0
+text_box 140,697 82x40 "HARD" font=body align=left lines=1 flags=0
+fill 240,635 1x125 black
+text_box 270,649 61x25 "4.1mo" font=small align=left lines=1 flags=0
+text_box 256,697 90x40 "GOOD" font=body align=left lines=1 flags=0
+fill 360,635 1x125 black
+text_box 384,649 73x25 "11.9mo" font=small align=left lines=1 flags=0
+text_box 386,697 69x40 "EASY" font=body align=left lines=1 flags=0
+stroke 243,638 114x119 white width=2 radius=0 corners=0
+stroke 240,635 120x125 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 144x51 "22 LEFT" font=title align=left lines=1 flags=3
+text_box 163,91 156x51 "ebullient" font=title align=left lines=1 flags=0
+fill 0,632 480x3 black
+fill 120,635 1x125 black
+text_box 16,677 90x40 "UNDO" font=body align=left lines=1 flags=0
+text_box 193,677 215x40 "SHOW ANSWER" font=body align=left lines=1 flags=0
+stroke 123,638 354x119 white width=2 radius=0 corners=0
+stroke 120,635 360x125 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 144x51 "22 LEFT" font=title align=left lines=1 flags=3
+text_box 163,91 156x51 "ebullient" font=title align=left lines=1 flags=0
+text_box 59,150 364x40 "cheerful and full of energy" font=body align=left lines=1 flags=0
+fill 16,210 448x1 black
+text_box 89,230 304x40 "An ebullient welcome." font=body align=left lines=1 flags=0
+fill 133,268 120x1 black
+text_box 103,591 275x25 "SEEN 1   LAPSED 0   NOW 3d" font=small align=left lines=1 flags=0
+fill 0,632 480x3 black
+text_box 45,649 32x25 "1m" font=small align=left lines=1 flags=0
+text_box 14,697 93x40 "AGAIN" font=body align=left lines=1 flags=0
+fill 120,635 1x125 black
+text_box 159,649 43x25 "15m" font=small align=left lines=1 flags=0
+text_box 140,697 82x40 "HARD" font=body align=left lines=1 flags=0
+fill 240,635 1x125 black
+text_box 270,649 61x25 "4.1mo" font=small align=left lines=1 flags=0
+text_box 256,697 90x40 "GOOD" font=body align=left lines=1 flags=0
+fill 360,635 1x125 black
+text_box 384,649 73x25 "11.9mo" font=small align=left lines=1 flags=0
+text_box 386,697 69x40 "EASY" font=body align=left lines=1 flags=0
+stroke 243,638 114x119 white width=2 radius=0 corners=0
+stroke 240,635 120x125 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 144x51 "22 LEFT" font=title align=left lines=1 flags=3
+text_box 189,91 103x51 "fervid" font=title align=left lines=1 flags=0
+fill 0,632 480x3 black
+fill 120,635 1x125 black
+text_box 16,677 90x40 "UNDO" font=body align=left lines=1 flags=0
+text_box 193,677 215x40 "SHOW ANSWER" font=body align=left lines=1 flags=0
+stroke 123,638 354x119 white width=2 radius=0 corners=0
+stroke 120,635 360x125 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 144x51 "22 LEFT" font=title align=left lines=1 flags=3
+text_box 163,91 156x51 "ebullient" font=title align=left lines=1 flags=0
+text_box 59,150 364x40 "cheerful and full of energy" font=body align=left lines=1 flags=0
+fill 16,210 448x1 black
+text_box 89,230 304x40 "An ebullient welcome." font=body align=left lines=1 flags=0
+fill 133,268 120x1 black
+text_box 103,591 275x25 "SEEN 1   LAPSED 0   NOW 3d" font=small align=left lines=1 flags=0
+fill 0,632 480x3 black
+text_box 45,649 32x25 "1m" font=small align=left lines=1 flags=0
+text_box 14,697 93x40 "AGAIN" font=body align=left lines=1 flags=0
+fill 120,635 1x125 black
+text_box 159,649 43x25 "15m" font=small align=left lines=1 flags=0
+text_box 140,697 82x40 "HARD" font=body align=left lines=1 flags=0
+fill 240,635 1x125 black
+text_box 270,649 61x25 "4.1mo" font=small align=left lines=1 flags=0
+text_box 256,697 90x40 "GOOD" font=body align=left lines=1 flags=0
+fill 360,635 1x125 black
+text_box 384,649 73x25 "11.9mo" font=small align=left lines=1 flags=0
+text_box 386,697 69x40 "EASY" font=body align=left lines=1 flags=0
+stroke 243,638 114x119 white width=2 radius=0 corners=0
+stroke 240,635 120x125 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 142x51 "21 LEFT" font=title align=left lines=1 flags=3
+text_box 189,91 103x51 "fervid" font=title align=left lines=1 flags=0
+fill 0,632 480x3 black
+fill 120,635 1x125 black
+text_box 16,677 90x40 "UNDO" font=body align=left lines=1 flags=0
+text_box 193,677 215x40 "SHOW ANSWER" font=body align=left lines=1 flags=0
+stroke 123,638 354x119 white width=2 radius=0 corners=0
+stroke 120,635 360x125 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 142x51 "21 LEFT" font=title align=left lines=1 flags=3
+text_box 189,91 103x51 "fervid" font=title align=left lines=1 flags=0
+text_box 92,150 298x40 "intensely enthusiastic" font=body align=left lines=1 flags=0
+fill 16,210 448x1 black
+text_box 111,230 259x40 "A fervid supporter." font=body align=left lines=1 flags=0
+fill 137,268 79x1 black
+text_box 97,591 287x25 "SEEN 4   LAPSED 0   NOW 11d" font=small align=left lines=1 flags=0
+fill 0,632 480x3 black
+text_box 39,649 43x25 "10m" font=small align=left lines=1 flags=0
+text_box 14,697 93x40 "AGAIN" font=body align=left lines=1 flags=0
+fill 120,635 1x125 black
+text_box 150,649 61x25 "2.8mo" font=small align=left lines=1 flags=0
+text_box 140,697 82x40 "HARD" font=body align=left lines=1 flags=0
+fill 240,635 1x125 black
+text_box 264,649 73x25 "10.6mo" font=small align=left lines=1 flags=0
+text_box 256,697 90x40 "GOOD" font=body align=left lines=1 flags=0
+fill 360,635 1x125 black
+text_box 400,649 42x25 "2.5y" font=small align=left lines=1 flags=0
+text_box 386,697 69x40 "EASY" font=body align=left lines=1 flags=0
+stroke 243,638 114x119 white width=2 radius=0 corners=0
+stroke 240,635 120x125 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 130x51 "STUDY" font=title align=left lines=1 flags=3
+text_box 16,119 448x60 "21 TO GO" font=title align=left lines=1 flags=0
+text_box 16,172 448x42 "7 DUE   14 NEW" font=body align=left lines=1 flags=0
+fill 16,227 448x3 black
+text_box 16,241 448x25 "STREAK 1   100% RECALL   2 REVIEWS" font=small align=left lines=1 flags=0
+text_box 16,264 448x25 "FIXTURE" font=small align=left lines=1 flags=0
+fill 16,311 32x4 black
+fill 16,311 4x32 black
+fill 16,551 32x4 black
+fill 16,523 4x32 black
+fill 432,311 32x4 black
+fill 460,311 4x32 black
+fill 432,551 32x4 black
+fill 460,523 4x32 black
+fill 228,355 12x156 black
+fill 46,511 388x1 black
+fill 228,511 12x3 black
+text_box 16,563 448x30 "2 WEEKS BACK   TODAY   0 DUE AHEAD" font=small align=centre lines=1 flags=0
+fill 16,682 448x62 white
+stroke 16,682 448x62 black width=1 radius=0 corners=15
+bitmap 32,697 32x32 32x32 format=0 mode=0 color=black rotation=0
+text_box 80,682 368x62 "START REVIEWING" font=body align=left lines=1 flags=0
+stroke 19,685 442x56 white width=2 radius=0 corners=0
+stroke 16,682 448x62 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 142x51 "21 LEFT" font=title align=left lines=1 flags=3
+text_box 189,91 103x51 "fervid" font=title align=left lines=1 flags=0
+text_box 92,150 298x40 "intensely enthusiastic" font=body align=left lines=1 flags=0
+fill 16,210 448x1 black
+text_box 111,230 259x40 "A fervid supporter." font=body align=left lines=1 flags=0
+fill 137,268 79x1 black
+text_box 97,591 287x25 "SEEN 4   LAPSED 0   NOW 11d" font=small align=left lines=1 flags=0
+fill 0,632 480x3 black
+text_box 39,649 43x25 "10m" font=small align=left lines=1 flags=0
+text_box 14,697 93x40 "AGAIN" font=body align=left lines=1 flags=0
+fill 120,635 1x125 black
+text_box 150,649 61x25 "2.8mo" font=small align=left lines=1 flags=0
+text_box 140,697 82x40 "HARD" font=body align=left lines=1 flags=0
+fill 240,635 1x125 black
+text_box 264,649 73x25 "10.6mo" font=small align=left lines=1 flags=0
+text_box 256,697 90x40 "GOOD" font=body align=left lines=1 flags=0
+fill 360,635 1x125 black
+text_box 400,649 42x25 "2.5y" font=small align=left lines=1 flags=0
+text_box 386,697 69x40 "EASY" font=body align=left lines=1 flags=0
+stroke 243,638 114x119 white width=2 radius=0 corners=0
+stroke 240,635 120x125 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 145x51 "20 LEFT" font=title align=left lines=1 flags=3
+text_box 154,91 174x51 "garrulous" font=title align=left lines=1 flags=0
+fill 0,632 480x3 black
+fill 120,635 1x125 black
+text_box 16,677 90x40 "UNDO" font=body align=left lines=1 flags=0
+text_box 193,677 215x40 "SHOW ANSWER" font=body align=left lines=1 flags=0
+stroke 123,638 354x119 white width=2 radius=0 corners=0
+stroke 120,635 360x125 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 145x51 "20 LEFT" font=title align=left lines=1 flags=3
+fill_round 327,21 137x34 white radius=17 corners=15
+text_box 345,18 103x40 "PHOTO" font=body align=left lines=1 flags=0
+text_box 154,91 174x51 "garrulous" font=title align=left lines=1 flags=0
+text_box 102,150 277x40 "excessively talkative" font=body align=left lines=1 flags=0
+fill 16,210 448x1 black
+text_box 63,230 355x40 "Our garrulous neighbour." font=body align=left lines=1 flags=0
+fill 123,268 134x1 black
+text_box 97,591 287x25 "SEEN 4   LAPSED 0   NOW 11d" font=small align=left lines=1 flags=0
+fill 0,632 480x3 black
+text_box 39,649 43x25 "10m" font=small align=left lines=1 flags=0
+text_box 14,697 93x40 "AGAIN" font=body align=left lines=1 flags=0
+fill 120,635 1x125 black
+text_box 150,649 61x25 "2.8mo" font=small align=left lines=1 flags=0
+text_box 140,697 82x40 "HARD" font=body align=left lines=1 flags=0
+fill 240,635 1x125 black
+text_box 264,649 73x25 "10.6mo" font=small align=left lines=1 flags=0
+text_box 256,697 90x40 "GOOD" font=body align=left lines=1 flags=0
+fill 360,635 1x125 black
+text_box 400,649 42x25 "2.5y" font=small align=left lines=1 flags=0
+text_box 386,697 69x40 "EASY" font=body align=left lines=1 flags=0
+stroke 243,638 114x119 white width=2 radius=0 corners=0
+stroke 240,635 120x125 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 145x51 "20 LEFT" font=title align=left lines=1 flags=3
+fill_round 354,21 110x34 white radius=17 corners=15
+text_box 372,18 76x40 "BACK" font=body align=left lines=1 flags=0
+bitmap 216,397 48x16 48x16 format=1 mode=0 color=black rotation=0
+bitmap 216,413 48x16 48x16 format=1 mode=0 color=black rotation=0
+bitmap 216,429 48x16 48x16 format=1 mode=0 color=black rotation=0
+stroke 357,24 104x28 white width=2 radius=0 corners=0
+stroke 354,21 110x34 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 145x51 "20 LEFT" font=title align=left lines=1 flags=3
+fill_round 327,21 137x34 white radius=17 corners=15
+text_box 345,18 103x40 "PHOTO" font=body align=left lines=1 flags=0
+text_box 154,91 174x51 "garrulous" font=title align=left lines=1 flags=0
+text_box 102,150 277x40 "excessively talkative" font=body align=left lines=1 flags=0
+fill 16,210 448x1 black
+text_box 63,230 355x40 "Our garrulous neighbour." font=body align=left lines=1 flags=0
+fill 123,268 134x1 black
+text_box 97,591 287x25 "SEEN 4   LAPSED 0   NOW 11d" font=small align=left lines=1 flags=0
+fill 0,632 480x3 black
+text_box 39,649 43x25 "10m" font=small align=left lines=1 flags=0
+text_box 14,697 93x40 "AGAIN" font=body align=left lines=1 flags=0
+fill 120,635 1x125 black
+text_box 150,649 61x25 "2.8mo" font=small align=left lines=1 flags=0
+text_box 140,697 82x40 "HARD" font=body align=left lines=1 flags=0
+fill 240,635 1x125 black
+text_box 264,649 73x25 "10.6mo" font=small align=left lines=1 flags=0
+text_box 256,697 90x40 "GOOD" font=body align=left lines=1 flags=0
+fill 360,635 1x125 black
+text_box 400,649 42x25 "2.5y" font=small align=left lines=1 flags=0
+text_box 386,697 69x40 "EASY" font=body align=left lines=1 flags=0
+stroke 330,24 131x28 white width=2 radius=0 corners=0
+stroke 327,21 137x34 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,12 130x51 "STUDY" font=title align=left lines=1 flags=3
+text_box 16,119 448x60 "20 TO GO" font=title align=left lines=1 flags=0
+text_box 16,172 448x42 "6 DUE   14 NEW" font=body align=left lines=1 flags=0
+fill 16,227 448x3 black
+text_box 16,241 448x25 "STREAK 1   100% RECALL   3 REVIEWS" font=small align=left lines=1 flags=0
+text_box 16,264 448x25 "FIXTURE" font=small align=left lines=1 flags=0
+fill 16,311 32x4 black
+fill 16,311 4x32 black
+fill 16,551 32x4 black
+fill 16,523 4x32 black
+fill 432,311 32x4 black
+fill 460,311 4x32 black
+fill 432,551 32x4 black
+fill 460,523 4x32 black
+fill 228,355 12x156 black
+fill 46,511 388x1 black
+fill 228,511 12x3 black
+text_box 16,563 448x30 "2 WEEKS BACK   TODAY   0 DUE AHEAD" font=small align=centre lines=1 flags=0
+fill 16,682 448x62 white
+stroke 16,682 448x62 black width=1 radius=0 corners=15
+bitmap 32,697 32x32 32x32 format=0 mode=0 color=black rotation=0
+text_box 80,682 368x62 "START REVIEWING" font=body align=left lines=1 flags=0
+stroke 19,685 442x56 white width=2 radius=0 corners=0
+stroke 16,682 448x62 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh

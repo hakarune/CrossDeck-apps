@@ -11,13 +11,16 @@ from pathlib import Path
 
 
 def prepare(screens, card, env):
-    """An app's own test card (screens/card), web (screens/net) and clock (screens/time.txt, Unix time).
+    """An app's folder with the files it ships (files), its own test card (screens/card), web (screens/net)
+    and clock (screens/time.txt, Unix time).
 
     Apps with CrossRetro's own screens (a ui/ folder) are played with buttons only:
     their moving frame is drawn only on a reader without touch.
     """
     if (screens.parent / "ui").is_dir():
         env["DECK_TOUCH"] = "0"
+    if (screens.parent / "files").is_dir():
+        shutil.copytree(screens.parent / "files", Path(card) / "app", dirs_exist_ok=True)
     if (screens / "card").is_dir():
         shutil.copytree(screens / "card", card, dirs_exist_ok=True)
     if (screens / "net").is_dir():
@@ -63,6 +66,9 @@ def main():
             env = dict(os.environ)
             env["DECK_SCREEN"] = "480x800"
             env["DECK_RANDOM_SEED"] = "12648430"
+            # The memory of an X4, which every app has to run in unless it says it needs more.
+            if "psram" not in (root / "apps" / app / "manifest.json").read_text(encoding="utf-8"):
+                env["DECK_MEM_CAP"] = "131072"
             # A fresh card per trace: saved files never leak between runs or onto the real disk.
             with tempfile.TemporaryDirectory() as card:
                 env["DECK_FS_ROOT"] = card

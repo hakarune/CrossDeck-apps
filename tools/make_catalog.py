@@ -19,8 +19,10 @@ def build_entry(app_dir: Path, build: Path, dist: Path):
     version = manifest["version"]
     tag = f"{name}-{version}"
     zip_path = dist / f"{name}.zip"
+    files = [(app_dir / "manifest.json", "manifest.json"), (binary, "app.bin")]
+    files += [(path, path.name) for path in sorted((app_dir / "files").glob("*"))]
     with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
-        for path, arcname in ((app_dir / "manifest.json", "manifest.json"), (binary, "app.bin")):
+        for path, arcname in files:
             info = zipfile.ZipInfo(arcname, date_time=(2026, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o644 << 16
@@ -66,7 +68,7 @@ def main():
             raise SystemExit(f"missing build/{app_dir.name}/app.bin; run make first")
         entries[app_dir.name] = build_entry(app_dir, build, dist)
     # Roadmap phase 5 order; any other apps follow alphabetically.
-    order = ['tictactoe', 'nim', 'dotsandboxes', 'doublingtiles', 'minesweeper', 'sudoku', 'solitaire', 'freecell', 'checkers', 'matchingpairs', 'mazes', 'colouring', 'dottodot', 'lights', 'jigsaw', 'gofish', 'oldmaid', 'war', 'snakes', 'fourinarow', 'mancala', 'flipdiscs', 'knucklebones', 'hangman', 'nonograms', 'hex', 'forehead', 'spectrumguess', 'fiveletters', 'fivedice', 'fleethunt', 'hearts', 'camelmarket', 'insider', 'chess', 'go', 'shogi', 'mahjong', 'mahjongsolitaire', 'seashore', 'whodunit', 'dungeongrid', 'traintracks', 'theintercept', 'artillery', 'ballerburg', 'fourgroups', 'trivia', 'calculator', 'sign', 'notes', 'flashcards', 'bible', 'encyclopedia', 'timer', 'weather', 'rss', 'wallfind', 'readingstats']
+    order = ['tictactoe', 'nim', 'dotsandboxes', 'doublingtiles', 'minesweeper', 'sudoku', 'solitaire', 'freecell', 'checkers', 'matchingpairs', 'mazes', 'colouring', 'dottodot', 'lights', 'jigsaw', 'gofish', 'oldmaid', 'war', 'snakes', 'fourinarow', 'mancala', 'flipdiscs', 'knucklebones', 'hangman', 'nonograms', 'hex', 'forehead', 'spectrumguess', 'fiveletters', 'fivedice', 'fleethunt', 'hearts', 'camelmarket', 'insider', 'chess', 'go', 'shogi', 'mahjong', 'mahjongsolitaire', 'seashore', 'whodunit', 'dungeongrid', 'traintracks', 'theintercept', 'artillery', 'ballerburg', 'fourgroups', 'trivia', 'calculator', 'sign', 'notes', 'flashcards', 'bible', 'encyclopedia', 'timer', 'weather', 'rss', 'wallfind', 'readingstats', 'study', 'drawing', 'pet', 'readingquest']
     names = [n for n in order if n in entries] + sorted(n for n in entries if n not in order)
     catalog["apps"] = [entries[n] for n in names]
     catalog_path.write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8")

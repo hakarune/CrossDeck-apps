@@ -53,6 +53,16 @@ def write(path, text):
     path.write_text(text, encoding="utf-8", newline="\n")
 
 
+def needs(manifest):
+    """What a reader must have for the app, for its page and the index."""
+    notes = []
+    if "psram" in manifest.get("requires", []):
+        notes.append("X4 Pro only")
+    if manifest["deck"]["min_runtime"] != "1.0":
+        notes.append(f"needs app runtime {manifest['deck']['min_runtime']}")
+    return html.escape(", ".join(notes))
+
+
 def main():
     apps = apps_in_order()
     rows = []
@@ -67,14 +77,16 @@ def main():
         page += (f"<p>The store installs it in <code>{html.escape(folder)}</code> on the SD card: "
                  "<code>app.bin</code> and <code>manifest.json</code>, and any files listed above, which "
                  "the app writes there itself. Updating the app keeps them; removing it deletes the folder.</p>\n")
-        page += (f"<p class=\"note\">Version {html.escape(manifest['version'])}. "
+        note = needs(manifest)
+        page += (f"<p class=\"note\">Version {html.escape(manifest['version'])}{', ' if note else ''}{note}. "
                  f"<a href=\"{REPO}/tree/main/apps/{name}\">Source</a>.</p>\n")
         page += FOOT.format(repo=REPO)
         write(ROOT / "docs" / "apps" / f"{name}.html", page)
         tags = ", ".join(manifest.get("tags", []))
+        meta = html.escape(tags) + (f" · <b>{note}</b>" if note else "")
         rows.append(f'<div class="app"><h3><a href="apps/{name}.html">{title}</a></h3>\n'
                     f'<p>{html.escape(manifest["description"])}</p>\n'
-                    f'<p class="meta">{html.escape(tags)} · <code>{html.escape(folder)}</code></p></div>')
+                    f'<p class="meta">{meta} · <code>{html.escape(folder)}</code></p></div>')
 
     index = HEAD.format(title="CrossDeck Apps", base="")
     index += """<h1>CrossDeck Apps</h1>

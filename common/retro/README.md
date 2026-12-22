@@ -11,6 +11,13 @@ own folder, built for the reader and for the host test.
 - `runtime.cpp`: start-up, the heap, `snprintf`, storage, and the main loop.
 - `retro.ld`: the runtime's memory layout plus C++ start-up tables.
 
+- `paged.ld`: the same for an app with an `app_cache` file, whose code and
+  constants stay in `app.bin` on the card and are read in pages (CrossDeck's
+  `docs/runtime/spec.md`, 1.6). `app_cache` is the memory for those pages.
+
+`app_flags` holds compiler flags. `-DRETRO_FONT_SLOTS=6` gives a drawing target
+more fonts than three, and `-DRETRO_CLIP` lets screens clip.
+
 The screens are built with FreeInkUI (MIT), from CrossDeck's `freeink-sdk`.
 
 Buttons: a screen lists what can be tapped, and on a reader without touch the

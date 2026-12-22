@@ -21,7 +21,8 @@ came with them is listed in `THIRD-PARTY-NOTICES.md`.
   output).
 - `apps/<name>/ui/`: in the apps that keep CrossRetro's own screens, its
   activity and screen code; the rules beside it are the only part the host test
-  builds. `app_mem` and `app_stack` files set an app's memory.
+  builds. `app_mem` and `app_stack` files set an app's memory;
+  an `app_cache` file makes it a paged app, whose code stays on the card.
 - `common/retro/`: what those screens stand on: small versions of CrossRetro's
   renderer, input, storage and Toybox helpers over the runtime SDK, and the
   frame that moves between buttons on a reader without touch. See its README.
@@ -185,12 +186,28 @@ test and a desktop-runner screen trace. Ported so far:
 - **Encyclopedia** (`apps/encyclopedia`): Wikipedia with no internet, from a
   pack made with CrossRetro's converter. The packs are too large for the X4's
   memory, so they are unpacked and read in pieces from the card.
+- **Study** (`apps/study`): your Anki decks, on Anki's own schedule, with their
+  typefaces and photos. Decks are made and reviews sent back with CrossRetro's
+  converter on the computer; its sync over Wi-Fi is not here.
+- **Drawing** (`apps/drawing`): a sketchbook for a finger or stylus. **X4 Pro
+  only.**
+- **Pet** (`apps/pet`): an animal that hatches and grows as you read.
+- **Reading Quest** (`apps/readingquest`): a story of twelve books of monsters,
+  fought with the minutes you read.
+
+### Which readers
+
+Every app runs on the X4, the X3 and the X4 Pro, by touch or by buttons, except
+**Drawing**, which needs the X4 Pro's touch screen and memory. Study, Drawing,
+Pet and Reading Quest need the app runtime 1.1 (`min_runtime` in the manifest),
+so a CrossDeck release that has it: Study, Pet and Reading Quest are larger than
+the X4's memory and run from the card a piece at a time.
 
 ### Still to port from CrossRetro
 
 - **Games:** none on CrossRetro's shelf. Toy Battle and Underhand are in its
   source but not on the shelf.
-- **Apps:** Drawing, Study, Pet and Reading Quest.
+- **Apps:** none.
 
 CrossRetro's games between two readers are not in these ports: an app cannot use
 the radio.

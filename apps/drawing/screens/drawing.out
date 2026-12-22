@@ -1,0 +1,436 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
+stroke 366,12 90x48 black width=2 radius=8 corners=15
+text_box 64,8 294x58 "Drawing 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill 24,82 67x56 white
+fill_round 24,82 67x56 black radius=10 corners=15
+text_box 26,86 63x48 "Pen" font=small align=centre lines=1 flags=2
+fill 97,82 67x56 white
+stroke 97,82 67x56 black width=2 radius=10 corners=15
+text_box 99,86 63x48 "Rub" font=small align=centre lines=1 flags=0
+fill 170,82 67x56 white
+stroke 170,82 67x56 black width=2 radius=10 corners=15
+fill_round 197,104 12x12 black radius=6 corners=15
+fill 243,82 67x56 white
+stroke 243,82 67x56 light-grey width=2 radius=10 corners=15
+fill 316,82 67x56 white
+stroke 316,82 67x56 light-grey width=2 radius=10 corners=15
+fill 389,82 67x56 white
+stroke 389,82 67x56 black width=2 radius=10 corners=15
+text_box 391,86 63x48 "Clear" font=small align=centre lines=1 flags=0
+stroke 10,148 460x642 black width=2 radius=0 corners=0
+fill 12,150 456x638 white
+bitmap 12,150 456x638 456x638 format=0 mode=0 color=black rotation=0
+refresh_full
+fill 12,298 456x5 white
+bitmap 12,298 456x5 456x5 format=0 mode=0 color=black rotation=0
+refresh
+fill 12,298 456x105 white
+bitmap 12,298 456x105 456x105 format=0 mode=0 color=black rotation=0
+refresh
+fill 12,298 456x105 white
+bitmap 12,298 456x105 456x105 format=0 mode=0 color=black rotation=0
+refresh
+fill 12,298 456x205 white
+bitmap 12,298 456x205 456x205 format=0 mode=0 color=black rotation=0
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
+stroke 366,12 90x48 black width=2 radius=8 corners=15
+text_box 64,8 294x58 "Drawing 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill 24,82 67x56 white
+fill_round 24,82 67x56 black radius=10 corners=15
+text_box 26,86 63x48 "Pen" font=small align=centre lines=1 flags=2
+fill 97,82 67x56 white
+stroke 97,82 67x56 black width=2 radius=10 corners=15
+text_box 99,86 63x48 "Rub" font=small align=centre lines=1 flags=0
+fill 170,82 67x56 white
+stroke 170,82 67x56 black width=2 radius=10 corners=15
+fill_round 197,104 12x12 black radius=6 corners=15
+fill 243,82 67x56 white
+stroke 243,82 67x56 black width=2 radius=10 corners=15
+text_box 245,86 63x48 "Undo" font=small align=centre lines=1 flags=0
+fill 316,82 67x56 white
+stroke 316,82 67x56 light-grey width=2 radius=10 corners=15
+fill 389,82 67x56 white
+stroke 389,82 67x56 black width=2 radius=10 corners=15
+text_box 391,86 63x48 "Clear" font=small align=centre lines=1 flags=0
+stroke 10,148 460x642 black width=2 radius=0 corners=0
+fill 12,150 456x638 white
+bitmap 12,150 456x638 456x638 format=0 mode=0 color=black rotation=0
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
+stroke 366,12 90x48 black width=2 radius=8 corners=15
+text_box 64,8 294x58 "Drawing 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill 24,82 67x56 white
+stroke 24,82 67x56 black width=2 radius=10 corners=15
+text_box 26,86 63x48 "Pen" font=small align=centre lines=1 flags=0
+fill 97,82 67x56 white
+fill_round 97,82 67x56 black radius=10 corners=15
+text_box 99,86 63x48 "Rub" font=small align=centre lines=1 flags=2
+fill 170,82 67x56 white
+stroke 170,82 67x56 black width=2 radius=10 corners=15
+fill_round 197,104 12x12 black radius=6 corners=15
+fill 243,82 67x56 white
+stroke 243,82 67x56 black width=2 radius=10 corners=15
+text_box 245,86 63x48 "Undo" font=small align=centre lines=1 flags=0
+fill 316,82 67x56 white
+stroke 316,82 67x56 light-grey width=2 radius=10 corners=15
+fill 389,82 67x56 white
+stroke 389,82 67x56 black width=2 radius=10 corners=15
+text_box 391,86 63x48 "Clear" font=small align=centre lines=1 flags=0
+stroke 10,148 460x642 black width=2 radius=0 corners=0
+fill 12,150 456x638 white
+bitmap 12,150 456x638 456x638 format=0 mode=0 color=black rotation=0
+refresh
+fill 12,588 456x25 white
+bitmap 12,588 456x25 456x25 format=0 mode=0 color=black rotation=0
+refresh
+fill 12,588 456x25 white
+bitmap 12,588 456x25 456x25 format=0 mode=0 color=black rotation=0
+refresh
+fill 12,588 456x75 white
+bitmap 12,588 456x75 456x75 format=0 mode=0 color=black rotation=0
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
+stroke 366,12 90x48 black width=2 radius=8 corners=15
+text_box 64,8 294x58 "Drawing 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill 24,82 67x56 white
+stroke 24,82 67x56 black width=2 radius=10 corners=15
+text_box 26,86 63x48 "Pen" font=small align=centre lines=1 flags=0
+fill 97,82 67x56 white
+fill_round 97,82 67x56 black radius=10 corners=15
+text_box 99,86 63x48 "Rub" font=small align=centre lines=1 flags=2
+fill 170,82 67x56 white
+stroke 170,82 67x56 black width=2 radius=10 corners=15
+fill_round 197,104 12x12 black radius=6 corners=15
+fill 243,82 67x56 white
+stroke 243,82 67x56 black width=2 radius=10 corners=15
+text_box 245,86 63x48 "Undo" font=small align=centre lines=1 flags=0
+fill 316,82 67x56 white
+stroke 316,82 67x56 light-grey width=2 radius=10 corners=15
+fill 389,82 67x56 white
+stroke 389,82 67x56 black width=2 radius=10 corners=15
+text_box 391,86 63x48 "Clear" font=small align=centre lines=1 flags=0
+stroke 10,148 460x642 black width=2 radius=0 corners=0
+fill 12,150 456x638 white
+bitmap 12,150 456x638 456x638 format=0 mode=0 color=black rotation=0
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
+stroke 366,12 90x48 black width=2 radius=8 corners=15
+text_box 64,8 294x58 "Drawing 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill 24,82 67x56 white
+stroke 24,82 67x56 black width=2 radius=10 corners=15
+text_box 26,86 63x48 "Pen" font=small align=centre lines=1 flags=0
+fill 97,82 67x56 white
+fill_round 97,82 67x56 black radius=10 corners=15
+text_box 99,86 63x48 "Rub" font=small align=centre lines=1 flags=2
+fill 170,82 67x56 white
+stroke 170,82 67x56 black width=2 radius=10 corners=15
+fill_round 193,100 20x20 black radius=10 corners=15
+fill 243,82 67x56 white
+stroke 243,82 67x56 black width=2 radius=10 corners=15
+text_box 245,86 63x48 "Undo" font=small align=centre lines=1 flags=0
+fill 316,82 67x56 white
+stroke 316,82 67x56 light-grey width=2 radius=10 corners=15
+fill 389,82 67x56 white
+stroke 389,82 67x56 black width=2 radius=10 corners=15
+text_box 391,86 63x48 "Clear" font=small align=centre lines=1 flags=0
+stroke 10,148 460x642 black width=2 radius=0 corners=0
+fill 12,150 456x638 white
+bitmap 12,150 456x638 456x638 format=0 mode=0 color=black rotation=0
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
+stroke 366,12 90x48 black width=2 radius=8 corners=15
+text_box 64,8 294x58 "Drawing 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill 24,82 67x56 white
+fill_round 24,82 67x56 black radius=10 corners=15
+text_box 26,86 63x48 "Pen" font=small align=centre lines=1 flags=2
+fill 97,82 67x56 white
+stroke 97,82 67x56 black width=2 radius=10 corners=15
+text_box 99,86 63x48 "Rub" font=small align=centre lines=1 flags=0
+fill 170,82 67x56 white
+stroke 170,82 67x56 black width=2 radius=10 corners=15
+fill_round 193,100 20x20 black radius=10 corners=15
+fill 243,82 67x56 white
+stroke 243,82 67x56 black width=2 radius=10 corners=15
+text_box 245,86 63x48 "Undo" font=small align=centre lines=1 flags=0
+fill 316,82 67x56 white
+stroke 316,82 67x56 light-grey width=2 radius=10 corners=15
+fill 389,82 67x56 white
+stroke 389,82 67x56 black width=2 radius=10 corners=15
+text_box 391,86 63x48 "Clear" font=small align=centre lines=1 flags=0
+stroke 10,148 460x642 black width=2 radius=0 corners=0
+fill 12,150 456x638 white
+bitmap 12,150 456x638 456x638 format=0 mode=0 color=black rotation=0
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
+stroke 366,12 90x48 black width=2 radius=8 corners=15
+text_box 64,8 294x58 "Drawing 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill 24,82 67x56 white
+fill_round 24,82 67x56 black radius=10 corners=15
+text_box 26,86 63x48 "Pen" font=small align=centre lines=1 flags=2
+fill 97,82 67x56 white
+stroke 97,82 67x56 black width=2 radius=10 corners=15
+text_box 99,86 63x48 "Rub" font=small align=centre lines=1 flags=0
+fill 170,82 67x56 white
+stroke 170,82 67x56 black width=2 radius=10 corners=15
+fill_round 200,107 6x6 black radius=3 corners=15
+fill 243,82 67x56 white
+stroke 243,82 67x56 black width=2 radius=10 corners=15
+text_box 245,86 63x48 "Undo" font=small align=centre lines=1 flags=0
+fill 316,82 67x56 white
+stroke 316,82 67x56 light-grey width=2 radius=10 corners=15
+fill 389,82 67x56 white
+stroke 389,82 67x56 black width=2 radius=10 corners=15
+text_box 391,86 63x48 "Clear" font=small align=centre lines=1 flags=0
+stroke 10,148 460x642 black width=2 radius=0 corners=0
+fill 12,150 456x638 white
+bitmap 12,150 456x638 456x638 format=0 mode=0 color=black rotation=0
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 380,12 76x48 "New" font=small align=centre lines=1 flags=0
+stroke 380,12 76x48 black width=2 radius=8 corners=15
+text_box 64,8 308x58 "Drawings" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,86 210x346 black width=4 radius=8 corners=15
+bitmap 32,94 194x271 194x271 format=0 mode=0 color=black rotation=0
+fill 26,380 206x1 black
+text_box 38,384 90x42 "1" font=body align=left lines=1 flags=0
+stroke 134,384 94x42 black width=2 radius=12 corners=15
+text_box 144,392 74x26 "Delete" font=small align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
+stroke 366,12 90x48 black width=2 radius=8 corners=15
+text_box 64,8 294x58 "Drawing 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill 24,82 67x56 white
+fill_round 24,82 67x56 black radius=10 corners=15
+text_box 26,86 63x48 "Pen" font=small align=centre lines=1 flags=2
+fill 97,82 67x56 white
+stroke 97,82 67x56 black width=2 radius=10 corners=15
+text_box 99,86 63x48 "Rub" font=small align=centre lines=1 flags=0
+fill 170,82 67x56 white
+stroke 170,82 67x56 black width=2 radius=10 corners=15
+fill_round 200,107 6x6 black radius=3 corners=15
+fill 243,82 67x56 white
+stroke 243,82 67x56 light-grey width=2 radius=10 corners=15
+fill 316,82 67x56 white
+stroke 316,82 67x56 light-grey width=2 radius=10 corners=15
+fill 389,82 67x56 white
+stroke 389,82 67x56 black width=2 radius=10 corners=15
+text_box 391,86 63x48 "Clear" font=small align=centre lines=1 flags=0
+stroke 10,148 460x642 black width=2 radius=0 corners=0
+fill 12,150 456x638 white
+bitmap 12,150 456x638 456x638 format=0 mode=0 color=black rotation=0
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 380,12 76x48 "New" font=small align=centre lines=1 flags=0
+stroke 380,12 76x48 black width=2 radius=8 corners=15
+text_box 64,8 308x58 "Drawings" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,86 210x346 black width=4 radius=8 corners=15
+bitmap 32,94 194x271 194x271 format=0 mode=0 color=black rotation=0
+fill 26,380 206x1 black
+text_box 38,384 90x42 "1" font=body align=left lines=1 flags=0
+stroke 134,384 94x42 black width=2 radius=12 corners=15
+text_box 144,392 74x26 "Delete" font=small align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
+stroke 366,12 90x48 black width=2 radius=8 corners=15
+text_box 64,8 294x58 "Drawing 2" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill 24,82 67x56 white
+fill_round 24,82 67x56 black radius=10 corners=15
+text_box 26,86 63x48 "Pen" font=small align=centre lines=1 flags=2
+fill 97,82 67x56 white
+stroke 97,82 67x56 black width=2 radius=10 corners=15
+text_box 99,86 63x48 "Rub" font=small align=centre lines=1 flags=0
+fill 170,82 67x56 white
+stroke 170,82 67x56 black width=2 radius=10 corners=15
+fill_round 200,107 6x6 black radius=3 corners=15
+fill 243,82 67x56 white
+stroke 243,82 67x56 light-grey width=2 radius=10 corners=15
+fill 316,82 67x56 white
+stroke 316,82 67x56 light-grey width=2 radius=10 corners=15
+fill 389,82 67x56 white
+stroke 389,82 67x56 black width=2 radius=10 corners=15
+text_box 391,86 63x48 "Clear" font=small align=centre lines=1 flags=0
+stroke 10,148 460x642 black width=2 radius=0 corners=0
+fill 12,150 456x638 white
+bitmap 12,150 456x638 456x638 format=0 mode=0 color=black rotation=0
+refresh_full
+fill 12,499 456x3 white
+bitmap 12,499 456x3 456x3 format=0 mode=0 color=black rotation=0
+refresh
+fill 12,499 456x203 white
+bitmap 12,499 456x203 456x203 format=0 mode=0 color=black rotation=0
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
+stroke 366,12 90x48 black width=2 radius=8 corners=15
+text_box 64,8 294x58 "Drawing 2" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill 24,82 67x56 white
+fill_round 24,82 67x56 black radius=10 corners=15
+text_box 26,86 63x48 "Pen" font=small align=centre lines=1 flags=2
+fill 97,82 67x56 white
+stroke 97,82 67x56 black width=2 radius=10 corners=15
+text_box 99,86 63x48 "Rub" font=small align=centre lines=1 flags=0
+fill 170,82 67x56 white
+stroke 170,82 67x56 black width=2 radius=10 corners=15
+fill_round 200,107 6x6 black radius=3 corners=15
+fill 243,82 67x56 white
+stroke 243,82 67x56 black width=2 radius=10 corners=15
+text_box 245,86 63x48 "Undo" font=small align=centre lines=1 flags=0
+fill 316,82 67x56 white
+stroke 316,82 67x56 light-grey width=2 radius=10 corners=15
+fill 389,82 67x56 white
+stroke 389,82 67x56 black width=2 radius=10 corners=15
+text_box 391,86 63x48 "Clear" font=small align=centre lines=1 flags=0
+stroke 10,148 460x642 black width=2 radius=0 corners=0
+fill 12,150 456x638 white
+bitmap 12,150 456x638 456x638 format=0 mode=0 color=black rotation=0
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 380,12 76x48 "New" font=small align=centre lines=1 flags=0
+stroke 380,12 76x48 black width=2 radius=8 corners=15
+text_box 64,8 308x58 "Drawings" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,86 210x346 black width=2 radius=8 corners=15
+bitmap 32,94 194x271 194x271 format=0 mode=0 color=black rotation=0
+fill 26,380 206x1 black
+text_box 38,384 90x42 "1" font=body align=left lines=1 flags=0
+stroke 134,384 94x42 black width=2 radius=12 corners=15
+text_box 144,392 74x26 "Delete" font=small align=centre lines=2 flags=0
+stroke 246,86 210x346 black width=4 radius=8 corners=15
+bitmap 254,94 194x271 194x271 format=0 mode=0 color=black rotation=0
+fill 248,380 206x1 black
+text_box 260,384 90x42 "2" font=body align=left lines=1 flags=0
+stroke 356,384 94x42 black width=2 radius=12 corners=15
+text_box 366,392 74x26 "Delete" font=small align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 380,12 76x48 "New" font=small align=centre lines=1 flags=0
+stroke 380,12 76x48 black width=2 radius=8 corners=15
+text_box 64,8 308x58 "Drawings" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,86 210x346 black width=2 radius=8 corners=15
+bitmap 32,94 194x271 194x271 format=0 mode=0 color=black rotation=0
+fill 26,380 206x1 black
+text_box 38,384 90x42 "1" font=body align=left lines=1 flags=0
+fill_round 134,384 94x42 black radius=12 corners=15
+text_box 144,392 74x26 "Sure?" font=small align=centre lines=2 flags=2
+stroke 246,86 210x346 black width=4 radius=8 corners=15
+bitmap 254,94 194x271 194x271 format=0 mode=0 color=black rotation=0
+fill 248,380 206x1 black
+text_box 260,384 90x42 "2" font=body align=left lines=1 flags=0
+stroke 356,384 94x42 black width=2 radius=12 corners=15
+text_box 366,392 74x26 "Delete" font=small align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 380,12 76x48 "New" font=small align=centre lines=1 flags=0
+stroke 380,12 76x48 black width=2 radius=8 corners=15
+text_box 64,8 308x58 "Drawings" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,86 210x346 black width=4 radius=8 corners=15
+bitmap 32,94 194x271 194x271 format=0 mode=0 color=black rotation=0
+fill 26,380 206x1 black
+text_box 38,384 90x42 "2" font=body align=left lines=1 flags=0
+stroke 134,384 94x42 black width=2 radius=12 corners=15
+text_box 144,392 74x26 "Delete" font=small align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
+stroke 366,12 90x48 black width=2 radius=8 corners=15
+text_box 64,8 294x58 "Drawing 2" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill 24,82 67x56 white
+fill_round 24,82 67x56 black radius=10 corners=15
+text_box 26,86 63x48 "Pen" font=small align=centre lines=1 flags=2
+fill 97,82 67x56 white
+stroke 97,82 67x56 black width=2 radius=10 corners=15
+text_box 99,86 63x48 "Rub" font=small align=centre lines=1 flags=0
+fill 170,82 67x56 white
+stroke 170,82 67x56 black width=2 radius=10 corners=15
+fill_round 200,107 6x6 black radius=3 corners=15
+fill 243,82 67x56 white
+stroke 243,82 67x56 black width=2 radius=10 corners=15
+text_box 245,86 63x48 "Undo" font=small align=centre lines=1 flags=0
+fill 316,82 67x56 white
+stroke 316,82 67x56 light-grey width=2 radius=10 corners=15
+fill 389,82 67x56 white
+stroke 389,82 67x56 black width=2 radius=10 corners=15
+text_box 391,86 63x48 "Clear" font=small align=centre lines=1 flags=0
+stroke 10,148 460x642 black width=2 radius=0 corners=0
+fill 12,150 456x638 white
+bitmap 12,150 456x638 456x638 format=0 mode=0 color=black rotation=0
+refresh_full
+exit 0

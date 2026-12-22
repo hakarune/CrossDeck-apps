@@ -5,7 +5,7 @@
     python tools/render_trace.py out.txt screen.png [--screen N]
 
 Shapes and text are drawn as the runner describes them; bitmaps show as a
-hatched box (the runner does not print their pixels). Needs Pillow.
+hatched box unless DECK_PICTURES=1 was set for the runner. Needs Pillow.
 """
 
 import argparse
@@ -21,13 +21,14 @@ RECT = re.compile(NUM + "," + NUM + " " + NUM + "x" + NUM)
 
 
 def screens(lines):
-    """Splits the output into screens, each ending at a refresh."""
+    """Splits the output into screens, each ending at a refresh and drawn over what was there."""
     current = []
     for line in lines:
+        if line.startswith("clear"):
+            current = []
         current.append(line)
         if line.startswith("refresh"):
-            yield current
-            current = []
+            yield list(current)
 
 
 # The reader's fonts, at its sizes: line height, then a file and size to draw it.
@@ -66,6 +67,19 @@ def wrap(d, text, width, font):
     return lines
 
 
+def bitmap(img, line, x, y, w, h):
+    bw, bh, black_and_white, stretch = map(int, re.search(r" (\d+)x(\d+) format=(\d) mode=(\d)", line).groups())
+    turn = int(re.search(r"rotation=(\d)", line).group(1))
+    rows = bytes.fromhex(line.split(" data=")[1])
+    if not black_and_white:  # a mask: its clear bits are ink
+        rows = bytes(b ^ 0xFF for b in rows)
+    ink = Image.frombytes("1", (bw, bh), rows).convert("L").rotate(-90 * turn, expand=True)
+    if stretch:
+        ink = ink.resize((w, h), Image.NEAREST)
+    at = (x + (w - ink.width) // 2, y + (h - ink.height) // 2)
+    img.paste(COLORS.get(re.search(r"color=(\S+)", line).group(1), 0), (*at, at[0] + ink.width, at[1] + ink.height), ink)
+
+
 def draw(screen, size, buttons=False):
     img = Image.new("L", size, 255)
     d = ImageDraw.Draw(img)
@@ -93,6 +107,9 @@ def draw(screen, size, buttons=False):
             d.polygon([(n[0], n[1]), (n[2], n[3]), (n[4], n[5])], fill=COLORS.get(line.split()[-1], 0))
         elif word == "bitmap" and m:
             x, y, w, h = map(int, m.groups())
+            if " data=" in line:
+                bitmap(img, line, x, y, w, h)
+                continue
             for k in range(0, w + h, 6):
                 d.line([x + max(0, k - h), y + min(h, k), x + min(w, k), y + max(0, k - w)], fill=150)
             d.rectangle([x, y, x + w - 1, y + h - 1], outline=90)

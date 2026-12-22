@@ -1,0 +1,2817 @@
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+set_clip 10,93 460x657
+text_box 12,401 456x40 "Reading your history..." font=body align=centre lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 0,0 480x760
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+set_clip 10,93 460x40
+text_box 12,93 456x40 "A new story" font=body align=centre lines=1 flags=1
+set_clip 2,0 480x760
+set_clip 10,141 460x28
+text_box 12,142 456x25 "Choose your hero" font=small align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 10,186 224x497 black radius=12 corners=15
+fill_round 10,183 224x497 white radius=12 corners=15
+stroke 10,183 224x497 black width=2 radius=12 corners=15
+fill_round 10,183 224x497 white radius=12 corners=15
+stroke 10,183 224x497 black width=2 radius=12 corners=15
+fill_round 13,186 218x491 white radius=10 corners=15
+bitmap 22,252 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,290 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,327 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,365 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,402 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,440 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,477 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,515 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,552 200x25 128x16 format=1 mode=1 color=white rotation=0
+bitmap 22,252 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,252 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,290 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,290 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,290 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,327 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,327 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,327 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,365 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,365 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,365 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,402 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,402 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,402 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,440 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,440 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,440 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,477 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,477 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,477 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,515 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,515 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,552 200x25 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,552 200x25 128x16 format=1 mode=1 color=black rotation=0
+set_clip 18,640 208x30
+text_box 20,642 204x25 "Male" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 246,186 224x497 black radius=12 corners=15
+fill_round 246,183 224x497 white radius=12 corners=15
+stroke 246,183 224x497 black width=2 radius=12 corners=15
+fill_round 246,183 224x497 white radius=12 corners=15
+stroke 246,183 224x497 black width=2 radius=12 corners=15
+fill_round 249,186 218x491 white radius=10 corners=15
+bitmap 258,252 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,290 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,327 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,365 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,402 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,440 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,477 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,515 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,552 200x25 128x16 format=1 mode=1 color=white rotation=0
+bitmap 258,252 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,252 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,290 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,290 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,290 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,327 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,327 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,327 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,365 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,365 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,365 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,402 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,402 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,402 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,440 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,440 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,440 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,477 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,477 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,477 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,515 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,515 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,552 200x25 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,552 200x25 128x16 format=1 mode=1 color=black rotation=0
+set_clip 254,640 208x30
+text_box 256,642 204x25 "Female" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 10,699 460x54 black radius=12 corners=15
+fill_round 10,696 460x54 white radius=12 corners=15
+stroke 10,696 460x54 black width=2 radius=12 corners=15
+fill_round 10,696 460x54 white radius=12 corners=15
+stroke 10,696 460x54 black width=2 radius=12 corners=15
+set_clip 18,700 444x46
+text_box 20,703 440x40 "Next: hero name" font=body align=centre lines=1 flags=1
+set_clip 2,0 480x760
+set_clip 0,0 480x760
+stroke 3,186 228x491 white width=2 radius=0 corners=0
+stroke 0,183 234x497 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+set_clip 10,93 460x40
+text_box 12,93 456x40 "A new story" font=body align=centre lines=1 flags=1
+set_clip 2,0 480x760
+set_clip 10,141 460x28
+text_box 12,142 456x25 "Choose your hero" font=small align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 10,186 224x497 black radius=12 corners=15
+fill_round 10,183 224x497 white radius=12 corners=15
+stroke 10,183 224x497 black width=2 radius=12 corners=15
+fill_round 10,183 224x497 white radius=12 corners=15
+stroke 10,183 224x497 black width=2 radius=12 corners=15
+fill_round 13,186 218x491 white radius=10 corners=15
+bitmap 22,252 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,290 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,327 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,365 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,402 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,440 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,477 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,515 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,552 200x25 128x16 format=1 mode=1 color=white rotation=0
+bitmap 22,252 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,252 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,290 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,290 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,290 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,327 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,327 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,327 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,365 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,365 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,365 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,402 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,402 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,402 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,440 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,440 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,440 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,477 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,477 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,477 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,515 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,515 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,552 200x25 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,552 200x25 128x16 format=1 mode=1 color=black rotation=0
+set_clip 18,640 208x30
+text_box 20,642 204x25 "Male" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+stroke 10,183 224x497 black width=4 radius=12 corners=15
+bitmap 199,192 26x26 32x32 format=0 mode=1 color=black rotation=0
+fill_round 246,186 224x497 black radius=12 corners=15
+fill_round 246,183 224x497 white radius=12 corners=15
+stroke 246,183 224x497 black width=2 radius=12 corners=15
+fill_round 246,183 224x497 white radius=12 corners=15
+stroke 246,183 224x497 black width=2 radius=12 corners=15
+fill_round 249,186 218x491 white radius=10 corners=15
+bitmap 258,252 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,290 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,327 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,365 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,402 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,440 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,477 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,515 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,552 200x25 128x16 format=1 mode=1 color=white rotation=0
+bitmap 258,252 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,252 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,290 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,290 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,290 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,327 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,327 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,327 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,365 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,365 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,365 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,402 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,402 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,402 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,440 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,440 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,440 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,477 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,477 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,477 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,515 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,515 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,552 200x25 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,552 200x25 128x16 format=1 mode=1 color=black rotation=0
+set_clip 254,640 208x30
+text_box 256,642 204x25 "Female" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 10,699 460x54 black radius=12 corners=15
+fill_round 10,696 460x54 white radius=12 corners=15
+stroke 10,696 460x54 black width=2 radius=12 corners=15
+fill_round 10,696 460x54 black radius=12 corners=15
+set_clip 18,700 444x46
+text_box 114,703 252x40 "Next: hero name" font=body align=centre lines=1 flags=3
+set_clip 2,0 480x760
+set_clip 0,0 480x760
+stroke 3,186 228x491 white width=2 radius=0 corners=0
+stroke 0,183 234x497 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+set_clip 10,93 460x40
+text_box 12,93 456x40 "A new story" font=body align=centre lines=1 flags=1
+set_clip 2,0 480x760
+set_clip 10,141 460x28
+text_box 12,142 456x25 "Choose your hero" font=small align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 10,186 224x497 black radius=12 corners=15
+fill_round 10,183 224x497 white radius=12 corners=15
+stroke 10,183 224x497 black width=2 radius=12 corners=15
+fill_round 10,183 224x497 white radius=12 corners=15
+stroke 10,183 224x497 black width=2 radius=12 corners=15
+fill_round 13,186 218x491 white radius=10 corners=15
+bitmap 22,252 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,290 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,327 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,365 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,402 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,440 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,477 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,515 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 22,552 200x25 128x16 format=1 mode=1 color=white rotation=0
+bitmap 22,252 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,252 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,290 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,290 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,290 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,327 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,327 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,327 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,365 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,365 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,365 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,402 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,402 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,402 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,440 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,440 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,440 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,477 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 22,477 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,477 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,515 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,515 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 22,552 200x25 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 22,552 200x25 128x16 format=1 mode=1 color=black rotation=0
+set_clip 18,640 208x30
+text_box 20,642 204x25 "Male" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+stroke 10,183 224x497 black width=4 radius=12 corners=15
+bitmap 199,192 26x26 32x32 format=0 mode=1 color=black rotation=0
+fill_round 246,186 224x497 black radius=12 corners=15
+fill_round 246,183 224x497 white radius=12 corners=15
+stroke 246,183 224x497 black width=2 radius=12 corners=15
+fill_round 246,183 224x497 white radius=12 corners=15
+stroke 246,183 224x497 black width=2 radius=12 corners=15
+fill_round 249,186 218x491 white radius=10 corners=15
+bitmap 258,252 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,290 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,327 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,365 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,402 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,440 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,477 200x38 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,515 200x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 258,552 200x25 128x16 format=1 mode=1 color=white rotation=0
+bitmap 258,252 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,252 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,290 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,290 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,290 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,327 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,327 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,327 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,365 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,365 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,365 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,402 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,402 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,402 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,440 200x37 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,440 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,440 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,477 200x38 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 258,477 200x38 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,477 200x38 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,515 200x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,515 200x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 258,552 200x25 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 258,552 200x25 128x16 format=1 mode=1 color=black rotation=0
+set_clip 254,640 208x30
+text_box 256,642 204x25 "Female" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 10,699 460x54 black radius=12 corners=15
+fill_round 10,696 460x54 white radius=12 corners=15
+stroke 10,696 460x54 black width=2 radius=12 corners=15
+fill_round 10,696 460x54 black radius=12 corners=15
+set_clip 18,700 444x46
+text_box 114,703 252x40 "Next: hero name" font=body align=centre lines=1 flags=3
+set_clip 2,0 480x760
+set_clip 0,0 480x760
+stroke 3,699 474x58 white width=2 radius=0 corners=0
+stroke 0,696 480x64 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+set_clip 10,93 460x38
+text_box 12,99 456x25 "What is your hero's name?" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+bitmap 143,198 193x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,235 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,271 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,307 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,343 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,379 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,415 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,451 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,487 193x24 128x16 format=1 mode=1 color=white rotation=0
+bitmap 143,198 193x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,198 193x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,235 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,235 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,235 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,271 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,271 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,271 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,307 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,307 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,307 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,343 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,343 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,343 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,379 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,379 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,379 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,415 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,415 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,415 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,451 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,451 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,487 193x24 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,487 193x24 128x16 format=1 mode=1 color=black rotation=0
+fill_round 10,527 460x94 black radius=12 corners=15
+fill_round 10,524 460x94 white radius=12 corners=15
+stroke 10,524 460x94 black width=2 radius=12 corners=15
+set_clip 22,532 340x24
+text_box 24,532 336x25 "Hero name" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 370,532 88x24
+text_box 372,532 84x25 "3 / 12" font=small align=right lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 22,560 436x46
+text_box 24,563 432x40 "Ada" font=body align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 10,633 460x54 black radius=12 corners=15
+fill_round 10,630 460x54 white radius=12 corners=15
+stroke 10,630 460x54 black width=2 radius=12 corners=15
+fill_round 10,630 460x54 white radius=12 corners=15
+stroke 10,630 460x54 black width=2 radius=12 corners=15
+set_clip 18,634 444x46
+text_box 20,637 440x40 "Name your hero" font=body align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 10,699 460x54 black radius=12 corners=15
+fill_round 10,696 460x54 white radius=12 corners=15
+stroke 10,696 460x54 black width=2 radius=12 corners=15
+fill_round 10,696 460x54 black radius=12 corners=15
+set_clip 18,700 444x46
+text_box 194,703 91x40 "Begin" font=body align=centre lines=1 flags=3
+set_clip 2,0 480x760
+set_clip 0,0 480x760
+stroke 3,699 474x58 white width=2 radius=0 corners=0
+stroke 0,696 480x64 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+set_clip 10,93 460x38
+text_box 12,99 456x25 "What is your hero's name?" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+bitmap 143,198 193x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,235 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,271 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,307 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,343 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,379 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,415 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,451 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,487 193x24 128x16 format=1 mode=1 color=white rotation=0
+bitmap 143,198 193x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,198 193x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,235 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,235 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,235 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,271 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,271 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,271 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,307 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,307 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,307 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,343 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,343 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,343 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,379 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,379 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,379 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,415 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,415 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,415 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,451 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,451 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,487 193x24 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,487 193x24 128x16 format=1 mode=1 color=black rotation=0
+fill_round 10,527 460x94 black radius=12 corners=15
+fill_round 10,524 460x94 white radius=12 corners=15
+stroke 10,524 460x94 black width=2 radius=12 corners=15
+set_clip 22,532 340x24
+text_box 24,532 336x25 "Hero name" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 370,532 88x24
+text_box 372,532 84x25 "3 / 12" font=small align=right lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 22,560 436x46
+text_box 24,563 432x40 "Ada" font=body align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 10,633 460x54 black radius=12 corners=15
+fill_round 10,630 460x54 white radius=12 corners=15
+stroke 10,630 460x54 black width=2 radius=12 corners=15
+fill_round 10,630 460x54 white radius=12 corners=15
+stroke 10,630 460x54 black width=2 radius=12 corners=15
+set_clip 18,634 444x46
+text_box 20,637 440x40 "Name your hero" font=body align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 10,699 460x54 black radius=12 corners=15
+fill_round 10,696 460x54 white radius=12 corners=15
+stroke 10,696 460x54 black width=2 radius=12 corners=15
+fill_round 10,696 460x54 black radius=12 corners=15
+set_clip 18,700 444x46
+text_box 194,703 91x40 "Begin" font=body align=centre lines=1 flags=3
+set_clip 2,0 480x760
+set_clip 0,0 480x760
+stroke 3,633 474x48 white width=2 radius=0 corners=0
+stroke 0,630 480x54 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+set_clip 10,93 460x38
+text_box 12,99 456x25 "What is your hero's name?" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+bitmap 143,198 193x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,235 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,271 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,307 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,343 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,379 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,415 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,451 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,487 193x24 128x16 format=1 mode=1 color=white rotation=0
+bitmap 143,198 193x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,198 193x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,235 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,235 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,235 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,271 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,271 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,271 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,307 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,307 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,307 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,343 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,343 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,343 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,379 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,379 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,379 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,415 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,415 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,415 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,451 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,451 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,487 193x24 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,487 193x24 128x16 format=1 mode=1 color=black rotation=0
+fill_round 10,527 460x94 black radius=12 corners=15
+fill_round 10,524 460x94 white radius=12 corners=15
+stroke 10,524 460x94 black width=2 radius=12 corners=15
+set_clip 22,532 340x24
+text_box 24,532 336x25 "Hero name" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 370,532 88x24
+text_box 372,532 84x25 "3 / 12" font=small align=right lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 22,560 436x46
+text_box 24,563 432x40 "Ada" font=body align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 10,633 460x54 black radius=12 corners=15
+fill_round 10,630 460x54 white radius=12 corners=15
+stroke 10,630 460x54 black width=2 radius=12 corners=15
+fill_round 10,630 460x54 white radius=12 corners=15
+stroke 10,630 460x54 black width=2 radius=12 corners=15
+set_clip 18,634 444x46
+text_box 20,637 440x40 "Name your hero" font=body align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 10,699 460x54 black radius=12 corners=15
+fill_round 10,696 460x54 white radius=12 corners=15
+stroke 10,696 460x54 black width=2 radius=12 corners=15
+fill_round 10,696 460x54 black radius=12 corners=15
+set_clip 18,700 444x46
+text_box 194,703 91x40 "Begin" font=body align=centre lines=1 flags=3
+set_clip 2,0 480x760
+set_clip 0,0 480x760
+stroke 3,633 474x48 white width=2 radius=0 corners=0
+stroke 0,630 480x54 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+set_clip 10,93 460x38
+text_box 12,99 456x25 "What is your hero's name?" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+bitmap 143,198 193x37 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,235 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,271 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,307 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,343 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,379 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,415 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,451 193x36 128x24 format=1 mode=1 color=white rotation=0
+bitmap 143,487 193x24 128x16 format=1 mode=1 color=white rotation=0
+bitmap 143,198 193x37 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,198 193x37 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,235 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,235 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,235 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,271 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,271 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,271 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,307 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,307 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,307 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,343 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,343 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,343 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,379 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,379 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,379 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,415 193x36 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 143,415 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,415 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,451 193x36 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,451 193x36 128x24 format=1 mode=1 color=black rotation=0
+bitmap 143,487 193x24 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 143,487 193x24 128x16 format=1 mode=1 color=black rotation=0
+fill_round 10,527 460x94 black radius=12 corners=15
+fill_round 10,524 460x94 white radius=12 corners=15
+stroke 10,524 460x94 black width=2 radius=12 corners=15
+set_clip 22,532 340x24
+text_box 24,532 336x25 "Hero name" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 370,532 88x24
+text_box 372,532 84x25 "3 / 12" font=small align=right lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 22,560 436x46
+text_box 24,563 432x40 "Ada" font=body align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 10,633 460x54 black radius=12 corners=15
+fill_round 10,630 460x54 white radius=12 corners=15
+stroke 10,630 460x54 black width=2 radius=12 corners=15
+fill_round 10,630 460x54 white radius=12 corners=15
+stroke 10,630 460x54 black width=2 radius=12 corners=15
+set_clip 18,634 444x46
+text_box 20,637 440x40 "Name your hero" font=body align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 10,699 460x54 black radius=12 corners=15
+fill_round 10,696 460x54 white radius=12 corners=15
+stroke 10,696 460x54 black width=2 radius=12 corners=15
+fill_round 10,696 460x54 black radius=12 corners=15
+set_clip 18,700 444x46
+text_box 194,703 91x40 "Begin" font=body align=centre lines=1 flags=3
+set_clip 2,0 480x760
+set_clip 0,0 480x760
+stroke 3,699 474x58 white width=2 radius=0 corners=0
+stroke 0,696 480x64 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+fill_round 400,4 68x68 black radius=10 corners=15
+stroke 400,4 68x68 white width=1 radius=10 corners=15
+bitmap 418,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+fill_round 10,96 460x72 black radius=12 corners=15
+fill_round 10,93 460x72 white radius=12 corners=15
+stroke 10,93 460x72 black width=2 radius=12 corners=15
+bitmap 30,100 19x19 32x32 format=0 mode=1 color=black rotation=0
+set_clip 53,98 69x24
+text_box 55,98 65x25 "Level" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 14,124 107x35
+text_box 16,129 103x25 "1" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill 125,103 1x52 black
+stroke 145,101 17x17 black width=2 radius=8 corners=15
+line 153,104 -> 155,107 width=1 black
+line 155,107 -> 158,109 width=1 black
+line 158,109 -> 155,111 width=1 black
+line 155,111 -> 153,114 width=1 black
+line 153,114 -> 151,111 width=1 black
+line 151,111 -> 148,109 width=1 black
+line 148,109 -> 151,107 width=1 black
+line 151,107 -> 153,104 width=1 black
+set_clip 167,98 70x24
+text_box 169,98 66x25 "Coins" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 129,124 107x35
+text_box 131,129 103x25 "0" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill 240,103 1x52 black
+bitmap 254,100 19x19 32x32 format=0 mode=1 color=black rotation=0
+set_clip 277,98 75x24
+text_box 279,98 71x25 "Streak" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 244,124 107x35
+text_box 246,129 103x25 "0" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill 355,103 1x52 black
+fill 371,100 1x1 black
+fill 371,101 2x1 black
+fill 371,102 3x1 black
+fill 371,103 4x1 black
+fill 371,104 5x1 black
+fill 370,105 7x1 black
+fill 370,106 8x1 black
+fill 370,107 6x1 black
+fill 370,108 3x1 black
+fill 369,109 1x1 black
+fill 383,100 1x1 black
+fill 382,101 2x1 black
+fill 381,102 3x1 black
+fill 380,103 4x1 black
+fill 379,104 5x1 black
+fill 378,105 7x1 black
+fill 377,106 8x1 black
+fill 379,107 6x1 black
+fill 382,108 3x1 black
+fill 385,109 1x1 black
+fill 372,103 1x1 white
+fill 372,104 1x1 white
+fill 372,105 2x1 white
+fill 372,106 3x1 white
+fill 371,107 1x1 white
+fill 382,103 1x1 white
+fill 382,104 1x1 white
+fill 381,105 2x1 white
+fill 380,106 3x1 white
+fill 383,107 1x1 white
+fill_round 370,105 13x10 black radius=4 corners=15
+fill 370,111 15x1 black
+fill 371,112 13x1 black
+fill 372,113 11x1 black
+fill 373,114 9x1 black
+fill 374,115 7x1 black
+fill 375,116 5x1 black
+fill 376,117 3x1 black
+fill 377,118 1x1 black
+fill 369,110 4x1 black
+fill 369,111 4x1 black
+fill 370,112 3x1 black
+fill 371,113 1x1 black
+fill 382,110 4x1 black
+fill 382,111 4x1 black
+fill 382,112 3x1 black
+fill 383,113 1x1 black
+fill 372,109 1x1 white
+fill 372,110 5x1 white
+fill 373,111 1x1 white
+fill 382,109 1x1 white
+fill 378,110 5x1 white
+fill 381,111 1x1 white
+fill_round 373,112 8x3 white radius=1 corners=15
+fill 375,112 5x1 black
+fill 376,113 3x1 black
+fill 377,114 1x1 black
+line 377,113 -> 377,115 width=1 black
+set_clip 391,98 76x24
+text_box 393,98 72x25 "Beasts" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 359,124 107x35
+text_box 361,129 103x25 "0" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill 0,243 480x331 white
+set_clip 2,243 478x331
+bitmap -8,243 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,243 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,268 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,268 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,293 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,293 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,318 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,318 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,343 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,343 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,368 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,368 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,393 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,393 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,418 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,418 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,443 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,443 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,468 248x24 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,517 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,517 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,542 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,542 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,567 248x8 240x8 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,567 248x8 240x8 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,243 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,243 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,268 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,268 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,293 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,293 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,318 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,318 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,343 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,343 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,368 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,368 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,393 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,393 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,418 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,418 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,443 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,443 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,468 249x24 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,468 249x24 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,517 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,517 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+set_clip 2,0 480x760
+bitmap 106,304 150x29 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,333 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,361 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,389 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,417 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,445 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,473 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,501 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,529 150x18 128x16 format=1 mode=1 color=white rotation=0
+bitmap 106,304 150x29 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,304 150x29 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,333 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,333 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,333 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,361 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,361 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,361 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,389 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,389 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,389 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,417 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,417 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,417 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,445 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,445 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,445 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,473 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,473 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,473 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,501 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,501 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,529 150x18 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,529 150x18 128x16 format=1 mode=1 color=black rotation=0
+bitmap 270,436 104x24 104x24 format=1 mode=1 color=white rotation=0
+bitmap 270,460 104x24 104x24 format=1 mode=1 color=white rotation=0
+bitmap 270,484 104x24 104x24 format=1 mode=1 color=white rotation=0
+bitmap 270,508 104x24 104x24 format=1 mode=1 color=white rotation=0
+bitmap 270,532 104x16 104x16 format=1 mode=1 color=white rotation=0
+bitmap 270,436 104x24 104x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,436 104x24 104x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,436 104x24 104x24 format=1 mode=1 color=black rotation=0
+bitmap 270,460 104x24 104x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,460 104x24 104x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,460 104x24 104x24 format=1 mode=1 color=black rotation=0
+bitmap 270,484 104x24 104x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,484 104x24 104x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,484 104x24 104x24 format=1 mode=1 color=black rotation=0
+bitmap 270,508 104x24 104x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,508 104x24 104x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,508 104x24 104x24 format=1 mode=1 color=black rotation=0
+bitmap 270,532 104x16 104x16 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,532 104x16 104x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,532 104x16 104x16 format=1 mode=1 color=black rotation=0
+set_clip 10,171 460x28
+text_box 12,172 456x25 "Ada" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+set_clip 10,203 460x32
+text_box 12,206 456x25 "Apprentice" font=small align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 10,583 108x88 black radius=12 corners=15
+fill_round 10,580 108x88 white radius=12 corners=15
+stroke 10,580 108x88 black width=2 radius=12 corners=15
+fill_round 10,580 108x88 white radius=12 corners=15
+stroke 10,580 108x88 black width=2 radius=12 corners=15
+bitmap 32,586 64x48 96x72 format=0 mode=1 color=black rotation=0
+set_clip 12,638 104x25
+text_box 14,638 100x25 "Campaign" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 127,583 108x88 black radius=12 corners=15
+fill_round 127,580 108x88 white radius=12 corners=15
+stroke 127,580 108x88 black width=2 radius=12 corners=15
+fill_round 127,580 108x88 white radius=12 corners=15
+stroke 127,580 108x88 black width=2 radius=12 corners=15
+bitmap 149,586 64x48 96x72 format=0 mode=1 color=black rotation=0
+set_clip 129,638 104x25
+text_box 131,638 100x25 "Quests" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 244,583 108x88 black radius=12 corners=15
+fill_round 244,580 108x88 white radius=12 corners=15
+stroke 244,580 108x88 black width=2 radius=12 corners=15
+fill_round 244,580 108x88 white radius=12 corners=15
+stroke 244,580 108x88 black width=2 radius=12 corners=15
+bitmap 266,586 64x48 96x72 format=0 mode=1 color=black rotation=0
+set_clip 246,638 104x25
+text_box 248,638 100x25 "Gear" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 361,583 108x88 black radius=12 corners=15
+fill_round 361,580 108x88 white radius=12 corners=15
+stroke 361,580 108x88 black width=2 radius=12 corners=15
+fill_round 361,580 108x88 white radius=12 corners=15
+stroke 361,580 108x88 black width=2 radius=12 corners=15
+bitmap 383,586 64x48 96x72 format=0 mode=1 color=black rotation=0
+set_clip 363,638 104x25
+text_box 365,638 100x25 "Shop" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 10,681 460x72 black radius=12 corners=15
+fill_round 10,678 460x72 white radius=12 corners=15
+stroke 10,678 460x72 black width=2 radius=12 corners=15
+fill_round 10,678 460x72 white radius=12 corners=15
+stroke 10,678 460x72 black width=2 radius=12 corners=15
+bitmap 20,692 44x44 64x64 format=0 mode=1 color=black rotation=0
+fill_round 76,720 118x26 black radius=13 corners=15
+stroke 76,720 118x26 black width=2 radius=13 corners=15
+set_clip 82,720 106x26
+text_box 84,720 102x25 "Campaign" font=small align=centre lines=1 flags=3
+set_clip 2,0 480x760
+set_clip 76,681 362x32
+text_box 78,684 358x25 "Begin your adventure" font=small align=left lines=1 flags=1
+set_clip 2,0 480x760
+set_clip 202,720 236x26
+text_box 204,720 232x25 "Begin" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+line 450,705 -> 456,714 width=2 black
+line 456,714 -> 450,723 width=2 black
+set_clip 0,0 480x760
+stroke 3,681 474x76 white width=2 radius=0 corners=0
+stroke 0,678 480x82 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+fill_round 400,4 68x68 black radius=10 corners=15
+stroke 400,4 68x68 white width=1 radius=10 corners=15
+bitmap 418,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+bitmap 12,95 26x26 64x64 format=0 mode=1 color=black rotation=0
+set_clip 48,93 250x40
+text_box 50,93 246x40 "Prologue" font=body align=left lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 310,96 44x44 black radius=12 corners=15
+fill_round 310,93 44x44 white radius=12 corners=15
+stroke 310,93 44x44 black width=2 radius=12 corners=15
+fill_round 310,93 44x44 white radius=12 corners=15
+stroke 310,93 44x44 black width=2 radius=12 corners=15
+bitmap 319,102 26x26 32x32 format=0 mode=1 color=black rotation=0
+fill_round 366,96 104x44 black radius=12 corners=15
+fill_round 366,93 104x44 white radius=12 corners=15
+stroke 366,93 104x44 black width=2 radius=12 corners=15
+set_clip 371,97 94x36
+text_box 373,102 90x25 "1 / 13" font=small align=centre lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 14,141 319x38
+text_box 16,147 315x25 "The beginning of the adventure" font=small align=left lines=1 flags=1
+set_clip 2,0 480x760
+line 349,160 -> 454,160 width=2 black
+fill 460,156 1x1 black
+fill 459,157 3x1 black
+fill 458,158 5x1 black
+fill 457,159 7x1 black
+fill 456,160 9x1 black
+fill 457,161 7x1 black
+fill 458,162 5x1 black
+fill 459,163 3x1 black
+fill 460,164 1x1 black
+fill_round 10,184 460x294 black radius=12 corners=15
+fill_round 10,181 460x294 white radius=12 corners=15
+stroke 10,181 460x294 black width=2 radius=12 corners=15
+fill 22,189 436x278 white
+bitmap 31,189 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,189 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,210 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,210 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,231 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,231 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,252 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,252 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,273 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,273 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,294 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,294 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,315 208x20 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,315 208x20 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,335 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,335 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,356 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,356 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,377 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,377 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,398 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,398 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,419 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,419 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,440 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,440 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,461 208x6 240x8 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,461 208x6 240x8 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,189 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,189 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,210 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,210 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,231 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,231 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,252 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,252 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,273 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,273 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,294 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,294 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,315 209x20 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,315 209x20 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,335 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,335 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,356 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,356 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,377 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,377 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,398 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,398 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,419 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,419 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,440 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,440 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,461 209x6 240x8 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,461 209x6 240x8 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,237 130x25 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,262 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,286 130x25 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,311 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,335 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,359 130x25 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,384 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,408 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,432 130x16 128x16 format=1 mode=1 color=white rotation=0
+bitmap 174,237 130x25 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,237 130x25 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,262 130x24 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,262 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,262 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,286 130x25 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,286 130x25 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,286 130x25 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,311 130x24 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,311 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,311 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,335 130x24 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,335 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,335 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,359 130x25 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,359 130x25 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,359 130x25 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,384 130x24 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,384 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,384 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,408 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,408 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,432 130x16 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,432 130x16 128x16 format=1 mode=1 color=black rotation=0
+text_box 16,493 448x40 "For" font=body align=left lines=1 flags=0
+text_box 75,493 389x40 "many" font=body align=left lines=1 flags=0
+text_box 166,493 298x40 "years" font=body align=left lines=1 flags=0
+text_box 254,493 210x40 "people" font=body align=left lines=1 flags=0
+text_box 361,493 103x40 "lived" font=body align=left lines=1 flags=0
+text_box 438,493 26x40 "in" font=body align=left lines=1 flags=0
+text_box 16,541 448x40 "peace" font=body align=left lines=1 flags=0
+text_box 110,541 354x40 "and" font=body align=left lines=1 flags=0
+text_box 175,541 289x40 "enjoyed" font=body align=left lines=1 flags=0
+text_box 296,541 168x40 "their" font=body align=left lines=1 flags=0
+text_box 373,541 91x40 "books." font=body align=left lines=1 flags=0
+text_box 16,589 448x40 "Then the King of Oblivion" font=body align=left lines=1 flags=0
+fill_round 10,699 224x54 black radius=12 corners=15
+fill_round 10,696 224x54 white radius=12 corners=15
+stroke 10,696 224x54 black width=2 radius=12 corners=15
+fill_round 10,696 224x54 white radius=12 corners=15
+stroke 10,696 224x54 black width=2 radius=12 corners=15
+set_clip 18,700 208x46
+text_box 20,703 204x40 "Previous" font=body align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 246,699 224x54 black radius=12 corners=15
+fill_round 246,696 224x54 white radius=12 corners=15
+stroke 246,696 224x54 black width=2 radius=12 corners=15
+fill_round 246,696 224x54 black radius=12 corners=15
+set_clip 254,700 208x46
+text_box 318,703 79x40 "Next" font=body align=centre lines=1 flags=3
+set_clip 2,0 480x760
+set_clip 0,0 480x760
+stroke 249,699 228x58 white width=2 radius=0 corners=0
+stroke 246,696 234x64 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+fill_round 400,4 68x68 black radius=10 corners=15
+stroke 400,4 68x68 white width=1 radius=10 corners=15
+bitmap 418,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+bitmap 12,95 26x26 64x64 format=0 mode=1 color=black rotation=0
+set_clip 48,93 250x40
+text_box 50,93 246x40 "Prologue" font=body align=left lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 310,96 44x44 black radius=12 corners=15
+fill_round 310,93 44x44 white radius=12 corners=15
+stroke 310,93 44x44 black width=2 radius=12 corners=15
+fill_round 310,93 44x44 white radius=12 corners=15
+stroke 310,93 44x44 black width=2 radius=12 corners=15
+bitmap 319,102 26x26 32x32 format=0 mode=1 color=black rotation=0
+fill_round 366,96 104x44 black radius=12 corners=15
+fill_round 366,93 104x44 white radius=12 corners=15
+stroke 366,93 104x44 black width=2 radius=12 corners=15
+set_clip 371,97 94x36
+text_box 373,102 90x25 "2 / 13" font=small align=centre lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 14,141 319x38
+text_box 16,147 315x25 "The beginning of the adventure" font=small align=left lines=1 flags=1
+set_clip 2,0 480x760
+line 349,160 -> 454,160 width=2 black
+fill 460,156 1x1 black
+fill 459,157 3x1 black
+fill 458,158 5x1 black
+fill 457,159 7x1 black
+fill 456,160 9x1 black
+fill 457,161 7x1 black
+fill 458,162 5x1 black
+fill 459,163 3x1 black
+fill 460,164 1x1 black
+fill_round 10,184 460x294 black radius=12 corners=15
+fill_round 10,181 460x294 white radius=12 corners=15
+stroke 10,181 460x294 black width=2 radius=12 corners=15
+fill 22,189 436x278 white
+bitmap 31,189 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,189 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,210 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,210 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,231 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,231 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,252 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,252 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,273 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,273 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,294 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,294 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,315 208x20 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,315 208x20 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,335 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,335 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,356 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,356 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,377 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,377 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,398 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,398 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,419 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,419 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,440 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,440 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,461 208x6 240x8 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,461 208x6 240x8 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,189 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,189 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,210 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,210 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,231 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,231 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,252 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,252 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,273 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,273 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,294 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,294 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,315 209x20 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,315 209x20 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,335 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,335 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,356 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,356 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,377 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,377 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,398 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,398 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,419 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,419 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,440 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,440 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,461 209x6 240x8 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,461 209x6 240x8 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,237 130x25 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,262 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,286 130x25 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,311 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,335 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,359 130x25 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,384 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,408 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,432 130x16 128x16 format=1 mode=1 color=white rotation=0
+bitmap 174,237 130x25 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,237 130x25 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,262 130x24 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,262 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,262 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,286 130x25 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,286 130x25 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,286 130x25 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,311 130x24 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,311 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,311 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,335 130x24 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,335 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,335 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,359 130x25 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,359 130x25 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,359 130x25 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,384 130x24 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,384 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,384 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,408 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,408 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,432 130x16 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,432 130x16 128x16 format=1 mode=1 color=black rotation=0
+text_box 16,493 448x40 "began to destroy them. He" font=body align=left lines=1 flags=0
+text_box 16,541 448x40 "wanted" font=body align=left lines=1 flags=0
+text_box 134,541 330x40 "to" font=body align=left lines=1 flags=0
+text_box 178,541 286x40 "stop" font=body align=left lines=1 flags=0
+text_box 254,541 210x40 "everyone" font=body align=left lines=1 flags=0
+text_box 397,541 67x40 "from" font=body align=left lines=1 flags=0
+text_box 16,589 448x40 "reading" font=body align=left lines=1 flags=0
+text_box 145,589 319x40 "and" font=body align=left lines=1 flags=0
+text_box 220,589 244x40 "make" font=body align=left lines=1 flags=0
+text_box 319,589 145x40 "all" font=body align=left lines=1 flags=0
+text_box 372,589 92x40 "stories" font=body align=left lines=1 flags=0
+fill_round 10,699 224x54 black radius=12 corners=15
+fill_round 10,696 224x54 white radius=12 corners=15
+stroke 10,696 224x54 black width=2 radius=12 corners=15
+fill_round 10,696 224x54 white radius=12 corners=15
+stroke 10,696 224x54 black width=2 radius=12 corners=15
+set_clip 18,700 208x46
+text_box 20,703 204x40 "Previous" font=body align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 246,699 224x54 black radius=12 corners=15
+fill_round 246,696 224x54 white radius=12 corners=15
+stroke 246,696 224x54 black width=2 radius=12 corners=15
+fill_round 246,696 224x54 black radius=12 corners=15
+set_clip 254,700 208x46
+text_box 318,703 79x40 "Next" font=body align=centre lines=1 flags=3
+set_clip 2,0 480x760
+set_clip 0,0 480x760
+stroke 249,699 228x58 white width=2 radius=0 corners=0
+stroke 246,696 234x64 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+fill_round 400,4 68x68 black radius=10 corners=15
+stroke 400,4 68x68 white width=1 radius=10 corners=15
+bitmap 418,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+bitmap 12,95 26x26 64x64 format=0 mode=1 color=black rotation=0
+set_clip 48,93 250x40
+text_box 50,93 246x40 "Prologue" font=body align=left lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 310,96 44x44 black radius=12 corners=15
+fill_round 310,93 44x44 white radius=12 corners=15
+stroke 310,93 44x44 black width=2 radius=12 corners=15
+fill_round 310,93 44x44 white radius=12 corners=15
+stroke 310,93 44x44 black width=2 radius=12 corners=15
+bitmap 319,102 26x26 32x32 format=0 mode=1 color=black rotation=0
+fill_round 366,96 104x44 black radius=12 corners=15
+fill_round 366,93 104x44 white radius=12 corners=15
+stroke 366,93 104x44 black width=2 radius=12 corners=15
+set_clip 371,97 94x36
+text_box 373,102 90x25 "3 / 13" font=small align=centre lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 14,141 319x38
+text_box 16,147 315x25 "The beginning of the adventure" font=small align=left lines=1 flags=1
+set_clip 2,0 480x760
+line 349,160 -> 454,160 width=2 black
+fill 460,156 1x1 black
+fill 459,157 3x1 black
+fill 458,158 5x1 black
+fill 457,159 7x1 black
+fill 456,160 9x1 black
+fill 457,161 7x1 black
+fill 458,162 5x1 black
+fill 459,163 3x1 black
+fill 460,164 1x1 black
+fill_round 10,184 460x294 black radius=12 corners=15
+fill_round 10,181 460x294 white radius=12 corners=15
+stroke 10,181 460x294 black width=2 radius=12 corners=15
+fill 22,189 436x278 white
+bitmap 31,189 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,189 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,210 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,210 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,231 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,231 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,252 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,252 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,273 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,273 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,294 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,294 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,315 208x20 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,315 208x20 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,335 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,335 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,356 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,356 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,377 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,377 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,398 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,398 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,419 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,419 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,440 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,440 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,461 208x6 240x8 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,461 208x6 240x8 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,189 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,189 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,210 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,210 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,231 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,231 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,252 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,252 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,273 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,273 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,294 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,294 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,315 209x20 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,315 209x20 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,335 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,335 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,356 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,356 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,377 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,377 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,398 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,398 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,419 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,419 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,440 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,440 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,461 209x6 240x8 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,461 209x6 240x8 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,237 130x25 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,262 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,286 130x25 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,311 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,335 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,359 130x25 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,384 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,408 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,432 130x16 128x16 format=1 mode=1 color=white rotation=0
+bitmap 174,237 130x25 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,237 130x25 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,262 130x24 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,262 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,262 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,286 130x25 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,286 130x25 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,286 130x25 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,311 130x24 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,311 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,311 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,335 130x24 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,335 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,335 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,359 130x25 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,359 130x25 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,359 130x25 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,384 130x24 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,384 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,384 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,408 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,408 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,432 130x16 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,432 130x16 128x16 format=1 mode=1 color=black rotation=0
+text_box 16,493 448x40 "disappear forever." font=body align=left lines=1 flags=0
+fill_round 10,699 224x54 black radius=12 corners=15
+fill_round 10,696 224x54 white radius=12 corners=15
+stroke 10,696 224x54 black width=2 radius=12 corners=15
+fill_round 10,696 224x54 white radius=12 corners=15
+stroke 10,696 224x54 black width=2 radius=12 corners=15
+set_clip 18,700 208x46
+text_box 20,703 204x40 "Previous" font=body align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 246,699 224x54 black radius=12 corners=15
+fill_round 246,696 224x54 white radius=12 corners=15
+stroke 246,696 224x54 black width=2 radius=12 corners=15
+fill_round 246,696 224x54 black radius=12 corners=15
+set_clip 254,700 208x46
+text_box 318,703 79x40 "Next" font=body align=centre lines=1 flags=3
+set_clip 2,0 480x760
+set_clip 0,0 480x760
+stroke 249,699 228x58 white width=2 radius=0 corners=0
+stroke 246,696 234x64 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+fill_round 400,4 68x68 black radius=10 corners=15
+stroke 400,4 68x68 white width=1 radius=10 corners=15
+bitmap 418,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+bitmap 12,95 26x26 64x64 format=0 mode=1 color=black rotation=0
+set_clip 48,93 250x40
+text_box 50,93 246x40 "Prologue" font=body align=left lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 310,96 44x44 black radius=12 corners=15
+fill_round 310,93 44x44 white radius=12 corners=15
+stroke 310,93 44x44 black width=2 radius=12 corners=15
+fill_round 310,93 44x44 white radius=12 corners=15
+stroke 310,93 44x44 black width=2 radius=12 corners=15
+bitmap 319,102 26x26 32x32 format=0 mode=1 color=black rotation=0
+fill_round 366,96 104x44 black radius=12 corners=15
+fill_round 366,93 104x44 white radius=12 corners=15
+stroke 366,93 104x44 black width=2 radius=12 corners=15
+set_clip 371,97 94x36
+text_box 373,102 90x25 "4 / 13" font=small align=centre lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 14,141 299x38
+text_box 16,147 295x25 "The king's monsters" font=small align=left lines=1 flags=1
+set_clip 2,0 480x760
+line 329,160 -> 454,160 width=2 black
+fill 460,156 1x1 black
+fill 459,157 3x1 black
+fill 458,158 5x1 black
+fill 457,159 7x1 black
+fill 456,160 9x1 black
+fill 457,161 7x1 black
+fill 458,162 5x1 black
+fill 459,163 3x1 black
+fill 460,164 1x1 black
+fill_round 10,184 460x294 black radius=12 corners=15
+fill_round 10,181 460x294 white radius=12 corners=15
+stroke 10,181 460x294 black width=2 radius=12 corners=15
+bitmap 31,189 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,189 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,189 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,210 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,210 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,210 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,231 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,231 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,231 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,252 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,252 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,252 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,273 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,273 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,273 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,294 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,294 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,294 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,315 208x20 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,315 208x20 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,315 208x20 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,335 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,335 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,335 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,356 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,356 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,356 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,377 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,377 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,377 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,398 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,398 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,398 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,419 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,419 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,419 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,440 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,440 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,440 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,461 208x6 240x8 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,461 208x6 240x8 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,461 208x6 240x8 format=1 mode=1 color=black rotation=0
+bitmap 239,189 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,189 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,189 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,210 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,210 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,210 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,231 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,231 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,231 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,252 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,252 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,252 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,273 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,273 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,273 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,294 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,294 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,294 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,315 209x20 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,315 209x20 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,315 209x20 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,335 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,335 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,335 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,356 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,356 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,356 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,377 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,377 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,377 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,398 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,398 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,398 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,419 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,419 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,419 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,440 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,440 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,440 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,461 209x6 240x8 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,461 209x6 240x8 format=1 mode=1 color=dark-grey rotation=0
+text_box 16,493 448x40 "The" font=body align=left lines=1 flags=0
+text_box 86,493 378x40 "King" font=body align=left lines=1 flags=0
+text_box 167,493 297x40 "of" font=body align=left lines=1 flags=0
+text_box 214,493 250x40 "Oblivion" font=body align=left lines=1 flags=0
+text_box 347,493 117x40 "sent" font=body align=left lines=1 flags=0
+text_box 424,493 40x40 "his" font=body align=left lines=1 flags=0
+text_box 16,541 448x40 "monsters" font=body align=left lines=1 flags=0
+text_box 170,541 294x40 "all" font=body align=left lines=1 flags=0
+text_box 225,541 239x40 "over" font=body align=left lines=1 flags=0
+text_box 310,541 154x40 "the" font=body align=left lines=1 flags=0
+text_box 378,541 86x40 "world." font=body align=left lines=1 flags=0
+text_box 16,589 448x40 "They" font=body align=left lines=1 flags=0
+text_box 92,589 372x40 "destroyed" font=body align=left lines=1 flags=0
+text_box 240,589 224x40 "every" font=body align=left lines=1 flags=0
+text_box 325,589 139x40 "book" font=body align=left lines=1 flags=0
+text_box 404,589 60x40 "they" font=body align=left lines=1 flags=0
+fill_round 10,699 224x54 black radius=12 corners=15
+fill_round 10,696 224x54 white radius=12 corners=15
+stroke 10,696 224x54 black width=2 radius=12 corners=15
+fill_round 10,696 224x54 white radius=12 corners=15
+stroke 10,696 224x54 black width=2 radius=12 corners=15
+set_clip 18,700 208x46
+text_box 20,703 204x40 "Previous" font=body align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 246,699 224x54 black radius=12 corners=15
+fill_round 246,696 224x54 white radius=12 corners=15
+stroke 246,696 224x54 black width=2 radius=12 corners=15
+fill_round 246,696 224x54 black radius=12 corners=15
+set_clip 254,700 208x46
+text_box 318,703 79x40 "Next" font=body align=centre lines=1 flags=3
+set_clip 2,0 480x760
+set_clip 0,0 480x760
+stroke 249,699 228x58 white width=2 radius=0 corners=0
+stroke 246,696 234x64 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+fill_round 400,4 68x68 black radius=10 corners=15
+stroke 400,4 68x68 white width=1 radius=10 corners=15
+bitmap 418,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+bitmap 12,95 26x26 64x64 format=0 mode=1 color=black rotation=0
+set_clip 48,93 250x40
+text_box 50,93 246x40 "Prologue" font=body align=left lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 310,96 44x44 black radius=12 corners=15
+fill_round 310,93 44x44 white radius=12 corners=15
+stroke 310,93 44x44 black width=2 radius=12 corners=15
+fill_round 310,93 44x44 white radius=12 corners=15
+stroke 310,93 44x44 black width=2 radius=12 corners=15
+bitmap 319,102 26x26 32x32 format=0 mode=1 color=black rotation=0
+fill_round 366,96 104x44 black radius=12 corners=15
+fill_round 366,93 104x44 white radius=12 corners=15
+stroke 366,93 104x44 black width=2 radius=12 corners=15
+set_clip 371,97 94x36
+text_box 373,102 90x25 "4 / 13" font=small align=centre lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 14,141 299x38
+text_box 16,147 295x25 "The king's monsters" font=small align=left lines=1 flags=1
+set_clip 2,0 480x760
+line 329,160 -> 454,160 width=2 black
+fill 460,156 1x1 black
+fill 459,157 3x1 black
+fill 458,158 5x1 black
+fill 457,159 7x1 black
+fill 456,160 9x1 black
+fill 457,161 7x1 black
+fill 458,162 5x1 black
+fill 459,163 3x1 black
+fill 460,164 1x1 black
+fill_round 10,184 460x294 black radius=12 corners=15
+fill_round 10,181 460x294 white radius=12 corners=15
+stroke 10,181 460x294 black width=2 radius=12 corners=15
+bitmap 31,189 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,189 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,189 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,210 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,210 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,210 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,231 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,231 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,231 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,252 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,252 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,252 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,273 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,273 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,273 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,294 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,294 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,294 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,315 208x20 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,315 208x20 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,315 208x20 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,335 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,335 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,335 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,356 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,356 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,356 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,377 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,377 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,377 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,398 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,398 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,398 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,419 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,419 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,419 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,440 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,440 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,440 208x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 31,461 208x6 240x8 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,461 208x6 240x8 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,461 208x6 240x8 format=1 mode=1 color=black rotation=0
+bitmap 239,189 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,189 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,189 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,210 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,210 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,210 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,231 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,231 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,231 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,252 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,252 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,252 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,273 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,273 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,273 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,294 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,294 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,294 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,315 209x20 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,315 209x20 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,315 209x20 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,335 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,335 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,335 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,356 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,356 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,356 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,377 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,377 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,377 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,398 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,398 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,398 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,419 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,419 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,419 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,440 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,440 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,440 209x21 240x24 format=1 mode=1 color=black rotation=0
+bitmap 239,461 209x6 240x8 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,461 209x6 240x8 format=1 mode=1 color=dark-grey rotation=0
+text_box 16,493 448x40 "The" font=body align=left lines=1 flags=0
+text_box 86,493 378x40 "King" font=body align=left lines=1 flags=0
+text_box 167,493 297x40 "of" font=body align=left lines=1 flags=0
+text_box 214,493 250x40 "Oblivion" font=body align=left lines=1 flags=0
+text_box 347,493 117x40 "sent" font=body align=left lines=1 flags=0
+text_box 424,493 40x40 "his" font=body align=left lines=1 flags=0
+text_box 16,541 448x40 "monsters" font=body align=left lines=1 flags=0
+text_box 170,541 294x40 "all" font=body align=left lines=1 flags=0
+text_box 225,541 239x40 "over" font=body align=left lines=1 flags=0
+text_box 310,541 154x40 "the" font=body align=left lines=1 flags=0
+text_box 378,541 86x40 "world." font=body align=left lines=1 flags=0
+text_box 16,589 448x40 "They" font=body align=left lines=1 flags=0
+text_box 92,589 372x40 "destroyed" font=body align=left lines=1 flags=0
+text_box 240,589 224x40 "every" font=body align=left lines=1 flags=0
+text_box 325,589 139x40 "book" font=body align=left lines=1 flags=0
+text_box 404,589 60x40 "they" font=body align=left lines=1 flags=0
+fill_round 10,699 224x54 black radius=12 corners=15
+fill_round 10,696 224x54 white radius=12 corners=15
+stroke 10,696 224x54 black width=2 radius=12 corners=15
+fill_round 10,696 224x54 white radius=12 corners=15
+stroke 10,696 224x54 black width=2 radius=12 corners=15
+set_clip 18,700 208x46
+text_box 20,703 204x40 "Previous" font=body align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 246,699 224x54 black radius=12 corners=15
+fill_round 246,696 224x54 white radius=12 corners=15
+stroke 246,696 224x54 black width=2 radius=12 corners=15
+fill_round 246,696 224x54 black radius=12 corners=15
+set_clip 254,700 208x46
+text_box 318,703 79x40 "Next" font=body align=centre lines=1 flags=3
+set_clip 2,0 480x760
+set_clip 0,0 480x760
+stroke 403,3 62x66 white width=2 radius=0 corners=0
+stroke 400,0 68x72 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+fill_round 400,4 68x68 black radius=10 corners=15
+stroke 400,4 68x68 white width=1 radius=10 corners=15
+bitmap 418,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+set_clip 14,93 126x38
+text_box 16,99 122x25 "Settings" font=small align=left lines=1 flags=1
+set_clip 2,0 480x760
+line 156,112 -> 454,112 width=2 black
+fill 460,108 1x1 black
+fill 459,109 3x1 black
+fill 458,110 5x1 black
+fill 457,111 7x1 black
+fill 456,112 9x1 black
+fill 457,113 7x1 black
+fill 458,114 5x1 black
+fill 459,115 3x1 black
+fill 460,116 1x1 black
+fill_round 10,152 460x80 black radius=12 corners=15
+fill_round 10,149 460x80 white radius=12 corners=15
+stroke 10,149 460x80 black width=2 radius=12 corners=15
+fill_round 10,149 460x80 white radius=12 corners=15
+stroke 10,149 460x80 black width=2 radius=12 corners=15
+stroke 22,161 56x56 black width=2 radius=14 corners=15
+bitmap 30,169 40x40 32x32 format=0 mode=1 color=black rotation=0
+line 96,163 -> 96,215 width=2 black
+set_clip 110,157 326x64
+text_box 112,169 322x40 "Profile" font=body align=left lines=1 flags=1
+set_clip 2,0 480x760
+line 449,180 -> 455,189 width=2 black
+line 455,189 -> 449,198 width=2 black
+fill_round 10,244 460x80 black radius=12 corners=15
+fill_round 10,241 460x80 white radius=12 corners=15
+stroke 10,241 460x80 black width=2 radius=12 corners=15
+fill_round 10,241 460x80 white radius=12 corners=15
+stroke 10,241 460x80 black width=2 radius=12 corners=15
+stroke 22,253 56x56 black width=2 radius=14 corners=15
+bitmap 30,261 40x40 32x32 format=0 mode=1 color=black rotation=0
+line 96,255 -> 96,307 width=2 black
+set_clip 110,249 326x64
+text_box 112,261 322x40 "Reading data" font=body align=left lines=1 flags=1
+set_clip 2,0 480x760
+line 449,272 -> 455,281 width=2 black
+line 455,281 -> 449,290 width=2 black
+fill_round 10,336 460x80 black radius=12 corners=15
+fill_round 10,333 460x80 white radius=12 corners=15
+stroke 10,333 460x80 black width=2 radius=12 corners=15
+fill_round 10,333 460x80 white radius=12 corners=15
+stroke 10,333 460x80 black width=2 radius=12 corners=15
+stroke 22,345 56x56 black width=2 radius=14 corners=15
+bitmap 30,353 40x40 64x64 format=0 mode=1 color=black rotation=0
+line 96,347 -> 96,399 width=2 black
+set_clip 110,341 326x64
+text_box 112,353 322x40 "Bonuses" font=body align=left lines=1 flags=1
+set_clip 2,0 480x760
+line 449,364 -> 455,373 width=2 black
+line 455,373 -> 449,382 width=2 black
+fill_round 10,703 460x50 black radius=12 corners=15
+fill_round 10,700 460x50 white radius=12 corners=15
+stroke 10,700 460x50 black width=2 radius=12 corners=15
+fill_round 10,700 460x50 white radius=12 corners=15
+stroke 10,700 460x50 black width=2 radius=12 corners=15
+set_clip 18,704 444x42
+text_box 20,705 440x40 "Start a new game" font=body align=centre lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 0,0 480x760
+stroke 403,3 62x66 white width=2 radius=0 corners=0
+stroke 400,0 68x72 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+fill_round 400,4 68x68 black radius=10 corners=15
+stroke 400,4 68x68 white width=1 radius=10 corners=15
+bitmap 418,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+fill_round 10,96 460x72 black radius=12 corners=15
+fill_round 10,93 460x72 white radius=12 corners=15
+stroke 10,93 460x72 black width=2 radius=12 corners=15
+bitmap 30,100 19x19 32x32 format=0 mode=1 color=black rotation=0
+set_clip 53,98 69x24
+text_box 55,98 65x25 "Level" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 14,124 107x35
+text_box 16,129 103x25 "1" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill 125,103 1x52 black
+stroke 145,101 17x17 black width=2 radius=8 corners=15
+line 153,104 -> 155,107 width=1 black
+line 155,107 -> 158,109 width=1 black
+line 158,109 -> 155,111 width=1 black
+line 155,111 -> 153,114 width=1 black
+line 153,114 -> 151,111 width=1 black
+line 151,111 -> 148,109 width=1 black
+line 148,109 -> 151,107 width=1 black
+line 151,107 -> 153,104 width=1 black
+set_clip 167,98 70x24
+text_box 169,98 66x25 "Coins" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 129,124 107x35
+text_box 131,129 103x25 "0" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill 240,103 1x52 black
+bitmap 254,100 19x19 32x32 format=0 mode=1 color=black rotation=0
+set_clip 277,98 75x24
+text_box 279,98 71x25 "Streak" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 244,124 107x35
+text_box 246,129 103x25 "0" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill 355,103 1x52 black
+fill 371,100 1x1 black
+fill 371,101 2x1 black
+fill 371,102 3x1 black
+fill 371,103 4x1 black
+fill 371,104 5x1 black
+fill 370,105 7x1 black
+fill 370,106 8x1 black
+fill 370,107 6x1 black
+fill 370,108 3x1 black
+fill 369,109 1x1 black
+fill 383,100 1x1 black
+fill 382,101 2x1 black
+fill 381,102 3x1 black
+fill 380,103 4x1 black
+fill 379,104 5x1 black
+fill 378,105 7x1 black
+fill 377,106 8x1 black
+fill 379,107 6x1 black
+fill 382,108 3x1 black
+fill 385,109 1x1 black
+fill 372,103 1x1 white
+fill 372,104 1x1 white
+fill 372,105 2x1 white
+fill 372,106 3x1 white
+fill 371,107 1x1 white
+fill 382,103 1x1 white
+fill 382,104 1x1 white
+fill 381,105 2x1 white
+fill 380,106 3x1 white
+fill 383,107 1x1 white
+fill_round 370,105 13x10 black radius=4 corners=15
+fill 370,111 15x1 black
+fill 371,112 13x1 black
+fill 372,113 11x1 black
+fill 373,114 9x1 black
+fill 374,115 7x1 black
+fill 375,116 5x1 black
+fill 376,117 3x1 black
+fill 377,118 1x1 black
+fill 369,110 4x1 black
+fill 369,111 4x1 black
+fill 370,112 3x1 black
+fill 371,113 1x1 black
+fill 382,110 4x1 black
+fill 382,111 4x1 black
+fill 382,112 3x1 black
+fill 383,113 1x1 black
+fill 372,109 1x1 white
+fill 372,110 5x1 white
+fill 373,111 1x1 white
+fill 382,109 1x1 white
+fill 378,110 5x1 white
+fill 381,111 1x1 white
+fill_round 373,112 8x3 white radius=1 corners=15
+fill 375,112 5x1 black
+fill 376,113 3x1 black
+fill 377,114 1x1 black
+line 377,113 -> 377,115 width=1 black
+set_clip 391,98 76x24
+text_box 393,98 72x25 "Beasts" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 359,124 107x35
+text_box 361,129 103x25 "0" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill 0,243 480x331 white
+set_clip 2,243 478x331
+bitmap -8,243 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,243 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,268 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,268 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,293 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,293 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,318 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,318 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,343 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,343 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,368 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,368 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,393 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,393 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,418 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,418 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,443 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,443 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,468 248x24 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,517 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,517 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,542 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,542 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,567 248x8 240x8 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,567 248x8 240x8 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,243 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,243 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,268 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,268 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,293 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,293 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,318 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,318 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,343 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,343 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,368 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,368 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,393 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,393 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,418 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,418 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,443 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,443 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,468 249x24 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,468 249x24 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,517 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,517 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+set_clip 2,0 480x760
+bitmap 106,304 150x29 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,333 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,361 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,389 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,417 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,445 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,473 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,501 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,529 150x18 128x16 format=1 mode=1 color=white rotation=0
+bitmap 106,304 150x29 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,304 150x29 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,333 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,333 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,333 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,361 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,361 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,361 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,389 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,389 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,389 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,417 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,417 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,417 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,445 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,445 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,445 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,473 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,473 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,473 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,501 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,501 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,529 150x18 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,529 150x18 128x16 format=1 mode=1 color=black rotation=0
+bitmap 270,436 104x24 104x24 format=1 mode=1 color=white rotation=0
+bitmap 270,460 104x24 104x24 format=1 mode=1 color=white rotation=0
+bitmap 270,484 104x24 104x24 format=1 mode=1 color=white rotation=0
+bitmap 270,508 104x24 104x24 format=1 mode=1 color=white rotation=0
+bitmap 270,532 104x16 104x16 format=1 mode=1 color=white rotation=0
+bitmap 270,436 104x24 104x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,436 104x24 104x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,436 104x24 104x24 format=1 mode=1 color=black rotation=0
+bitmap 270,460 104x24 104x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,460 104x24 104x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,460 104x24 104x24 format=1 mode=1 color=black rotation=0
+bitmap 270,484 104x24 104x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,484 104x24 104x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,484 104x24 104x24 format=1 mode=1 color=black rotation=0
+bitmap 270,508 104x24 104x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,508 104x24 104x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,508 104x24 104x24 format=1 mode=1 color=black rotation=0
+bitmap 270,532 104x16 104x16 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,532 104x16 104x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,532 104x16 104x16 format=1 mode=1 color=black rotation=0
+set_clip 10,171 460x28
+text_box 12,172 456x25 "Ada" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+set_clip 10,203 460x32
+text_box 12,206 456x25 "Apprentice" font=small align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 10,583 108x88 black radius=12 corners=15
+fill_round 10,580 108x88 white radius=12 corners=15
+stroke 10,580 108x88 black width=2 radius=12 corners=15
+fill_round 10,580 108x88 white radius=12 corners=15
+stroke 10,580 108x88 black width=2 radius=12 corners=15
+bitmap 32,586 64x48 96x72 format=0 mode=1 color=black rotation=0
+set_clip 12,638 104x25
+text_box 14,638 100x25 "Campaign" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 127,583 108x88 black radius=12 corners=15
+fill_round 127,580 108x88 white radius=12 corners=15
+stroke 127,580 108x88 black width=2 radius=12 corners=15
+fill_round 127,580 108x88 white radius=12 corners=15
+stroke 127,580 108x88 black width=2 radius=12 corners=15
+bitmap 149,586 64x48 96x72 format=0 mode=1 color=black rotation=0
+set_clip 129,638 104x25
+text_box 131,638 100x25 "Quests" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 244,583 108x88 black radius=12 corners=15
+fill_round 244,580 108x88 white radius=12 corners=15
+stroke 244,580 108x88 black width=2 radius=12 corners=15
+fill_round 244,580 108x88 white radius=12 corners=15
+stroke 244,580 108x88 black width=2 radius=12 corners=15
+bitmap 266,586 64x48 96x72 format=0 mode=1 color=black rotation=0
+set_clip 246,638 104x25
+text_box 248,638 100x25 "Gear" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 361,583 108x88 black radius=12 corners=15
+fill_round 361,580 108x88 white radius=12 corners=15
+stroke 361,580 108x88 black width=2 radius=12 corners=15
+fill_round 361,580 108x88 white radius=12 corners=15
+stroke 361,580 108x88 black width=2 radius=12 corners=15
+bitmap 383,586 64x48 96x72 format=0 mode=1 color=black rotation=0
+set_clip 363,638 104x25
+text_box 365,638 100x25 "Shop" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 10,681 460x72 black radius=12 corners=15
+fill_round 10,678 460x72 white radius=12 corners=15
+stroke 10,678 460x72 black width=2 radius=12 corners=15
+fill_round 10,678 460x72 white radius=12 corners=15
+stroke 10,678 460x72 black width=2 radius=12 corners=15
+bitmap 20,692 44x44 64x64 format=0 mode=1 color=black rotation=0
+fill_round 76,720 118x26 black radius=13 corners=15
+stroke 76,720 118x26 black width=2 radius=13 corners=15
+set_clip 82,720 106x26
+text_box 84,720 102x25 "Campaign" font=small align=centre lines=1 flags=3
+set_clip 2,0 480x760
+set_clip 76,681 362x32
+text_box 78,684 358x25 "Begin your adventure" font=small align=left lines=1 flags=1
+set_clip 2,0 480x760
+set_clip 202,720 236x26
+text_box 204,720 232x25 "Begin" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+line 450,705 -> 456,714 width=2 black
+line 456,714 -> 450,723 width=2 black
+set_clip 0,0 480x760
+stroke 403,3 62x66 white width=2 radius=0 corners=0
+stroke 400,0 68x72 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+fill_round 400,4 68x68 black radius=10 corners=15
+stroke 400,4 68x68 white width=1 radius=10 corners=15
+bitmap 418,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+fill_round 10,96 460x72 black radius=12 corners=15
+fill_round 10,93 460x72 white radius=12 corners=15
+stroke 10,93 460x72 black width=2 radius=12 corners=15
+bitmap 30,100 19x19 32x32 format=0 mode=1 color=black rotation=0
+set_clip 53,98 69x24
+text_box 55,98 65x25 "Level" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 14,124 107x35
+text_box 16,129 103x25 "1" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill 125,103 1x52 black
+stroke 145,101 17x17 black width=2 radius=8 corners=15
+line 153,104 -> 155,107 width=1 black
+line 155,107 -> 158,109 width=1 black
+line 158,109 -> 155,111 width=1 black
+line 155,111 -> 153,114 width=1 black
+line 153,114 -> 151,111 width=1 black
+line 151,111 -> 148,109 width=1 black
+line 148,109 -> 151,107 width=1 black
+line 151,107 -> 153,104 width=1 black
+set_clip 167,98 70x24
+text_box 169,98 66x25 "Coins" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 129,124 107x35
+text_box 131,129 103x25 "0" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill 240,103 1x52 black
+bitmap 254,100 19x19 32x32 format=0 mode=1 color=black rotation=0
+set_clip 277,98 75x24
+text_box 279,98 71x25 "Streak" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 244,124 107x35
+text_box 246,129 103x25 "0" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill 355,103 1x52 black
+fill 371,100 1x1 black
+fill 371,101 2x1 black
+fill 371,102 3x1 black
+fill 371,103 4x1 black
+fill 371,104 5x1 black
+fill 370,105 7x1 black
+fill 370,106 8x1 black
+fill 370,107 6x1 black
+fill 370,108 3x1 black
+fill 369,109 1x1 black
+fill 383,100 1x1 black
+fill 382,101 2x1 black
+fill 381,102 3x1 black
+fill 380,103 4x1 black
+fill 379,104 5x1 black
+fill 378,105 7x1 black
+fill 377,106 8x1 black
+fill 379,107 6x1 black
+fill 382,108 3x1 black
+fill 385,109 1x1 black
+fill 372,103 1x1 white
+fill 372,104 1x1 white
+fill 372,105 2x1 white
+fill 372,106 3x1 white
+fill 371,107 1x1 white
+fill 382,103 1x1 white
+fill 382,104 1x1 white
+fill 381,105 2x1 white
+fill 380,106 3x1 white
+fill 383,107 1x1 white
+fill_round 370,105 13x10 black radius=4 corners=15
+fill 370,111 15x1 black
+fill 371,112 13x1 black
+fill 372,113 11x1 black
+fill 373,114 9x1 black
+fill 374,115 7x1 black
+fill 375,116 5x1 black
+fill 376,117 3x1 black
+fill 377,118 1x1 black
+fill 369,110 4x1 black
+fill 369,111 4x1 black
+fill 370,112 3x1 black
+fill 371,113 1x1 black
+fill 382,110 4x1 black
+fill 382,111 4x1 black
+fill 382,112 3x1 black
+fill 383,113 1x1 black
+fill 372,109 1x1 white
+fill 372,110 5x1 white
+fill 373,111 1x1 white
+fill 382,109 1x1 white
+fill 378,110 5x1 white
+fill 381,111 1x1 white
+fill_round 373,112 8x3 white radius=1 corners=15
+fill 375,112 5x1 black
+fill 376,113 3x1 black
+fill 377,114 1x1 black
+line 377,113 -> 377,115 width=1 black
+set_clip 391,98 76x24
+text_box 393,98 72x25 "Beasts" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 359,124 107x35
+text_box 361,129 103x25 "0" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill 0,243 480x331 white
+set_clip 2,243 478x331
+bitmap -8,243 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,243 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,268 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,268 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,293 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,293 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,318 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,318 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,343 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,343 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,368 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,368 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,393 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,393 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,418 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,418 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,443 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,443 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,468 248x24 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,517 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,517 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,542 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,542 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,567 248x8 240x8 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,567 248x8 240x8 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,243 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,243 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,268 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,268 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,293 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,293 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,318 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,318 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,343 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,343 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,368 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,368 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,393 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,393 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,418 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,418 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,443 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,443 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,468 249x24 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,468 249x24 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,517 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,517 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+set_clip 2,0 480x760
+bitmap 106,304 150x29 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,333 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,361 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,389 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,417 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,445 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,473 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,501 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,529 150x18 128x16 format=1 mode=1 color=white rotation=0
+bitmap 106,304 150x29 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,304 150x29 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,333 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,333 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,333 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,361 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,361 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,361 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,389 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,389 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,389 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,417 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,417 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,417 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,445 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,445 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,445 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,473 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,473 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,473 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,501 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,501 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,529 150x18 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,529 150x18 128x16 format=1 mode=1 color=black rotation=0
+bitmap 270,436 104x24 104x24 format=1 mode=1 color=white rotation=0
+bitmap 270,460 104x24 104x24 format=1 mode=1 color=white rotation=0
+bitmap 270,484 104x24 104x24 format=1 mode=1 color=white rotation=0
+bitmap 270,508 104x24 104x24 format=1 mode=1 color=white rotation=0
+bitmap 270,532 104x16 104x16 format=1 mode=1 color=white rotation=0
+bitmap 270,436 104x24 104x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,436 104x24 104x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,436 104x24 104x24 format=1 mode=1 color=black rotation=0
+bitmap 270,460 104x24 104x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,460 104x24 104x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,460 104x24 104x24 format=1 mode=1 color=black rotation=0
+bitmap 270,484 104x24 104x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,484 104x24 104x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,484 104x24 104x24 format=1 mode=1 color=black rotation=0
+bitmap 270,508 104x24 104x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,508 104x24 104x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,508 104x24 104x24 format=1 mode=1 color=black rotation=0
+bitmap 270,532 104x16 104x16 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,532 104x16 104x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,532 104x16 104x16 format=1 mode=1 color=black rotation=0
+set_clip 10,171 460x28
+text_box 12,172 456x25 "Ada" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+set_clip 10,203 460x32
+text_box 12,206 456x25 "Apprentice" font=small align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 10,583 108x88 black radius=12 corners=15
+fill_round 10,580 108x88 white radius=12 corners=15
+stroke 10,580 108x88 black width=2 radius=12 corners=15
+fill_round 10,580 108x88 white radius=12 corners=15
+stroke 10,580 108x88 black width=2 radius=12 corners=15
+bitmap 32,586 64x48 96x72 format=0 mode=1 color=black rotation=0
+set_clip 12,638 104x25
+text_box 14,638 100x25 "Campaign" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 127,583 108x88 black radius=12 corners=15
+fill_round 127,580 108x88 white radius=12 corners=15
+stroke 127,580 108x88 black width=2 radius=12 corners=15
+fill_round 127,580 108x88 white radius=12 corners=15
+stroke 127,580 108x88 black width=2 radius=12 corners=15
+bitmap 149,586 64x48 96x72 format=0 mode=1 color=black rotation=0
+set_clip 129,638 104x25
+text_box 131,638 100x25 "Quests" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 244,583 108x88 black radius=12 corners=15
+fill_round 244,580 108x88 white radius=12 corners=15
+stroke 244,580 108x88 black width=2 radius=12 corners=15
+fill_round 244,580 108x88 white radius=12 corners=15
+stroke 244,580 108x88 black width=2 radius=12 corners=15
+bitmap 266,586 64x48 96x72 format=0 mode=1 color=black rotation=0
+set_clip 246,638 104x25
+text_box 248,638 100x25 "Gear" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 361,583 108x88 black radius=12 corners=15
+fill_round 361,580 108x88 white radius=12 corners=15
+stroke 361,580 108x88 black width=2 radius=12 corners=15
+fill_round 361,580 108x88 white radius=12 corners=15
+stroke 361,580 108x88 black width=2 radius=12 corners=15
+bitmap 383,586 64x48 96x72 format=0 mode=1 color=black rotation=0
+set_clip 363,638 104x25
+text_box 365,638 100x25 "Shop" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 10,681 460x72 black radius=12 corners=15
+fill_round 10,678 460x72 white radius=12 corners=15
+stroke 10,678 460x72 black width=2 radius=12 corners=15
+fill_round 10,678 460x72 white radius=12 corners=15
+stroke 10,678 460x72 black width=2 radius=12 corners=15
+bitmap 20,692 44x44 64x64 format=0 mode=1 color=black rotation=0
+fill_round 76,720 118x26 black radius=13 corners=15
+stroke 76,720 118x26 black width=2 radius=13 corners=15
+set_clip 82,720 106x26
+text_box 84,720 102x25 "Campaign" font=small align=centre lines=1 flags=3
+set_clip 2,0 480x760
+set_clip 76,681 362x32
+text_box 78,684 358x25 "Begin your adventure" font=small align=left lines=1 flags=1
+set_clip 2,0 480x760
+set_clip 202,720 236x26
+text_box 204,720 232x25 "Begin" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+line 450,705 -> 456,714 width=2 black
+line 456,714 -> 450,723 width=2 black
+set_clip 0,0 480x760
+stroke 13,96 109x66 white width=2 radius=0 corners=0
+stroke 10,93 115x72 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+fill_round 400,4 68x68 black radius=10 corners=15
+stroke 400,4 68x68 white width=1 radius=10 corners=15
+bitmap 418,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+fill_round 10,96 460x72 black radius=12 corners=15
+fill_round 10,93 460x72 white radius=12 corners=15
+stroke 10,93 460x72 black width=2 radius=12 corners=15
+bitmap 30,100 19x19 32x32 format=0 mode=1 color=black rotation=0
+set_clip 53,98 69x24
+text_box 55,98 65x25 "Level" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 14,124 107x35
+text_box 16,129 103x25 "1" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill 125,103 1x52 black
+stroke 145,101 17x17 black width=2 radius=8 corners=15
+line 153,104 -> 155,107 width=1 black
+line 155,107 -> 158,109 width=1 black
+line 158,109 -> 155,111 width=1 black
+line 155,111 -> 153,114 width=1 black
+line 153,114 -> 151,111 width=1 black
+line 151,111 -> 148,109 width=1 black
+line 148,109 -> 151,107 width=1 black
+line 151,107 -> 153,104 width=1 black
+set_clip 167,98 70x24
+text_box 169,98 66x25 "Coins" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 129,124 107x35
+text_box 131,129 103x25 "0" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill 240,103 1x52 black
+bitmap 254,100 19x19 32x32 format=0 mode=1 color=black rotation=0
+set_clip 277,98 75x24
+text_box 279,98 71x25 "Streak" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 244,124 107x35
+text_box 246,129 103x25 "0" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill 355,103 1x52 black
+fill 371,100 1x1 black
+fill 371,101 2x1 black
+fill 371,102 3x1 black
+fill 371,103 4x1 black
+fill 371,104 5x1 black
+fill 370,105 7x1 black
+fill 370,106 8x1 black
+fill 370,107 6x1 black
+fill 370,108 3x1 black
+fill 369,109 1x1 black
+fill 383,100 1x1 black
+fill 382,101 2x1 black
+fill 381,102 3x1 black
+fill 380,103 4x1 black
+fill 379,104 5x1 black
+fill 378,105 7x1 black
+fill 377,106 8x1 black
+fill 379,107 6x1 black
+fill 382,108 3x1 black
+fill 385,109 1x1 black
+fill 372,103 1x1 white
+fill 372,104 1x1 white
+fill 372,105 2x1 white
+fill 372,106 3x1 white
+fill 371,107 1x1 white
+fill 382,103 1x1 white
+fill 382,104 1x1 white
+fill 381,105 2x1 white
+fill 380,106 3x1 white
+fill 383,107 1x1 white
+fill_round 370,105 13x10 black radius=4 corners=15
+fill 370,111 15x1 black
+fill 371,112 13x1 black
+fill 372,113 11x1 black
+fill 373,114 9x1 black
+fill 374,115 7x1 black
+fill 375,116 5x1 black
+fill 376,117 3x1 black
+fill 377,118 1x1 black
+fill 369,110 4x1 black
+fill 369,111 4x1 black
+fill 370,112 3x1 black
+fill 371,113 1x1 black
+fill 382,110 4x1 black
+fill 382,111 4x1 black
+fill 382,112 3x1 black
+fill 383,113 1x1 black
+fill 372,109 1x1 white
+fill 372,110 5x1 white
+fill 373,111 1x1 white
+fill 382,109 1x1 white
+fill 378,110 5x1 white
+fill 381,111 1x1 white
+fill_round 373,112 8x3 white radius=1 corners=15
+fill 375,112 5x1 black
+fill 376,113 3x1 black
+fill 377,114 1x1 black
+line 377,113 -> 377,115 width=1 black
+set_clip 391,98 76x24
+text_box 393,98 72x25 "Beasts" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 359,124 107x35
+text_box 361,129 103x25 "0" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill 0,243 480x331 white
+set_clip 2,243 478x331
+bitmap -8,243 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,243 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,268 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,268 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,293 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,293 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,318 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,318 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,343 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,343 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,368 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,368 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,393 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,393 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,418 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,418 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,443 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,443 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,468 248x24 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,517 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,517 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,542 248x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,542 248x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap -8,567 248x8 240x8 format=1 mode=1 color=light-grey rotation=0
+bitmap -8,567 248x8 240x8 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,243 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,243 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,268 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,268 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,293 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,293 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,318 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,318 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,343 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,343 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,368 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,368 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,393 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,393 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,418 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,418 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,443 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,443 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,468 249x24 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,468 249x24 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 240,517 249x25 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 240,517 249x25 240x24 format=1 mode=1 color=dark-grey rotation=0
+set_clip 2,0 480x760
+bitmap 106,304 150x29 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,333 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,361 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,389 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,417 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,445 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,473 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,501 150x28 128x24 format=1 mode=1 color=white rotation=0
+bitmap 106,529 150x18 128x16 format=1 mode=1 color=white rotation=0
+bitmap 106,304 150x29 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,304 150x29 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,333 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,333 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,333 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,361 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,361 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,361 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,389 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,389 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,389 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,417 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,417 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,417 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,445 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,445 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,445 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,473 150x28 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 106,473 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,473 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,501 150x28 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,501 150x28 128x24 format=1 mode=1 color=black rotation=0
+bitmap 106,529 150x18 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 106,529 150x18 128x16 format=1 mode=1 color=black rotation=0
+bitmap 270,436 104x24 104x24 format=1 mode=1 color=white rotation=0
+bitmap 270,460 104x24 104x24 format=1 mode=1 color=white rotation=0
+bitmap 270,484 104x24 104x24 format=1 mode=1 color=white rotation=0
+bitmap 270,508 104x24 104x24 format=1 mode=1 color=white rotation=0
+bitmap 270,532 104x16 104x16 format=1 mode=1 color=white rotation=0
+bitmap 270,436 104x24 104x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,436 104x24 104x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,436 104x24 104x24 format=1 mode=1 color=black rotation=0
+bitmap 270,460 104x24 104x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,460 104x24 104x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,460 104x24 104x24 format=1 mode=1 color=black rotation=0
+bitmap 270,484 104x24 104x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,484 104x24 104x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,484 104x24 104x24 format=1 mode=1 color=black rotation=0
+bitmap 270,508 104x24 104x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,508 104x24 104x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,508 104x24 104x24 format=1 mode=1 color=black rotation=0
+bitmap 270,532 104x16 104x16 format=1 mode=1 color=light-grey rotation=0
+bitmap 270,532 104x16 104x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 270,532 104x16 104x16 format=1 mode=1 color=black rotation=0
+set_clip 10,171 460x28
+text_box 12,172 456x25 "Ada" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+set_clip 10,203 460x32
+text_box 12,206 456x25 "Apprentice" font=small align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 10,583 108x88 black radius=12 corners=15
+fill_round 10,580 108x88 white radius=12 corners=15
+stroke 10,580 108x88 black width=2 radius=12 corners=15
+fill_round 10,580 108x88 white radius=12 corners=15
+stroke 10,580 108x88 black width=2 radius=12 corners=15
+bitmap 32,586 64x48 96x72 format=0 mode=1 color=black rotation=0
+set_clip 12,638 104x25
+text_box 14,638 100x25 "Campaign" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 127,583 108x88 black radius=12 corners=15
+fill_round 127,580 108x88 white radius=12 corners=15
+stroke 127,580 108x88 black width=2 radius=12 corners=15
+fill_round 127,580 108x88 white radius=12 corners=15
+stroke 127,580 108x88 black width=2 radius=12 corners=15
+bitmap 149,586 64x48 96x72 format=0 mode=1 color=black rotation=0
+set_clip 129,638 104x25
+text_box 131,638 100x25 "Quests" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 244,583 108x88 black radius=12 corners=15
+fill_round 244,580 108x88 white radius=12 corners=15
+stroke 244,580 108x88 black width=2 radius=12 corners=15
+fill_round 244,580 108x88 white radius=12 corners=15
+stroke 244,580 108x88 black width=2 radius=12 corners=15
+bitmap 266,586 64x48 96x72 format=0 mode=1 color=black rotation=0
+set_clip 246,638 104x25
+text_box 248,638 100x25 "Gear" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 361,583 108x88 black radius=12 corners=15
+fill_round 361,580 108x88 white radius=12 corners=15
+stroke 361,580 108x88 black width=2 radius=12 corners=15
+fill_round 361,580 108x88 white radius=12 corners=15
+stroke 361,580 108x88 black width=2 radius=12 corners=15
+bitmap 383,586 64x48 96x72 format=0 mode=1 color=black rotation=0
+set_clip 363,638 104x25
+text_box 365,638 100x25 "Shop" font=small align=centre lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 10,681 460x72 black radius=12 corners=15
+fill_round 10,678 460x72 white radius=12 corners=15
+stroke 10,678 460x72 black width=2 radius=12 corners=15
+fill_round 10,678 460x72 white radius=12 corners=15
+stroke 10,678 460x72 black width=2 radius=12 corners=15
+bitmap 20,692 44x44 64x64 format=0 mode=1 color=black rotation=0
+fill_round 76,720 118x26 black radius=13 corners=15
+stroke 76,720 118x26 black width=2 radius=13 corners=15
+set_clip 82,720 106x26
+text_box 84,720 102x25 "Campaign" font=small align=centre lines=1 flags=3
+set_clip 2,0 480x760
+set_clip 76,681 362x32
+text_box 78,684 358x25 "Begin your adventure" font=small align=left lines=1 flags=1
+set_clip 2,0 480x760
+set_clip 202,720 236x26
+text_box 204,720 232x25 "Begin" font=small align=left lines=1 flags=0
+set_clip 2,0 480x760
+line 450,705 -> 456,714 width=2 black
+line 456,714 -> 450,723 width=2 black
+set_clip 0,0 480x760
+stroke 3,583 112x82 white width=2 radius=0 corners=0
+stroke 0,580 118x88 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+fill 0,0 480x76 black
+fill 0,80 480x3 black
+fill 0,0 480x76 black
+fill_round 12,4 68x68 black radius=10 corners=15
+stroke 12,4 68x68 white width=1 radius=10 corners=15
+bitmap 30,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+fill_round 400,4 68x68 black radius=10 corners=15
+stroke 400,4 68x68 white width=1 radius=10 corners=15
+bitmap 418,22 32x32 32x32 format=0 mode=0 color=white rotation=0
+text_box 86,18 221x40 "Reading Quest" font=body align=left lines=1 flags=3
+bitmap 12,95 26x26 64x64 format=0 mode=1 color=black rotation=0
+set_clip 48,93 250x40
+text_box 50,93 246x40 "Prologue" font=body align=left lines=1 flags=1
+set_clip 2,0 480x760
+fill_round 310,96 44x44 black radius=12 corners=15
+fill_round 310,93 44x44 white radius=12 corners=15
+stroke 310,93 44x44 black width=2 radius=12 corners=15
+fill_round 310,93 44x44 white radius=12 corners=15
+stroke 310,93 44x44 black width=2 radius=12 corners=15
+bitmap 319,102 26x26 32x32 format=0 mode=1 color=black rotation=0
+fill_round 366,96 104x44 black radius=12 corners=15
+fill_round 366,93 104x44 white radius=12 corners=15
+stroke 366,93 104x44 black width=2 radius=12 corners=15
+set_clip 371,97 94x36
+text_box 373,102 90x25 "1 / 13" font=small align=centre lines=1 flags=0
+set_clip 2,0 480x760
+set_clip 14,141 319x38
+text_box 16,147 315x25 "The beginning of the adventure" font=small align=left lines=1 flags=1
+set_clip 2,0 480x760
+line 349,160 -> 454,160 width=2 black
+fill 460,156 1x1 black
+fill 459,157 3x1 black
+fill 458,158 5x1 black
+fill 457,159 7x1 black
+fill 456,160 9x1 black
+fill 457,161 7x1 black
+fill 458,162 5x1 black
+fill 459,163 3x1 black
+fill 460,164 1x1 black
+fill_round 10,184 460x294 black radius=12 corners=15
+fill_round 10,181 460x294 white radius=12 corners=15
+stroke 10,181 460x294 black width=2 radius=12 corners=15
+fill 22,189 436x278 white
+bitmap 31,189 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,189 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,210 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,210 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,231 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,231 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,252 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,252 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,273 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,273 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,294 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,294 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,315 208x20 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,315 208x20 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,335 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,335 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,356 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,356 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,377 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,377 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,398 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,398 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,419 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,419 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,440 208x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,440 208x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 31,461 208x6 240x8 format=1 mode=1 color=light-grey rotation=0
+bitmap 31,461 208x6 240x8 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,189 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,189 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,210 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,210 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,231 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,231 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,252 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,252 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,273 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,273 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,294 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,294 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,315 209x20 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,315 209x20 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,335 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,335 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,356 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,356 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,377 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,377 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,398 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,398 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,419 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,419 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,440 209x21 240x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,440 209x21 240x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 239,461 209x6 240x8 format=1 mode=1 color=light-grey rotation=0
+bitmap 239,461 209x6 240x8 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,237 130x25 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,262 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,286 130x25 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,311 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,335 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,359 130x25 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,384 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,408 130x24 128x24 format=1 mode=1 color=white rotation=0
+bitmap 174,432 130x16 128x16 format=1 mode=1 color=white rotation=0
+bitmap 174,237 130x25 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,237 130x25 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,262 130x24 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,262 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,262 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,286 130x25 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,286 130x25 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,286 130x25 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,311 130x24 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,311 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,311 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,335 130x24 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,335 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,335 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,359 130x25 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,359 130x25 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,359 130x25 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,384 130x24 128x24 format=1 mode=1 color=light-grey rotation=0
+bitmap 174,384 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,384 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,408 130x24 128x24 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,408 130x24 128x24 format=1 mode=1 color=black rotation=0
+bitmap 174,432 130x16 128x16 format=1 mode=1 color=dark-grey rotation=0
+bitmap 174,432 130x16 128x16 format=1 mode=1 color=black rotation=0
+text_box 16,493 448x40 "For" font=body align=left lines=1 flags=0
+text_box 75,493 389x40 "many" font=body align=left lines=1 flags=0
+text_box 166,493 298x40 "years" font=body align=left lines=1 flags=0
+text_box 254,493 210x40 "people" font=body align=left lines=1 flags=0
+text_box 361,493 103x40 "lived" font=body align=left lines=1 flags=0
+text_box 438,493 26x40 "in" font=body align=left lines=1 flags=0
+text_box 16,541 448x40 "peace" font=body align=left lines=1 flags=0
+text_box 110,541 354x40 "and" font=body align=left lines=1 flags=0
+text_box 175,541 289x40 "enjoyed" font=body align=left lines=1 flags=0
+text_box 296,541 168x40 "their" font=body align=left lines=1 flags=0
+text_box 373,541 91x40 "books." font=body align=left lines=1 flags=0
+text_box 16,589 448x40 "Then the King of Oblivion" font=body align=left lines=1 flags=0
+fill_round 10,699 224x54 black radius=12 corners=15
+fill_round 10,696 224x54 white radius=12 corners=15
+stroke 10,696 224x54 black width=2 radius=12 corners=15
+fill_round 10,696 224x54 white radius=12 corners=15
+stroke 10,696 224x54 black width=2 radius=12 corners=15
+set_clip 18,700 208x46
+text_box 20,703 204x40 "Previous" font=body align=centre lines=1 flags=0
+set_clip 2,0 480x760
+fill_round 246,699 224x54 black radius=12 corners=15
+fill_round 246,696 224x54 white radius=12 corners=15
+stroke 246,696 224x54 black width=2 radius=12 corners=15
+fill_round 246,696 224x54 black radius=12 corners=15
+set_clip 254,700 208x46
+text_box 318,703 79x40 "Next" font=body align=centre lines=1 flags=3
+set_clip 2,0 480x760
+set_clip 0,0 480x760
+stroke 249,699 228x58 white width=2 radius=0 corners=0
+stroke 246,696 234x64 black width=4 radius=0 corners=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
