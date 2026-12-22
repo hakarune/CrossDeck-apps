@@ -1,0 +1,696 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BIBLE" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Looking for Bibles..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BIBLE" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 363,84 85x66 "OldOnly" font=small align=right lines=1 flags=0
+text_box 32,84 319x66 "Another sample" font=body align=left lines=2 flags=0
+fill 24,155 432x1 black
+text_box 374,160 74x66 "Locked" font=small align=right lines=1 flags=0
+text_box 32,160 330x66 "A locked one" font=body align=left lines=2 flags=0
+fill 24,231 432x1 black
+text_box 373,236 75x66 "Sample" font=small align=right lines=1 flags=0
+text_box 32,236 329x66 "Sample: made-up words" font=small align=left lines=2 flags=0
+fill 24,307 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BIBLE" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 363,84 85x66 "OldOnly" font=small align=right lines=1 flags=0
+text_box 32,84 319x66 "Another sample" font=body align=left lines=2 flags=0
+fill 24,155 432x1 black
+text_box 374,160 74x66 "Locked" font=small align=right lines=1 flags=0
+text_box 32,160 330x66 "A locked one" font=body align=left lines=2 flags=0
+fill 24,231 432x1 black
+text_box 373,236 75x66 "Sample" font=small align=right lines=1 flags=0
+text_box 32,236 329x66 "Sample: made-up words" font=small align=left lines=2 flags=0
+fill 24,307 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BIBLE" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 363,84 85x66 "OldOnly" font=small align=right lines=1 flags=0
+text_box 32,84 319x66 "Another sample" font=body align=left lines=2 flags=0
+fill 24,155 432x1 black
+text_box 374,160 74x66 "Locked" font=small align=right lines=1 flags=0
+text_box 32,160 330x66 "A locked one" font=body align=left lines=2 flags=0
+fill 24,231 432x1 black
+text_box 373,236 75x66 "Sample" font=small align=right lines=1 flags=0
+text_box 32,236 329x66 "Sample: made-up words" font=small align=left lines=2 flags=0
+fill 24,307 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Sample" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Opening the chapter..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 381,12 75x48 "Sample" font=small align=right lines=1 flags=0
+text_box 64,8 309x58 "GENESIS 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,86 444x40 "A made-up heading" font=body align=left lines=1 flags=0
+text_box 24,126 444x40 "1  Light went field house" font=body align=left lines=1 flags=0
+text_box 24,166 444x40 "travellers over stone stone the" font=body align=left lines=1 flags=0
+text_box 24,206 444x40 "house bread light window" font=body align=left lines=1 flags=0
+text_box 24,246 444x40 "shepherd river." font=body align=left lines=1 flags=0
+text_box 24,286 444x40 "2  Window morning hill a light" font=body align=left lines=1 flags=0
+text_box 24,326 444x40 "light road field their stone" font=body align=left lines=1 flags=0
+text_box 24,366 444x40 "lamp upon north house kept" font=body align=left lines=1 flags=0
+text_box 24,406 444x40 "and." font=body align=left lines=1 flags=0
+text_box 24,446 444x40 "3  Winter light shepherd kept" font=body align=left lines=1 flags=0
+text_box 24,486 444x40 "hill where where lamp light" font=body align=left lines=1 flags=0
+text_box 24,526 444x40 "where seven a and light" font=body align=left lines=1 flags=0
+text_box 24,566 444x40 "morning grain window river" font=body align=left lines=1 flags=0
+text_box 24,606 444x40 "stone river seven road" font=body align=left lines=1 flags=0
+text_box 24,646 444x40 "morning kept bread road." font=body align=left lines=1 flags=0
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "GO TO" font=body align=centre lines=2 flags=0
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "BIBLES" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 381,12 75x48 "Sample" font=small align=right lines=1 flags=0
+text_box 64,8 309x58 "GENESIS 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,86 444x40 "4  Winter and morning" font=body align=left lines=1 flags=0
+text_box 24,126 444x40 "shepherd salt lamp and went" font=body align=left lines=1 flags=0
+text_box 24,166 444x40 "upon." font=body align=left lines=1 flags=0
+text_box 24,206 444x40 "5  Field north upon the upon" font=body align=left lines=1 flags=0
+text_box 24,246 444x40 "light upon over shepherd road" font=body align=left lines=1 flags=0
+text_box 24,286 444x40 "where lamp north grain stone" font=body align=left lines=1 flags=0
+text_box 24,326 444x40 "light lamp." font=body align=left lines=1 flags=0
+text_box 24,366 444x40 "6  Window window their light" font=body align=left lines=1 flags=0
+text_box 24,406 444x40 "salt went seven hill where hill" font=body align=left lines=1 flags=0
+text_box 24,446 444x40 "went river river river field a" font=body align=left lines=1 flags=0
+text_box 24,486 444x40 "lamp north over." font=body align=left lines=1 flags=0
+text_box 24,526 444x40 "7  And the LORD of Where" font=body align=left lines=1 flags=0
+text_box 24,566 444x40 "travellers river and where" font=body align=left lines=1 flags=0
+text_box 24,606 444x40 "seven and road where grain" font=body align=left lines=1 flags=0
+text_box 24,646 444x40 "hill travellers hill river river" font=body align=left lines=1 flags=0
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "GO TO" font=body align=centre lines=2 flags=0
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "BIBLES" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "GO TO" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,84 212x52 black radius=12 corners=15
+text_box 34,92 192x36 "OLD" font=small align=centre lines=2 flags=2
+stroke 244,84 212x52 black width=2 radius=12 corners=15
+text_box 254,92 192x36 "NEW" font=small align=centre lines=2 flags=0
+fill_round 24,148 102x56 black radius=12 corners=15
+text_box 34,156 82x40 "GEN" font=small align=centre lines=2 flags=2
+stroke 134,148 102x56 black width=1 radius=8 corners=15
+text_box 136,152 98x48 "EXOD" font=small align=centre lines=1 flags=0
+stroke 244,148 102x56 black width=1 radius=8 corners=15
+text_box 246,152 98x48 "LEV" font=small align=centre lines=1 flags=0
+stroke 354,148 102x56 black width=1 radius=8 corners=15
+text_box 356,152 98x48 "NUM" font=small align=centre lines=1 flags=0
+stroke 24,212 102x56 black width=1 radius=8 corners=15
+text_box 26,216 98x48 "DEUT" font=small align=centre lines=1 flags=0
+stroke 134,212 102x56 black width=1 radius=8 corners=15
+text_box 136,216 98x48 "JOSH" font=small align=centre lines=1 flags=0
+stroke 244,212 102x56 black width=1 radius=8 corners=15
+text_box 246,216 98x48 "JUDG" font=small align=centre lines=1 flags=0
+stroke 354,212 102x56 black width=1 radius=8 corners=15
+text_box 356,216 98x48 "RUTH" font=small align=centre lines=1 flags=0
+stroke 24,276 102x56 black width=1 radius=8 corners=15
+text_box 26,280 98x48 "1 SAM" font=small align=centre lines=1 flags=0
+stroke 134,276 102x56 black width=1 radius=8 corners=15
+text_box 136,280 98x48 "2 SAM" font=small align=centre lines=1 flags=0
+stroke 244,276 102x56 black width=1 radius=8 corners=15
+text_box 246,280 98x48 "1 KGS" font=small align=centre lines=1 flags=0
+stroke 354,276 102x56 black width=1 radius=8 corners=15
+text_box 356,280 98x48 "2 KGS" font=small align=centre lines=1 flags=0
+stroke 24,340 102x56 black width=1 radius=8 corners=15
+text_box 26,344 98x48 "1 CHR" font=small align=centre lines=1 flags=0
+stroke 134,340 102x56 black width=1 radius=8 corners=15
+text_box 136,344 98x48 "2 CHR" font=small align=centre lines=1 flags=0
+stroke 244,340 102x56 black width=1 radius=8 corners=15
+text_box 246,344 98x48 "EZRA" font=small align=centre lines=1 flags=0
+stroke 354,340 102x56 black width=1 radius=8 corners=15
+text_box 356,344 98x48 "NEH" font=small align=centre lines=1 flags=0
+stroke 24,404 102x56 black width=1 radius=8 corners=15
+text_box 26,408 98x48 "ESTH" font=small align=centre lines=1 flags=0
+stroke 134,404 102x56 black width=1 radius=8 corners=15
+text_box 136,408 98x48 "JOB" font=small align=centre lines=1 flags=0
+stroke 244,404 102x56 black width=1 radius=8 corners=15
+text_box 246,408 98x48 "PSA" font=small align=centre lines=1 flags=0
+stroke 354,404 102x56 black width=1 radius=8 corners=15
+text_box 356,408 98x48 "PROV" font=small align=centre lines=1 flags=0
+stroke 24,468 102x56 black width=1 radius=8 corners=15
+text_box 26,472 98x48 "ECCL" font=small align=centre lines=1 flags=0
+stroke 134,468 102x56 black width=1 radius=8 corners=15
+text_box 136,472 98x48 "SONG" font=small align=centre lines=1 flags=0
+stroke 244,468 102x56 black width=1 radius=8 corners=15
+text_box 246,472 98x48 "ISA" font=small align=centre lines=1 flags=0
+stroke 354,468 102x56 black width=1 radius=8 corners=15
+text_box 356,472 98x48 "JER" font=small align=centre lines=1 flags=0
+stroke 24,532 102x56 black width=1 radius=8 corners=15
+text_box 26,536 98x48 "LAM" font=small align=centre lines=1 flags=0
+stroke 134,532 102x56 black width=1 radius=8 corners=15
+text_box 136,536 98x48 "EZEK" font=small align=centre lines=1 flags=0
+stroke 244,532 102x56 black width=1 radius=8 corners=15
+text_box 246,536 98x48 "DAN" font=small align=centre lines=1 flags=0
+stroke 354,532 102x56 black width=1 radius=8 corners=15
+text_box 356,536 98x48 "HOS" font=small align=centre lines=1 flags=0
+stroke 24,596 102x56 black width=1 radius=8 corners=15
+text_box 26,600 98x48 "JOEL" font=small align=centre lines=1 flags=0
+stroke 134,596 102x56 black width=1 radius=8 corners=15
+text_box 136,600 98x48 "AMOS" font=small align=centre lines=1 flags=0
+stroke 244,596 102x56 black width=1 radius=8 corners=15
+text_box 246,600 98x48 "OBAD" font=small align=centre lines=1 flags=0
+stroke 354,596 102x56 black width=1 radius=8 corners=15
+text_box 356,600 98x48 "JONAH" font=small align=centre lines=1 flags=0
+stroke 24,660 102x56 black width=1 radius=8 corners=15
+text_box 26,664 98x48 "MIC" font=small align=centre lines=1 flags=0
+stroke 134,660 102x56 black width=1 radius=8 corners=15
+text_box 136,664 98x48 "NAH" font=small align=centre lines=1 flags=0
+stroke 244,660 102x56 black width=1 radius=8 corners=15
+text_box 246,664 98x48 "HAB" font=small align=centre lines=1 flags=0
+stroke 354,660 102x56 black width=1 radius=8 corners=15
+text_box 356,664 98x48 "ZEPH" font=small align=centre lines=1 flags=0
+stroke 24,724 102x56 black width=1 radius=8 corners=15
+text_box 26,728 98x48 "HAG" font=small align=centre lines=1 flags=0
+stroke 134,724 102x56 black width=1 radius=8 corners=15
+text_box 136,728 98x48 "ZECH" font=small align=centre lines=1 flags=0
+stroke 244,724 102x56 black width=1 radius=8 corners=15
+text_box 246,728 98x48 "MAL" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "GO TO" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,84 212x52 black radius=12 corners=15
+text_box 34,92 192x36 "OLD" font=small align=centre lines=2 flags=2
+stroke 244,84 212x52 black width=2 radius=12 corners=15
+text_box 254,92 192x36 "NEW" font=small align=centre lines=2 flags=0
+fill_round 24,148 102x56 black radius=12 corners=15
+text_box 34,156 82x40 "GEN" font=small align=centre lines=2 flags=2
+stroke 134,148 102x56 black width=1 radius=8 corners=15
+text_box 136,152 98x48 "EXOD" font=small align=centre lines=1 flags=0
+stroke 244,148 102x56 black width=1 radius=8 corners=15
+text_box 246,152 98x48 "LEV" font=small align=centre lines=1 flags=0
+stroke 354,148 102x56 black width=1 radius=8 corners=15
+text_box 356,152 98x48 "NUM" font=small align=centre lines=1 flags=0
+stroke 24,212 102x56 black width=1 radius=8 corners=15
+text_box 26,216 98x48 "DEUT" font=small align=centre lines=1 flags=0
+stroke 134,212 102x56 black width=1 radius=8 corners=15
+text_box 136,216 98x48 "JOSH" font=small align=centre lines=1 flags=0
+stroke 244,212 102x56 black width=1 radius=8 corners=15
+text_box 246,216 98x48 "JUDG" font=small align=centre lines=1 flags=0
+stroke 354,212 102x56 black width=1 radius=8 corners=15
+text_box 356,216 98x48 "RUTH" font=small align=centre lines=1 flags=0
+stroke 24,276 102x56 black width=1 radius=8 corners=15
+text_box 26,280 98x48 "1 SAM" font=small align=centre lines=1 flags=0
+stroke 134,276 102x56 black width=1 radius=8 corners=15
+text_box 136,280 98x48 "2 SAM" font=small align=centre lines=1 flags=0
+stroke 244,276 102x56 black width=1 radius=8 corners=15
+text_box 246,280 98x48 "1 KGS" font=small align=centre lines=1 flags=0
+stroke 354,276 102x56 black width=1 radius=8 corners=15
+text_box 356,280 98x48 "2 KGS" font=small align=centre lines=1 flags=0
+stroke 24,340 102x56 black width=1 radius=8 corners=15
+text_box 26,344 98x48 "1 CHR" font=small align=centre lines=1 flags=0
+stroke 134,340 102x56 black width=1 radius=8 corners=15
+text_box 136,344 98x48 "2 CHR" font=small align=centre lines=1 flags=0
+stroke 244,340 102x56 black width=1 radius=8 corners=15
+text_box 246,344 98x48 "EZRA" font=small align=centre lines=1 flags=0
+stroke 354,340 102x56 black width=1 radius=8 corners=15
+text_box 356,344 98x48 "NEH" font=small align=centre lines=1 flags=0
+stroke 24,404 102x56 black width=1 radius=8 corners=15
+text_box 26,408 98x48 "ESTH" font=small align=centre lines=1 flags=0
+stroke 134,404 102x56 black width=1 radius=8 corners=15
+text_box 136,408 98x48 "JOB" font=small align=centre lines=1 flags=0
+stroke 244,404 102x56 black width=1 radius=8 corners=15
+text_box 246,408 98x48 "PSA" font=small align=centre lines=1 flags=0
+stroke 354,404 102x56 black width=1 radius=8 corners=15
+text_box 356,408 98x48 "PROV" font=small align=centre lines=1 flags=0
+stroke 24,468 102x56 black width=1 radius=8 corners=15
+text_box 26,472 98x48 "ECCL" font=small align=centre lines=1 flags=0
+stroke 134,468 102x56 black width=1 radius=8 corners=15
+text_box 136,472 98x48 "SONG" font=small align=centre lines=1 flags=0
+stroke 244,468 102x56 black width=1 radius=8 corners=15
+text_box 246,472 98x48 "ISA" font=small align=centre lines=1 flags=0
+stroke 354,468 102x56 black width=1 radius=8 corners=15
+text_box 356,472 98x48 "JER" font=small align=centre lines=1 flags=0
+stroke 24,532 102x56 black width=1 radius=8 corners=15
+text_box 26,536 98x48 "LAM" font=small align=centre lines=1 flags=0
+stroke 134,532 102x56 black width=1 radius=8 corners=15
+text_box 136,536 98x48 "EZEK" font=small align=centre lines=1 flags=0
+stroke 244,532 102x56 black width=1 radius=8 corners=15
+text_box 246,536 98x48 "DAN" font=small align=centre lines=1 flags=0
+stroke 354,532 102x56 black width=1 radius=8 corners=15
+text_box 356,536 98x48 "HOS" font=small align=centre lines=1 flags=0
+stroke 24,596 102x56 black width=1 radius=8 corners=15
+text_box 26,600 98x48 "JOEL" font=small align=centre lines=1 flags=0
+stroke 134,596 102x56 black width=1 radius=8 corners=15
+text_box 136,600 98x48 "AMOS" font=small align=centre lines=1 flags=0
+stroke 244,596 102x56 black width=1 radius=8 corners=15
+text_box 246,600 98x48 "OBAD" font=small align=centre lines=1 flags=0
+stroke 354,596 102x56 black width=1 radius=8 corners=15
+text_box 356,600 98x48 "JONAH" font=small align=centre lines=1 flags=0
+stroke 24,660 102x56 black width=1 radius=8 corners=15
+text_box 26,664 98x48 "MIC" font=small align=centre lines=1 flags=0
+stroke 134,660 102x56 black width=1 radius=8 corners=15
+text_box 136,664 98x48 "NAH" font=small align=centre lines=1 flags=0
+stroke 244,660 102x56 black width=1 radius=8 corners=15
+text_box 246,664 98x48 "HAB" font=small align=centre lines=1 flags=0
+stroke 354,660 102x56 black width=1 radius=8 corners=15
+text_box 356,664 98x48 "ZEPH" font=small align=centre lines=1 flags=0
+stroke 24,724 102x56 black width=1 radius=8 corners=15
+text_box 26,728 98x48 "HAG" font=small align=centre lines=1 flags=0
+stroke 134,724 102x56 black width=1 radius=8 corners=15
+text_box 136,728 98x48 "ZECH" font=small align=centre lines=1 flags=0
+stroke 244,724 102x56 black width=1 radius=8 corners=15
+text_box 246,728 98x48 "MAL" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 374,12 82x48 "Chapter" font=small align=right lines=1 flags=0
+text_box 64,8 302x58 "DEUTERONOMY" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,86 65x67 black width=1 radius=8 corners=15
+text_box 26,90 61x59 "1" font=small align=centre lines=1 flags=0
+stroke 97,86 65x67 black width=1 radius=8 corners=15
+text_box 99,90 61x59 "2" font=small align=centre lines=1 flags=0
+stroke 170,86 65x67 black width=1 radius=8 corners=15
+text_box 172,90 61x59 "3" font=small align=centre lines=1 flags=0
+stroke 243,86 65x67 black width=1 radius=8 corners=15
+text_box 245,90 61x59 "4" font=small align=centre lines=1 flags=0
+stroke 316,86 65x67 black width=1 radius=8 corners=15
+text_box 318,90 61x59 "5" font=small align=centre lines=1 flags=0
+stroke 389,86 65x67 black width=1 radius=8 corners=15
+text_box 391,90 61x59 "6" font=small align=centre lines=1 flags=0
+stroke 24,161 65x67 black width=1 radius=8 corners=15
+text_box 26,165 61x59 "7" font=small align=centre lines=1 flags=0
+stroke 97,161 65x67 black width=1 radius=8 corners=15
+text_box 99,165 61x59 "8" font=small align=centre lines=1 flags=0
+stroke 170,161 65x67 black width=1 radius=8 corners=15
+text_box 172,165 61x59 "9" font=small align=centre lines=1 flags=0
+stroke 243,161 65x67 black width=1 radius=8 corners=15
+text_box 245,165 61x59 "10" font=small align=centre lines=1 flags=0
+stroke 316,161 65x67 black width=1 radius=8 corners=15
+text_box 318,165 61x59 "11" font=small align=centre lines=1 flags=0
+stroke 389,161 65x67 black width=1 radius=8 corners=15
+text_box 391,165 61x59 "12" font=small align=centre lines=1 flags=0
+stroke 24,236 65x67 black width=1 radius=8 corners=15
+text_box 26,240 61x59 "13" font=small align=centre lines=1 flags=0
+stroke 97,236 65x67 black width=1 radius=8 corners=15
+text_box 99,240 61x59 "14" font=small align=centre lines=1 flags=0
+stroke 170,236 65x67 black width=1 radius=8 corners=15
+text_box 172,240 61x59 "15" font=small align=centre lines=1 flags=0
+stroke 243,236 65x67 black width=1 radius=8 corners=15
+text_box 245,240 61x59 "16" font=small align=centre lines=1 flags=0
+stroke 316,236 65x67 black width=1 radius=8 corners=15
+text_box 318,240 61x59 "17" font=small align=centre lines=1 flags=0
+stroke 389,236 65x67 black width=1 radius=8 corners=15
+text_box 391,240 61x59 "18" font=small align=centre lines=1 flags=0
+stroke 24,311 65x67 black width=1 radius=8 corners=15
+text_box 26,315 61x59 "19" font=small align=centre lines=1 flags=0
+stroke 97,311 65x67 black width=1 radius=8 corners=15
+text_box 99,315 61x59 "20" font=small align=centre lines=1 flags=0
+stroke 170,311 65x67 black width=1 radius=8 corners=15
+text_box 172,315 61x59 "21" font=small align=centre lines=1 flags=0
+stroke 243,311 65x67 black width=1 radius=8 corners=15
+text_box 245,315 61x59 "22" font=small align=centre lines=1 flags=0
+stroke 316,311 65x67 black width=1 radius=8 corners=15
+text_box 318,315 61x59 "23" font=small align=centre lines=1 flags=0
+stroke 389,311 65x67 black width=1 radius=8 corners=15
+text_box 391,315 61x59 "24" font=small align=centre lines=1 flags=0
+stroke 24,386 65x67 black width=1 radius=8 corners=15
+text_box 26,390 61x59 "25" font=small align=centre lines=1 flags=0
+stroke 97,386 65x67 black width=1 radius=8 corners=15
+text_box 99,390 61x59 "26" font=small align=centre lines=1 flags=0
+stroke 170,386 65x67 black width=1 radius=8 corners=15
+text_box 172,390 61x59 "27" font=small align=centre lines=1 flags=0
+stroke 243,386 65x67 black width=1 radius=8 corners=15
+text_box 245,390 61x59 "28" font=small align=centre lines=1 flags=0
+stroke 316,386 65x67 black width=1 radius=8 corners=15
+text_box 318,390 61x59 "29" font=small align=centre lines=1 flags=0
+stroke 389,386 65x67 black width=1 radius=8 corners=15
+text_box 391,390 61x59 "30" font=small align=centre lines=1 flags=0
+stroke 24,461 65x67 black width=1 radius=8 corners=15
+text_box 26,465 61x59 "31" font=small align=centre lines=1 flags=0
+stroke 97,461 65x67 black width=1 radius=8 corners=15
+text_box 99,465 61x59 "32" font=small align=centre lines=1 flags=0
+stroke 170,461 65x67 black width=1 radius=8 corners=15
+text_box 172,465 61x59 "33" font=small align=centre lines=1 flags=0
+stroke 243,461 65x67 black width=1 radius=8 corners=15
+text_box 245,465 61x59 "34" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 395,12 61x48 "Verse" font=small align=right lines=1 flags=0
+text_box 64,8 323x58 "DEUTERONOMY 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,86 65x67 black width=1 radius=8 corners=15
+text_box 26,90 61x59 "1" font=small align=centre lines=1 flags=0
+stroke 97,86 65x67 black width=1 radius=8 corners=15
+text_box 99,90 61x59 "2" font=small align=centre lines=1 flags=0
+stroke 170,86 65x67 black width=1 radius=8 corners=15
+text_box 172,90 61x59 "3" font=small align=centre lines=1 flags=0
+stroke 243,86 65x67 black width=1 radius=8 corners=15
+text_box 245,90 61x59 "4" font=small align=centre lines=1 flags=0
+stroke 316,86 65x67 black width=1 radius=8 corners=15
+text_box 318,90 61x59 "5" font=small align=centre lines=1 flags=0
+stroke 389,86 65x67 black width=1 radius=8 corners=15
+text_box 391,90 61x59 "6" font=small align=centre lines=1 flags=0
+stroke 24,161 65x67 black width=1 radius=8 corners=15
+text_box 26,165 61x59 "7" font=small align=centre lines=1 flags=0
+stroke 97,161 65x67 black width=1 radius=8 corners=15
+text_box 99,165 61x59 "8" font=small align=centre lines=1 flags=0
+stroke 170,161 65x67 black width=1 radius=8 corners=15
+text_box 172,165 61x59 "9" font=small align=centre lines=1 flags=0
+stroke 243,161 65x67 black width=1 radius=8 corners=15
+text_box 245,165 61x59 "10" font=small align=centre lines=1 flags=0
+stroke 316,161 65x67 black width=1 radius=8 corners=15
+text_box 318,165 61x59 "11" font=small align=centre lines=1 flags=0
+stroke 389,161 65x67 black width=1 radius=8 corners=15
+text_box 391,165 61x59 "12" font=small align=centre lines=1 flags=0
+stroke 24,236 65x67 black width=1 radius=8 corners=15
+text_box 26,240 61x59 "13" font=small align=centre lines=1 flags=0
+stroke 97,236 65x67 black width=1 radius=8 corners=15
+text_box 99,240 61x59 "14" font=small align=centre lines=1 flags=0
+stroke 170,236 65x67 black width=1 radius=8 corners=15
+text_box 172,240 61x59 "15" font=small align=centre lines=1 flags=0
+stroke 243,236 65x67 black width=1 radius=8 corners=15
+text_box 245,240 61x59 "16" font=small align=centre lines=1 flags=0
+stroke 316,236 65x67 black width=1 radius=8 corners=15
+text_box 318,240 61x59 "17" font=small align=centre lines=1 flags=0
+stroke 389,236 65x67 black width=1 radius=8 corners=15
+text_box 391,240 61x59 "18" font=small align=centre lines=1 flags=0
+stroke 24,311 65x67 black width=1 radius=8 corners=15
+text_box 26,315 61x59 "19" font=small align=centre lines=1 flags=0
+stroke 97,311 65x67 black width=1 radius=8 corners=15
+text_box 99,315 61x59 "20" font=small align=centre lines=1 flags=0
+stroke 170,311 65x67 black width=1 radius=8 corners=15
+text_box 172,315 61x59 "21" font=small align=centre lines=1 flags=0
+stroke 243,311 65x67 black width=1 radius=8 corners=15
+text_box 245,315 61x59 "22" font=small align=centre lines=1 flags=0
+stroke 316,311 65x67 black width=1 radius=8 corners=15
+text_box 318,315 61x59 "23" font=small align=centre lines=1 flags=0
+stroke 389,311 65x67 black width=1 radius=8 corners=15
+text_box 391,315 61x59 "24" font=small align=centre lines=1 flags=0
+stroke 24,386 65x67 black width=1 radius=8 corners=15
+text_box 26,390 61x59 "25" font=small align=centre lines=1 flags=0
+stroke 97,386 65x67 black width=1 radius=8 corners=15
+text_box 99,390 61x59 "26" font=small align=centre lines=1 flags=0
+stroke 170,386 65x67 black width=1 radius=8 corners=15
+text_box 172,390 61x59 "27" font=small align=centre lines=1 flags=0
+stroke 243,386 65x67 black width=1 radius=8 corners=15
+text_box 245,390 61x59 "28" font=small align=centre lines=1 flags=0
+stroke 316,386 65x67 black width=1 radius=8 corners=15
+text_box 318,390 61x59 "29" font=small align=centre lines=1 flags=0
+stroke 389,386 65x67 black width=1 radius=8 corners=15
+text_box 391,390 61x59 "30" font=small align=centre lines=1 flags=0
+stroke 24,461 65x67 black width=1 radius=8 corners=15
+text_box 26,465 61x59 "31" font=small align=centre lines=1 flags=0
+stroke 97,461 65x67 black width=1 radius=8 corners=15
+text_box 99,465 61x59 "32" font=small align=centre lines=1 flags=0
+stroke 170,461 65x67 black width=1 radius=8 corners=15
+text_box 172,465 61x59 "33" font=small align=centre lines=1 flags=0
+stroke 243,461 65x67 black width=1 radius=8 corners=15
+text_box 245,465 61x59 "34" font=small align=centre lines=1 flags=0
+stroke 316,461 65x67 black width=1 radius=8 corners=15
+text_box 318,465 61x59 "35" font=small align=centre lines=1 flags=0
+stroke 389,461 65x67 black width=1 radius=8 corners=15
+text_box 391,465 61x59 "36" font=small align=centre lines=1 flags=0
+stroke 24,536 65x67 black width=1 radius=8 corners=15
+text_box 26,540 61x59 "37" font=small align=centre lines=1 flags=0
+stroke 97,536 65x67 black width=1 radius=8 corners=15
+text_box 99,540 61x59 "38" font=small align=centre lines=1 flags=0
+stroke 170,536 65x67 black width=1 radius=8 corners=15
+text_box 172,540 61x59 "39" font=small align=centre lines=1 flags=0
+stroke 243,536 65x67 black width=1 radius=8 corners=15
+text_box 245,540 61x59 "40" font=small align=centre lines=1 flags=0
+stroke 316,536 65x67 black width=1 radius=8 corners=15
+text_box 318,540 61x59 "41" font=small align=centre lines=1 flags=0
+stroke 389,536 65x67 black width=1 radius=8 corners=15
+text_box 391,540 61x59 "42" font=small align=centre lines=1 flags=0
+stroke 24,611 65x67 black width=1 radius=8 corners=15
+text_box 26,615 61x59 "43" font=small align=centre lines=1 flags=0
+stroke 97,611 65x67 black width=1 radius=8 corners=15
+text_box 99,615 61x59 "44" font=small align=centre lines=1 flags=0
+stroke 170,611 65x67 black width=1 radius=8 corners=15
+text_box 172,615 61x59 "45" font=small align=centre lines=1 flags=0
+stroke 243,611 65x67 black width=1 radius=8 corners=15
+text_box 245,615 61x59 "46" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 374,12 82x48 "Chapter" font=small align=right lines=1 flags=0
+text_box 64,8 302x58 "DEUTERONOMY" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,86 65x67 black width=1 radius=8 corners=15
+text_box 26,90 61x59 "1" font=small align=centre lines=1 flags=0
+stroke 97,86 65x67 black width=1 radius=8 corners=15
+text_box 99,90 61x59 "2" font=small align=centre lines=1 flags=0
+stroke 170,86 65x67 black width=1 radius=8 corners=15
+text_box 172,90 61x59 "3" font=small align=centre lines=1 flags=0
+stroke 243,86 65x67 black width=1 radius=8 corners=15
+text_box 245,90 61x59 "4" font=small align=centre lines=1 flags=0
+stroke 316,86 65x67 black width=1 radius=8 corners=15
+text_box 318,90 61x59 "5" font=small align=centre lines=1 flags=0
+stroke 389,86 65x67 black width=1 radius=8 corners=15
+text_box 391,90 61x59 "6" font=small align=centre lines=1 flags=0
+stroke 24,161 65x67 black width=1 radius=8 corners=15
+text_box 26,165 61x59 "7" font=small align=centre lines=1 flags=0
+stroke 97,161 65x67 black width=1 radius=8 corners=15
+text_box 99,165 61x59 "8" font=small align=centre lines=1 flags=0
+stroke 170,161 65x67 black width=1 radius=8 corners=15
+text_box 172,165 61x59 "9" font=small align=centre lines=1 flags=0
+stroke 243,161 65x67 black width=1 radius=8 corners=15
+text_box 245,165 61x59 "10" font=small align=centre lines=1 flags=0
+stroke 316,161 65x67 black width=1 radius=8 corners=15
+text_box 318,165 61x59 "11" font=small align=centre lines=1 flags=0
+stroke 389,161 65x67 black width=1 radius=8 corners=15
+text_box 391,165 61x59 "12" font=small align=centre lines=1 flags=0
+stroke 24,236 65x67 black width=1 radius=8 corners=15
+text_box 26,240 61x59 "13" font=small align=centre lines=1 flags=0
+stroke 97,236 65x67 black width=1 radius=8 corners=15
+text_box 99,240 61x59 "14" font=small align=centre lines=1 flags=0
+stroke 170,236 65x67 black width=1 radius=8 corners=15
+text_box 172,240 61x59 "15" font=small align=centre lines=1 flags=0
+stroke 243,236 65x67 black width=1 radius=8 corners=15
+text_box 245,240 61x59 "16" font=small align=centre lines=1 flags=0
+stroke 316,236 65x67 black width=1 radius=8 corners=15
+text_box 318,240 61x59 "17" font=small align=centre lines=1 flags=0
+stroke 389,236 65x67 black width=1 radius=8 corners=15
+text_box 391,240 61x59 "18" font=small align=centre lines=1 flags=0
+stroke 24,311 65x67 black width=1 radius=8 corners=15
+text_box 26,315 61x59 "19" font=small align=centre lines=1 flags=0
+stroke 97,311 65x67 black width=1 radius=8 corners=15
+text_box 99,315 61x59 "20" font=small align=centre lines=1 flags=0
+stroke 170,311 65x67 black width=1 radius=8 corners=15
+text_box 172,315 61x59 "21" font=small align=centre lines=1 flags=0
+stroke 243,311 65x67 black width=1 radius=8 corners=15
+text_box 245,315 61x59 "22" font=small align=centre lines=1 flags=0
+stroke 316,311 65x67 black width=1 radius=8 corners=15
+text_box 318,315 61x59 "23" font=small align=centre lines=1 flags=0
+stroke 389,311 65x67 black width=1 radius=8 corners=15
+text_box 391,315 61x59 "24" font=small align=centre lines=1 flags=0
+stroke 24,386 65x67 black width=1 radius=8 corners=15
+text_box 26,390 61x59 "25" font=small align=centre lines=1 flags=0
+stroke 97,386 65x67 black width=1 radius=8 corners=15
+text_box 99,390 61x59 "26" font=small align=centre lines=1 flags=0
+stroke 170,386 65x67 black width=1 radius=8 corners=15
+text_box 172,390 61x59 "27" font=small align=centre lines=1 flags=0
+stroke 243,386 65x67 black width=1 radius=8 corners=15
+text_box 245,390 61x59 "28" font=small align=centre lines=1 flags=0
+stroke 316,386 65x67 black width=1 radius=8 corners=15
+text_box 318,390 61x59 "29" font=small align=centre lines=1 flags=0
+stroke 389,386 65x67 black width=1 radius=8 corners=15
+text_box 391,390 61x59 "30" font=small align=centre lines=1 flags=0
+stroke 24,461 65x67 black width=1 radius=8 corners=15
+text_box 26,465 61x59 "31" font=small align=centre lines=1 flags=0
+stroke 97,461 65x67 black width=1 radius=8 corners=15
+text_box 99,465 61x59 "32" font=small align=centre lines=1 flags=0
+stroke 170,461 65x67 black width=1 radius=8 corners=15
+text_box 172,465 61x59 "33" font=small align=centre lines=1 flags=0
+stroke 243,461 65x67 black width=1 radius=8 corners=15
+text_box 245,465 61x59 "34" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "GO TO" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,84 212x52 black radius=12 corners=15
+text_box 34,92 192x36 "OLD" font=small align=centre lines=2 flags=2
+stroke 244,84 212x52 black width=2 radius=12 corners=15
+text_box 254,92 192x36 "NEW" font=small align=centre lines=2 flags=0
+fill_round 24,148 102x56 black radius=12 corners=15
+text_box 34,156 82x40 "GEN" font=small align=centre lines=2 flags=2
+stroke 134,148 102x56 black width=1 radius=8 corners=15
+text_box 136,152 98x48 "EXOD" font=small align=centre lines=1 flags=0
+stroke 244,148 102x56 black width=1 radius=8 corners=15
+text_box 246,152 98x48 "LEV" font=small align=centre lines=1 flags=0
+stroke 354,148 102x56 black width=1 radius=8 corners=15
+text_box 356,152 98x48 "NUM" font=small align=centre lines=1 flags=0
+stroke 24,212 102x56 black width=1 radius=8 corners=15
+text_box 26,216 98x48 "DEUT" font=small align=centre lines=1 flags=0
+stroke 134,212 102x56 black width=1 radius=8 corners=15
+text_box 136,216 98x48 "JOSH" font=small align=centre lines=1 flags=0
+stroke 244,212 102x56 black width=1 radius=8 corners=15
+text_box 246,216 98x48 "JUDG" font=small align=centre lines=1 flags=0
+stroke 354,212 102x56 black width=1 radius=8 corners=15
+text_box 356,216 98x48 "RUTH" font=small align=centre lines=1 flags=0
+stroke 24,276 102x56 black width=1 radius=8 corners=15
+text_box 26,280 98x48 "1 SAM" font=small align=centre lines=1 flags=0
+stroke 134,276 102x56 black width=1 radius=8 corners=15
+text_box 136,280 98x48 "2 SAM" font=small align=centre lines=1 flags=0
+stroke 244,276 102x56 black width=1 radius=8 corners=15
+text_box 246,280 98x48 "1 KGS" font=small align=centre lines=1 flags=0
+stroke 354,276 102x56 black width=1 radius=8 corners=15
+text_box 356,280 98x48 "2 KGS" font=small align=centre lines=1 flags=0
+stroke 24,340 102x56 black width=1 radius=8 corners=15
+text_box 26,344 98x48 "1 CHR" font=small align=centre lines=1 flags=0
+stroke 134,340 102x56 black width=1 radius=8 corners=15
+text_box 136,344 98x48 "2 CHR" font=small align=centre lines=1 flags=0
+stroke 244,340 102x56 black width=1 radius=8 corners=15
+text_box 246,344 98x48 "EZRA" font=small align=centre lines=1 flags=0
+stroke 354,340 102x56 black width=1 radius=8 corners=15
+text_box 356,344 98x48 "NEH" font=small align=centre lines=1 flags=0
+stroke 24,404 102x56 black width=1 radius=8 corners=15
+text_box 26,408 98x48 "ESTH" font=small align=centre lines=1 flags=0
+stroke 134,404 102x56 black width=1 radius=8 corners=15
+text_box 136,408 98x48 "JOB" font=small align=centre lines=1 flags=0
+stroke 244,404 102x56 black width=1 radius=8 corners=15
+text_box 246,408 98x48 "PSA" font=small align=centre lines=1 flags=0
+stroke 354,404 102x56 black width=1 radius=8 corners=15
+text_box 356,408 98x48 "PROV" font=small align=centre lines=1 flags=0
+stroke 24,468 102x56 black width=1 radius=8 corners=15
+text_box 26,472 98x48 "ECCL" font=small align=centre lines=1 flags=0
+stroke 134,468 102x56 black width=1 radius=8 corners=15
+text_box 136,472 98x48 "SONG" font=small align=centre lines=1 flags=0
+stroke 244,468 102x56 black width=1 radius=8 corners=15
+text_box 246,472 98x48 "ISA" font=small align=centre lines=1 flags=0
+stroke 354,468 102x56 black width=1 radius=8 corners=15
+text_box 356,472 98x48 "JER" font=small align=centre lines=1 flags=0
+stroke 24,532 102x56 black width=1 radius=8 corners=15
+text_box 26,536 98x48 "LAM" font=small align=centre lines=1 flags=0
+stroke 134,532 102x56 black width=1 radius=8 corners=15
+text_box 136,536 98x48 "EZEK" font=small align=centre lines=1 flags=0
+stroke 244,532 102x56 black width=1 radius=8 corners=15
+text_box 246,536 98x48 "DAN" font=small align=centre lines=1 flags=0
+stroke 354,532 102x56 black width=1 radius=8 corners=15
+text_box 356,536 98x48 "HOS" font=small align=centre lines=1 flags=0
+stroke 24,596 102x56 black width=1 radius=8 corners=15
+text_box 26,600 98x48 "JOEL" font=small align=centre lines=1 flags=0
+stroke 134,596 102x56 black width=1 radius=8 corners=15
+text_box 136,600 98x48 "AMOS" font=small align=centre lines=1 flags=0
+stroke 244,596 102x56 black width=1 radius=8 corners=15
+text_box 246,600 98x48 "OBAD" font=small align=centre lines=1 flags=0
+stroke 354,596 102x56 black width=1 radius=8 corners=15
+text_box 356,600 98x48 "JONAH" font=small align=centre lines=1 flags=0
+stroke 24,660 102x56 black width=1 radius=8 corners=15
+text_box 26,664 98x48 "MIC" font=small align=centre lines=1 flags=0
+stroke 134,660 102x56 black width=1 radius=8 corners=15
+text_box 136,664 98x48 "NAH" font=small align=centre lines=1 flags=0
+stroke 244,660 102x56 black width=1 radius=8 corners=15
+text_box 246,664 98x48 "HAB" font=small align=centre lines=1 flags=0
+stroke 354,660 102x56 black width=1 radius=8 corners=15
+text_box 356,664 98x48 "ZEPH" font=small align=centre lines=1 flags=0
+stroke 24,724 102x56 black width=1 radius=8 corners=15
+text_box 26,728 98x48 "HAG" font=small align=centre lines=1 flags=0
+stroke 134,724 102x56 black width=1 radius=8 corners=15
+text_box 136,728 98x48 "ZECH" font=small align=centre lines=1 flags=0
+stroke 244,724 102x56 black width=1 radius=8 corners=15
+text_box 246,728 98x48 "MAL" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 381,12 75x48 "Sample" font=small align=right lines=1 flags=0
+text_box 64,8 309x58 "GENESIS 1" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,86 444x40 "4  Winter and morning" font=body align=left lines=1 flags=0
+text_box 24,126 444x40 "shepherd salt lamp and went" font=body align=left lines=1 flags=0
+text_box 24,166 444x40 "upon." font=body align=left lines=1 flags=0
+text_box 24,206 444x40 "5  Field north upon the upon" font=body align=left lines=1 flags=0
+text_box 24,246 444x40 "light upon over shepherd road" font=body align=left lines=1 flags=0
+text_box 24,286 444x40 "where lamp north grain stone" font=body align=left lines=1 flags=0
+text_box 24,326 444x40 "light lamp." font=body align=left lines=1 flags=0
+text_box 24,366 444x40 "6  Window window their light" font=body align=left lines=1 flags=0
+text_box 24,406 444x40 "salt went seven hill where hill" font=body align=left lines=1 flags=0
+text_box 24,446 444x40 "went river river river field a" font=body align=left lines=1 flags=0
+text_box 24,486 444x40 "lamp north over." font=body align=left lines=1 flags=0
+text_box 24,526 444x40 "7  And the LORD of Where" font=body align=left lines=1 flags=0
+text_box 24,566 444x40 "travellers river and where" font=body align=left lines=1 flags=0
+text_box 24,606 444x40 "seven and road where grain" font=body align=left lines=1 flags=0
+text_box 24,646 444x40 "hill travellers hill river river" font=body align=left lines=1 flags=0
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "GO TO" font=body align=centre lines=2 flags=0
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "BIBLES" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BIBLE" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 363,84 85x66 "OldOnly" font=small align=right lines=1 flags=0
+text_box 32,84 319x66 "Another sample" font=body align=left lines=2 flags=0
+fill 24,155 432x1 black
+text_box 374,160 74x66 "Locked" font=small align=right lines=1 flags=0
+text_box 32,160 330x66 "A locked one" font=body align=left lines=2 flags=0
+fill 24,231 432x1 black
+text_box 373,236 75x66 "Sample" font=small align=right lines=1 flags=0
+text_box 32,236 329x66 "Sample: made-up words" font=small align=left lines=2 flags=0
+fill 24,307 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+exit 0

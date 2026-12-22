@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bible · CrossDeck Apps</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../">CrossDeck Apps</a></header>
+<main>
+<h1>Bible</h1>
+<p>A reader for Bibles in the SWORD format, which AndBible, Xiphos and other Bible apps use. It comes with no Bible and downloads none: you copy yours to the card.</p>
+<h2>Put Bibles on the card</h2>
+<p>A SWORD library is two folders, <code>mods.d</code> and <code>modules</code>. Make a folder named <code>Bible</code> on the card and copy both into it, just as they are. A folder named <code>sword</code> works too. The app lists up to 20 Bibles.</p>
+<h2>How to use it</h2>
+<p>Pick a Bible and it opens where you were last. Prev and Next turn pages, and go on to the next chapter at the end. <b>Go to</b> picks a book, a chapter and a verse. <b>Bibles</b> goes back to the list; another Bible opens at the same verse, or the nearest one it has.</p>
+<p>Footnotes, cross references and Strong's numbers are left out. A chapter late in a long book takes a few seconds to open.</p>
+<h2>What it cannot open</h2>
+<p>Locked Bibles whose key is not in their <code>.conf</code> file, ones with a personal key, and the few packed with BZIP2 or XZ. Commentaries, dictionaries and maps are not listed.</p>
+<h2>Files</h2>
+<p><code>bible.sav</code> in this app's folder: the Bible and verse you were reading.</p>
+
+<h2>Where it lives</h2>
+<p>The store installs it in <code>/plugins/io.github.hakarune.crossdeck.bible/</code> on the SD card: <code>app.bin</code> and <code>manifest.json</code>, and any files listed above, which the app writes there itself. Updating the app keeps them; removing it deletes the folder.</p>
+<p class="note">Version 1.0.0. <a href="https://github.com/hakarune/CrossDeck-apps/tree/main/apps/bible">Source</a>.</p>
+<footer>CrossDeck Apps, GPL-3.0-or-later. Ported from CrossRetro.
+<a href="https://github.com/hakarune/CrossDeck-apps">Source on GitHub</a>.</footer>
+</main>
+</body>
+</html>

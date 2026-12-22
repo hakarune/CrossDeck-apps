@@ -936,6 +936,23 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/flashcards"
     },
     {
+      "id": "io.github.hakarune.crossdeck.bible",
+      "title": "Bible",
+      "description": "Reads the SWORD Bibles you already have in AndBible, Xiphos and other apps, from the card.",
+      "version": "1.0.0",
+      "tags": [
+        "reading"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 24558,
+      "sha256": "62789e65cc7ed645ad6e39261b4554c02eb016e1b87f89daa5b8b0879c9acd52",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/bible-1.0.0/bible.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/bible"
+    },
+    {
       "id": "io.github.hakarune.crossdeck.timer",
       "title": "Timer",
       "description": "A focus timer: 15, 25 or 60 minutes or any length you type, counted down in large figures inside a ring that empties.",

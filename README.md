@@ -180,12 +180,14 @@ test and a desktop-runner screen trace. Ported so far:
 - **RSS** (`apps/rss`): the sites you follow, as words without pictures.
 - **Wallpaper Finder** (`apps/wallfind`): sleep screens from four sites, in
   black and white.
+- **Bible** (`apps/bible`): SWORD Bible modules from the card. No Bible text is
+  included.
 
 ### Still to port from CrossRetro
 
 - **Games:** none on CrossRetro's shelf. Toy Battle and Underhand are in its
   source but not on the shelf.
-- **Apps:** Drawing, Study, Encyclopedia, Bible, Pet and Reading Quest.
+- **Apps:** Drawing, Study, Encyclopedia, Pet and Reading Quest.
 
 CrossRetro's games between two readers are not in these ports: an app cannot use
 the radio.

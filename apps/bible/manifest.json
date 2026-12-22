@@ -1,0 +1,10 @@
+{
+  "title": "Bible",
+  "description": "Reads the SWORD Bibles you already have in AndBible, Xiphos and other apps, from the card.",
+  "id": "io.github.hakarune.crossdeck.bible",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["reading"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/bible",
+  "deck": {"min_runtime": "1.0"}
+}
