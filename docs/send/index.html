@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send books by Bluetooth - CrossDeck</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+<style>
+#drop { border: 2px dashed var(--rule); border-radius: 8px; padding: 1.5rem 1rem; text-align: center; }
+#drop.over { border-color: var(--accent); }
+#code { width: 9rem; font: 600 1.3rem/1.2 ui-monospace, Consolas, monospace; letter-spacing: .15em; text-align: center; }
+#books { list-style: none; padding: 0; }
+#books li { border-bottom: 1px solid var(--rule); padding: .6rem 0; display: grid; grid-template-columns: 1fr auto; gap: .1rem .75rem; align-items: center; margin: 0; }
+#books .name { overflow-wrap: anywhere; }
+#books .state { grid-column: 1 / -1; font: 14px/1.4 system-ui, sans-serif; color: var(--muted); }
+#books progress { grid-column: 1 / -1; width: 100%; }
+#books button { padding: .25rem .7rem; font-size: 15px; }
+.row { display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; }
+</style>
+</head>
+<body>
+<header class="top"><a href="../">CrossDeck Apps</a></header>
+<main>
+<h1>Send books by Bluetooth</h1>
+<p>From this phone or computer straight to the reader, without Wi-Fi. The books do not pass through a server.</p>
+<p class="note" id="unsupported" hidden></p>
+
+<h2>1. Choose books</h2>
+<div id="drop">
+  <p><button type="button" class="secondary" id="pick">Choose files</button></p>
+  <p class="status">or drop them here: EPUB, TXT, MD, XTC and XTCH</p>
+  <input type="file" id="files" multiple hidden accept=".epub,.txt,.md,.xtc,.xtch,application/epub+zip">
+</div>
+<ul id="books"></ul>
+
+<h2>2. Connect the reader</h2>
+<p>On the reader open <b>File Transfer</b>, then <b>Bluetooth</b>. Type the code it shows:</p>
+<div class="row">
+  <input type="text" id="code" inputmode="numeric" autocomplete="off" maxlength="7" placeholder="000 000" aria-label="Code on the reader's screen">
+  <button type="button" id="send" disabled>Connect and send</button>
+  <button type="button" class="secondary" id="stop" hidden>Stop</button>
+</div>
+<p class="status" id="status" role="status"></p>
+
+<h2>Good to know</h2>
+<ul>
+<li>It works in Chrome and Edge on Android, Windows, macOS and ChromeOS. Safari and Firefox have no Bluetooth for web pages, so iPhones and iPads cannot send from here.</li>
+<li>Bluetooth is slow: fine for novels, less so for comics and big picture books. Keep this page open and the reader near.</li>
+<li>Books land in the <b>Books</b> folder on the reader's card.</li>
+<li>Calibre books: right-click a book in Calibre, choose <b>Open book folder</b>, and drop the file here.</li>
+<li>The code keeps strangers out, but the books themselves are not encrypted on the way. Do not send private papers with people about.</li>
+</ul>
+</main>
+<script type="module" src="send.js"></script>
+</body>
+</html>

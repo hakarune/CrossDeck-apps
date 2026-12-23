@@ -45,6 +45,10 @@ came with them is listed in `THIRD-PARTY-NOTICES.md`.
 - `docs/`: the GitHub Pages site, published by `.github/workflows/pages.yml`
   on every push that changes it: a page per app and an index, written by `tools/make_pages.py` (`make pages`,
   also run by `make packages`). Style and icon from CrossRetro's pages.
+  `docs/send/` is written by hand: the page that sends books to a reader over
+  Bluetooth (`docs/crossdeck/bluetooth-transfer.md` in CrossDeck).
+- `tests/send.mjs`: that page's transfer code against the reader's own, over a
+  connection that loses packets (needs Node and CrossDeck's `receive-run`).
 - `tools/render_trace.py`: draws a screen of desktop-runner output as a PNG,
   to check a layout by eye (needs Pillow).
 - `tools/sudoku/make_bank.cpp`: makes Sudoku's puzzle bank.
