@@ -59,7 +59,7 @@ def needs(manifest):
     if "psram" in manifest.get("requires", []):
         notes.append("X4 Pro only")
     if manifest["deck"]["min_runtime"] != "1.0":
-        notes.append(f"needs app runtime {manifest['deck']['min_runtime']}")
+        notes.append("needs CrossDeck 0.2.0 or later")
     return html.escape(", ".join(notes))
 
 

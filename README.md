@@ -205,7 +205,7 @@ test and a desktop-runner screen trace. Ported so far:
 Every app runs on the X4, the X3 and the X4 Pro, by touch or by buttons, except
 **Drawing**, which needs the X4 Pro's touch screen and memory. Study, Drawing,
 Pet and Reading Quest need the app runtime 1.1 (`min_runtime` in the manifest),
-so a CrossDeck release that has it: Study, Pet and Reading Quest are larger than
+so CrossDeck 0.2.0 or later: Study, Pet and Reading Quest are larger than
 the X4's memory and run from the card a piece at a time.
 
 ### Still to port from CrossRetro
