@@ -19,7 +19,7 @@ enum : int {
 
 constexpr char kTitleBar[] = "CARDS";
 constexpr int kMaxItems = 120;
-constexpr int kTextMax = 14 * 1024;
+constexpr int kTextMax = 13 * 1024;
 constexpr int kLoose = cd::kWindow;
 
 cd::Item items[kMaxItems];
@@ -321,12 +321,23 @@ void makeCode(const int i) {
 // ---- Pictures ----------------------------------------------------------------------
 
 struct Shown {
-  char path[200];
+  uint32_t id;  // names the file made ready
   bmp::Head head;
   bool turned;
   bool ok;
 };
 Shown pictures[2];
+bool told = false;  // that pictures take a while; once is enough for a page of them
+bool readyPath(char* to, const unsigned cap, const uint32_t id) {
+  ui::Str<20> file;
+  file.add("pic-");
+  for (int shift = 28; shift >= 0; shift -= 4) {
+    const char digit[2] = {"0123456789abcdef"[id >> shift & 15], '\0'};
+    file.add(digit);
+  }
+  file.add(".bmp");
+  return store::path(to, cap, file.c_str());
+}
 
 // Makes ready the picture `name` for a box: the reader turns it into black
 // and white once, and the result is kept.
@@ -345,20 +356,16 @@ void prepare(Shown& s, const char* name, const int w, const int h, const bool ma
   for (const char* q = name; *q != '\0'; ++q) id = (id ^ static_cast<uint8_t>(*q)) * 16777619u;
   const int n = readAt(p.s, 0, loose, 2048);
   for (int i = 0; i < n; ++i) id = (id ^ loose[i]) * 16777619u;
-  ui::Str<20> file;
-  file.add("pic-");
-  for (int shift = 28; shift >= 0; shift -= 4) {
-    const char digit[2] = {"0123456789abcdef"[id >> shift & 15], '\0'};
-    file.add(digit);
-  }
-  file.add(".bmp");
-  if (!store::path(s.path, sizeof s.path, file.c_str())) return;
+  s.id = id;
+  char made[200];
+  if (!readyPath(made, sizeof made, id)) return;
   uint8_t head[80];
-  int got = readAt(s.path, 0, head, sizeof head);
+  int got = readAt(made, 0, head, sizeof head);
   if (got <= 0) {
-    kit::busy(kTitleBar, "Making the picture ready. This is only slow the first time...");
-    if (dsn_image_convert(p.s, ui::len(p.s), s.path, ui::len(s.path), static_cast<uint16_t>(ask)) <= 0) return;
-    got = readAt(s.path, 0, head, sizeof head);
+    if (!told) kit::busy(kTitleBar, "Making the picture ready. This is only slow the first time...");
+    told = true;
+    if (dsn_image_convert(p.s, ui::len(p.s), made, ui::len(made), static_cast<uint16_t>(ask)) <= 0) return;
+    got = readAt(made, 0, head, sizeof head);
   }
   s.ok = bmp::head(head, got, s.head);
 }
@@ -366,6 +373,8 @@ void prepare(Shown& s, const char* name, const int w, const int h, const bool ma
 // Draws it in the middle of a box, a band of rows at a time from the card.
 void drawPicture(const Shown& s, const ui::Rect& box) {
   if (!s.ok) return;
+  char made[200];
+  if (!readyPath(made, sizeof made, s.id)) return;
   const bmp::Picture& p = s.head.p;
   const int w = s.turned ? p.height : p.width;
   const int h = s.turned ? p.width : p.height;
@@ -379,7 +388,7 @@ void drawPicture(const Shown& s, const ui::Rect& box) {
     if (canvas != nullptr && !s.turned && !canvas->meets(y + from, rows)) continue;
     const int first = s.head.topDown ? from : p.height - from - rows;
     const int size = rows * p.stride;
-    if (readAt(s.path, static_cast<uint32_t>(p.from + first * p.stride), bits, static_cast<uint32_t>(size)) != size) return;
+    if (readAt(made, static_cast<uint32_t>(p.from + first * p.stride), bits, static_cast<uint32_t>(size)) != size) return;
     bmp::turn(bits, rows, s.head);
     // The bitmap is given with its padding, which has no ink.
     const int wide = p.stride * 8;
@@ -419,7 +428,9 @@ void drawCodeView() {
   const int top = kit::kBarH + 12;
   const char* number = it.f[cd::Number];
   if (number[0] == '\0') number = cd::coded(it);
-  const ui::Rect box{12, top, ui::width() - 24, foot - top - 110};
+  const int logoH = pictures[1].ok ? 108 : 0;
+  if (logoH > 0) drawPicture(pictures[1], ui::Rect{kit::kMargin, top, kit::inner(), 96});
+  const ui::Rect box{12, top + logoH, ui::width() - 24, foot - top - logoH - 110};
   const codes::Type type = cd::kind(it.f[cd::Kind]);
   if (!codeOk || !drawCode(box, type)) {
     const char* why = "";
@@ -429,7 +440,7 @@ void drawCodeView() {
       why = codeOk ? "The barcode is too wide for this screen." : "This number does not suit the kind of barcode chosen. See OPTIONS, then DETAILS.";
     }
     const int under = why[0] != '\0' ? 150 : 0;
-    drawNumber(ui::Rect{kit::kMargin, top, kit::inner(), foot - 40 - top - under}, number);
+    drawNumber(ui::Rect{kit::kMargin, top + logoH, kit::inner(), foot - 40 - top - logoH - under}, number);
     if (under > 0) ui::text(ui::Rect{kit::kMargin, foot - 40 - under, kit::inner(), under}, why, DSN_FONT_BODY, DSN_ALIGN_CENTER, 4);
   } else if (ui::textWidth(number, ui::len(number), DSN_FONT_SMALL, 0) <= kit::inner()) {
     ui::text(ui::Rect{kit::kMargin, foot - 100, kit::inner(), 60}, number, DSN_FONT_TITLE);
@@ -439,7 +450,7 @@ void drawCodeView() {
   }
   if (viewCount > 1) {
     ui::Str<24> s;
-    s.add("1 of ").add(viewCount);
+    s.add(view + 1).add(" of ").add(viewCount);
     ui::text(ui::Rect{kit::kMargin, foot - 32, kit::inner(), 26}, s.c_str(), DSN_FONT_SMALL);
   }
   const kit::Choice c[] = {{"OPTIONS", kOptions, false}};
@@ -591,10 +602,12 @@ void drawAsleep(const View v) {
   const char* number = it.f[cd::Number][0] != '\0' ? it.f[cd::Number] : cd::coded(it);
   const int in = w - 2 * kit::kMargin;
   say(ui::Rect{kit::kMargin, 30, in, 110}, it.f[cd::Store], DSN_FONT_TITLE);
-  if (codeOk && drawCode(ui::Rect{12, 150, w - 24, h - 300}, cd::kind(it.f[cd::Kind]))) {
+  const int logoH = pictures[1].ok ? 108 : 0;
+  if (logoH > 0) drawPicture(pictures[1], ui::Rect{kit::kMargin, 150, in, 96});
+  if (codeOk && drawCode(ui::Rect{12, 150 + logoH, w - 24, h - 300 - logoH}, cd::kind(it.f[cd::Kind]))) {
     say(ui::Rect{kit::kMargin, h - 140, in, 110}, number, DSN_FONT_TITLE);
   } else {
-    drawNumber(ui::Rect{kit::kMargin, 150, in, h - 300}, number);
+    drawNumber(ui::Rect{kit::kMargin, 150 + logoH, in, h - 300 - logoH}, number);
     if (it.f[cd::Note][0] != '\0') say(ui::Rect{kit::kMargin, h - 140, in, 110}, it.f[cd::Note], DSN_FONT_BODY);
   }
 }
@@ -873,12 +886,17 @@ void show(const int i) {
       if (front && it.f[cd::Back][0] != '\0') views[viewCount++] = View::Back;
       if (codeOk) views[viewCount++] = View::Code;
     } else {
-      views[viewCount++] = View::Code;
+      // A licence has nothing to scan: its picture comes first.
+      const bool scans = codeOk || !front;
+      if (scans) views[viewCount++] = View::Code;
       if (front) views[viewCount++] = View::Front;
       if (it.f[cd::Back][0] != '\0') views[viewCount++] = View::Back;
+      if (!scans && it.f[cd::Number][0] != '\0') views[viewCount++] = View::Code;
     }
     if (view >= viewCount) view = 0;
     const View v = views[view];
+    told = false;
+    if (v == View::Code) prepare(pictures[1], it.badge ? "" : it.f[cd::Logo], ui::width() - 100, 96, false);
     if (v == View::Front || v == View::Back) {
       prepare(pictures[0], it.f[v == View::Front ? cd::Front : cd::Back], ui::width(), kit::bottom(), true);
     }
@@ -1017,6 +1035,8 @@ bool cardPicture(const char* name, char* id, cd::Field& side) {
     side = cd::Front;
   } else if (cd::same(s, "_back.png")) {
     side = cd::Back;
+  } else if (cd::same(s, "_icon.png")) {
+    side = cd::Logo;
   } else {
     return false;
   }
@@ -1081,15 +1101,10 @@ void import() {
       full = true;
       break;
     }
-    // A group in Catima named after one of the categories here is that.
-    const int k = cd::known(it.f[cd::Group]);
-    if (k >= 0) {
-      it.f[cd::Section] = cd::kCategories[k].id;
-      it.f[cd::Group] = "";
-    }
+    cd::sortIn(it);
     if (place >= 0) {
       const cd::Item& old = items[place];
-      for (const cd::Field f : {cd::Front, cd::Back}) it.f[f] = old.f[f];
+      for (const cd::Field f : {cd::Front, cd::Back, cd::Logo}) it.f[f] = old.f[f];
       // Where the card was moved to here counts for more.
       if (old.f[cd::Section][0] != '\0' || old.f[cd::Group][0] != '\0') {
         for (const cd::Field f : {cd::Section, cd::Group}) it.f[f] = old.f[f];
@@ -1107,9 +1122,9 @@ void import() {
   // Pictures go beside the export, under the names Catima gives them.
   const auto pictureName = [](ui::Str<48>& name, const char* id, const cd::Field side) {
     if (catimaFolder) {
-      name.add("catima/card_").add(id).add(side == cd::Front ? "_front.png" : "_back.png");
+      name.add("catima/card_").add(id).add(side == cd::Front ? "_front.png" : side == cd::Back ? "_back.png" : "_icon.png");
     } else {
-      name.add("catima-").add(id).add(side == cd::Front ? "-front.png" : "-back.png");
+      name.add("catima-").add(id).add(side == cd::Front ? "-front.png" : side == cd::Back ? "-back.png" : "-icon.png");
     }
   };
   const auto attach = [&photos](cd::Item& it, const cd::Field side, const char* name) {
@@ -1143,7 +1158,7 @@ void import() {
     // An export unpacked on a computer: its pictures are there already.
     for (int i = 0; i < count; ++i) {
       if (items[i].badge || items[i].f[cd::Id][0] == '\0') continue;
-      for (const cd::Field side : {cd::Front, cd::Back}) {
+      for (const cd::Field side : {cd::Front, cd::Back, cd::Logo}) {
         ui::Str<48> name;
         pictureName(name, items[i].f[cd::Id], side);
         const Path there(name.c_str());
@@ -1239,6 +1254,27 @@ int chooseLetter() {
   return a;
 }
 
+// The logos on the page of the list that is shown.
+constexpr int kMaxLogos = 12;
+constexpr int kLogoW = 84;
+Shown logos[kMaxLogos];
+int logosFrom = -1;  // the first line they are for
+bool anyLogo = false;
+void prepareLogos() {
+  if (logosFrom == list.top) return;
+  logosFrom = list.top;
+  anyLogo = told = false;
+  for (int i = 0; i < kMaxLogos; ++i) {
+    logos[i].ok = false;
+    // As many lines as a page of a list has.
+    if (i >= (kit::bottom() - kit::kBarH - 12) / kCardH || list.top + i >= shownCount) continue;
+    prepare(logos[i], items[shown[list.top + i]].f[cd::Logo], kLogoW, kCardH - 12, false);
+    // A BMP is used at its own size, which may be too large here.
+    logos[i].ok = logos[i].ok && logos[i].head.p.width <= kLogoW + 2 && logos[i].head.p.height <= kCardH - 10;
+    anyLogo = anyLogo || logos[i].ok;
+  }
+}
+
 void drawCards() {
   const bool many = manyCards();
   ui::Str<80> title;
@@ -1254,7 +1290,10 @@ void drawCards() {
               const cd::Item& it = items[shown[i]];
               return inGroup == nullptr && it.f[cd::Group][0] != '\0' ? shownName(it.f[cd::Group]) : it.f[cd::Company];
             },
-            kItem, kCardH);
+            kItem, kCardH, anyLogo ? kLogoW + 8 : 0);
+  for (int i = 0; anyLogo && i < list.rows && i < kMaxLogos && list.top + i < shownCount; ++i) {
+    drawPicture(logos[i], ui::Rect{kit::kMargin + 4, kit::kBarH + 8 + i * kCardH + 6, kLogoW, kCardH - 13});
+  }
 }
 void openCard(const int i) {
   view = 0;
@@ -1263,15 +1302,22 @@ void openCard(const int i) {
 void browse() {
   list.top = 0;
   kit::focus = 0;
+  logosFrom = -1;
   for (;;) {
     filter();
     if (shownCount == 0) return;
+    if (list.top >= shownCount) list.top = 0;
+    prepareLogos();
     const int a = kit::ask(drawCards);
     if (a == kit::kBack) return;
     if (list.turn(a)) continue;
-    if (a == kLetters && chooseLetter() != kit::kBack) list.top = kit::focus = 0;
+    if (a == kLetters && chooseLetter() != kit::kBack) {
+      list.top = kit::focus = 0;
+      logosFrom = -1;
+    }
     if (a >= kItem && a < kItem + shownCount) {
       openCard(shown[a - kItem]);
+      logosFrom = -1;
       kit::focusId = a;
     }
   }
@@ -1385,6 +1431,7 @@ int main() {
   } else if (!store::path(folder, sizeof folder, "")) {
     return 1;
   }
+  kit::valueRoom = 12;
   load();
   lookAsleep();
   int homeTop = 0;

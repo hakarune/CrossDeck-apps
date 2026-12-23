@@ -105,8 +105,8 @@ int main(int argc, char**) {
   IS(it[0].f[Note], "Analyst");
   IS(it[0].f[Number], "42");
   IS(it[0].f[Photo], "ada.jpg");
-  char sorted[] = "name,number,category,group\nPool,77,Memberships,\nPermit,12,ids,Work\n";
-  CHECK(parse(sorted, it, 10, false) == 2 && !it[0].badge && kind(it[0].f[Kind]) == None);
+  char filed[] = "name,number,category,group\nPool,77,Memberships,\nPermit,12,ids,Work\n";
+  CHECK(parse(filed, it, 10, false) == 2 && !it[0].badge && kind(it[0].f[Kind]) == None);
   IS(section(it[1]), "IDs");
   IS(it[1].f[Group], "Work");
   char nothing[] = "just some words\n";
@@ -135,6 +135,27 @@ int main(int argc, char**) {
   IS(sectionTitle(section(it[0])), "Gym");
   CHECK(known("ids") == Ids && known("Driving licence") == Ids && known("Passport") == Ids && known("Rewards") == Loyalty);
   CHECK(known("Bus passes") == Tickets && known("Video") == -1 && known("") == -1);
+  const auto sorted = [](const char* store, const char* group) {
+    Item card;
+    for (const char*& f : card.f) f = "";
+    card.badge = false;
+    card.f[Store] = store;
+    card.f[Group] = group;
+    sortIn(card);
+    return std::string(section(card)) + "/" + card.f[Group];
+  };
+  IS(sorted("Driver's License", ""), "IDs/Driving");
+  IS(sorted("Gun license", ""), "IDs/Personal");
+  IS(sorted("Voter Card", ""), "IDs/Personal");
+  IS(sorted("Car Insurance", ""), "IDs/Driving");
+  IS(sorted("Health insurance card", ""), "IDs/Personal");
+  IS(sorted("Fred Meyer", ""), "Loyalty/");
+  IS(sorted("AMC", "Memberships"), "Memberships/");
+  IS(sorted("Regal", "Movies"), "Loyalty/Movies");
+  IS(sorted("Driver's License", "My IDs"), "IDs/Driving");
+  IS(sorted("Range card", "ids"), "IDs/");
+  IS(sorted("Office door", "Work"), "IDs/Work");
+  IS(sorted("Pool membership", ""), "Memberships/");
   CHECK(initial("fred") == 'F' && initial(" 7 Days") == '0' && initial("\xC3\x89t\xC3\xA9") == '#' && initial("") == '#');
   CHECK(isPicture("a.PNG") && isPicture("b.jpeg") && !isPicture("c.csv"));
 

@@ -2,7 +2,7 @@
   "title": "Cards",
   "description": "Loyalty cards, memberships, IDs and badges with their barcodes, by category and letter, from Catima or typed in. Any card can be the sleep screen.",
   "id": "io.github.hakarune.crossdeck.cards",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "requires": ["buttons"],
   "tags": ["tool"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/cards",

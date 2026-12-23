@@ -171,11 +171,39 @@ inline bool has(const char* s, const char* word) {
 }
 // The category a name means, or -1 for one of the reader's own.
 inline int known(const char* s) {
-  if (sameLoosely(s, "id") || sameLoosely(s, "ids") || has(s, "badge") || has(s, "licen") || has(s, "passport") || has(s, "identi")) return Ids;
+  if (sameLoosely(s, "id") || sameLoosely(s, "ids") || ends(s, " id") || ends(s, " ids") || has(s, "badge") || has(s, "licen") || has(s, "passport") || has(s, "identi")) return Ids;
   if (has(s, "member")) return Memberships;
   if (has(s, "loyal") || has(s, "reward")) return Loyalty;
   if (has(s, "ticket") || sameLoosely(s, "pass") || has(s, "passes")) return Tickets;
   return -1;
+}
+// Finds a place for a card new from Catima: by its group there if that says
+// enough, or else by its name. Loyalty cards need nothing.
+inline void sortIn(Item& it) {
+  const char* group = it.f[Group];
+  if (group[0] != '\0') {
+    const int k = known(group);
+    if (k >= 0) {
+      it.f[Section] = kCategories[k].id;
+      it.f[Group] = "";
+    } else if (sameLoosely(group, "work") || sameLoosely(group, "personal") || sameLoosely(group, "driving")) {
+      it.f[Section] = kCategories[Ids].id;
+    }
+    if (it.f[Section][0] == '\0' || known(it.f[Section]) != Ids) return;
+    if (it.f[Group][0] != '\0') return;
+  }
+  const char* s = it.f[Store];
+  const bool insurance = has(s, "insurance");
+  const bool driving = has(s, "driver") || has(s, "driving") || has(s, "vehicle") ||
+                       (insurance && (has(s, "car ") || has(s, "auto") || has(s, "truck") || has(s, "motor")));
+  const bool id = driving || insurance || known(s) == Ids || has(s, "voter") || has(s, "permit") || has(s, "firearm") || has(s, "medicare") ||
+                  has(s, "social security") || has(s, "vaccin") || has(s, "id card");
+  if (id || group[0] != '\0') {
+    it.f[Section] = kCategories[Ids].id;
+    it.f[Group] = driving ? "Driving" : id ? "Personal" : "";
+  } else if (known(s) >= 0) {
+    it.f[Section] = kCategories[known(s)].id;
+  }
 }
 // A card's category by the name it is kept under.
 inline const char* section(const Item& it) {

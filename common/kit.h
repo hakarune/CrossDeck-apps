@@ -106,16 +106,20 @@ inline int footer(const Choice* c, const int n) {
   return y;
 }
 
+// What a value at the right gets beside its width. The reader counts a space a
+// little wider when it breaks lines, so values of several words need more.
+inline int valueRoom = 4;
+
 // One line of a list: a name, a value at the right, and a thin rule below.
-inline void row(const ui::Rect& r, const char* name, const char* value, const int id, const bool strong = false) {
+inline void row(const ui::Rect& r, const char* name, const char* value, const int id, const bool strong = false, const int indent = 0) {
   int valueW = 0;
   if (value != nullptr && value[0] != '\0') {
-    valueW = ui::textWidth(value, ui::len(value), DSN_FONT_SMALL, 0) + 4;
+    valueW = ui::textWidth(value, ui::len(value), DSN_FONT_SMALL, 0) + valueRoom;
     if (valueW > r.w / 2) valueW = r.w / 2;
     ui::text(ui::Rect{r.x + r.w - valueW - 8, r.y + 4, valueW, r.h - 10}, value, DSN_FONT_SMALL, DSN_ALIGN_RIGHT);
     valueW += 12;
   }
-  ui::text(ui::Rect{r.x + 8, r.y + 4, r.w - valueW - 16, r.h - 10}, name, DSN_FONT_BODY, DSN_ALIGN_LEFT, 2,
+  ui::text(ui::Rect{r.x + 8 + indent, r.y + 4, r.w - valueW - 16 - indent, r.h - 10}, name, DSN_FONT_BODY, DSN_ALIGN_LEFT, 2,
            strong ? DSN_TEXT_BOLD : 0);
   ui::fill(ui::Rect{r.x, r.y + r.h - 1, r.w, 1}, DSN_COLOR_BLACK);
   if (id != kNothing) pick(r, id);
@@ -128,7 +132,8 @@ struct List {
   int count = 0;
   int rows = 1;
   using Text = const char* (*)(int);
-  void draw(const int y, const int end, const Text name, const Text value, const int firstId, const int h = kRowH) {
+  void draw(const int y, const int end, const Text name, const Text value, const int firstId, const int h = kRowH,
+            const int indent = 0) {
     rows = (end - y - 30) / h;
     if (count * h <= end - y) rows = (end - y) / h;
     if (rows < 1) rows = 1;
@@ -137,7 +142,7 @@ struct List {
       const char* v = value != nullptr ? value(top + i) : nullptr;
       static char kept[64];
       deck_copy(kept, sizeof kept, v != nullptr ? v : "");
-      row(ui::Rect{kMargin, y + i * h, inner(), h}, name(top + i), kept, firstId + top + i);
+      row(ui::Rect{kMargin, y + i * h, inner(), h}, name(top + i), kept, firstId + top + i, false, indent);
     }
     if (count > rows) {
       pages = true;

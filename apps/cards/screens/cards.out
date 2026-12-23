@@ -6,17 +6,17 @@ text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
 text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 432,84 16x74 "3" font=small align=right lines=1 flags=0
-text_box 32,84 388x74 "IDs and badges" font=body align=left lines=2 flags=0
+text_box 424,84 24x74 "3" font=small align=right lines=1 flags=0
+text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
 fill 24,163 432x1 black
-text_box 420,168 28x74 "11" font=small align=right lines=1 flags=0
-text_box 32,168 376x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
+text_box 412,168 36x74 "11" font=small align=right lines=1 flags=0
+text_box 32,168 368x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
 fill 24,247 432x1 black
-text_box 432,252 16x74 "2" font=small align=right lines=1 flags=0
-text_box 32,252 388x74 "Memberships" font=body align=left lines=2 flags=0
+text_box 424,252 24x74 "2" font=small align=right lines=1 flags=0
+text_box 32,252 380x74 "Memberships" font=body align=left lines=2 flags=0
 fill 24,331 432x1 black
-text_box 420,336 28x74 "16" font=small align=right lines=1 flags=0
-text_box 32,336 376x74 "All cards" font=body align=left lines=2 flags=0
+text_box 412,336 36x74 "16" font=small align=right lines=1 flags=0
+text_box 32,336 368x74 "All cards" font=body align=left lines=2 flags=0
 fill 24,415 432x1 black
 stroke 24,722 210x68 black width=2 radius=12 corners=15
 text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
@@ -32,17 +32,17 @@ text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
 text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 432,84 16x74 "3" font=small align=right lines=1 flags=0
-text_box 32,84 388x74 "IDs and badges" font=body align=left lines=2 flags=0
+text_box 424,84 24x74 "3" font=small align=right lines=1 flags=0
+text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
 fill 24,163 432x1 black
-text_box 420,168 28x74 "11" font=small align=right lines=1 flags=0
-text_box 32,168 376x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
+text_box 412,168 36x74 "11" font=small align=right lines=1 flags=0
+text_box 32,168 368x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
 fill 24,247 432x1 black
-text_box 432,252 16x74 "2" font=small align=right lines=1 flags=0
-text_box 32,252 388x74 "Memberships" font=body align=left lines=2 flags=0
+text_box 424,252 24x74 "2" font=small align=right lines=1 flags=0
+text_box 32,252 380x74 "Memberships" font=body align=left lines=2 flags=0
 fill 24,331 432x1 black
-text_box 420,336 28x74 "16" font=small align=right lines=1 flags=0
-text_box 32,336 376x74 "All cards" font=body align=left lines=2 flags=0
+text_box 412,336 36x74 "16" font=small align=right lines=1 flags=0
+text_box 32,336 368x74 "All cards" font=body align=left lines=2 flags=0
 fill 24,415 432x1 black
 stroke 24,722 210x68 black width=2 radius=12 corners=15
 text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
@@ -58,17 +58,17 @@ text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
 text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 432,84 16x74 "3" font=small align=right lines=1 flags=0
-text_box 32,84 388x74 "IDs and badges" font=body align=left lines=2 flags=0
+text_box 424,84 24x74 "3" font=small align=right lines=1 flags=0
+text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
 fill 24,163 432x1 black
-text_box 420,168 28x74 "11" font=small align=right lines=1 flags=0
-text_box 32,168 376x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
+text_box 412,168 36x74 "11" font=small align=right lines=1 flags=0
+text_box 32,168 368x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
 fill 24,247 432x1 black
-text_box 432,252 16x74 "2" font=small align=right lines=1 flags=0
-text_box 32,252 388x74 "Memberships" font=body align=left lines=2 flags=0
+text_box 424,252 24x74 "2" font=small align=right lines=1 flags=0
+text_box 32,252 380x74 "Memberships" font=body align=left lines=2 flags=0
 fill 24,331 432x1 black
-text_box 420,336 28x74 "16" font=small align=right lines=1 flags=0
-text_box 32,336 376x74 "All cards" font=body align=left lines=2 flags=0
+text_box 412,336 36x74 "16" font=small align=right lines=1 flags=0
+text_box 32,336 368x74 "All cards" font=body align=left lines=2 flags=0
 fill 24,415 432x1 black
 stroke 24,722 210x68 black width=2 radius=12 corners=15
 text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
@@ -102,7 +102,7 @@ text_box 64,8 384x58 "IMPORT" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 fill_round 24,722 432x68 black radius=12 corners=15
 text_box 34,730 412x52 "OK" font=body align=centre lines=2 flags=2
-text_box 24,88 432x618 "3 new cards, 1 picture. 1 in Catima's archive left out. The export holds your numbers: you can take it off the SD card now." font=body align=centre lines=12 flags=0
+text_box 24,88 432x618 "7 new cards, 4 pictures. 1 in Catima's archive left out. The export holds your numbers: you can take it off the SD card now." font=body align=centre lines=12 flags=0
 button_hints "Back\nSelect\nPrev\nNext"
 refresh
 clear
@@ -113,17 +113,17 @@ text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
 text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 432,84 16x74 "3" font=small align=right lines=1 flags=0
-text_box 32,84 388x74 "IDs and badges" font=body align=left lines=2 flags=0
+text_box 424,84 24x74 "6" font=small align=right lines=1 flags=0
+text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
 fill 24,163 432x1 black
-text_box 420,168 28x74 "14" font=small align=right lines=1 flags=0
-text_box 32,168 376x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
+text_box 412,168 36x74 "14" font=small align=right lines=1 flags=0
+text_box 32,168 368x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
 fill 24,247 432x1 black
-text_box 432,252 16x74 "2" font=small align=right lines=1 flags=0
-text_box 32,252 388x74 "Memberships" font=body align=left lines=2 flags=0
+text_box 424,252 24x74 "3" font=small align=right lines=1 flags=0
+text_box 32,252 380x74 "Memberships" font=body align=left lines=2 flags=0
 fill 24,331 432x1 black
-text_box 420,336 28x74 "19" font=small align=right lines=1 flags=0
-text_box 32,336 376x74 "All cards" font=body align=left lines=2 flags=0
+text_box 412,336 36x74 "23" font=small align=right lines=1 flags=0
+text_box 32,336 368x74 "All cards" font=body align=left lines=2 flags=0
 fill 24,415 432x1 black
 stroke 24,722 210x68 black width=2 radius=12 corners=15
 text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
@@ -139,17 +139,17 @@ text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
 text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 432,84 16x74 "3" font=small align=right lines=1 flags=0
-text_box 32,84 388x74 "IDs and badges" font=body align=left lines=2 flags=0
+text_box 424,84 24x74 "6" font=small align=right lines=1 flags=0
+text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
 fill 24,163 432x1 black
-text_box 420,168 28x74 "14" font=small align=right lines=1 flags=0
-text_box 32,168 376x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
+text_box 412,168 36x74 "14" font=small align=right lines=1 flags=0
+text_box 32,168 368x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
 fill 24,247 432x1 black
-text_box 432,252 16x74 "2" font=small align=right lines=1 flags=0
-text_box 32,252 388x74 "Memberships" font=body align=left lines=2 flags=0
+text_box 424,252 24x74 "3" font=small align=right lines=1 flags=0
+text_box 32,252 380x74 "Memberships" font=body align=left lines=2 flags=0
 fill 24,331 432x1 black
-text_box 420,336 28x74 "19" font=small align=right lines=1 flags=0
-text_box 32,336 376x74 "All cards" font=body align=left lines=2 flags=0
+text_box 412,336 36x74 "23" font=small align=right lines=1 flags=0
+text_box 32,336 368x74 "All cards" font=body align=left lines=2 flags=0
 fill 24,415 432x1 black
 stroke 24,722 210x68 black width=2 radius=12 corners=15
 text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
@@ -555,17 +555,17 @@ text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
 text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 432,84 16x74 "3" font=small align=right lines=1 flags=0
-text_box 32,84 388x74 "IDs and badges" font=body align=left lines=2 flags=0
+text_box 424,84 24x74 "6" font=small align=right lines=1 flags=0
+text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
 fill 24,163 432x1 black
-text_box 420,168 28x74 "14" font=small align=right lines=1 flags=0
-text_box 32,168 376x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
+text_box 412,168 36x74 "14" font=small align=right lines=1 flags=0
+text_box 32,168 368x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
 fill 24,247 432x1 black
-text_box 432,252 16x74 "2" font=small align=right lines=1 flags=0
-text_box 32,252 388x74 "Memberships" font=body align=left lines=2 flags=0
+text_box 424,252 24x74 "3" font=small align=right lines=1 flags=0
+text_box 32,252 380x74 "Memberships" font=body align=left lines=2 flags=0
 fill 24,331 432x1 black
-text_box 420,336 28x74 "19" font=small align=right lines=1 flags=0
-text_box 32,336 376x74 "All cards" font=body align=left lines=2 flags=0
+text_box 412,336 36x74 "23" font=small align=right lines=1 flags=0
+text_box 32,336 368x74 "All cards" font=body align=left lines=2 flags=0
 fill 24,415 432x1 black
 stroke 24,722 210x68 black width=2 radius=12 corners=15
 text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
@@ -727,17 +727,17 @@ text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
 text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 432,84 16x74 "3" font=small align=right lines=1 flags=0
-text_box 32,84 388x74 "IDs and badges" font=body align=left lines=2 flags=0
+text_box 424,84 24x74 "6" font=small align=right lines=1 flags=0
+text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
 fill 24,163 432x1 black
-text_box 420,168 28x74 "14" font=small align=right lines=1 flags=0
-text_box 32,168 376x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
+text_box 412,168 36x74 "14" font=small align=right lines=1 flags=0
+text_box 32,168 368x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
 fill 24,247 432x1 black
-text_box 432,252 16x74 "2" font=small align=right lines=1 flags=0
-text_box 32,252 388x74 "Memberships" font=body align=left lines=2 flags=0
+text_box 424,252 24x74 "3" font=small align=right lines=1 flags=0
+text_box 32,252 380x74 "Memberships" font=body align=left lines=2 flags=0
 fill 24,331 432x1 black
-text_box 420,336 28x74 "19" font=small align=right lines=1 flags=0
-text_box 32,336 376x74 "All cards" font=body align=left lines=2 flags=0
+text_box 412,336 36x74 "23" font=small align=right lines=1 flags=0
+text_box 32,336 368x74 "All cards" font=body align=left lines=2 flags=0
 fill 24,415 432x1 black
 stroke 24,638 432x68 black width=2 radius=12 corners=15
 text_box 34,646 412x52 "RETURN WALLPAPERS" font=body align=centre lines=2 flags=0
@@ -755,17 +755,17 @@ text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
 text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 432,84 16x74 "3" font=small align=right lines=1 flags=0
-text_box 32,84 388x74 "IDs and badges" font=body align=left lines=2 flags=0
+text_box 424,84 24x74 "6" font=small align=right lines=1 flags=0
+text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
 fill 24,163 432x1 black
-text_box 420,168 28x74 "14" font=small align=right lines=1 flags=0
-text_box 32,168 376x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
+text_box 412,168 36x74 "14" font=small align=right lines=1 flags=0
+text_box 32,168 368x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
 fill 24,247 432x1 black
-text_box 432,252 16x74 "2" font=small align=right lines=1 flags=0
-text_box 32,252 388x74 "Memberships" font=body align=left lines=2 flags=0
+text_box 424,252 24x74 "3" font=small align=right lines=1 flags=0
+text_box 32,252 380x74 "Memberships" font=body align=left lines=2 flags=0
 fill 24,331 432x1 black
-text_box 420,336 28x74 "19" font=small align=right lines=1 flags=0
-text_box 32,336 376x74 "All cards" font=body align=left lines=2 flags=0
+text_box 412,336 36x74 "23" font=small align=right lines=1 flags=0
+text_box 32,336 368x74 "All cards" font=body align=left lines=2 flags=0
 fill 24,415 432x1 black
 stroke 24,638 432x68 black width=2 radius=12 corners=15
 text_box 34,646 412x52 "RETURN WALLPAPERS" font=body align=centre lines=2 flags=0
@@ -783,17 +783,17 @@ text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
 text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 432,84 16x74 "3" font=small align=right lines=1 flags=0
-text_box 32,84 388x74 "IDs and badges" font=body align=left lines=2 flags=0
+text_box 424,84 24x74 "6" font=small align=right lines=1 flags=0
+text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
 fill 24,163 432x1 black
-text_box 420,168 28x74 "14" font=small align=right lines=1 flags=0
-text_box 32,168 376x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
+text_box 412,168 36x74 "14" font=small align=right lines=1 flags=0
+text_box 32,168 368x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
 fill 24,247 432x1 black
-text_box 432,252 16x74 "2" font=small align=right lines=1 flags=0
-text_box 32,252 388x74 "Memberships" font=body align=left lines=2 flags=0
+text_box 424,252 24x74 "3" font=small align=right lines=1 flags=0
+text_box 32,252 380x74 "Memberships" font=body align=left lines=2 flags=0
 fill 24,331 432x1 black
-text_box 420,336 28x74 "19" font=small align=right lines=1 flags=0
-text_box 32,336 376x74 "All cards" font=body align=left lines=2 flags=0
+text_box 412,336 36x74 "23" font=small align=right lines=1 flags=0
+text_box 32,336 368x74 "All cards" font=body align=left lines=2 flags=0
 fill 24,415 432x1 black
 stroke 24,638 432x68 black width=2 radius=12 corners=15
 text_box 34,646 412x52 "RETURN WALLPAPERS" font=body align=centre lines=2 flags=0
@@ -811,17 +811,17 @@ text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
 text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 432,84 16x74 "3" font=small align=right lines=1 flags=0
-text_box 32,84 388x74 "IDs and badges" font=body align=left lines=2 flags=0
+text_box 424,84 24x74 "6" font=small align=right lines=1 flags=0
+text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
 fill 24,163 432x1 black
-text_box 420,168 28x74 "14" font=small align=right lines=1 flags=0
-text_box 32,168 376x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
+text_box 412,168 36x74 "14" font=small align=right lines=1 flags=0
+text_box 32,168 368x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
 fill 24,247 432x1 black
-text_box 432,252 16x74 "2" font=small align=right lines=1 flags=0
-text_box 32,252 388x74 "Memberships" font=body align=left lines=2 flags=0
+text_box 424,252 24x74 "3" font=small align=right lines=1 flags=0
+text_box 32,252 380x74 "Memberships" font=body align=left lines=2 flags=0
 fill 24,331 432x1 black
-text_box 420,336 28x74 "19" font=small align=right lines=1 flags=0
-text_box 32,336 376x74 "All cards" font=body align=left lines=2 flags=0
+text_box 412,336 36x74 "23" font=small align=right lines=1 flags=0
+text_box 32,336 368x74 "All cards" font=body align=left lines=2 flags=0
 fill 24,415 432x1 black
 stroke 24,638 432x68 black width=2 radius=12 corners=15
 text_box 34,646 412x52 "RETURN WALLPAPERS" font=body align=centre lines=2 flags=0
@@ -859,17 +859,17 @@ text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
 text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 432,84 16x74 "3" font=small align=right lines=1 flags=0
-text_box 32,84 388x74 "IDs and badges" font=body align=left lines=2 flags=0
+text_box 424,84 24x74 "6" font=small align=right lines=1 flags=0
+text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
 fill 24,163 432x1 black
-text_box 420,168 28x74 "14" font=small align=right lines=1 flags=0
-text_box 32,168 376x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
+text_box 412,168 36x74 "14" font=small align=right lines=1 flags=0
+text_box 32,168 368x74 "Loyalty and rewards" font=body align=left lines=2 flags=0
 fill 24,247 432x1 black
-text_box 432,252 16x74 "2" font=small align=right lines=1 flags=0
-text_box 32,252 388x74 "Memberships" font=body align=left lines=2 flags=0
+text_box 424,252 24x74 "3" font=small align=right lines=1 flags=0
+text_box 32,252 380x74 "Memberships" font=body align=left lines=2 flags=0
 fill 24,331 432x1 black
-text_box 420,336 28x74 "19" font=small align=right lines=1 flags=0
-text_box 32,336 376x74 "All cards" font=body align=left lines=2 flags=0
+text_box 412,336 36x74 "23" font=small align=right lines=1 flags=0
+text_box 32,336 368x74 "All cards" font=body align=left lines=2 flags=0
 fill 24,415 432x1 black
 stroke 24,722 210x68 black width=2 radius=12 corners=15
 text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
