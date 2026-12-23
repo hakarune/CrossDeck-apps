@@ -1132,6 +1132,24 @@
       "sha256": "cb4ecbbcdd43051179eedea159e24b58abe92eae205e3fdad8203863db1536b6",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readingquest-1.0.0/readingquest.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readingquest"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.quillwild",
+      "title": "Quillwild",
+      "description": "Every minute you read is a step across an island of wild creatures. Meet 59 of them, ask them to join you, watch them grow and win over nine wardens.",
+      "version": "1.0.0",
+      "tags": [
+        "game",
+        "reading"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 170831,
+      "sha256": "7bbbcff3126b74e0d4e49cd8c77a0efb5f3b8b1d127b6a0b09784a826071f4ac",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/quillwild-1.0.0/quillwild.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/quillwild"
     }
   ]
 }

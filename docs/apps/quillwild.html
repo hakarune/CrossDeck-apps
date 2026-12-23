@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quillwild · CrossDeck Apps</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../">CrossDeck Apps</a></header>
+<main>
+<h1>Quillwild</h1>
+<p>There is an island where stories go when nobody is reading them. Every minute you read, in any book, is a step you take across it.</p>
+<h2>How it works</h2>
+<p>Read as you always do, then open Quillwild. It looks at the sessions the reader recorded since your last visit and tells you what happened: your team rested and learned, you found things, and you met wild creatures and other readers. The one in front learns the most.</p>
+<p>There are nine places. At the end of each waits a warden with a team; win, and the next place opens. The whole island takes about 20 hours of reading. Losing costs nothing: the team rests as you read.</p>
+<h2>Creatures</h2>
+<p>There are 59, of thirteen types. Weaken a wild one and offer it a <b>page</b>, and it may join you. Six walk with you and 42 more can wait. Many grow into something larger at a certain level; you may say no, and change your mind later on the creature's own page.</p>
+<h2>Battles</h2>
+<p>You and the other take turns, the faster one first. The buttons say whether a move is <b>strong</b> or <b>weak</b> against the creature in front of you. <b>Might</b> is measured against guard, <b>spirit</b> against spirit. Creatures can be poisoned, burned, snared, muddled or put to sleep, and an ill or sleeping one takes a page more easily.</p>
+<h2>Make it your own</h2>
+<p>Everything in the game is in the <code>pack</code> folder in the app's folder on the card: <code>creatures.txt</code>, <code>moves.txt</code>, <code>types.txt</code>, <code>places.txt</code> and <code>people.txt</code>, each with a first line that explains it. Copy the ones you want to change to a folder named <code>mypack</code> beside it, and change them there: an update never touches that folder. The files may be 33 KB together, with up to 80 creatures, 160 moves, 16 types, 12 places and 24 people.</p>
+<p>A move's effect is one of poison, burn, sleep, snare, muddle, heal, drain, or own- or foe- with might, guard, spirit or speed. Pictures are <code>art/1.pbm</code> and so on: black and white PBM (P4), 384 x 192, the front at the left and the back at the right.</p>
+<h2>Files</h2>
+<p><code>quillwild.sav</code> and <code>quillwild2.sav</code>: your game, twice, so that a power cut cannot lose it. Remove both to start again.</p>
+<h2>Thanks to</h2>
+<p>The creatures, their moves and their pictures are from <a href="https://github.com/Tuxemon/Tuxemon">Tuxemon</a>, a free game made by many people (GPL-3.0). The pictures were made black and white, and the moves and strengths changed, for this app. The artists, under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> where nothing else is said:</p>
+<ul>
+<li><b>Leo, Sanglorian, and extyrannomon</b>: Agnite</li>
+<li><b>Leo</b>: Agnidon, Agnigon</li>
+<li><b>Cavalcadeur</b>: Dollfin, Eyenemy, Cateye</li>
+<li><b>Cavalcadeur and rsg167</b>: Bigfin, Djinnbo</li>
+<li><b>Spalding004</b>: Anoleaf, Gectile, Velocitile, Chloragon, Sapragon, Dragarbor, Cairfrey, Possessun, Cardiwing, Cardinale, Vamporm, Dracune, Fluttaflap</li>
+<li><b>Mike Bramson</b>: Bamboon</li>
+<li><b>Cavalcadeur and josepharaoh99</b>: Eyesore, Axolightl</li>
+<li><b>josepharaoh99</b>: Pigabyte, Arthrobolt, Hydrone, Sludgehog</li>
+<li><b>Sanglorian</b>: Lambert, Legko, Moloch, Foxfire, Nostray</li>
+<li><b>tamashihoshi</b>: Propellercat, Dune Pincher, Tumbleworm</li>
+<li><b>Hyperdriveguy</b>: Tux (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>)</li>
+<li><b>Leo, ProfessorGreen, and josepharaoh99</b>: Dandylion</li>
+<li><b>Spalding004 and Chickenshowman</b>: Wrougon, Allagon, Ferricran</li>
+<li><b>Leo and DevilDman</b>: Tweesher, Heronquak, Eaglace</li>
+<li><b>Princess-pheonix</b>: Merlicun, Firomenis</li>
+<li><b>Magic-Purple-Hermit</b>: Aardorn (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>)</li>
+<li><b>Catch Challenger</b>: Capiti, Corvix, Noctula, Noctalo, Selket, Selmatek, Spycozeus</li>
+<li><b>Spalding004 and Kyu</b>: Cardiling</li>
+<li><b>Chickenshowman</b>: Chillimp, Snowrilla</li>
+<li><b>Spalding004 and Sanglorian</b>: Zunna</li>
+<li><b>Spalding004 and treetrnk</b>: Conifrost</li>
+</ul>
+<p>The battle rules are adapted from Vu Truong's in <a href="https://github.com/thebitsworld/xteink-pokemon-game">xteink-pokemon-game</a> (MIT licence). The island, its people and its story are Quillwild's own.</p>
+
+<h2>Where it lives</h2>
+<p>The store installs it in <code>/plugins/io.github.hakarune.crossdeck.quillwild/</code> on the SD card: <code>app.bin</code> and <code>manifest.json</code>, and any files listed above, which the app writes there itself. Updating the app keeps them; removing it deletes the folder.</p>
+<p class="note">Version 1.0.0. <a href="https://github.com/hakarune/CrossDeck-apps/tree/main/apps/quillwild">Source</a>.</p>
+<footer>CrossDeck Apps, GPL-3.0-or-later. Ported from CrossRetro.
+<a href="https://github.com/hakarune/CrossDeck-apps">Source on GitHub</a>.</footer>
+</main>
+</body>
+</html>

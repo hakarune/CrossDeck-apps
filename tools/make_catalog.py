@@ -20,7 +20,8 @@ def build_entry(app_dir: Path, build: Path, dist: Path):
     tag = f"{name}-{version}"
     zip_path = dist / f"{name}.zip"
     files = [(app_dir / "manifest.json", "manifest.json"), (binary, "app.bin")]
-    files += [(path, path.name) for path in sorted((app_dir / "files").glob("*"))]
+    shipped = app_dir / "files"
+    files += [(path, path.relative_to(shipped).as_posix()) for path in sorted(shipped.rglob("*")) if path.is_file()]
     with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
         for path, arcname in files:
             info = zipfile.ZipInfo(arcname, date_time=(2026, 1, 1, 0, 0, 0))
