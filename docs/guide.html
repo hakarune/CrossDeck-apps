@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide to the apps · CrossDeck Apps</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a href="">CrossDeck Apps</a></header>
+<main>
+<h1>Guide to the apps</h1>
+<p>How every app works, on one page. Each also has <a href="./">a page of its own</a>.</p>
+<h2>What they share</h2>
+<h3>Installing and updating</h3>
+<p>Open the <b>Store</b> on the reader, pick an app and install it. <b>Updates</b> there lists the apps that have a newer
+version. An update keeps your saves and files; removing an app deletes its folder and what is in it.</p>
+<h3>Moving about</h3>
+<p>Tap what you want, or use the buttons: they move a frame from one thing to the next, and Select chooses. <b>Back</b>
+leaves a screen, and on the first screen it leaves the app. Holding Back for a second always leaves.</p>
+<h3>Folders on the SD card</h3>
+<p>Every app has a folder, <code>/plugins/</code> and its id, where it keeps its saves. The full path is on its page. Some
+also use folders at the top of the card. An app cannot make a folder, so make the ones you want on a computer:</p>
+<table>
+<tr><th>Folder</th><th>App</th><th>What goes in it</th></tr>
+<tr><td><code>Bible</code> or <code>sword</code></td><td>Bible</td><td>SWORD modules: <code>mods.d</code> and <code>modules</code></td></tr>
+<tr><td><code>Books</code>, <code>eBooks</code> or <code>Library</code></td><td>Book Finder</td><td>the books it downloads</td></tr>
+<tr><td><code>cards</code></td><td>Cards</td><td>your cards, pictures of them, and Catima's export in <code>cards/catima</code></td></tr>
+<tr><td><code>flashcards</code></td><td>Flashcards</td><td>decks as <code>.csv</code>, <code>.tsv</code> or <code>.txt</code></td></tr>
+<tr><td><code>Games/fiveletters</code></td><td>Five Letters</td><td>word lists, if you want more words</td></tr>
+<tr><td><code>Games/hangman</code></td><td>Hangman</td><td>your own word lists</td></tr>
+<tr><td><code>notes</code></td><td>Notes</td><td>your notes, as Markdown files</td></tr>
+<tr><td><code>sketches</code></td><td>Drawing</td><td>your drawings</td></tr>
+<tr><td><code>sleep</code></td><td>Wallpaper Finder</td><td>the pictures it saves</td></tr>
+<tr><td><code>study</code></td><td>Study</td><td>converted Anki decks, a folder each</td></tr>
+<tr><td><code>wikipedia</code></td><td>Encyclopedia</td><td>the pack of articles</td></tr>
+</table>
+<h3 id="wallpapers">Wallpapers and the sleep screen</h3>
+<p>Set <b>Settings</b>, <b>Display</b>, <b>Sleep Screen</b> to <b>Custom</b>. Each time the reader goes to sleep it shows
+the first of these that it finds:</p>
+<ol>
+<li><code>sleep.bmp</code> at the top of the SD card, outside every folder. Cards puts a card here while it is the sleep
+screen, so a card comes before every wallpaper.</li>
+<li><code>sleep.bmp</code> inside <code>.sleep</code>, or else inside <code>sleep</code>: the wallpaper you always want to see.
+This needs CrossDeck 0.4.1 or later; before that it was one picture among the others.</li>
+<li>Any picture in <code>.sleep</code> and <code>sleep</code>, in a shuffled order that shows each one once before any comes back.</li>
+</ol>
+<p>Pictures must be uncompressed BMP files, best at 480 by 800 with 24-bit color, and no larger than 2,048 by 3,072. One that
+the reader cannot use, such as a JPEG renamed to <code>.bmp</code>, is passed over without a message.</p>
+<h2>The apps</h2>
+<p><b>Apps and tools</b>: <a href="#calculator">Calculator</a>, <a href="#sign">Sign</a>, <a href="#notes">Notes</a>, <a href="#flashcards">Flashcards</a>, <a href="#bible">Bible</a>, <a href="#encyclopedia">Encyclopedia</a>, <a href="#timer">Timer</a>, <a href="#weather">Weather</a>, <a href="#rss">RSS</a>, <a href="#wallfind">Wallpaper Finder</a>, <a href="#readingstats">Reading Stats</a>, <a href="#bookfinder">Book Finder</a>, <a href="#calendar">Calendar</a>, <a href="#cards">Cards</a>, <a href="#study">Study</a>, <a href="#drawing">Drawing</a>.</p>
+<p><b>Kids and family</b>: <a href="#tictactoe">Tic Tac Toe</a>, <a href="#nim">Nim</a>, <a href="#dotsandboxes">Dots and Boxes</a>, <a href="#doublingtiles">Doubling Tiles</a>, <a href="#matchingpairs">Matching Pairs</a>, <a href="#mazes">Mazes</a>, <a href="#colouring">Colouring</a>, <a href="#dottodot">Dot to Dot</a>, <a href="#lights">Night Lights</a>, <a href="#jigsaw">Jigsaw</a>, <a href="#gofish">Go Fish</a>, <a href="#oldmaid">Old Maid</a>, <a href="#war">War</a>, <a href="#snakes">Snakes and Ladders</a>.</p>
+<p><b>Board games</b>: <a href="#checkers">Checkers</a>, <a href="#fourinarow">Four in a Row</a>, <a href="#mancala">Mancala</a>, <a href="#flipdiscs">Flip Discs</a>, <a href="#knucklebones">Knucklebones</a>, <a href="#hex">Hex</a>, <a href="#fleethunt">Fleet Hunt</a>, <a href="#chess">Chess</a>, <a href="#go">Go</a>, <a href="#shogi">Shogi</a>.</p>
+<p><b>Card and dice games</b>: <a href="#solitaire">Solitaire</a>, <a href="#freecell">FreeCell</a>, <a href="#fivedice">Five Dice</a>, <a href="#hearts">Hearts</a>, <a href="#camelmarket">Camel Market</a>, <a href="#mahjong">Mahjong</a>, <a href="#seashore">Seashore</a>.</p>
+<p><b>Puzzles and word games</b>: <a href="#sudoku">Sudoku</a>, <a href="#hangman">Hangman</a>, <a href="#nonograms">Nonograms</a>, <a href="#fiveletters">Five Letters</a>, <a href="#mahjongsolitaire">Mahjong Solitaire</a>, <a href="#whodunit">Whodunit</a>, <a href="#dungeongrid">Dungeon Grid</a>, <a href="#traintracks">Train Tracks</a>, <a href="#fourgroups">Four Groups</a>, <a href="#trivia">Trivia</a>.</p>
+<p><b>Party games</b>: <a href="#forehead">Forehead</a>, <a href="#spectrumguess">Spectrum Guess</a>, <a href="#insider">Insider</a>.</p>
+<p><b>Games that grow as you read</b>: <a href="#pet">Pet</a>, <a href="#readingquest">Reading Quest</a>, <a href="#quillwild">Quillwild</a>.</p>
+<p><b>More games</b>: <a href="#minesweeper">Minesweeper</a>, <a href="#theintercept">The Intercept</a>, <a href="#artillery">Artillery</a>, <a href="#ballerburg">Ballerburg</a>.</p>
+<h2>Apps and tools</h2>
+<h3 id="calculator"><a href="apps/calculator.html">Calculator</a></h3>
+<p>A plain calculator that counts in decimals, so 0.1 + 0.2 is exactly 0.3.</p>
+<h4>How to use it</h4>
+<p>Tap the keys. With the buttons, Prev and Next move along the keys, Left and Right cross a row, and Select presses one.</p>
+<p>Each step is worked out as you go, as on a pocket calculator: 2 + 3 x 4 is 20. Pressing = again repeats the last step. After a sum, % takes that share of the first number: 200 + 10 % is 220.</p>
+<h4>Files</h4>
+<p>None. It starts from nought every time.</p>
+<h3 id="sign"><a href="apps/sign.html">Sign</a></h3>
+<p>Turns the reader into a sign: BUSY, MEETING, ON CALL, OPEN TO TALK, AWAY, the time you will be back, or words of your own.</p>
+<h4>How to use it</h4>
+<p>Pick a message and it fills the screen. Any key or touch puts it away. <b>Write one</b> takes up to 32 plain letters and figures and keeps the last three. The last button turns the sign to suit how the reader stands.</p>
+<p><b>Back at</b> starts from the reader's clock. Earlier and Later move it a quarter of an hour, or an hour when held.</p>
+<p>The reader may go to sleep while the sign is up, and then shows its sleep screen. Set a longer time before sleep in the reader's settings to keep the sign.</p>
+<h4>Files</h4>
+<p><code>sign.sav</code>: which way it is turned and your last messages.</p>
+<h3 id="notes"><a href="apps/notes.html">Notes</a></h3>
+<p>Shopping, packing, things to remember: lists you tick off, and plain notes.</p>
+<h4>How to use it</h4>
+<p>Pick a list and tap a line to tick it. With the buttons, Prev and Next move the frame and Select ticks. <b>Add</b> puts a line at the end, and <b>Clear done</b> takes the ticked ones away. <b>Menu</b> renames, deletes, or turns a list into a note and back.</p>
+<h4>Files</h4>
+<p>Each note is a Markdown file, <code>- [ ] milk</code> to a line of a list. Make a folder named <code>notes</code> on the card and they are kept there, easy to reach from a computer. Without it they are in this app's own folder.</p>
+<p>It opens notes of up to 24 KB, and shows up to 80 of them.</p>
+<h3 id="flashcards"><a href="apps/flashcards.html">Flashcards</a></h3>
+<p>Shows a question, then its answer, and asks how well you knew it. Cards you know come back after days or months; the others come back in minutes.</p>
+<h4>Put decks on the card</h4>
+<p>Make a folder named <code>flashcards</code> on the card and copy text files into it: <code>.csv</code>, <code>.tsv</code> or <code>.txt</code>. Each line is a card: the question, a comma, tab or semicolon, and the answer. A spreadsheet saved as CSV works. So do notes exported from Anki as plain text.</p>
+<p>Anki's own packages (<code>.apkg</code>) cannot be read here, and pictures and sounds are left out. A deck may have 1,500 cards.</p>
+<h4>How to use it</h4>
+<p><b>Again</b>, <b>Hard</b>, <b>Good</b> and <b>Easy</b> each show how long the card will then wait. New cards come at 20 a day unless you change it, and reviews stop at 200 a day. The day turns at four in the morning.</p>
+<p>The schedule is FSRS-5 with its published weights. It needs the reader's clock, which is set when the reader joins Wi-Fi.</p>
+<h4>Files</h4>
+<p><code>deck-*.sav</code> in this app's folder: how you did on each deck. It goes by the words of the question, so you can add, remove and reorder cards in the file. Change a question and it counts as a new card. Rename the file and the deck starts over.</p>
+<h3 id="bible"><a href="apps/bible.html">Bible</a></h3>
+<p>A reader for Bibles in the SWORD format, which AndBible, Xiphos and other Bible apps use. It comes with no Bible and downloads none: you copy yours to the card.</p>
+<h4>Put Bibles on the card</h4>
+<p>A SWORD library is two folders, <code>mods.d</code> and <code>modules</code>. Make a folder named <code>Bible</code> on the card and copy both into it, just as they are. A folder named <code>sword</code> works too. The app lists up to 20 Bibles.</p>
+<h4>How to use it</h4>
+<p>Pick a Bible and it opens where you were last. Prev and Next turn pages, and go on to the next chapter at the end. <b>Go to</b> picks a book, a chapter and a verse. <b>Bibles</b> goes back to the list; another Bible opens at the same verse, or the nearest one it has.</p>
+<p>Footnotes, cross references and Strong's numbers are left out. A chapter late in a long book takes a few seconds to open.</p>
+<h4>What it cannot open</h4>
+<p>Locked Bibles whose key is not in their <code>.conf</code> file, ones with a personal key, and the few packed with BZIP2 or XZ. Commentaries, dictionaries and maps are not listed.</p>
+<h4>Files</h4>
+<p><code>bible.sav</code> in this app's folder: the Bible and verse you were reading.</p>
+<h3 id="encyclopedia"><a href="apps/encyclopedia.html">Encyclopedia</a></h3>
+<p>Wikipedia on the card, read with no internet: search by title, follow links, look through a random article. It comes with no articles. You download a file from <a href="https://www.kiwix.org/">Kiwix</a>, turn it into a pack on a computer, and copy that to the card.</p>
+<h4>Make a pack</h4>
+<p>1. Download a ZIM file from <a href="https://download.kiwix.org/zim/wikipedia/">download.kiwix.org/zim/wikipedia</a>. Take one with <b>nopic</b> in its name, since the reader shows text only. <code>wikipedia_en_top_nopic</code>, the most-read English articles, is the one to try first. Leave out the ones named <code>all</code>: they are too large for the converter.</p>
+<p>2. The converter is in the <a href="https://github.com/hakarune/CrossRetro">CrossRetro repository</a>; its packs work here unchanged. With Python 3.14 (or an older one and the <code>zstd</code> tool), run this in a copy of it:</p>
+<pre>python tools_local/wikipedia/build_pack.py --zim wikipedia_en_top_nopic_2026-10.zim --out wikipedia</pre>
+<p>3. Copy the <code>wikipedia</code> folder to the top of the card. A second language goes in a folder inside it, named by its code: <code>--out wikipedia/de</code>.</p>
+<h4>How to use it</h4>
+<p><b>Search</b> takes the beginning of a title; capitals and accents do not matter. In an article, Prev and Next turn pages. <b>Contents</b> lists its sections and <b>Links</b> the articles named on this page; on a touch screen, tap an underlined name. Back returns to the article you came from. The first page lists what you read lately, and each opens where you stopped.</p>
+<p>Opening an article takes a few seconds: the reader unpacks a piece of the pack onto the card and reads it from there. The next one from the same piece opens at once.</p>
+<h4>Files</h4>
+<p>In this app's folder: <code>main.sav</code>, and one for each other language, with what you read lately; <code>last.sav</code>, the language; and <code>unpacked.*</code>, the piece last opened.</p>
+<p>Wikipedia's articles are under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+<h3 id="timer"><a href="apps/timer.html">Timer</a></h3>
+<p>Timer is a focus timer. Pick a length, start, and the reader counts down in large figures inside a ring of twelve segments that empties as the time goes. The screen changes every five seconds, not every second, to spare the panel and the battery.</p>
+<h4>How to use</h4>
+<p>On the first screen pick 15, 25 or 60 minutes, or Custom for any length up to 99:59:59, then Start. Pause freezes the countdown; from there Resume carries on and End drops the session. When the time is up the screen says so, and readers with a motor buzz for up to a minute.</p>
+<h4>Sleep and the clock</h4>
+<p>The reader still goes to sleep on its own timer, and it cannot ring while it is asleep. For a session that should ring, set Time to Sleep in the reader's settings longer than the session. If it does sleep, open Focus Timer again: the session has kept running, and it shows what is left or that the time is up.</p>
+<p>That needs the reader's clock, which is set when it joins Wi-Fi. Without it the countdown is only roughly right, and the screen says so.</p>
+<h4>Controls</h4>
+<p>Tap a button to use it. With the buttons, Prev and Next move between them, Select presses, and Back ends the session or leaves the app.</p>
+<h4>Files</h4>
+<p><code>timer.sav</code>: the length you last chose and the session in progress.</p>
+<h3 id="weather"><a href="apps/weather.html">Weather</a></h3>
+<p>The weather now and for the week ahead in one place.</p>
+<h4>How to use it</h4>
+<p>Choose a place by typing its name and picking it from the list. <b>Update now</b> on the menu reads a new forecast; nothing is read until you ask. The last forecast stays on the card, and the app moves on to today's line by the reader's clock.</p>
+<p>Each day shows the chance of rain or snow, the low and the high, and a bar that sets the days on one scale. Degrees are Celsius or Fahrenheit.</p>
+<h4>Where it comes from</h4>
+<p>Forecasts and place names are from Open-Meteo (open-meteo.com), under CC BY 4.0. It is told the place you chose and nothing else. The reader must already know your Wi-Fi network.</p>
+<h4>Files</h4>
+<p><code>weather.sav</code>: the place, the units and the last forecast.</p>
+<h3 id="rss"><a href="apps/rss.html">RSS</a></h3>
+<p>Reads the feeds of sites you follow and keeps the posts on the card, so you can read them anywhere.</p>
+<h4>How to use it</h4>
+<p>Under <b>Feeds</b>, type a site's address and its feed is found. <b>Update</b> reads the newest 15 posts of each; nothing is read until you ask. A square marks posts you have not opened.</p>
+<p>Some feeds give only the first lines. <b>Full page</b> then reads the article from the site itself. This does not work on sites that need a browser. <b>Save</b> keeps a post until you delete it.</p>
+<p>Posts are shown as words only, without their pictures. The reader must already know your Wi-Fi network.</p>
+<h4>Files</h4>
+<p>All in this app's folder. <code>feeds.txt</code>: your feeds, one address to a line; you can write it on a computer. <code>feed-*.xml</code>: the last posts. <code>saved-*.txt</code>: the posts you saved.</p>
+<h3 id="wallfind"><a href="apps/wallfind.html">Wallpaper Finder</a></h3>
+<p>Shows one picture at a time from sites that make them for e-paper: E-InkWall, EinkDeck, EinkDashboard and ReaderBackdrops.</p>
+<h4>How to use it</h4>
+<p><b>Next</b> looks for another picture and <b>Save</b> keeps the one you see. <b>Sites</b> turns each site on or off. The reader must already know your Wi-Fi network.</p>
+<p>To see your pictures, set the sleep screen to Custom in the reader's settings. This app cannot set that itself.</p>
+<p>Pictures are saved in black and white, not in greys. They belong to the people who made them.</p>
+<h4>Files</h4>
+<p>Make a folder named <code>sleep</code> on the card and every picture you save goes there. Without it there is room for one, <code>sleep.bmp</code> at the top of the card, which the reader then shows instead of any other wallpaper. <a href="https://hakarune.github.io/CrossDeck-apps/guide.html#wallpapers">How wallpapers are chosen</a>. <code>wallfind.sav</code> in this app's folder: which sites are on.</p>
+<h3 id="readingstats"><a href="apps/readingstats.html">Reading Stats</a></h3>
+<p>Reading Stats shows what your reading adds up to: the time you read this week, how many days in a row you have read, a chart of the last two weeks, and the books you finished this year.</p>
+<h4>What it counts</h4>
+<p>The reader keeps its own log of reading sessions, and this app only reads it, so whatever you read before you installed the app counts too. A session belongs to the day it started on. The week starts on Sunday, and its bars are solid; last week's are grey. A day counts toward the streak once it holds a full minute, and today does not break a streak until it is over.</p>
+<p>A book is finished when a session reaches 99% or more of it. It is listed once a year, on the day you first got there.</p>
+<h4>The date</h4>
+<p>The reader's clock is set when it joins Wi-Fi. Until then the app can only show your total reading time.</p>
+<h4>Controls</h4>
+<p>When the year holds more books than fit, tap All Books or press Select for the whole list. Prev and Next, or a swipe up or down, turn its pages. Back returns, and leaves the app from the first screen.</p>
+<h4>Files</h4>
+<p>It reads <code>/.crosspoint/reading_sessions.jsonl</code> and writes nothing.</p>
+<h3 id="bookfinder"><a href="apps/bookfinder.html">Book Finder</a></h3>
+<p>Finds free books at <a href="https://www.gutenberg.org/">Project Gutenberg</a>, which has more than 75,000 whose copyright has ended, and saves them to your library over Wi-Fi.</p>
+<h4>How to use it</h4>
+<p><b>Search</b> takes a title, an author or both. <b>Most read</b> and <b>Newest</b> list books in the language you choose at the bottom of the first screen. <b>Subjects</b> has fifty shelves, from adventure to physics, in every language. <b>Surprise me</b> picks 25 books from anywhere in the list, and <b>Shuffle</b> does the same inside a subject.</p>
+<p>Open a book for its cover, what it is about and its subjects. The summaries are Project Gutenberg's own, and it says itself that most are written by a machine. <b>By author</b> lists the writer's other books.</p>
+<p><b>Download</b> gets the book with its pictures. <b>Words only</b> is offered when that makes it much smaller, which also opens faster. Once a book is on the card, <b>Read</b> opens it.</p>
+<h4>Good to know</h4>
+<p>The books are free of copyright in the United States. Elsewhere, check your own country's rules first. The site is asked only when you ask for something, one page at a time. The reader must already know your Wi-Fi network.</p>
+<p>Standard Ebooks is not included: its files are meant to be downloaded in a browser, or by its patrons through the reader's own OPDS browser.</p>
+<h4>Files</h4>
+<p>Books go in a folder named <code>Books</code>, <code>eBooks</code> or <code>Library</code> at the top of the card, whichever you have, or else at the top of the card. An app cannot make a folder, so make one on a computer if you want it. In this app's folder, <code>books.txt</code> remembers what you downloaded and <code>settings.dat</code> the language.</p>
+<h3 id="calendar"><a href="apps/calendar.html">Calendar</a></h3>
+<p>Shows what is coming up in the calendars you already keep somewhere else, by day or by month. It reads them only: nothing you do here changes them. Once fetched, they are there without Wi-Fi.</p>
+<h4>Where to find a calendar's address</h4>
+<p>It needs the <i>iCal</i> or <i>ICS</i> address of each calendar.</p>
+<ul>
+<li><b>Google Calendar</b>: on a computer, open Settings, pick the calendar at the left, and copy the <b>Secret address in iCal format</b>.</li>
+<li><b>Outlook.com and Microsoft 365</b>: Settings, Calendar, <b>Shared calendars</b>, publish the calendar and copy the <b>ICS</b> link. A workplace may have turned this off.</li>
+<li><b>iCloud</b>: share the calendar as a <b>Public Calendar</b> and copy its <code>webcal://</code> link.</li>
+<li>Nextcloud, Fastmail, Proton and others: look for a link to share or subscribe.</li>
+</ul>
+<p>Whoever has such an address can read that calendar, so treat it like a password. It is kept on the SD card.</p>
+<h4>Adding it</h4>
+<p>The addresses are long. The easy way is a text file named <code>calendars.txt</code> in this app's folder on the SD card, with one address a line and, after a space, a name if you like:</p>
+<pre>https://calendar.google.com/calendar/ical/.../basic.ics Home
+webcal://p01-caldav.icloud.com/published/2/... Family</pre>
+<p>Then open the app and press <b>Update</b>. Or type one under <b>Setup</b>, <b>Add a calendar</b>. An exported <code>.ics</code> file put in the same folder also works, without any address. There is room for eight.</p>
+<h4>How to use it</h4>
+<p>The first screen lists the days from today on, and pages turn to later ones. Pick an event for its place and notes. <b>Month</b> shows a month with a bar for each event, up to four a day, and picking a day lists from there. Back returns to today.</p>
+<p>Calendars change only when you press <b>Update</b>, as the reader does not fetch by itself. Changes can also be late at the source: Google and Outlook may take hours to put a new event in these links.</p>
+<p>Repeating events, moved or cancelled repeats, whole days and time zones are followed. Times show in your own place: if they are off, choose it under <b>Setup</b>, <b>Your place</b>. That is also where to choose the week's first day and 12 or 24 hour times.</p>
+<h4>Limits</h4>
+<p>About three months are read at a time, up to 420 events of them. There are no reminders, and events cannot be added.</p>
+<h4>Files</h4>
+<p>In this app's folder. <code>calendars.txt</code>: your addresses. <code>cal-*.ics</code>: the calendars as last fetched. <code>agenda.dat</code>: the days being shown, made again when missing. <code>settings.dat</code>: your choices.</p>
+<h3 id="cards"><a href="apps/cards.html">Cards</a></h3>
+<p class="note">Needs CrossDeck 0.2.0 or later.</p>
+<p>Keeps your loyalty cards, memberships, IDs, tickets and badges, and shows their barcodes large and still for a scanner. The screen needs no light and no unlocking, and nothing ever leaves the SD card.</p>
+<h4>How to use it</h4>
+<p>The first page has your categories: <b>IDs and badges</b>, <b>Loyalty and rewards</b>, <b>Memberships</b>, <b>Tickets and passes</b>, and any of your own. With more loyalty cards than fit a page, choose a letter, then the shop. IDs are listed by group, such as work, personal and driving. Other lists open at once, and long ones have an <b>A-Z</b> button.</p>
+<p><b>Add</b> asks for a name and a number, whether there is a barcode, and where the card belongs. A card without a barcode shows its number as large as it goes. If a barcode looks different from the one on your card, change its kind under <b>Options</b>, <b>Details</b>, <b>Code</b>; <b>Move</b> there changes the category. When a card has pictures, turn the page to see them; one with nothing to scan, such as a driving licence, opens on its picture.</p>
+<h4>A card as the sleep screen</h4>
+<p>Under <b>Options</b> (on a full-screen card, tap it or press Select), <b>Show it while asleep</b> makes the card the reader's sleep screen: it stays there without using power until you change it. Set the reader's <b>Settings</b>, <b>Display</b>, <b>Sleep Screen</b> to <b>Custom</b> for it. <b>Return wallpapers</b> on the first page undoes it.</p>
+<p>Your wallpapers in <code>.sleep</code> or <code>sleep</code> are not moved or changed, and neither is a <code>sleep.bmp</code> in there. The app writes <code>sleep.bmp</code> at the top of the SD card, outside every folder, which the reader shows before any of them. If you had a <code>sleep.bmp</code> of your own at the top of the card, it is kept beside it as <code>sleep.before-cards.bmp</code> and put back. <a href="https://hakarune.github.io/CrossDeck-apps/guide.html#wallpapers">How wallpapers are chosen</a>. Anyone who picks up the sleeping reader can see the card.</p>
+<h4>From a phone: Catima</h4>
+<p><a href="https://catima.app/">Catima</a> is a free loyalty card app for Android. In it, choose Import/Export and export <i>without a password</i>. Copy the <code>.zip</code> to <code>cards/catima</code> on the SD card and press <b>Import</b>. Names, numbers, notes, balances, end dates, groups, logos and pictures come along; cards in Catima's archive are left out. The pictures are kept in the same folder, and the logos show in the lists and on the cards.</p>
+<p>Catima has groups but no categories. A group named like a category here, such as Memberships or IDs, becomes that category, and so do cards in groups named Work, Personal or Driving, which go with the IDs. Cards in no group are sorted by their names: licences, permits, insurance, passports and voter cards go with the IDs, and the rest with the loyalty cards. A name cannot tell whether you pay for a cinema or shop club or only collect points there, so those start with the loyalty cards: give the paid ones the group Memberships in Catima, or use <b>Move</b> here. Importing a newer export later brings the same cards up to date and leaves them where you moved them. Take the export off the SD card afterwards, as it holds all your numbers.</p>
+<h4>Pictures of cards</h4>
+<p>Put a picture of a card in a folder named after its category, and it is listed under its file's name. PNG and JPEG files up to 2,048 pixels wide work, and one that is wider than tall is turned to fill the screen.</p>
+<pre>cards/
+  catima/            Catima's export and its pictures
+  ids/work/          pictures: IDs and badges, group Work
+  ids/driving/
+  loyalty/
+  memberships/
+  tickets/
+  photos/            pictures that badges.csv uses, not listed
+  badges.csv</pre>
+<p>A folder with any other name makes a category of that name. Pictures directly in <code>cards</code> are listed with the IDs.</p>
+<h4>Badges</h4>
+<p>Or let the app make a badge. Write <code>badges.csv</code> with a spreadsheet: the first line names the columns, and any may be left out.</p>
+<pre>name,role,company,number,code,type,photo,logo,category,group
+Ada Lovelace,Analyst,Engines Ltd,No. 0042,EMP-0042,CODE_128,photos/ada.jpg,photos/logo.png,IDs,Work
+Ada Lovelace,Reader,City Library,LIB 2288 0417,,,,,Memberships,</pre>
+<p><code>code</code> is what the barcode holds and <code>type</code> its kind; without a type there is no barcode, and the number is shown larger. Without a category a badge is with the IDs.</p>
+<h4>Barcodes</h4>
+<p>Code 128, Code 39, Code 93, Codabar, EAN-13, EAN-8, UPC-A, UPC-E, ITF, QR code, Aztec, Data Matrix and PDF417. For MaxiCode and GS1 DataBar only the number is shown. Laser scanners read some paper-like screens poorly; if one refuses, the number can be typed in. Chips and magnetic stripes cannot be copied.</p>
+<h4>Files</h4>
+<p>All in a folder named <code>cards</code> at the top of the SD card if you make one, or else in this app's own folder. <code>cards.csv</code>: your cards, which a spreadsheet can change. <code>badges.csv</code>, pictures and Catima's export: yours to add. Pictures made ready for the screen are kept in the app's folder as <code>pic-*.bmp</code> and can be deleted at any time.</p>
+<p>Anyone who has the reader can see your cards, so do not keep payment cards or passwords here.</p>
+<h3 id="study"><a href="apps/study.html">Study</a></h3>
+<p class="note">Needs CrossDeck 0.2.0 or later.</p>
+<p>Study reviews decks from <a href="https://apps.ankiweb.net">Anki</a>. A card due in three weeks in Anki is due in three weeks here: it keeps Anki's schedule, with the same method (FSRS) and your own settings, and what you answer goes back into Anki.</p>
+<h4>Putting a deck on the card</h4>
+<ol>
+<li>In Anki, choose <b>File &gt; Export</b> and save your deck as an .apkg file, with its scheduling.</li>
+<li>Open <a href="https://hakarune.github.io/CrossRetro/study/">hakarune.github.io/CrossRetro/study</a> and drop the file on the page. It turns the deck into the files Study reads. This happens in your browser and nothing is uploaded.</li>
+<li>Copy the result to the card. Each deck is a folder in <code>/study</code>, such as <code>/study/spanish</code>.</li>
+</ol>
+<p>English, Chinese, Japanese and Korean decks work, and so do cloze cards. Chinese, Japanese and Korean need a typeface of their own, which the page or the command line tool builds for your deck; Japanese readings are set above the words. Arabic and Hebrew decks do not work.</p>
+<h4>Reviewing</h4>
+<p>Tap the card or <b>SHOW ANSWER</b> to see the answer, then <b>AGAIN</b>, <b>HARD</b>, <b>GOOD</b> or <b>EASY</b>. The time above each is when the card comes back. On a reader with buttons, the frame starts on SHOW ANSWER and then on GOOD, so Select twice is a card you knew.</p>
+<p><b>UNDO</b> takes back the last answer. <b>PHOTO</b> shows the card's picture. A card too long for the screen has pages, turned with the arrows under it, the page keys or a swipe. Every answer is saved as you give it.</p>
+<p>The first screen shows what is due, the last two weeks and the next two. With several decks on the card, <b>CHANGE DECK</b> goes through them.</p>
+<h4>Sending reviews to Anki</h4>
+<p>This is done on the computer, with the card in it and Anki closed, by the tool in <a href="https://github.com/hakarune/CrossRetro">CrossRetro</a>'s repository:</p>
+<pre>python tools_local/study/study.py sync</pre>
+<p>It backs up your collection first. Add <code>--ankiweb</code> to send them on to AnkiWeb, and <code>--reconvert</code> to bring new cards back to the reader. CrossRetro's sync over Wi-Fi is not in this version.</p>
+<h4>If it says WRONG DATE</h4>
+<p>The reader's clock is not set, or is behind your last review, and answers would be dated wrongly in Anki. Set the clock from the reader's Settings, then open Study again.</p>
+<h4>Files</h4>
+<p>In <code>/study/&lt;deck&gt;</code>: <code>deck.dat</code> has the cards' text, <code>meta.dat</code> the deck's settings, <code>cards.dat</code> each card's schedule, <code>revlog.dat</code> your answers, <code>images.dat</code> the photos and <code>fonts</code> the deck's typefaces. The same folder works in CrossRetro.</p>
+<h3 id="drawing"><a href="apps/drawing.html">Drawing</a></h3>
+<p class="note">X4 Pro only, needs CrossDeck 0.2.0 or later.</p>
+<p>Draw with a finger. Drawing needs a touch screen, so it is offered only on readers such as the X4 Pro.</p>
+<h4>How to use it</h4>
+<p><b>Pen</b> and <b>Rub</b> choose between drawing and rubbing out. The dot shows how wide the line is: tap it for the next of three widths. <b>Undo</b> and <b>Redo</b> go back and forward up to twelve steps, and so do the page buttons. <b>Clear</b> empties the page, and Undo brings it back.</p>
+<p><b>Pages</b> shows your drawings. Tap one to go on with it, <b>New</b> for an empty one, or <b>Delete</b> twice to remove one. There is room for 99.</p>
+<p>The line can lag a little behind a fast finger while the screen catches up. Nothing you draw is lost.</p>
+<h4>Files</h4>
+<p>Drawings are pictures in the folder <code>sketches</code> on the card, named <code>sketch-001.bmp</code> and so on. A computer can open them, and a black and white BMP of about the same size put there under such a name can be drawn on. They are saved when you stop for a few seconds and when you leave. <code>drawing.set</code> in this app's folder keeps the tool and the drawing you had open.</p>
+<h2>Kids and family</h2>
+<h3 id="tictactoe"><a href="apps/tictactoe.html">Tic Tac Toe</a></h3>
+<p>Three in a row on a 3 by 3 board, against the device or a friend on the same reader.</p>
+<h4>How to play</h4>
+<p>X goes first. Tap a square, or move with the arrows and press Select. The first to fill a row, column or diagonal wins; a full board with no line is a draw. The device plays perfectly, so the best you can do against it is a draw.</p>
+<h4>Files</h4>
+<p>None: a game lasts until you leave it.</p>
+<h3 id="nim"><a href="apps/nim.html">Nim</a></h3>
+<p>Who takes the last apple? Rows of apples; on your turn take as many as you like, but only from one row. Whoever takes the very last apple wins.</p>
+<h4>How to play</h4>
+<p>Tap an apple to take it and every apple to its right in that row. With the buttons, Prev and Next choose where to start taking and Select takes. Play the device, or pass the reader between two players.</p>
+<h4>Levels</h4>
+<p>The level sets how big the rows are and how often the device plays perfectly: never on Easy, half the time on Normal, always on Hard. The rows are always dealt so the first player can win, so a child who finds the trick can beat even Hard. (The trick: make the rows' sizes in binary cancel out.)</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="dotsandboxes"><a href="apps/dotsandboxes.html">Dots and Boxes</a></h3>
+<p>Take turns drawing a line between two dots that are next to each other. Draw the fourth side of a box and it is yours, and you draw again. Most boxes at the end wins.</p>
+<h4>How to play</h4>
+<p>Tap between two dots to draw that line. With the buttons, Prev and Next step through the open lines and Select draws one. Your boxes are dark, the other player's light. Play the device, or pass the reader between two players.</p>
+<h4>Levels</h4>
+<p>The level is both the board (3 by 3 boxes, 4 by 4, 5 by 5) and the device. Easy draws almost anywhere and often misses a box it could take. Normal takes every box it can and mostly avoids drawing a box's third side. Hard never gives a box away while it has a choice, and when it must, gives the fewest.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="doublingtiles"><a href="apps/doublingtiles.html">Doubling Tiles</a></h3>
+<p>Doubling Tiles is the game 2048. Slide the tiles; two of the same number join into one. Reach 2048.</p>
+<h4>How to play</h4>
+<p>Swipe up, down, left or right, or use the arrow keys. Every move slides all the tiles that way and adds a new 2 or 4. The game ends when no move is left.</p>
+<h4>Files</h4>
+<p>None: a game lasts until you leave it.</p>
+<h3 id="matchingpairs"><a href="apps/matchingpairs.html">Matching Pairs</a></h3>
+<p>All the cards lie face down. Every picture is on two of them. Turn over two cards; if they match they are yours and you go again. If they do not match they stay face up until the next card is turned, so remember where they were. Whoever has the most pairs at the end wins.</p>
+<h4>How to play</h4>
+<p>Tap two cards to turn them over. With the buttons, Prev and Next move the cursor over the cards and Select turns one. Play the device, or pass the reader between two players.</p>
+<h4>Levels</h4>
+<p>The level sets the table: 6 pairs (3 by 4 cards), 8 pairs (4 by 4 cards) or 15 pairs (5 by 6 cards). Against the device it also sets how well the device remembers cards it has seen: Easy keeps 15 per cent, Normal 50 per cent and Hard 85 per cent. The device never peeks at a card nobody has turned over.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: one byte, the level you last chose: 0 for Easy, 1 for Normal, 2 for Hard.</p>
+<h3 id="mazes"><a href="apps/mazes.html">Mazes</a></h3>
+<p>Help a friendly animal find the way through a fresh maze to the star in the bottom corner. Every maze has exactly one way through.</p>
+<h4>How to play</h4>
+<p>Tap a square in a straight line from your friend, with no wall in the way, and they walk there. With the buttons, Prev and Next pick a square they can reach and Select walks there. The dots show where you have been, and the top line counts your steps.</p>
+<h4>Levels</h4>
+<p>Small is a 5 by 7 maze, Medium is 8 by 11 and Big is 11 by 15. Every game makes a new maze and picks a new friend to walk it.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="colouring"><a href="apps/colouring.html">Colouring</a></h3>
+<p>Pick an outline picture and fill its spaces with shades. Choose a colour, tap a space in the picture, and it fills in.</p>
+<h4>How to play</h4>
+<p>Tap a colour at the bottom, then tap a space in the picture to fill it. White rubs a space out again. Tap Done when your picture is finished. With the buttons, Prev and Next move a cursor over the colours, Done and the spaces, and Select chooses.</p>
+<h4>Shades</h4>
+<p>White, Light, Dark and Black. The selected shade has a thick frame, and tapping the same space again with another shade replaces its colour.</p>
+<h4>Levels</h4>
+<p>The level chooses the pictures: Easy has big spaces, Normal has medium spaces, and Hard has small spaces.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="dottodot"><a href="apps/dottodot.html">Dot to Dot</a></h3>
+<p>Join the numbered dots in order, starting at 1. Each dot you join draws a line to the one before it, and when every dot is joined the game names the hidden animal picture.</p>
+<h4>How to play</h4>
+<p>Tap the dot with the big ring round it. The next dot is always the one with the lowest number not yet joined. With the buttons, Prev and Next move a cursor between the dots and Select joins the next dot. If the cursor has been moved away, Select brings it back to the next dot first.</p>
+<h4>Levels</h4>
+<p>The level sets how many dots there are: 10 on Easy, 20 on Normal and 40 on Hard. Each game picks a different animal picture.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="lights"><a href="apps/lights.html">Night Lights</a></h3>
+<p>It is bedtime in town, but some windows still have their lights on. A sun means the light is on; a moon means it is off. Tap a window to switch it, and the windows above, below and beside it switch too. Turn every light off so the town can sleep.</p>
+<h4>How to play</h4>
+<p>Tap a window to switch it and its neighbours. With the buttons, Prev and Next move the cursor around the grid and Select switches the window.</p>
+<h4>Levels</h4>
+<p>The level sets the grid: 3 by 3 windows on Easy, 4 by 4 on Normal and 5 by 5 on Hard. Every puzzle is made by switching a solved grid a few times, so it can always be solved; Easy uses fewer switches so it is easier to find the way back.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="jigsaw"><a href="apps/jigsaw.html">Jigsaw</a></h3>
+<p>Pick one of twelve outline pictures, then put its jigsaw pieces back together. The pieces have real tabs and hollows, and each one only fits in its own place.</p>
+<h4>How to play</h4>
+<p>Pick a picture with Prev and Next, then Select to play with it. Tap a piece in the tray at the bottom, then tap where it goes in the picture. The empty places show a faint guide on Easy and Normal so you can see where each piece belongs.</p>
+<p>With the buttons, Prev and Next move a cursor over the tray pieces, the More Pieces button and the places on the board, and Select picks up a piece or puts it down. More Pieces cycles through the rest when a level has more pieces than fit in the tray.</p>
+<h4>Levels</h4>
+<p>Easy cuts the picture into 6 pieces, Normal into 12 pieces, and Hard into 24 pieces. The pieces are cut in whichever columns and rows keep them nearest square for the picture.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="gofish"><a href="apps/gofish.html">Go Fish</a></h3>
+<p>There are four of every picture. Any two the same are a pair, and go down by themselves. On your turn ask the other player for a picture you hold; if they have one, you get it and go again. If not, go fish from the pond, and go again only if you drew the picture you asked for. When all the pairs are down, whoever has the most wins.</p>
+<h4>How to play</h4>
+<p>Tap one of your cards to ask for its picture. With the buttons, Prev and Next move the cursor over your cards and Select asks. The other player's cards are face down at the top, and the pond count is at the bottom right. Play the device, or pass the reader between two players.</p>
+<h4>Levels</h4>
+<p>The level sets how much the device remembers. Easy asks at random and often forgets what you just told it. Normal remembers half of what you ask for and avoids repeating a miss. Hard remembers nearly every card you ask for and every miss until you draw again.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="oldmaid"><a href="apps/oldmaid.html">Old Maid</a></h3>
+<p>Two of every picture and one Old Maid. Pairs go down as soon as you hold them. On your turn take one card, unseen, from the other player's hand; if it pairs, put the pair down. Whoever is left holding the Old Maid loses.</p>
+<h4>How to play</h4>
+<p>Tap one of the other player's face-down cards to take it. If it matches a card you hold, the pair goes down, and the other player takes a card from you. Your cards are face up at the bottom of the screen; the other hand is face down at the top. With the buttons, Prev and Next move the cursor over the other hand and Select takes that card. Play the device, or pass the reader between two players.</p>
+<h4>Levels</h4>
+<p>The level sets the length of the game: 6, 9 or 12 pairs. The device never looks at your cards and takes one at random, as a person would.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="war"><a href="apps/war.html">War</a></h3>
+<p>War with cards numbered 1 to 10, each with that many spots to count. Both players turn over their top card; the bigger number takes both. On a tie it is a war: each lays one card face down and one face up, and the bigger face-up card takes them all.</p>
+<h4>How to play</h4>
+<p>Tap the table or press Select to turn your card. Against the device, its card follows yours at once. Pass and Play hands the reader between two players for each card.</p>
+<h4>Levels</h4>
+<p>The level sets how long a game is: Short uses 20 cards and 30 battles, Medium 30 cards and 60 battles, Long 40 cards and 100 battles. Whoever holds every card wins, or whoever has more cards when the battle limit is reached.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="snakes"><a href="apps/snakes.html">Snakes and Ladders</a></h3>
+<p>Snakes and Ladders is the old race game: roll the die, move that many squares, climb a ladder's foot to its top, and slide from a snake's head down to its tail. The first counter to the top square wins, and you do not need to land on it exactly.</p>
+<h4>How to play</h4>
+<p>Tap the board or press Select to roll the die on your turn. The solid counter is you, or Player 1 in a pass and play game; the ring is the device, or Player 2. Play against the device or pass the reader between two players.</p>
+<h4>Levels</h4>
+<p>The level sets the size of the board: 6 by 6 squares on Easy (small), 8 by 8 on Normal (medium) and the classic 10 by 10 on Hard (big).</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h2>Board games</h2>
+<h3 id="checkers"><a href="apps/checkers.html">Checkers</a></h3>
+<p>Checkers on the eight by eight board, against the device or a friend passing the reader between you. You play white and move first.</p>
+<h4>How to play</h4>
+<p>Men step diagonally forward onto the grey squares. Jump an enemy piece to take it; a chain of jumps is one move. Taking is your choice here, not forced. A man that reaches the far row is crowned, and a crowned piece slides any distance along a diagonal, backwards too. A side with no move left has lost. Forty moves each with nothing taken is a draw.</p>
+<p>Tap a piece to see where it can go: dots mark the landings, and the pieces a jump would take are crossed out. Tap a dot to move. With the buttons, the arrows move a frame over the board and Select picks up and puts down.</p>
+<h4>The device</h4>
+<p><b>Easy</b> plays any legal move, so it walks into your captures. <b>Normal</b> looks at your best reply to each of its moves. <b>Hard</b> looks four moves ahead. Change it with <b>Level</b> on the menu; it is kept for the next game.</p>
+<h4>Files</h4>
+<p><code>game.bin</code>: the game in progress, how it is being played, and the level.</p>
+<h3 id="fourinarow"><a href="apps/fourinarow.html">Four in a Row</a></h3>
+<p>Four in a Row on the classic seven by six grid, against the device or a friend passing the reader between you. You play light and drop first.</p>
+<h4>How to play</h4>
+<p>Tap a column and your disc falls to the lowest free place in it. With the buttons, Prev and Next move the frame across the seven columns and Select drops your disc. A full column shows a dimmed slot and will not take another disc.</p>
+<p>Line up four of your discs in a row, across, up or on either diagonal, to win. If the board fills with no line, the game is a draw. Dark discs are solid black and light discs are white with a heavy black rim. A dot marks the disc played last, and a line marks the four that won.</p>
+<h4>The device</h4>
+<p><b>Easy</b> finishes a win it can see but otherwise drops almost anywhere, so it often misses your threats. <b>Normal</b> also blocks a win you are about to complete and looks a move ahead. <b>Hard</b> looks seven plays ahead and always chooses the same move for the same board. Change the level with <b>Level</b> on the menu; it is kept for the next game.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="mancala"><a href="apps/mancala.html">Mancala</a></h3>
+<p>Mancala, in the Kalah form: six pits and a store for each side, four seeds in every pit. Play against the device at three strengths or pass the reader between two players.</p>
+<h4>How to play</h4>
+<p>Tap one of your pits that has seeds. They are sown one at a time into the next pits, going round the board, into your own store but never into the other player's store. Every pit shows its count as a number, and as dots when it has fifteen or fewer seeds. The last pit of the last move is marked with corner brackets.</p>
+<p>If your last seed lands in your store, you go again. If it lands in an empty pit of yours, you take that seed and every seed in the pit across into your store. When either side's six pits are empty, the other side's remaining seeds go to its own store and the most seeds wins.</p>
+<p>With the buttons, Prev and Next move a frame linearly through your pits and Select sows the chosen pit. The frame is drawn around the current pit.</p>
+<h4>The device</h4>
+<p><b>Easy</b> mostly picks a pit at random and sometimes one that ends in its store. <b>Normal</b> looks at its move and your reply. <b>Hard</b> searches deeper with alpha-beta, deepening until a node budget runs out. Change the strength with <b>Level</b> on the menu; it is kept for the next game. <b>First</b> chooses whether you or the device starts the next game.</p>
+<h4>Files</h4>
+<p><code>mancala.sav</code>: the game in progress, two-player or device play, who goes first, and the level.</p>
+<h3 id="flipdiscs"><a href="apps/flipdiscs.html">Flip Discs</a></h3>
+<p>Flip Discs is Othello, also called Reversi, on the eight by eight board, against the device or a friend passing the reader between you. Trap a line of your opponent's discs between a new disc and one of your own to turn them to your colour. The side with the most discs at the end wins.</p>
+<h4>How to play</h4>
+<p>Black moves first. Tap a dot to place a disc there; every trapped disc flips to your colour. With the buttons, Prev and Next step through the legal moves and Select places the disc. If you have no legal move you pass, and the game ends when neither side can move, with the most discs winning.</p>
+<p>On the menu, <b>Your colour</b> picks black or white for the next game, and <b>2 Players</b> is pass and play. <b>Level</b> changes how hard the device plays. <b>Continue</b> resumes a game in progress.</p>
+<h4>The device</h4>
+<p><b>Easy</b> plays any legal move. <b>Normal</b> takes corners and edges and avoids giving corners away. <b>Hard</b> also looks at your best reply.</p>
+<h4>Files</h4>
+<p><code>game.bin</code>: the game in progress, how it is being played, and the level.</p>
+<h3 id="knucklebones"><a href="apps/knucklebones.html">Knucklebones</a></h3>
+<p>Roll a die and drop it into one of your three columns on the three by three board. Matching dice in a column multiply, so three 4s score 36, not 12. A die also destroys every copy of its value in the other player's facing column. The match ends as soon as either grid fills, and the higher total wins.</p>
+<h4>How to play</h4>
+<p>Tap a column of your grid to place the die that has been rolled. Matching dice draw inverted. With the buttons, Prev and Next move a frame along your columns and Select places the die. Play the device, or pass the reader between two players; the other player's grid is the top one on their turn.</p>
+<h4>Levels and the device</h4>
+<p>Easy picks any legal column. Normal usually plays the device's best one-ply move but sometimes slips. Hard always plays its best move. Your choice is kept for the next game.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="hex"><a href="apps/hex.html">Hex</a></h3>
+<p>Hex on an 11 by 11 rhombus of hexagons, against the device or a friend passing the reader between you. Black joins the top edge to the bottom, White joins the left edge to the right, and the first player to connect their two edges wins.</p>
+<h4>How to play</h4>
+<p>Tap an empty hexagon to place a stone. With the buttons, Prev and Next move the cursor along the board and Select places the stone. Stones never move or get captured. A full board always has exactly one winner.</p>
+<p>On the menu, <b>Opponent</b> switches between the device and 2 Players, <b>Level</b> changes how hard the device plays, and <b>You Play</b> picks black or white against the device. Black moves first. <b>Play</b> starts a new game, or resumes one in progress.</p>
+<h4>The device</h4>
+<p><b>Easy</b> searches briefly and picks loosely among good moves. <b>Normal</b> searches longer and takes its best move. <b>Hard</b> plays a full search of up to 10,000 playouts, so it can take a couple of seconds over a move.</p>
+<h4>Files</h4>
+<p><code>hex.sav</code>: the game in progress, your settings, and your record.</p>
+<h3 id="fleethunt"><a href="apps/fleethunt.html">Fleet Hunt</a></h3>
+<p>Fleet Hunt on the classic ten by ten grid, against the device or a friend passing the reader between you. Arrange your five ships, then take turns firing one shot at a time until one fleet is sunk.</p>
+<h4>How to play</h4>
+<p>Your fleet is the carrier, battleship, cruiser, submarine and destroyer. Tap a ship to pick it up, then tap a cell to move its bow there. Tap the picked ship again to turn it; if it will not turn at the edge, it shifts back to fit. Shuffle deals a new fleet and Ready starts the game. With the buttons, Prev and Next move the cursor through the grid and the Shuffle and Ready buttons, and Select acts on it.</p>
+<p>In play, tap a cell on the large target grid to aim, then tap it again or tap the status bar to fire. With the buttons, Prev and Next move the cursor and Select fires. A hollow ring marks a miss, a black dot marks a hit, and a solid black cell with a white cross marks a sunk ship. The small grid below is your own fleet; the list beside it names the ships of the other fleet as they go down.</p>
+<p>In two-player pass and play, Player 1 arranges a fleet and presses Ready, then Player 2 arranges a fleet before firing begins. The board always shows the player whose turn it is: the large grid is their target and the small grid is their own fleet.</p>
+<h4>The device</h4>
+<p><b>Easy</b> fires mostly at random and often wanders off after a hit. <b>Normal</b> finishes every ship it hits but searches at random. <b>Hard</b> searches on a parity lattice and follows a wounded ship along its line. Change the level with <b>Level</b> on the menu; it is kept for the next game.</p>
+<h4>Files</h4>
+<p><code>game.bin</code>: a single-player game in progress, so Continue picks it up. <code>level.bin</code>: the level you last chose. <code>stats.bin</code>: your played, won and streak record against the device.</p>
+<h3 id="chess"><a href="apps/chess.html">Chess</a></h3>
+<p>Chess with every rule: castling, en passant, promotion, stalemate, and draws by repetition and the fifty-move rule. Play the device, pass the reader between two players, or lay it flat between you with the far side's pieces turned round.</p>
+<h4>How to play</h4>
+<p>Tap a piece and dots show where it can go; corner marks show a capture. Tap a square to move. With the buttons, Prev and Next move the frame, Left and Right cross a row, and Select acts on it.</p>
+<p>The gear opens the settings: a new game, take back a move, the opponent, the level, the side you play and whether hints show. Captured pieces line up above and below the board, and the last moves are listed under it.</p>
+<h4>The device</h4>
+<p>It searches ahead for a fixed amount of work, so a move takes a few seconds at most. Higher levels look further.</p>
+<h4>Files</h4>
+<p><code>chess.sav</code>: the game in progress. <code>chess.cfg</code>: your settings.</p>
+<h3 id="go"><a href="apps/go.html">Go</a></h3>
+<p>Surround more of the board than the other side. Area scoring, a komi of 7.5, ko and superko, handicap stones, and a counting screen where you agree which groups are dead.</p>
+<h4>How to play</h4>
+<p>Tap a point to aim and tap it again to place the stone. With the buttons, Prev and Next move the frame, Left and Right cross a row, and Select acts on it.</p>
+<p>Stones with no free point beside their group are taken off. You may not fill your own last free point unless it captures, or repeat an earlier position. When there is nothing left worth playing, pass; when both sides pass, the board is counted.</p>
+<p>On the counting screen pick any group to mark it dead or alive, then Accept, or Play On if you do not agree.</p>
+<h4>The device</h4>
+<p>It plays the position out to the end many times over from its best looking moves. That makes it an opponent for a beginner: it captures and defends well, and it does not read long fights. Easy also misses things across the board. The bigger boards are slower. CrossRetro's much stronger engine needs more memory than an app may have.</p>
+<h4>Files</h4>
+<p><code>go.sav</code>: the game, your settings and your record.</p>
+<h3 id="shogi"><a href="apps/shogi.html">Shogi</a></h3>
+<p>Japanese chess, where a captured piece joins the side that took it and can be dropped back onto the board.</p>
+<h4>How to play</h4>
+<p>Tap one of your pieces and dots show where it can go; brackets mark a capture. Tap a dot to move. Captured pieces wait in your hand, the row beside the board: tap one and the dots show every square it may be dropped on. With the buttons, Prev and Next move the frame, Left and Right cross a row, and Select acts on it.</p>
+<p>A move into, out of or inside the far three rows asks <b>Promote</b> or <b>Keep</b>. A promoted piece turns solid black.</p>
+<p>Letters name the pieces: <b>K</b> king, <b>R</b> rook, <b>B</b> bishop, <b>G</b> gold, <b>S</b> silver, <b>N</b> knight, <b>L</b> lance, <b>P</b> pawn.</p>
+<h4>Rules</h4>
+<p>All of standard shogi: no two unpromoted pawns in a file, no mate by a dropped pawn, a fourth repetition ends the game, and giving check every time while repeating loses it.</p>
+<h4>Files</h4>
+<p><code>shogi.sav</code>: the game in progress and your settings.</p>
+<h2>Card and dice games</h2>
+<h3 id="solitaire"><a href="apps/solitaire.html">Solitaire</a></h3>
+<p>Klondike, the solitaire most people mean: build each suit from ace to king, and turn the whole table up to win.</p>
+<h4>How to play</h4>
+<p>Seven columns are dealt with their top card face up. On the table, a card goes on one a rank higher of the other colour, and only a king goes in an empty column. The four piles at the top right build each suit up from the ace.</p>
+<p>Tap a card to pick it up with the cards on it, then tap where it goes; a lone card that can go up to its suit goes there as soon as you tap it. Tap the stock at the top left to turn cards over, and tap it again when it is empty to turn the waste back. <b>Undo</b> takes moves back, including a card that was turned up. When every card is face up the game is won whatever you do, and <b>Finish</b> plays the rest.</p>
+<p>With the buttons: Left and Right move along a row, Up and Down between the top piles, the columns and the tools. Select picks up a column's longest run that can move and puts it down on the part that fits.</p>
+<p><b>Draw</b> on the menu chooses draw one or draw three for the next deal. Starting a new deal while one is under way counts it as lost.</p>
+<h4>Files</h4>
+<p><code>game.bin</code>: the deal in progress, so Continue picks it up. <code>results.bin</code>: your last 64 games, won or lost, for the record on the menu.</p>
+<h3 id="freecell"><a href="apps/freecell.html">FreeCell</a></h3>
+<p>The solitaire where every card is dealt face up, so nearly every deal can be won by thinking. Deals are numbered as in Windows FreeCell, one to a million.</p>
+<h4>How to play</h4>
+<p>Build each suit up from ace to king on the four places at the top right. In the columns, a card goes on one a rank higher of the other colour. Any card may go to an empty free cell (top left) or an empty column.</p>
+<p>Tap a card, then tap where it goes. Tap a run's first card to move the run together: how long a run can move depends on the empty free cells and columns. Tap a picked card again to send it to the best place. Cards nothing needs any more go up to the foundations by themselves. <b>Undo</b> takes moves back.</p>
+<p>With the buttons: Left and Right move along a row, Up and Down between the cells, the columns and the tools. Select picks up a column's run and puts down as much of it as fits.</p>
+<h4>Files</h4>
+<p><code>game.bin</code>: the deal in progress with its undo history. <code>wins.bin</code>: how many games you have won.</p>
+<h3 id="fivedice"><a href="apps/fivedice.html">Five Dice</a></h3>
+<p>Five Dice on the reader: five dice, three rolls a turn, thirteen scoring boxes and thirteen turns each. You play against the device, which keeps its own card beside yours, and the higher total wins.</p>
+<h4>How to play</h4>
+<p>Tap ROLL to roll five dice. Tap any die you want to keep, then tap ROLL AGAIN for up to three rolls in a turn. When you are happy with the hand, tap a box on your card to score it. Every category is used exactly once. A zero is a legal score when a hand cannot make a box.</p>
+<p>With the buttons, Prev and Next move the cursor in a line through the ROLL button, the five dice and the boxes you can take. Select rolls, holds or releases a die, or takes the box under the cursor. A held die has a frame around it. Empty boxes show the score your current hand would put in them.</p>
+<p>Scores are the sums of matching faces for Ones to Sixes, the full hand for Three of a Kind and Four of a Kind, 25 for a Full House, 30 for a Small Straight, 40 for a Large Straight, 50 for Five of a Kind and the full hand for Chance. Sixty-three points in the top half earns 35 more. A second Five of a Kind earns 100 more and can force a single legal box; the card dims the other boxes and says so.</p>
+<h4>The device</h4>
+<p>The device rolls and chooses holds and boxes with CrossRetro's one-step expectation player. It never sees a die before it is rolled and always makes a legal choice.</p>
+<h4>Files</h4>
+<p><code>fivedice.sav</code>: games played, games won, personal best, how many times you rolled Five of a Kind and the face of the last one.</p>
+<h3 id="hearts"><a href="apps/hearts.html">Hearts</a></h3>
+<p>Four-player Hearts: you sit South against three seats played by the device. Every heart costs one point and the queen of spades costs thirteen, so twenty-six points leave the table each hand. Lowest score wins, and the game ends the moment anybody reaches one hundred.</p>
+<h4>How to play</h4>
+<p>The two of clubs leads the first trick, and it is the only card that may open a hand. Follow the led suit if you hold it; the highest card of the led suit takes the trick and leads the next one. You may not lead a heart until one has been discarded, unless hearts are all you hold. On the first trick, no heart and no queen may be played unless you hold nothing else. A dimmed card is one the rules will refuse.</p>
+<p>Before each hand you pass three cards. The direction rotates left, right, across, then nobody. Pick three of your cards and press <b>Pass</b>, or tap the chosen slots to take a card back. If you take all twenty-six points in a hand, you shoot the moon: you score nothing and everyone else takes twenty-six.</p>
+<p>Tap one of your cards to play it. With the buttons, Prev and Next move the cursor over your hand and the Pass button, and Select toggles a card to pass or plays the cursor's card. On a finished trick, Select continues to the next trick.</p>
+<h4>Table strength</h4>
+<p><b>Sharp</b> opponents count what has been played, remember who is void in a suit, hunt the queen, and defend against a moon. <b>Rookie</b> opponents follow suit, duck when they can, and shed their highest card when void. Change it with <b>Table</b> on the menu; it is kept for the next game.</p>
+<h4>Files</h4>
+<p><code>game.bin</code>: the game in progress, so Resume picks it up. <code>level.bin</code>: the table strength you last chose. <code>results.bin</code>: your last 64 finished games, for the record on the menu.</p>
+<h3 id="camelmarket"><a href="apps/camelmarket.html">Camel Market</a></h3>
+<p>Camel Market is a two-player trading card game. Buy and sell diamonds, gold, silver, cloth, spice and leather in a busy market. Sell early while the best tokens are still on top of each pile, and sell in bulk to earn face-down bonus tokens. The richer trader takes a seal of excellence; the first to two seals wins the match.</p>
+<h4>How to play</h4>
+<p>On your turn take cards from the market or sell from your hand. Tap goods in the market to take one, or tap a camel to take every camel at once. Tap two or more market goods and then tap goods or camels of your own to trade. Tap one kind of good in your hand to pick how many to sell, then tap the button at the bottom to act. With the buttons, Prev and Next move a linear cursor over the market, your hand, your camels and the action button, and Select picks or acts.</p>
+<p>Diamonds, gold and silver sell two or more at a time. A trade cannot take and give the same kind of good, and camels can be given in a trade but never taken in one. Your hand holds at most seven goods; camels live in your herd and do not count. The bigger herd takes five rupees when the round ends. A round ends when three goods piles run out or the deck runs dry, and the loser starts the next round. A match ends when one player holds two seals.</p>
+<h4>Levels and the device</h4>
+<p>The level sets the device's trading skill. Easy uses the Merchant, which plays the board in front of it. Normal mixes the Merchant with the stronger Maharaja. Hard always uses the Maharaja, which counts what is left in the piles, races the end of the round when ahead, and avoids leaving valuable cards in the market. Your choice is kept for the next game.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="mahjong"><a href="apps/mahjong.html">Mahjong</a></h3>
+<p>You against three device players with the 136-tile set. Make four sets and a pair before anyone else.</p>
+<h4>How to play</h4>
+<p>Draw a tile, then pick one to discard. With the buttons, Prev and Next move the frame, Left and Right cross a row, and Select acts on it.</p>
+<p>Anyone may claim a discard to win, or for three or four of a kind; only the next player may claim it for a run. A win beats a set, and a set beats a run. The buttons under your hand offer whatever you can claim.</p>
+<p>There is no minimum to win. A self-drawn win, a hidden hand, dragons, your own wind, all sets and a single suit are worth more.</p>
+<h4>The device players</h4>
+<p>Easy players discard whatever looks loose. Normal players also count which tiles would help them.</p>
+<h4>Files</h4>
+<p><code>mahjong.sav</code>: the match in progress.</p>
+<h3 id="seashore"><a href="apps/seashore.html">Seashore</a></h3>
+<p>Collect sea creatures and boats, play pairs for their powers, and decide when to end the round.</p>
+<h4>How to play</h4>
+<p>On your turn take the better of two cards from the deck, or the top of a discard pile. Two crabs, two boats, two fish, or a swimmer with a shark can be played together for their power.</p>
+<p>From seven points you may call the round. <b>Stop</b> and everybody scores. <b>Last chance</b> bets that you still lead after the other side's next turn: win and you score your cards and a colour bonus, lose and you score only the bonus.</p>
+<p>Four mermaids win at once. The first to forty points wins the match.</p>
+<h4>Cards</h4>
+<p>How to Play on the menu shows what each card is worth.</p>
+<h4>Files</h4>
+<p><code>seashore.sav</code>: the match in progress. <code>seashore.stats</code>: matches played and won.</p>
+<h2>Puzzles and word games</h2>
+<h3 id="sudoku"><a href="apps/sudoku.html">Sudoku</a></h3>
+<p>Classic 9 by 9 at four levels. Every puzzle is exactly as hard as its label says: its level is the hardest solving technique it needs, measured, not guessed from the number of clues.</p>
+<h4>How to play</h4>
+<p>Every row, column and box holds 1 to 9, with no digit twice in any of them. Pick a digit on the pad, then tap a cell to write it; every copy of that digit is shaded. Tap your own digit again to clear it, or tap a clue to pick its digit up.</p>
+<p>Hold a cell, or turn on <b>Pencil</b>, to pencil the digit in as a note, and do it again to rub it out. A pencil mark that a neighbouring digit has since ruled out is hidden. <b>Undo</b> walks back your last moves.</p>
+<p>A digit that clashes with another turns black. That is the only mistake the board shows: a wrong digit that clashes with nothing stays looking fine, as it would on paper. <b>Hint</b> first points at a wrong digit if there is one; otherwise it outlines a cell you can solve now and names the rule that proves it, never the digit.</p>
+<p>With the buttons: the arrows move around the board, the pad and the tools; Select writes, and holding Select pencils.</p>
+<h4>Levels</h4>
+<table>
+<tr><th>Level</th><th>Techniques it may need</th></tr>
+<tr><td>Easy</td><td>naked single, hidden single</td></tr>
+<tr><td>Medium</td><td>locked candidates (pointing and claiming)</td></tr>
+<tr><td>Hard</td><td>naked pair, hidden pair</td></tr>
+<tr><td>Expert</td><td>naked triple, hidden triple, X-wing, XY-wing, swordfish</td></tr>
+</table>
+<p>The puzzles are made and graded on a computer by CrossRetro's generator, and dealt on the reader with the digits relabelled and the grid perhaps turned, which never changes how hard a puzzle is. Every one has exactly one answer.</p>
+<h4>Files</h4>
+<p><code>game.bin</code>: the game in progress, so Continue picks it up. <code>record.bin</code>: puzzles solved at each level and the best time without hints. <code>level.bin</code>: the level the menu shows.</p>
+<h3 id="hangman"><a href="apps/hangman.html">Hangman</a></h3>
+<p>Guess the hidden word one letter at a time before the figure is complete. Every wrong letter adds a stage to the gallows drawing, and twelve wrong guesses end the game.</p>
+<h4>How to play</h4>
+<p>Tap a letter on the keyboard. If it is in the word it fills in every place it appears. A letter that is not in the word costs a life. With the buttons, Prev and Next move a linear cursor over the alphabet and Select guesses the highlighted letter. Back returns to the menu. On the result screen, Select plays another word from the same list and Back returns to the menu.</p>
+<h4>Word lists</h4>
+<p>The built-in <b>Everyday</b> list is always available. You can also put your own lists on the card in <code>/Games/hangman/</code> as <code>.txt</code> files, one word per line. Each file becomes a word list named after the filename; use <b>Word list</b> on the menu to switch between them. Words must be 3 to 18 letters; anything else is skipped, and a missing or empty folder falls back to the built-in list.</p>
+<h3 id="nonograms"><a href="apps/nonograms.html">Nonograms</a></h3>
+<p>Nonograms are number puzzles: each row and column carries numbers, and you fill cells until the hidden picture appears. The bank holds 199 unique pictures in four sizes: 5 by 5, 8 by 8, 9 by 9 and 10 by 10.</p>
+<h4>How to play</h4>
+<p>The numbers beside a row or column are the lengths of the runs of filled cells in it, in order, with at least one empty cell between runs. So a clue of 1 3 on a five cell line means one filled cell, a gap, then three filled cells.</p>
+<p>Tap a cell to act on it. Use the <b>Fill</b> and <b>Cross</b> buttons to switch what a tap does. Fill turns a blank cell solid if it belongs in the picture; a wrong fill locks in as a mistake and adds to the count. Cross puts an X on a cell you have reasoned is empty, and is always free to undo. Finishing a line crosses off its remaining empty cells for you, and a finished clue shows a strike through it.</p>
+<p>With the buttons, Prev and Next move a linear cursor across the grid and Select acts on the cell. Hold Select to place a cross without switching mode. Swipe up for Fill and down for Cross. Restart clears the current picture.</p>
+<h4>Pictures and levels</h4>
+<p>Use the size tabs to choose a tier. Solved puzzles show their finished picture on the tile; an unsolved puzzle shows its number, and an in-progress one carries a play mark. Play opens the highlighted puzzle, or Resume returns to one you have started. Finishing a picture reveals its name and shows your mistake count.</p>
+<h4>Files</h4>
+<p><code>nonograms.sav</code>: your progress, the current puzzle's marks and mistakes, and the puzzle in hand.</p>
+<h3 id="fiveletters"><a href="apps/fiveletters.html">Five Letters</a></h3>
+<p>Six guesses for one five-letter word. Type a guess, press Enter, and every letter is marked: right letter in the right place, right letter in the wrong place, or not in the word.</p>
+<h4>How to play</h4>
+<p>Tap the on-screen keyboard or use Prev and Next to move the cursor over the keys and Select to press one. Delete takes back a letter and Enter submits a five-letter guess. Each key keeps the best mark a guess has given its letter. Solve the word in six guesses or fewer. After a finished game, Archive opens the calendar on that day's month and Next opens the newest day not yet finished.</p>
+<h4>Daily word and archive</h4>
+<p>The menu plays the day's word. With the clock set the day follows the device date; without a clock the app uses a fixed day so the screen is always the same. The archive calendar shows every past day; tap a day, or use Prev and Next to choose one and Select to open it. Results count towards the record when a game is finished on the puzzle's own day; replaying an archived day never rewrites its first result.</p>
+<h4>Word data</h4>
+<p>A built-in fallback word list keeps the game playable with an empty card. For the full daily answers and accepted guesses, put two files in <code>/Games/fiveletters/</code> on the card: <code>answers.bin</code> (five bytes per day from day 0) and <code>words.bin</code> (sorted, five bytes per word). CrossRetro's own daily word files, in its card's /.crosspoint folder, are in this format: copy them and rename them. When those files are present the app uses them.</p>
+<h4>Files</h4>
+<p><code>results.bin</code>: one byte per day, recording the first finish and whether it was on the day. <code>d&lt;day&gt;.bin</code>: the guesses for each day played.</p>
+<h3 id="mahjongsolitaire"><a href="apps/mahjongsolitaire.html">Mahjong Solitaire</a></h3>
+<p>Match pairs of tiles until the board is empty. Three layouts: Pyramid with 106 tiles, Fortress with 78 and Butterfly with 68.</p>
+<h4>How to play</h4>
+<p>A tile is free when nothing lies on it and its left or right side is open. Tap two free tiles with the same face to take them away. With the buttons the frame stops only on free tiles.</p>
+<p>Undo puts the last pair back, Hint shows a pair, and Shuffle mixes the tiles that are left.</p>
+<h4>The deal</h4>
+<p>Every deal is made by working backwards from an empty board, so there is always a way to win.</p>
+<h4>Files</h4>
+<p><code>mahjong-solitaire.sav</code>: the board in progress and the layout.</p>
+<h3 id="whodunit"><a href="apps/whodunit.html">Whodunit</a></h3>
+<p>Each suspect had one weapon and was in one place, and one of them did it. The clues are enough to say who.</p>
+<h4>How to play</h4>
+<p>Read the clues and mark the grid: tap a square to rule it out, again to lock it in. Locking a square rules out the rest of its row and column. Tap a clue's number to tick it off.</p>
+<p>The last clue says what was beside the body. When you know who that points to, accuse: the suspect, the weapon, the place and, on the harder cases, the motive.</p>
+<p>On the hardest level each suspect makes a statement, and only the murderer lies.</p>
+<h4>Cases</h4>
+<p>The reader writes each case and checks that it has one answer that can be reached without guessing. The bigger cases take several seconds to write.</p>
+<h4>Files</h4>
+<p><code>whodunit.sav</code>: the case in progress and your level.</p>
+<h3 id="dungeongrid"><a href="apps/dungeongrid.html">Dungeon Grid</a></h3>
+<p>A logic puzzle on an eight by eight map. Each of the 64 dungeons has exactly one answer.</p>
+<h4>How to play</h4>
+<p>The number beside a row or column is how many walls it holds. Every monster sits in a dead end, and every dead end holds a monster. Every chest sits in a three by three room with one way in. Corridors are one square wide, and all the floor joins up.</p>
+<p>Tap a square for a wall, again to mark it as floor, again to clear it. With the buttons, Prev and Next move the frame, Left and Right cross a row, and Select acts on it. The tutorial on the map solves one with you.</p>
+<h4>The dungeons</h4>
+<p>They were made for this app by <code>tools/make_dungeons.cpp</code> and run from easy to hard. They are not CrossRetro's.</p>
+<h4>Files</h4>
+<p><code>dungeon.sav</code>: the dungeons you have cleared and the board in progress.</p>
+<h3 id="traintracks"><a href="apps/traintracks.html">Train Tracks</a></h3>
+<p>A logic puzzle, also known as Tracks. Lay one track from station to station.</p>
+<h4>How to play</h4>
+<p>The number beside each row and above each column is how many squares of it hold track. The track never branches, crosses or loops. Grey squares are given and stay as they are.</p>
+<p>Tap a square to lay track, again for a cross, again to clear it. Hold a square, or hold Select, to choose the piece. With the buttons, Prev and Next move the frame, Left and Right cross a row, and Select acts on it.</p>
+<p>Check marks mistakes and Hint gives one step. Every puzzle has one answer that needs no guessing.</p>
+<h4>New puzzles</h4>
+<p>Easy, Medium and Hard. The reader makes each one, which can take several seconds on Hard.</p>
+<h4>Files</h4>
+<p><code>traintracks.sav</code>: the puzzle in progress.</p>
+<h3 id="fourgroups"><a href="apps/fourgroups.html">Four Groups</a></h3>
+<p>Sixteen words hide four groups of four. Find what each group has in common.</p>
+<h4>How to play</h4>
+<p>Pick four words and submit them. With the buttons, Prev and Next move the frame, Left and Right cross a row, and Select picks a word.</p>
+<p>Four wrong guesses end the game. "One away" means three of your four belong together. The groups run from easy to sly, and some words look as if they fit two of them.</p>
+<h4>The puzzles</h4>
+<p>There are forty, all written for this app.</p>
+<h4>Files</h4>
+<p><code>fourgroups.sav</code>: the puzzle in progress and the ones you have finished.</p>
+<h3 id="trivia"><a href="apps/trivia.html">Trivia</a></h3>
+<p>A quiz that works without a connection once the questions are on the card.</p>
+<h4>How to play</h4>
+<p><b>Get questions</b> reads up to 400 at a time over Wi-Fi. The service asks for five seconds between requests, so that takes about a minute; Back stops early and keeps what arrived. The card holds up to 2,000.</p>
+<p><b>Solo</b> shows four answers and keeps your score. <b>Quizmaster</b> shows a question to read out, then the answer. Choose easy, medium or hard, or any level.</p>
+<p>No question comes back until you clear the card, and <b>Hide</b> drops one you do not like.</p>
+<h4>Where the questions come from</h4>
+<p>Open Trivia DB (opentdb.com), whose writers share them under CC BY-SA 4.0. The reader must already know your Wi-Fi network. CrossRetro's own question packs do not work here.</p>
+<h4>Files</h4>
+<p><code>questions0.json</code> and so on: the questions. <code>trivia.sav</code>: which ones you have seen, and your score.</p>
+<h2>Party games</h2>
+<h3 id="forehead"><a href="apps/forehead.html">Forehead</a></h3>
+<p>Hold the reader flat on your forehead with the screen facing out, and guess the word while everybody else shouts clues. One point for every word you get before the clock runs out.</p>
+<h4>How to play</h4>
+<p>Pick a category and a round length from the menu, then start the round and hold the reader on your forehead. Tap the top band to pass or the bottom band when you get the word. With the buttons, Select or Next is got it and Prev is pass. Back leaves the round and returns to the menu; a round left this way records no score. On the results screen, Select plays again from the ready card, Prev and Next turn the pages, and Back returns to the menu.</p>
+<h4>Categories and the deck</h4>
+<p>There are seventeen categories, from animals to tricky, each with a short hint for how to clue it. The deck remembers which words it has dealt and will not repeat one until the category has been played through, so an evening of rounds stays fresh. The menu shows your best in each category, the last sixteen round scores, and the running total.</p>
+<h4>Files</h4>
+<p><code>save.bin</code>: your scores, chosen category and round length, and the words the deck has already dealt.</p>
+<h3 id="spectrumguess"><a href="apps/spectrumguess.html">Spectrum Guess</a></h3>
+<p>Spectrum Guess is a party game for three or more players sharing one reader. A spectrum runs between two opposing words, and a hidden target sits on one of twenty slots between them. One player sees the target and gives a single clue; everyone else argues over where the clue lands and locks in a guess.</p>
+<h4>How to play</h4>
+<p>Pass the reader to the clue-giver. They pick one of two spectra, see the target slot, and say one clue out loud that sits at that number. Then pass the reader to the guessers: they move the marker along the strip and lock it in. The closer the guess is to the target, the more points the whole table scores: five for an exact hit, three for one slot off, one for two slots off. Round one is practice and does not score.</p>
+<h4>Controls</h4>
+<p>With the buttons, Prev and Next step the marker down and up the strip, and Select locks it in. On a touch screen, tap a slot on the strip to place the marker. Menus move with Prev and Next and choose with Select; every menu button can also be tapped. The clue-giver can optionally type their clue with the on-screen keyboard, or simply say it out loud.</p>
+<h4>Files</h4>
+<p><code>spectrumguess.sav</code>: the session, the round in progress, the all-time record and the spectra already used.</p>
+<h3 id="insider"><a href="apps/insider.html">Insider</a></h3>
+<p>Insider is a party game for four to eight players sharing one reader. One player is the Master and knows a secret word. One of the others may be the Insider, who knows it too. Everyone else is a Citizen and knows nothing. Ask the Master yes-or-no questions until somebody says the word out loud, then vote on who the Insider was.</p>
+<h4>How to play</h4>
+<p>Set the number of players on the menu and deal a round. Pass the reader round the table: each player taps or presses Select to see their own role, then hands it on. The Master and the Insider see the secret word; Citizens do not. When everyone has looked, the last player starts the five-minute clock.</p>
+<p>Ask the Master yes-or-no questions. When somebody says the word, tap We Said the Word to move to the vote. Choose a seat or Nobody Was and confirm. The reveal shows the Insider, the word, and the result.</p>
+<h4>The twist</h4>
+<p>Before the roles are dealt, one role is thrown away face down. Nobody sees which one. If the Insider was thrown away, there is no Insider at the table, and Nobody Was is a real answer you can vote for.</p>
+<h4>Controls</h4>
+<p>Tap a button or seat to choose it. With the buttons, Prev and Next move the linear cursor and Select confirms. Back leaves a round or returns to the menu; Back on the menu saves and exits.</p>
+<h4>Files</h4>
+<p><code>insider.sav</code>: the player count, the last sixteen results, and the words the deck has already dealt.</p>
+<h2>Games that grow as you read</h2>
+<h3 id="pet"><a href="apps/pet.html">Pet</a></h3>
+<p class="note">Needs CrossDeck 0.2.0 or later.</p>
+<p>Choose an egg, give it a name, and read. The egg hatches after 20 minutes of reading, and the animal inside grows up as your reading adds up. Any book counts: Pet looks at the sessions the reader records.</p>
+<h4>What reading earns</h4>
+<p>Each day, one portion of <b>food</b> at 5, 10, 15, 30, 60 and 120 minutes, and one <b>remedy</b> at 30 and at 120 minutes. Reading also earns furniture, toys and scenery for its room. <b>Decorate</b> sets which one you are working towards.</p>
+<h4>Looking after it</h4>
+<p>Four bars show how full, happy, rested and clean it is. <b>Care</b> feeds it, strokes it and puts it to bed. <b>Health</b> washes it and treats an illness with a remedy. <b>Play</b> has three small games: pairs, a sequence to repeat and a sliding puzzle. The first three games a day cheer it up and cost energy; after that they are only for practice.</p>
+<p>The picture at the top opens the album, with its life stages, your reading and the memories you made together.</p>
+<h4>Difficulty</h4>
+<p>On <b>Relaxed</b> it lives however long you stay away. On <b>Normal</b> it dies after seven days without reading, on <b>Hard</b> after three and on <b>Extreme</b> after 24 hours. You can change this in its settings. A new egg starts the next generation, and the album keeps the earlier ones.</p>
+<h4>Files</h4>
+<p>In this app's folder: <code>state-a.bin</code> and <code>state-b.bin</code>, two copies of your pet so that a power cut cannot lose it, and its history beside them. The other <code>.bin</code> files are its pictures and have to stay there.</p>
+<p>Pet needs a clock that is set: without one it cannot tell the days apart. It comes from <a href="https://github.com/manuelx900/CrossNext">CrossNext</a>, by manuelx900 (MIT licence).</p>
+<h3 id="readingquest"><a href="apps/readingquest.html">Reading Quest</a></h3>
+<p class="note">Needs CrossDeck 0.2.0 or later.</p>
+<p>The King of Oblivion is making the world's stories disappear, and his monsters weaken only when you read. Reading Quest is a story of twelve books told in pictures: choose an enemy, go and read any book, and come back to see how the fight went.</p>
+<h4>How it plays</h4>
+<ul>
+<li><b>Campaign</b> is the story. Each book has a path of monsters with a guardian at its end. Choose one in <b>Path</b>, and the minutes you read are the blows you strike.</li>
+<li><b>Quests</b> are smaller goals beside the story, such as hunts and reading requests.</li>
+<li><b>Gear</b> is your hero: what you wear, what you have collected and the monsters you have met.</li>
+<li><b>Shop</b> sells gear and pets for the coins that reading and fighting earn.</li>
+</ul>
+<p>Reading on days in a row builds a streak. Your hero's name and the rest are in the settings, behind the gear wheel at the top.</p>
+<h4>What counts</h4>
+<p>Any book opened in the reader. The minutes come from the reading sessions the reader records, the same ones Reading Stats and Pet use, and a session past midnight counts on both days. Pages do not matter, only time.</p>
+<h4>Files</h4>
+<p>In this app's folder: two copies of your game, so that a power cut cannot lose it. The <code>.bin</code> files, about 28 MB, are the pictures and have to stay there. The game is in English.</p>
+<p>Reading Quest needs a clock that is set. It comes from <a href="https://github.com/manuelx900/CrossNext">CrossNext</a>, by manuelx900 (MIT licence).</p>
+<h3 id="quillwild"><a href="apps/quillwild.html">Quillwild</a></h3>
+<p>There is an island where stories go when nobody is reading them. Every minute you read, in any book, is a step you take across it.</p>
+<h4>How it works</h4>
+<p>Read as you always do, then open Quillwild. It looks at the sessions the reader recorded since your last visit and tells you what happened: your team rested and learned, you found things, and you met wild creatures and other readers. The one in front learns the most.</p>
+<p>There are nine places. At the end of each waits a warden with a team; win, and the next place opens. The whole island takes about 20 hours of reading. Losing costs nothing: the team rests as you read.</p>
+<h4>Creatures</h4>
+<p>There are 59, of thirteen types. Weaken a wild one and offer it a <b>page</b>, and it may join you. Six walk with you and 42 more can wait. Many grow into something larger at a certain level; you may say no, and change your mind later on the creature's own page.</p>
+<h4>Battles</h4>
+<p>You and the other take turns, the faster one first. The buttons say whether a move is <b>strong</b> or <b>weak</b> against the creature in front of you. <b>Might</b> is measured against guard, <b>spirit</b> against spirit. Creatures can be poisoned, burned, snared, muddled or put to sleep, and an ill or sleeping one takes a page more easily.</p>
+<h4>Make it your own</h4>
+<p>Everything in the game is in the <code>pack</code> folder in the app's folder on the card: <code>creatures.txt</code>, <code>moves.txt</code>, <code>types.txt</code>, <code>places.txt</code> and <code>people.txt</code>, each with a first line that explains it. Copy the ones you want to change to a folder named <code>mypack</code> beside it, and change them there: an update never touches that folder. The files may be 33 KB together, with up to 80 creatures, 160 moves, 16 types, 12 places and 24 people.</p>
+<p>A move's effect is one of poison, burn, sleep, snare, muddle, heal, drain, or own- or foe- with might, guard, spirit or speed. Pictures are <code>art/1.pbm</code> and so on: black and white PBM (P4), 384 x 192, the front at the left and the back at the right.</p>
+<h4>Files</h4>
+<p><code>quillwild.sav</code> and <code>quillwild2.sav</code>: your game, twice, so that a power cut cannot lose it. Remove both to start again.</p>
+<h4>Thanks to</h4>
+<p>The creatures, their moves and their pictures are from <a href="https://github.com/Tuxemon/Tuxemon">Tuxemon</a>, a free game made by many people (GPL-3.0). The pictures were made black and white, and the moves and strengths changed, for this app. The artists, under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> where nothing else is said:</p>
+<ul>
+<li><b>Leo, Sanglorian, and extyrannomon</b>: Agnite</li>
+<li><b>Leo</b>: Agnidon, Agnigon</li>
+<li><b>Cavalcadeur</b>: Dollfin, Eyenemy, Cateye</li>
+<li><b>Cavalcadeur and rsg167</b>: Bigfin, Djinnbo</li>
+<li><b>Spalding004</b>: Anoleaf, Gectile, Velocitile, Chloragon, Sapragon, Dragarbor, Cairfrey, Possessun, Cardiwing, Cardinale, Vamporm, Dracune, Fluttaflap</li>
+<li><b>Mike Bramson</b>: Bamboon</li>
+<li><b>Cavalcadeur and josepharaoh99</b>: Eyesore, Axolightl</li>
+<li><b>josepharaoh99</b>: Pigabyte, Arthrobolt, Hydrone, Sludgehog</li>
+<li><b>Sanglorian</b>: Lambert, Legko, Moloch, Foxfire, Nostray</li>
+<li><b>tamashihoshi</b>: Propellercat, Dune Pincher, Tumbleworm</li>
+<li><b>Hyperdriveguy</b>: Tux (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>)</li>
+<li><b>Leo, ProfessorGreen, and josepharaoh99</b>: Dandylion</li>
+<li><b>Spalding004 and Chickenshowman</b>: Wrougon, Allagon, Ferricran</li>
+<li><b>Leo and DevilDman</b>: Tweesher, Heronquak, Eaglace</li>
+<li><b>Princess-pheonix</b>: Merlicun, Firomenis</li>
+<li><b>Magic-Purple-Hermit</b>: Aardorn (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>)</li>
+<li><b>Catch Challenger</b>: Capiti, Corvix, Noctula, Noctalo, Selket, Selmatek, Spycozeus</li>
+<li><b>Spalding004 and Kyu</b>: Cardiling</li>
+<li><b>Chickenshowman</b>: Chillimp, Snowrilla</li>
+<li><b>Spalding004 and Sanglorian</b>: Zunna</li>
+<li><b>Spalding004 and treetrnk</b>: Conifrost</li>
+</ul>
+<p>The battle rules are adapted from Vu Truong's in <a href="https://github.com/thebitsworld/xteink-pokemon-game">xteink-pokemon-game</a> (MIT licence). The island, its people and its story are Quillwild's own.</p>
+<h2>More games</h2>
+<h3 id="minesweeper"><a href="apps/minesweeper.html">Minesweeper</a></h3>
+<p>Eight by ten with ten mines.</p>
+<h4>How to play</h4>
+<p>Tap a cell to dig it. A dug cell shows how many mines touch it, or opens its neighbours if none do. Hold a cell (or hold Select) to plant a flag. Dig every safe cell to win; dig a mine to lose.</p>
+<p>The first dig is always safe and always opens an area: the mines are laid after it, away from that cell and its neighbours.</p>
+<h4>Files</h4>
+<p>None: a game lasts until you leave it.</p>
+<h3 id="theintercept"><a href="apps/theintercept.html">The Intercept</a></h3>
+<p>An interactive story set in wartime Bletchley Park. A part has gone missing from the Bombe, and you are being asked about it.</p>
+<h4>How to play</h4>
+<p>Read the page and choose what to say. What you have said and done opens some choices and closes others. There are five endings.</p>
+<h4>Credits</h4>
+<p>The Intercept is copyright (c) 2016 inkle Ltd., used under the MIT licence. This is the shorter adaptation made for CrossNext, also under the MIT licence.</p>
+<h4>Files</h4>
+<p><code>intercept.sav</code>: your place in the story.</p>
+<h3 id="artillery"><a href="apps/artillery.html">Artillery</a></h3>
+<p>A cannon duel across a valley. A castle takes three hits to destroy. Every game rolls a new field.</p>
+<h4>How to play</h4>
+<p>Set the angle and the powder, then fire. The arrow shows which way the wind blows and the number how hard. Every shot leaves its arc on the field, so correct from the last one.</p>
+<p>Use the five buttons along the bottom. On a reader with buttons only, up and down change the angle, left and right the powder, and Select fires.</p>
+<h4>The device</h4>
+<p>Easy, Normal and Hard set how closely it aims.</p>
+<h3 id="ballerburg"><a href="apps/ballerburg.html">Ballerburg</a></h3>
+<p>A castle duel with a mountain in the way, after the idea of the 1987 game by Eckhard Kruse but written from nothing: just aim, fire and see.</p>
+<h4>How to play</h4>
+<p>Set the aim and the powder (PWR), then fire. Gun changes to your other cannon. The arrow and number show the wind.</p>
+<p>Hit the king or the powder store to win at once, or knock out both enemy cannons. On a reader with buttons only, up and down change the angle, left and right the powder, and Select fires.</p>
+<h4>The device</h4>
+<p>Easy, Normal and Hard set how closely it aims. The menu also picks the castle.</p>
+<footer>CrossDeck Apps, GPL-3.0-or-later. Mostly ported from CrossRetro.
+<a href="https://github.com/hakarune/CrossDeck-apps">Source on GitHub</a>.</footer>
+</main>
+</body>
+</html>

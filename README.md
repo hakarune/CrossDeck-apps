@@ -7,7 +7,9 @@ X4 and X4 Pro. Most are ported from CrossRetro's own apps; a few, listed below,
 were made here. There are 67.
 
 What each app does, how to use it and the files it keeps is on the
-[apps site](https://hakarune.github.io/CrossDeck-apps/). To install one, open the
+[apps site](https://hakarune.github.io/CrossDeck-apps/), and all together, with
+their folders on the SD card and how wallpapers are chosen, in the
+[guide to the apps](https://hakarune.github.io/CrossDeck-apps/guide.html). To install one, open the
 **Store** on the reader: this catalog is in it from the start.
 
 ## Licence
@@ -44,7 +46,7 @@ came with them is listed in `THIRD-PARTY-NOTICES.md`.
   `docs/crossdeck/app-store.md` in CrossDeck.
 - `docs/`: the GitHub Pages site, published by `.github/workflows/pages.yml`
   on every push that changes it: a page per app and an index, written by `tools/make_pages.py` (`make pages`,
-  also run by `make packages`). Style and icon from CrossRetro's pages.
+  also run by `make packages`), and `guide.html`, every app on one page. Style and icon from CrossRetro's pages.
   `docs/send/` is written by hand: the page that sends books to a reader over
   Bluetooth (`docs/crossdeck/bluetooth-transfer.md` in CrossDeck).
 - `tests/send.mjs`: that page's transfer code against the reader's own, over a
@@ -91,7 +93,8 @@ Each has a host logic test and a desktop-runner screen trace.
   download it to the library.
 - **Cards** (`apps/cards`): loyalty cards, memberships, IDs and badges, typed
   in, imported from a Catima export, or made from pictures and a CSV file, by
-  category, group and letter. Thirteen kinds of barcode; the encoders are this
+  category, group and letter. Logos and pictures come along from Catima, and
+  licences, permits and insurance sort themselves with the IDs. Thirteen kinds of barcode; the encoders are this
   repo's own. Any card can be the reader's sleep screen until it is taken back.
   `tools/cards/make_data.py` makes its letters and PDF417 table (`cards.dat`).
 - **Calendar** (`apps/calendar`): what is coming up in Google, Outlook, iCloud
