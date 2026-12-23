@@ -1,0 +1,365 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
+text_box 32,128 416x26 "By title or author" font=small align=left lines=1 flags=0
+fill 24,163 432x1 black
+text_box 32,170 416x42 "Most read" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "The books people download most" font=small align=left lines=1 flags=0
+fill 24,247 432x1 black
+text_box 32,254 416x42 "Subjects" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "Fifty shelves, from adventure to physics" font=small align=left lines=1 flags=0
+fill 24,331 432x1 black
+text_box 32,338 416x42 "Surprise me" font=body align=left lines=1 flags=1
+text_box 32,380 416x26 "Twenty-five books by chance" font=small align=left lines=1 flags=0
+fill 24,415 432x1 black
+text_box 32,422 416x42 "Newest" font=body align=left lines=1 flags=1
+text_box 32,464 416x26 "The latest arrivals" font=small align=left lines=1 flags=0
+fill 24,499 432x1 black
+text_box 32,506 416x42 "Downloaded" font=body align=left lines=1 flags=1
+text_box 32,548 416x26 "The books you got here" font=small align=left lines=1 flags=0
+fill 24,583 432x1 black
+text_box 374,588 74x54 "English" font=small align=right lines=1 flags=0
+text_box 32,588 330x54 "Books in" font=body align=left lines=2 flags=0
+fill 24,647 432x1 black
+text_box 24,654 432x28 "Free books from Project Gutenberg" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
+text_box 32,128 416x26 "By title or author" font=small align=left lines=1 flags=0
+fill 24,163 432x1 black
+text_box 32,170 416x42 "Most read" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "The books people download most" font=small align=left lines=1 flags=0
+fill 24,247 432x1 black
+text_box 32,254 416x42 "Subjects" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "Fifty shelves, from adventure to physics" font=small align=left lines=1 flags=0
+fill 24,331 432x1 black
+text_box 32,338 416x42 "Surprise me" font=body align=left lines=1 flags=1
+text_box 32,380 416x26 "Twenty-five books by chance" font=small align=left lines=1 flags=0
+fill 24,415 432x1 black
+text_box 32,422 416x42 "Newest" font=body align=left lines=1 flags=1
+text_box 32,464 416x26 "The latest arrivals" font=small align=left lines=1 flags=0
+fill 24,499 432x1 black
+text_box 32,506 416x42 "Downloaded" font=body align=left lines=1 flags=1
+text_box 32,548 416x26 "The books you got here" font=small align=left lines=1 flags=0
+fill 24,583 432x1 black
+text_box 374,588 74x54 "English" font=small align=right lines=1 flags=0
+text_box 32,588 330x54 "Books in" font=body align=left lines=2 flags=0
+fill 24,647 432x1 black
+text_box 24,654 432x28 "Free books from Project Gutenberg" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "MOST READ" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Asking Project Gutenberg..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "MOST READ" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 28,80 424x58 "Pride and Prejudice" font=body align=left lines=2 flags=0
+text_box 28,134 424x26 "Jane Austen" font=small align=left lines=1 flags=0
+fill 24,167 432x1 black
+text_box 28,170 424x58 "Emma" font=body align=left lines=2 flags=0
+text_box 28,224 424x26 "Jane Austen" font=small align=left lines=1 flags=0
+fill 24,257 432x1 black
+text_box 28,260 424x58 "Sense and Sensibility" font=body align=left lines=2 flags=0
+text_box 28,314 424x26 "Jane Austen" font=small align=left lines=1 flags=0
+fill 24,347 432x1 black
+text_box 28,350 424x58 "Persuasion" font=body align=left lines=2 flags=0
+text_box 28,404 424x26 "Jane Austen" font=small align=left lines=1 flags=0
+fill 24,437 432x1 black
+text_box 28,440 424x58 "Northanger Abbey" font=body align=left lines=2 flags=0
+text_box 28,494 424x26 "Jane Austen" font=small align=left lines=1 flags=0
+fill 24,527 432x1 black
+text_box 28,530 424x58 "Mansfield Park" font=body align=left lines=2 flags=0
+text_box 28,584 424x26 "Jane Austen" font=small align=left lines=1 flags=0
+fill 24,617 432x1 black
+text_box 24,686 432x26 "Books 1 to 6" font=small align=centre lines=1 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "NEXT 25" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Reading about the book..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+bitmap 26,88 160x240 160x240 format=1 mode=0 color=black rotation=0
+stroke 24,86 148x244 black width=2 radius=0 corners=0
+text_box 190,86 266x164 "Pride and Prejudice" font=body align=left lines=5 flags=1
+text_box 190,252 266x50 "Jane Austen" font=small align=left lines=2 flags=0
+text_box 190,304 266x26 "570 KB" font=small align=left lines=1 flags=0
+text_box 24,344 444x25 "\"Pride and Prejudice\" by Jane Austen is a" font=small align=left lines=1 flags=0
+text_box 24,369 444x25 "novel published in 1813. It follows Elizabeth" font=small align=left lines=1 flags=0
+text_box 24,394 444x25 "Bennet, who must learn to see past first" font=small align=left lines=1 flags=0
+text_box 24,419 444x25 "impressions and hasty judgments. With five" font=small align=left lines=1 flags=0
+text_box 24,444 444x25 "daughters and an estate that can only pass" font=small align=left lines=1 flags=0
+text_box 24,469 444x25 "to male heirs, the Bennet family faces" font=small align=left lines=1 flags=0
+text_box 24,494 444x25 "financial pressure to marry well. When" font=small align=left lines=1 flags=0
+text_box 24,519 444x25 "wealthy Mr. Darcy arrives in their" font=small align=left lines=1 flags=0
+text_box 24,544 444x25 "countryside neighborhood, his pride and" font=small align=left lines=1 flags=0
+text_box 24,569 444x25 "Elizabeth's prejudice set the stage for" font=small align=left lines=1 flags=0
+text_box 24,594 444x25 "misunderstandings, hidden truths, and" font=small align=left lines=1 flags=0
+text_box 24,619 444x25 "unexpected revelations about character and" font=small align=left lines=1 flags=0
+text_box 24,644 444x25 "love. (This is an automatically generated" font=small align=left lines=1 flags=0
+text_box 24,690 432x26 "Page 1" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "DOWNLOAD" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "BY AUTHOR" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Downloading Pride and Prejudice, 570 KB..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SAVED" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "READ IT" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "BACK" font=body align=centre lines=2 flags=0
+text_box 24,88 432x618 "It is in your library, as Books/Pride and Prejudice - Jane Austen.epub." font=body align=centre lines=12 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SAVED" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "READ IT" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "BACK" font=body align=centre lines=2 flags=0
+text_box 24,88 432x618 "It is in your library, as Books/Pride and Prejudice - Jane Austen.epub." font=body align=centre lines=12 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+bitmap 26,88 160x240 160x240 format=1 mode=0 color=black rotation=0
+stroke 24,86 148x244 black width=2 radius=0 corners=0
+text_box 190,86 266x164 "Pride and Prejudice" font=body align=left lines=5 flags=1
+text_box 190,252 266x50 "Jane Austen" font=small align=left lines=2 flags=0
+text_box 190,304 266x26 "On the card" font=small align=left lines=1 flags=0
+text_box 24,344 444x25 "\"Pride and Prejudice\" by Jane Austen is a" font=small align=left lines=1 flags=0
+text_box 24,369 444x25 "novel published in 1813. It follows Elizabeth" font=small align=left lines=1 flags=0
+text_box 24,394 444x25 "Bennet, who must learn to see past first" font=small align=left lines=1 flags=0
+text_box 24,419 444x25 "impressions and hasty judgments. With five" font=small align=left lines=1 flags=0
+text_box 24,444 444x25 "daughters and an estate that can only pass" font=small align=left lines=1 flags=0
+text_box 24,469 444x25 "to male heirs, the Bennet family faces" font=small align=left lines=1 flags=0
+text_box 24,494 444x25 "financial pressure to marry well. When" font=small align=left lines=1 flags=0
+text_box 24,519 444x25 "wealthy Mr. Darcy arrives in their" font=small align=left lines=1 flags=0
+text_box 24,544 444x25 "countryside neighborhood, his pride and" font=small align=left lines=1 flags=0
+text_box 24,569 444x25 "Elizabeth's prejudice set the stage for" font=small align=left lines=1 flags=0
+text_box 24,594 444x25 "misunderstandings, hidden truths, and" font=small align=left lines=1 flags=0
+text_box 24,619 444x25 "unexpected revelations about character and" font=small align=left lines=1 flags=0
+text_box 24,644 444x25 "love. (This is an automatically generated" font=small align=left lines=1 flags=0
+text_box 24,690 432x26 "Page 1" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "READ" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "BY AUTHOR" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+bitmap 26,88 160x240 160x240 format=1 mode=0 color=black rotation=0
+stroke 24,86 148x244 black width=2 radius=0 corners=0
+text_box 190,86 266x164 "Pride and Prejudice" font=body align=left lines=5 flags=1
+text_box 190,252 266x50 "Jane Austen" font=small align=left lines=2 flags=0
+text_box 190,304 266x26 "On the card" font=small align=left lines=1 flags=0
+text_box 24,344 444x25 "summary.)" font=small align=left lines=1 flags=0
+text_box 24,381 444x25 "Subjects: England -- Fiction; Young women --" font=small align=left lines=1 flags=0
+text_box 24,406 444x25 "Fiction; Love stories; Sisters -- Fiction;" font=small align=left lines=1 flags=0
+text_box 24,431 444x25 "Domestic fiction; Courtship -- Fiction; Social" font=small align=left lines=1 flags=0
+text_box 24,456 444x25 "classes -- Fiction" font=small align=left lines=1 flags=0
+text_box 24,493 444x25 "Written by Austen, Jane, 1775-1817" font=small align=left lines=1 flags=0
+text_box 24,530 444x25 "Language: English" font=small align=left lines=1 flags=0
+text_box 24,567 444x25 "Reading ease score: 64.4 (8th & 9th grade)." font=small align=left lines=1 flags=0
+text_box 24,592 444x25 "Neither easy nor difficult to read." font=small align=left lines=1 flags=0
+text_box 24,690 432x26 "Page 2, the last" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "READ" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "BY AUTHOR" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+bitmap 26,88 160x240 160x240 format=1 mode=0 color=black rotation=0
+stroke 24,86 148x244 black width=2 radius=0 corners=0
+text_box 190,86 266x164 "Pride and Prejudice" font=body align=left lines=5 flags=1
+text_box 190,252 266x50 "Jane Austen" font=small align=left lines=2 flags=0
+text_box 190,304 266x26 "On the card" font=small align=left lines=1 flags=0
+text_box 24,344 444x25 "summary.)" font=small align=left lines=1 flags=0
+text_box 24,381 444x25 "Subjects: England -- Fiction; Young women --" font=small align=left lines=1 flags=0
+text_box 24,406 444x25 "Fiction; Love stories; Sisters -- Fiction;" font=small align=left lines=1 flags=0
+text_box 24,431 444x25 "Domestic fiction; Courtship -- Fiction; Social" font=small align=left lines=1 flags=0
+text_box 24,456 444x25 "classes -- Fiction" font=small align=left lines=1 flags=0
+text_box 24,493 444x25 "Written by Austen, Jane, 1775-1817" font=small align=left lines=1 flags=0
+text_box 24,530 444x25 "Language: English" font=small align=left lines=1 flags=0
+text_box 24,567 444x25 "Reading ease score: 64.4 (8th & 9th grade)." font=small align=left lines=1 flags=0
+text_box 24,592 444x25 "Neither easy nor difficult to read." font=small align=left lines=1 flags=0
+text_box 24,690 432x26 "Page 2, the last" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "READ" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "BY AUTHOR" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Jane Austen" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Asking Project Gutenberg..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Jane Austen" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 28,80 424x58 "Pride and Prejudice" font=body align=left lines=2 flags=0
+text_box 28,134 424x26 "Jane Austen" font=small align=left lines=1 flags=0
+fill 24,167 432x1 black
+text_box 28,170 424x58 "Emma" font=body align=left lines=2 flags=0
+text_box 28,224 424x26 "Jane Austen" font=small align=left lines=1 flags=0
+fill 24,257 432x1 black
+text_box 28,260 424x58 "Sense and Sensibility" font=body align=left lines=2 flags=0
+text_box 28,314 424x26 "Jane Austen" font=small align=left lines=1 flags=0
+fill 24,347 432x1 black
+text_box 28,350 424x58 "Persuasion" font=body align=left lines=2 flags=0
+text_box 28,404 424x26 "Jane Austen" font=small align=left lines=1 flags=0
+fill 24,437 432x1 black
+text_box 28,440 424x58 "Northanger Abbey" font=body align=left lines=2 flags=0
+text_box 28,494 424x26 "Jane Austen" font=small align=left lines=1 flags=0
+fill 24,527 432x1 black
+text_box 28,530 424x58 "Mansfield Park" font=body align=left lines=2 flags=0
+text_box 28,584 424x26 "Jane Austen" font=small align=left lines=1 flags=0
+fill 24,617 432x1 black
+text_box 28,620 424x58 "Pride and Prejudice" font=body align=left lines=2 flags=0
+text_box 28,674 424x26 "Jane Austen" font=small align=left lines=1 flags=0
+fill 24,707 432x1 black
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "NEXT 25" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
+text_box 32,128 416x26 "By title or author" font=small align=left lines=1 flags=0
+fill 24,163 432x1 black
+text_box 32,170 416x42 "Most read" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "The books people download most" font=small align=left lines=1 flags=0
+fill 24,247 432x1 black
+text_box 32,254 416x42 "Subjects" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "Fifty shelves, from adventure to physics" font=small align=left lines=1 flags=0
+fill 24,331 432x1 black
+text_box 32,338 416x42 "Surprise me" font=body align=left lines=1 flags=1
+text_box 32,380 416x26 "Twenty-five books by chance" font=small align=left lines=1 flags=0
+fill 24,415 432x1 black
+text_box 32,422 416x42 "Newest" font=body align=left lines=1 flags=1
+text_box 32,464 416x26 "The latest arrivals" font=small align=left lines=1 flags=0
+fill 24,499 432x1 black
+text_box 32,506 416x42 "Downloaded" font=body align=left lines=1 flags=1
+text_box 32,548 416x26 "The books you got here" font=small align=left lines=1 flags=0
+fill 24,583 432x1 black
+text_box 374,588 74x54 "English" font=small align=right lines=1 flags=0
+text_box 32,588 330x54 "Books in" font=body align=left lines=2 flags=0
+fill 24,647 432x1 black
+text_box 24,654 432x28 "Free books from Project Gutenberg" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+exit 0

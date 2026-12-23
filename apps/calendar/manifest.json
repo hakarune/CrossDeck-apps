@@ -1,0 +1,10 @@
+{
+  "title": "Calendar",
+  "description": "What is coming up in your Google, Outlook, iCloud or other calendars, by day or by month.",
+  "id": "io.github.hakarune.crossdeck.calendar",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["tool"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/calendar",
+  "deck": {"min_runtime": "1.0"}
+}

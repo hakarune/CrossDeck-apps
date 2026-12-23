@@ -1,0 +1,2 @@
+webcal://family.example/family.ics
+https://gone.example/none.ics Work

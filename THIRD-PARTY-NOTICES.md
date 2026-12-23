@@ -1,7 +1,8 @@
 # Third-party notices
 
-CrossDeck Apps is GPL-3.0-or-later (see `LICENSE`). Its apps come from
-CrossRetro, which carries work by others. This is the part of it used here.
+CrossDeck Apps is GPL-3.0-or-later (see `LICENSE`). Most of its apps come from
+CrossRetro, which carries work by others. This lists the part of that used here,
+and what the apps made here use.
 
 ## MIT licence
 
@@ -63,6 +64,13 @@ WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
 ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
 OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
+## Apache licence 2.0
+
+- **ZXing**, the table of PDF417 bar patterns in Cards
+  (`apps/cards/pdf417_patterns.h`, changed into a C++ array): Copyright 2006
+  Jeremias Maerki in part, and ZXing Authors in part. The licence is in
+  `apps/cards/files/LICENSE-APACHE.txt`.
+
 ## Other
 
 - **Noto Sans Symbols 2**, the suits on playing cards: SIL Open Font License
@@ -105,6 +113,9 @@ SOFTWARE.
 
 ## Read over Wi-Fi, not included
 
+- **Project Gutenberg** (gutenberg.org), Book Finder's books: in the public
+  domain in the United States. Other countries' laws may differ. Project
+  Gutenberg is a registered trademark; this project is not connected with it.
 - **Open Trivia DB** (opentdb.com), Trivia's questions: CC BY-SA 4.0.
 - **Open-Meteo** (open-meteo.com), Weather's forecasts and places: CC BY 4.0.
 - **E-InkWall, EinkDeck, EinkDashboard, ReaderBackdrops**, Wallpaper Finder's

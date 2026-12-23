@@ -1,0 +1,1532 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CALENDAR" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Reading your calendars..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 09:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Today, Tue 22 Dec" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 32,126 432x32 "Nothing planned" font=small align=left lines=1 flags=0
+text_box 24,166 432x40 "Friday 25 December" font=body align=left lines=1 flags=1
+fill 24,204 432x2 black
+text_box 34,210 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,208 326x40 "Christmas Day" font=body align=left lines=1 flags=0
+text_box 124,245 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,275 432x1 black
+text_box 24,280 432x40 "Friday 1 January 2027" font=body align=left lines=1 flags=1
+fill 24,318 432x2 black
+text_box 34,324 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,322 326x40 "New Year's Day" font=body align=left lines=1 flags=0
+text_box 124,359 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,389 432x1 black
+text_box 24,686 432x26 "Nothing more until Sat 13 Mar 2027" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "MONTH" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 09:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Today, Tue 22 Dec" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 32,126 432x32 "Nothing planned" font=small align=left lines=1 flags=0
+text_box 24,166 432x40 "Friday 25 December" font=body align=left lines=1 flags=1
+fill 24,204 432x2 black
+text_box 34,210 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,208 326x40 "Christmas Day" font=body align=left lines=1 flags=0
+text_box 124,245 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,275 432x1 black
+text_box 24,280 432x40 "Friday 1 January 2027" font=body align=left lines=1 flags=1
+fill 24,318 432x2 black
+text_box 34,324 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,322 326x40 "New Year's Day" font=body align=left lines=1 flags=0
+text_box 124,359 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,389 432x1 black
+text_box 24,686 432x26 "Nothing more until Sat 13 Mar 2027" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "MONTH" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 09:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Today, Tue 22 Dec" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 32,126 432x32 "Nothing planned" font=small align=left lines=1 flags=0
+text_box 24,166 432x40 "Friday 25 December" font=body align=left lines=1 flags=1
+fill 24,204 432x2 black
+text_box 34,210 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,208 326x40 "Christmas Day" font=body align=left lines=1 flags=0
+text_box 124,245 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,275 432x1 black
+text_box 24,280 432x40 "Friday 1 January 2027" font=body align=left lines=1 flags=1
+fill 24,318 432x2 black
+text_box 34,324 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,322 326x40 "New Year's Day" font=body align=left lines=1 flags=0
+text_box 124,359 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,389 432x1 black
+text_box 24,686 432x26 "Nothing more until Sat 13 Mar 2027" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "MONTH" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CALENDAR" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CALENDAR" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Fetching Calendar..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CALENDAR" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Fetching Work..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CALENDAR" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Reading your calendars..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CALENDAR" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "OK" font=body align=centre lines=2 flags=2
+text_box 24,88 432x618 "Work could not be fetched. What was read before is still here." font=body align=centre lines=12 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Today, Tue 22 Dec" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,130 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,157 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 34,200 84x26 "15:00" font=small align=left lines=1 flags=0
+text_box 34,227 84x26 "15:30" font=small align=left lines=1 flags=0
+text_box 124,195 326x62 "Call the plumber about the kitchen tap" font=small align=left lines=2 flags=0
+fill 24,261 432x1 black
+text_box 24,266 432x40 "Tomorrow, Wed 23 Dec" font=body align=left lines=1 flags=1
+fill 24,304 432x2 black
+text_box 34,314 84x26 "19:30" font=small align=left lines=1 flags=0
+text_box 34,341 84x26 "22:30" font=small align=left lines=1 flags=0
+text_box 124,308 326x40 "Concert" font=body align=left lines=1 flags=0
+text_box 124,345 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,375 432x1 black
+text_box 24,380 432x40 "Friday 25 December" font=body align=left lines=1 flags=1
+fill 24,418 432x2 black
+text_box 34,424 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,422 326x40 "Christmas Day" font=body align=left lines=1 flags=0
+text_box 124,459 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,489 432x1 black
+text_box 24,494 432x40 "Saturday 26 December" font=body align=left lines=1 flags=1
+fill 24,532 432x2 black
+text_box 34,538 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "At grandma's" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "MONTH" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Family" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,86 432x108 "Swimming" font=title align=left lines=3 flags=0
+text_box 24,199 432x40 "Tuesday 22 December" font=body align=left lines=1 flags=0
+text_box 24,235 432x40 "07:30 to 08:30" font=body align=left lines=1 flags=0
+text_box 24,278 432x56 "City pool, lane 4" font=small align=left lines=2 flags=0
+fill 24,342 432x1 black
+text_box 24,352 444x40 "Bring:" font=body align=left lines=1 flags=0
+text_box 24,392 444x40 "- towel" font=body align=left lines=1 flags=0
+text_box 24,432 444x40 "- goggles" font=body align=left lines=1 flags=0
+text_box 24,492 444x40 "The pool opens at seven, and" font=body align=left lines=1 flags=0
+text_box 24,532 444x40 "the changing rooms close for" font=body align=left lines=1 flags=0
+text_box 24,572 444x40 "cleaning at nine. Lockers take a" font=body align=left lines=1 flags=0
+text_box 24,612 444x40 "coin. Lockers take a coin." font=body align=left lines=1 flags=0
+text_box 24,652 444x40 "Lockers take a coin. Lockers" font=body align=left lines=1 flags=0
+text_box 24,692 444x40 "take a coin. Lockers take a" font=body align=left lines=1 flags=0
+text_box 24,766 432x26 "Page 1" font=small align=centre lines=1 flags=0
+button_hints "Back\n\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Family" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,86 432x108 "Swimming" font=title align=left lines=3 flags=0
+text_box 24,199 432x40 "Tuesday 22 December" font=body align=left lines=1 flags=0
+text_box 24,235 432x40 "07:30 to 08:30" font=body align=left lines=1 flags=0
+text_box 24,278 432x56 "City pool, lane 4" font=small align=left lines=2 flags=0
+fill 24,342 432x1 black
+text_box 24,352 444x40 "coin. Lockers take a coin." font=body align=left lines=1 flags=0
+text_box 24,392 444x40 "Lockers take a coin. Lockers" font=body align=left lines=1 flags=0
+text_box 24,432 444x40 "take a coin. Lockers take a" font=body align=left lines=1 flags=0
+text_box 24,472 444x40 "coin. Lockers take a coin." font=body align=left lines=1 flags=0
+text_box 24,512 444x40 "Lockers take a coin. Lockers" font=body align=left lines=1 flags=0
+text_box 24,552 444x40 "take a coin." font=body align=left lines=1 flags=0
+text_box 24,766 432x26 "Page 2, the last" font=small align=centre lines=1 flags=0
+button_hints "Back\n\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Today, Tue 22 Dec" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,130 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,157 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 34,200 84x26 "15:00" font=small align=left lines=1 flags=0
+text_box 34,227 84x26 "15:30" font=small align=left lines=1 flags=0
+text_box 124,195 326x62 "Call the plumber about the kitchen tap" font=small align=left lines=2 flags=0
+fill 24,261 432x1 black
+text_box 24,266 432x40 "Tomorrow, Wed 23 Dec" font=body align=left lines=1 flags=1
+fill 24,304 432x2 black
+text_box 34,314 84x26 "19:30" font=small align=left lines=1 flags=0
+text_box 34,341 84x26 "22:30" font=small align=left lines=1 flags=0
+text_box 124,308 326x40 "Concert" font=body align=left lines=1 flags=0
+text_box 124,345 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,375 432x1 black
+text_box 24,380 432x40 "Friday 25 December" font=body align=left lines=1 flags=1
+fill 24,418 432x2 black
+text_box 34,424 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,422 326x40 "Christmas Day" font=body align=left lines=1 flags=0
+text_box 124,459 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,489 432x1 black
+text_box 24,494 432x40 "Saturday 26 December" font=body align=left lines=1 flags=1
+fill 24,532 432x2 black
+text_box 34,538 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "At grandma's" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "MONTH" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Sunday 27 December" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,126 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "At grandma's" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 24,196 432x40 "Monday 28 December" font=body align=left lines=1 flags=1
+fill 24,234 432x2 black
+text_box 34,240 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,238 326x40 "At grandma's" font=body align=left lines=1 flags=0
+text_box 124,275 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,305 432x1 black
+text_box 24,310 432x40 "Tuesday 29 December" font=body align=left lines=1 flags=1
+fill 24,348 432x2 black
+text_box 34,358 84x26 "18:00" font=small align=left lines=1 flags=0
+text_box 34,385 84x26 "19:00" font=small align=left lines=1 flags=0
+text_box 124,352 326x40 "Swimming (moved)" font=body align=left lines=1 flags=0
+text_box 124,389 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,419 432x1 black
+text_box 24,424 432x40 "Friday 1 January 2027" font=body align=left lines=1 flags=1
+fill 24,462 432x2 black
+text_box 34,468 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,466 326x40 "New Year's Day" font=body align=left lines=1 flags=0
+text_box 124,503 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,533 432x1 black
+text_box 34,542 84x26 "09:00" font=small align=left lines=1 flags=0
+text_box 34,569 84x26 "10:00" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "Book club" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "MONTH" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "TODAY" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Today, Tue 22 Dec" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,130 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,157 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 34,200 84x26 "15:00" font=small align=left lines=1 flags=0
+text_box 34,227 84x26 "15:30" font=small align=left lines=1 flags=0
+text_box 124,195 326x62 "Call the plumber about the kitchen tap" font=small align=left lines=2 flags=0
+fill 24,261 432x1 black
+text_box 24,266 432x40 "Tomorrow, Wed 23 Dec" font=body align=left lines=1 flags=1
+fill 24,304 432x2 black
+text_box 34,314 84x26 "19:30" font=small align=left lines=1 flags=0
+text_box 34,341 84x26 "22:30" font=small align=left lines=1 flags=0
+text_box 124,308 326x40 "Concert" font=body align=left lines=1 flags=0
+text_box 124,345 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,375 432x1 black
+text_box 24,380 432x40 "Friday 25 December" font=body align=left lines=1 flags=1
+fill 24,418 432x2 black
+text_box 34,424 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,422 326x40 "Christmas Day" font=body align=left lines=1 flags=0
+text_box 124,459 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,489 432x1 black
+text_box 24,494 432x40 "Saturday 26 December" font=body align=left lines=1 flags=1
+fill 24,532 432x2 black
+text_box 34,538 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "At grandma's" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "MONTH" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Today, Tue 22 Dec" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,130 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,157 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 34,200 84x26 "15:00" font=small align=left lines=1 flags=0
+text_box 34,227 84x26 "15:30" font=small align=left lines=1 flags=0
+text_box 124,195 326x62 "Call the plumber about the kitchen tap" font=small align=left lines=2 flags=0
+fill 24,261 432x1 black
+text_box 24,266 432x40 "Tomorrow, Wed 23 Dec" font=body align=left lines=1 flags=1
+fill 24,304 432x2 black
+text_box 34,314 84x26 "19:30" font=small align=left lines=1 flags=0
+text_box 34,341 84x26 "22:30" font=small align=left lines=1 flags=0
+text_box 124,308 326x40 "Concert" font=body align=left lines=1 flags=0
+text_box 124,345 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,375 432x1 black
+text_box 24,380 432x40 "Friday 25 December" font=body align=left lines=1 flags=1
+fill 24,418 432x2 black
+text_box 34,424 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,422 326x40 "Christmas Day" font=body align=left lines=1 flags=0
+text_box 124,459 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,489 432x1 black
+text_box 24,494 432x40 "Saturday 26 December" font=body align=left lines=1 flags=1
+fill 24,532 432x2 black
+text_box 34,538 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "At grandma's" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "MONTH" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Today, Tue 22 Dec" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,130 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,157 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 34,200 84x26 "15:00" font=small align=left lines=1 flags=0
+text_box 34,227 84x26 "15:30" font=small align=left lines=1 flags=0
+text_box 124,195 326x62 "Call the plumber about the kitchen tap" font=small align=left lines=2 flags=0
+fill 24,261 432x1 black
+text_box 24,266 432x40 "Tomorrow, Wed 23 Dec" font=body align=left lines=1 flags=1
+fill 24,304 432x2 black
+text_box 34,314 84x26 "19:30" font=small align=left lines=1 flags=0
+text_box 34,341 84x26 "22:30" font=small align=left lines=1 flags=0
+text_box 124,308 326x40 "Concert" font=body align=left lines=1 flags=0
+text_box 124,345 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,375 432x1 black
+text_box 24,380 432x40 "Friday 25 December" font=body align=left lines=1 flags=1
+fill 24,418 432x2 black
+text_box 34,424 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,422 326x40 "Christmas Day" font=body align=left lines=1 flags=0
+text_box 124,459 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,489 432x1 black
+text_box 24,494 432x40 "Saturday 26 December" font=body align=left lines=1 flags=1
+fill 24,532 432x2 black
+text_box 34,538 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "At grandma's" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "MONTH" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Today, Tue 22 Dec" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,130 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,157 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 34,200 84x26 "15:00" font=small align=left lines=1 flags=0
+text_box 34,227 84x26 "15:30" font=small align=left lines=1 flags=0
+text_box 124,195 326x62 "Call the plumber about the kitchen tap" font=small align=left lines=2 flags=0
+fill 24,261 432x1 black
+text_box 24,266 432x40 "Tomorrow, Wed 23 Dec" font=body align=left lines=1 flags=1
+fill 24,304 432x2 black
+text_box 34,314 84x26 "19:30" font=small align=left lines=1 flags=0
+text_box 34,341 84x26 "22:30" font=small align=left lines=1 flags=0
+text_box 124,308 326x40 "Concert" font=body align=left lines=1 flags=0
+text_box 124,345 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,375 432x1 black
+text_box 24,380 432x40 "Friday 25 December" font=body align=left lines=1 flags=1
+fill 24,418 432x2 black
+text_box 34,424 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,422 326x40 "Christmas Day" font=body align=left lines=1 flags=0
+text_box 124,459 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,489 432x1 black
+text_box 24,494 432x40 "Saturday 26 December" font=body align=left lines=1 flags=1
+fill 24,532 432x2 black
+text_box 34,538 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "At grandma's" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "MONTH" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Today, Tue 22 Dec" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,130 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,157 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 34,200 84x26 "15:00" font=small align=left lines=1 flags=0
+text_box 34,227 84x26 "15:30" font=small align=left lines=1 flags=0
+text_box 124,195 326x62 "Call the plumber about the kitchen tap" font=small align=left lines=2 flags=0
+fill 24,261 432x1 black
+text_box 24,266 432x40 "Tomorrow, Wed 23 Dec" font=body align=left lines=1 flags=1
+fill 24,304 432x2 black
+text_box 34,314 84x26 "19:30" font=small align=left lines=1 flags=0
+text_box 34,341 84x26 "22:30" font=small align=left lines=1 flags=0
+text_box 124,308 326x40 "Concert" font=body align=left lines=1 flags=0
+text_box 124,345 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,375 432x1 black
+text_box 24,380 432x40 "Friday 25 December" font=body align=left lines=1 flags=1
+fill 24,418 432x2 black
+text_box 34,424 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,422 326x40 "Christmas Day" font=body align=left lines=1 flags=0
+text_box 124,459 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,489 432x1 black
+text_box 24,494 432x40 "Saturday 26 December" font=body align=left lines=1 flags=1
+fill 24,532 432x2 black
+text_box 34,538 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "At grandma's" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "MONTH" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Today, Tue 22 Dec" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,130 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,157 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 34,200 84x26 "15:00" font=small align=left lines=1 flags=0
+text_box 34,227 84x26 "15:30" font=small align=left lines=1 flags=0
+text_box 124,195 326x62 "Call the plumber about the kitchen tap" font=small align=left lines=2 flags=0
+fill 24,261 432x1 black
+text_box 24,266 432x40 "Tomorrow, Wed 23 Dec" font=body align=left lines=1 flags=1
+fill 24,304 432x2 black
+text_box 34,314 84x26 "19:30" font=small align=left lines=1 flags=0
+text_box 34,341 84x26 "22:30" font=small align=left lines=1 flags=0
+text_box 124,308 326x40 "Concert" font=body align=left lines=1 flags=0
+text_box 124,345 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,375 432x1 black
+text_box 24,380 432x40 "Friday 25 December" font=body align=left lines=1 flags=1
+fill 24,418 432x2 black
+text_box 34,424 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,422 326x40 "Christmas Day" font=body align=left lines=1 flags=0
+text_box 124,459 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,489 432x1 black
+text_box 24,494 432x40 "Saturday 26 December" font=body align=left lines=1 flags=1
+fill 24,532 432x2 black
+text_box 34,538 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "At grandma's" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "MONTH" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Today, Tue 22 Dec" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,130 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,157 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 34,200 84x26 "15:00" font=small align=left lines=1 flags=0
+text_box 34,227 84x26 "15:30" font=small align=left lines=1 flags=0
+text_box 124,195 326x62 "Call the plumber about the kitchen tap" font=small align=left lines=2 flags=0
+fill 24,261 432x1 black
+text_box 24,266 432x40 "Tomorrow, Wed 23 Dec" font=body align=left lines=1 flags=1
+fill 24,304 432x2 black
+text_box 34,314 84x26 "19:30" font=small align=left lines=1 flags=0
+text_box 34,341 84x26 "22:30" font=small align=left lines=1 flags=0
+text_box 124,308 326x40 "Concert" font=body align=left lines=1 flags=0
+text_box 124,345 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,375 432x1 black
+text_box 24,380 432x40 "Friday 25 December" font=body align=left lines=1 flags=1
+fill 24,418 432x2 black
+text_box 34,424 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,422 326x40 "Christmas Day" font=body align=left lines=1 flags=0
+text_box 124,459 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,489 432x1 black
+text_box 24,494 432x40 "Saturday 26 December" font=body align=left lines=1 flags=1
+fill 24,532 432x2 black
+text_box 34,538 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "At grandma's" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "MONTH" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "December 2026" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 26,80 61x28 "Mon" font=small align=centre lines=1 flags=0
+text_box 87,80 61x28 "Tue" font=small align=centre lines=1 flags=0
+text_box 148,80 61x28 "Wed" font=small align=centre lines=1 flags=0
+text_box 209,80 61x28 "Thu" font=small align=centre lines=1 flags=0
+text_box 270,80 61x28 "Fri" font=small align=centre lines=1 flags=0
+text_box 331,80 61x28 "Sat" font=small align=centre lines=1 flags=0
+text_box 392,80 61x28 "Sun" font=small align=centre lines=1 flags=0
+stroke 88,113 59x102 black width=1 radius=4 corners=15
+text_box 87,112 61x40 "1" font=body align=centre lines=1 flags=0
+fill 99,156 37x5 black
+stroke 149,113 59x102 black width=1 radius=4 corners=15
+text_box 148,112 61x40 "2" font=body align=centre lines=1 flags=0
+stroke 210,113 59x102 black width=1 radius=4 corners=15
+text_box 209,112 61x40 "3" font=body align=centre lines=1 flags=0
+stroke 271,113 59x102 black width=1 radius=4 corners=15
+text_box 270,112 61x40 "4" font=body align=centre lines=1 flags=0
+fill 282,156 37x5 black
+stroke 332,113 59x102 black width=1 radius=4 corners=15
+text_box 331,112 61x40 "5" font=body align=centre lines=1 flags=0
+stroke 393,113 59x102 black width=1 radius=4 corners=15
+text_box 392,112 61x40 "6" font=body align=centre lines=1 flags=0
+stroke 27,217 59x102 black width=1 radius=4 corners=15
+text_box 26,216 61x40 "7" font=body align=centre lines=1 flags=0
+stroke 88,217 59x102 black width=1 radius=4 corners=15
+text_box 87,216 61x40 "8" font=body align=centre lines=1 flags=0
+fill 99,260 37x5 black
+stroke 149,217 59x102 black width=1 radius=4 corners=15
+text_box 148,216 61x40 "9" font=body align=centre lines=1 flags=0
+stroke 210,217 59x102 black width=1 radius=4 corners=15
+text_box 209,216 61x40 "10" font=body align=centre lines=1 flags=0
+stroke 271,217 59x102 black width=1 radius=4 corners=15
+text_box 270,216 61x40 "11" font=body align=centre lines=1 flags=0
+stroke 332,217 59x102 black width=1 radius=4 corners=15
+text_box 331,216 61x40 "12" font=body align=centre lines=1 flags=0
+stroke 393,217 59x102 black width=1 radius=4 corners=15
+text_box 392,216 61x40 "13" font=body align=centre lines=1 flags=0
+stroke 27,321 59x102 black width=1 radius=4 corners=15
+text_box 26,320 61x40 "14" font=body align=centre lines=1 flags=0
+stroke 88,321 59x102 black width=1 radius=4 corners=15
+text_box 87,320 61x40 "15" font=body align=centre lines=1 flags=0
+fill 99,364 37x5 black
+stroke 149,321 59x102 black width=1 radius=4 corners=15
+text_box 148,320 61x40 "16" font=body align=centre lines=1 flags=0
+stroke 210,321 59x102 black width=1 radius=4 corners=15
+text_box 209,320 61x40 "17" font=body align=centre lines=1 flags=0
+stroke 271,321 59x102 black width=1 radius=4 corners=15
+text_box 270,320 61x40 "18" font=body align=centre lines=1 flags=0
+stroke 332,321 59x102 black width=1 radius=4 corners=15
+text_box 331,320 61x40 "19" font=body align=centre lines=1 flags=0
+stroke 393,321 59x102 black width=1 radius=4 corners=15
+text_box 392,320 61x40 "20" font=body align=centre lines=1 flags=0
+stroke 27,425 59x102 black width=1 radius=4 corners=15
+text_box 26,424 61x40 "21" font=body align=centre lines=1 flags=0
+stroke 88,425 59x102 black width=1 radius=4 corners=15
+fill 88,425 59x38 black
+text_box 87,424 61x40 "22" font=body align=centre lines=1 flags=2
+fill 99,468 37x5 black
+fill 99,479 37x5 black
+stroke 149,425 59x102 black width=1 radius=4 corners=15
+text_box 148,424 61x40 "23" font=body align=centre lines=1 flags=0
+fill 160,468 37x5 black
+stroke 210,425 59x102 black width=1 radius=4 corners=15
+text_box 209,424 61x40 "24" font=body align=centre lines=1 flags=0
+stroke 271,425 59x102 black width=1 radius=4 corners=15
+text_box 270,424 61x40 "25" font=body align=centre lines=1 flags=0
+fill 282,468 37x5 black
+stroke 332,425 59x102 black width=1 radius=4 corners=15
+text_box 331,424 61x40 "26" font=body align=centre lines=1 flags=0
+fill 343,468 37x5 black
+stroke 393,425 59x102 black width=1 radius=4 corners=15
+text_box 392,424 61x40 "27" font=body align=centre lines=1 flags=0
+fill 404,468 37x5 black
+stroke 27,529 59x102 black width=1 radius=4 corners=15
+text_box 26,528 61x40 "28" font=body align=centre lines=1 flags=0
+fill 38,572 37x5 black
+stroke 88,529 59x102 black width=1 radius=4 corners=15
+text_box 87,528 61x40 "29" font=body align=centre lines=1 flags=0
+fill 99,572 37x5 black
+stroke 149,529 59x102 black width=1 radius=4 corners=15
+text_box 148,528 61x40 "30" font=body align=centre lines=1 flags=0
+stroke 210,529 59x102 black width=1 radius=4 corners=15
+text_box 209,528 61x40 "31" font=body align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "January 2027" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 26,80 61x28 "Mon" font=small align=centre lines=1 flags=0
+text_box 87,80 61x28 "Tue" font=small align=centre lines=1 flags=0
+text_box 148,80 61x28 "Wed" font=small align=centre lines=1 flags=0
+text_box 209,80 61x28 "Thu" font=small align=centre lines=1 flags=0
+text_box 270,80 61x28 "Fri" font=small align=centre lines=1 flags=0
+text_box 331,80 61x28 "Sat" font=small align=centre lines=1 flags=0
+text_box 392,80 61x28 "Sun" font=small align=centre lines=1 flags=0
+stroke 271,113 59x102 black width=1 radius=4 corners=15
+text_box 270,112 61x40 "1" font=body align=centre lines=1 flags=0
+fill 282,156 37x5 black
+fill 282,167 37x5 black
+stroke 332,113 59x102 black width=1 radius=4 corners=15
+text_box 331,112 61x40 "2" font=body align=centre lines=1 flags=0
+stroke 393,113 59x102 black width=1 radius=4 corners=15
+text_box 392,112 61x40 "3" font=body align=centre lines=1 flags=0
+stroke 27,217 59x102 black width=1 radius=4 corners=15
+text_box 26,216 61x40 "4" font=body align=centre lines=1 flags=0
+stroke 88,217 59x102 black width=1 radius=4 corners=15
+text_box 87,216 61x40 "5" font=body align=centre lines=1 flags=0
+stroke 149,217 59x102 black width=1 radius=4 corners=15
+text_box 148,216 61x40 "6" font=body align=centre lines=1 flags=0
+stroke 210,217 59x102 black width=1 radius=4 corners=15
+text_box 209,216 61x40 "7" font=body align=centre lines=1 flags=0
+stroke 271,217 59x102 black width=1 radius=4 corners=15
+text_box 270,216 61x40 "8" font=body align=centre lines=1 flags=0
+stroke 332,217 59x102 black width=1 radius=4 corners=15
+text_box 331,216 61x40 "9" font=body align=centre lines=1 flags=0
+stroke 393,217 59x102 black width=1 radius=4 corners=15
+text_box 392,216 61x40 "10" font=body align=centre lines=1 flags=0
+stroke 27,321 59x102 black width=1 radius=4 corners=15
+text_box 26,320 61x40 "11" font=body align=centre lines=1 flags=0
+stroke 88,321 59x102 black width=1 radius=4 corners=15
+text_box 87,320 61x40 "12" font=body align=centre lines=1 flags=0
+fill 99,364 37x5 black
+stroke 149,321 59x102 black width=1 radius=4 corners=15
+text_box 148,320 61x40 "13" font=body align=centre lines=1 flags=0
+stroke 210,321 59x102 black width=1 radius=4 corners=15
+text_box 209,320 61x40 "14" font=body align=centre lines=1 flags=0
+stroke 271,321 59x102 black width=1 radius=4 corners=15
+text_box 270,320 61x40 "15" font=body align=centre lines=1 flags=0
+stroke 332,321 59x102 black width=1 radius=4 corners=15
+text_box 331,320 61x40 "16" font=body align=centre lines=1 flags=0
+stroke 393,321 59x102 black width=1 radius=4 corners=15
+text_box 392,320 61x40 "17" font=body align=centre lines=1 flags=0
+stroke 27,425 59x102 black width=1 radius=4 corners=15
+text_box 26,424 61x40 "18" font=body align=centre lines=1 flags=0
+stroke 88,425 59x102 black width=1 radius=4 corners=15
+text_box 87,424 61x40 "19" font=body align=centre lines=1 flags=0
+fill 99,468 37x5 black
+stroke 149,425 59x102 black width=1 radius=4 corners=15
+text_box 148,424 61x40 "20" font=body align=centre lines=1 flags=0
+stroke 210,425 59x102 black width=1 radius=4 corners=15
+text_box 209,424 61x40 "21" font=body align=centre lines=1 flags=0
+stroke 271,425 59x102 black width=1 radius=4 corners=15
+text_box 270,424 61x40 "22" font=body align=centre lines=1 flags=0
+stroke 332,425 59x102 black width=1 radius=4 corners=15
+text_box 331,424 61x40 "23" font=body align=centre lines=1 flags=0
+stroke 393,425 59x102 black width=1 radius=4 corners=15
+text_box 392,424 61x40 "24" font=body align=centre lines=1 flags=0
+stroke 27,529 59x102 black width=1 radius=4 corners=15
+text_box 26,528 61x40 "25" font=body align=centre lines=1 flags=0
+stroke 88,529 59x102 black width=1 radius=4 corners=15
+text_box 87,528 61x40 "26" font=body align=centre lines=1 flags=0
+fill 99,572 37x5 black
+stroke 149,529 59x102 black width=1 radius=4 corners=15
+text_box 148,528 61x40 "27" font=body align=centre lines=1 flags=0
+stroke 210,529 59x102 black width=1 radius=4 corners=15
+text_box 209,528 61x40 "28" font=body align=centre lines=1 flags=0
+stroke 271,529 59x102 black width=1 radius=4 corners=15
+text_box 270,528 61x40 "29" font=body align=centre lines=1 flags=0
+stroke 332,529 59x102 black width=1 radius=4 corners=15
+text_box 331,528 61x40 "30" font=body align=centre lines=1 flags=0
+stroke 393,529 59x102 black width=1 radius=4 corners=15
+text_box 392,528 61x40 "31" font=body align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "December 2026" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 26,80 61x28 "Mon" font=small align=centre lines=1 flags=0
+text_box 87,80 61x28 "Tue" font=small align=centre lines=1 flags=0
+text_box 148,80 61x28 "Wed" font=small align=centre lines=1 flags=0
+text_box 209,80 61x28 "Thu" font=small align=centre lines=1 flags=0
+text_box 270,80 61x28 "Fri" font=small align=centre lines=1 flags=0
+text_box 331,80 61x28 "Sat" font=small align=centre lines=1 flags=0
+text_box 392,80 61x28 "Sun" font=small align=centre lines=1 flags=0
+stroke 88,113 59x102 black width=1 radius=4 corners=15
+text_box 87,112 61x40 "1" font=body align=centre lines=1 flags=0
+fill 99,156 37x5 black
+stroke 149,113 59x102 black width=1 radius=4 corners=15
+text_box 148,112 61x40 "2" font=body align=centre lines=1 flags=0
+stroke 210,113 59x102 black width=1 radius=4 corners=15
+text_box 209,112 61x40 "3" font=body align=centre lines=1 flags=0
+stroke 271,113 59x102 black width=1 radius=4 corners=15
+text_box 270,112 61x40 "4" font=body align=centre lines=1 flags=0
+fill 282,156 37x5 black
+stroke 332,113 59x102 black width=1 radius=4 corners=15
+text_box 331,112 61x40 "5" font=body align=centre lines=1 flags=0
+stroke 393,113 59x102 black width=1 radius=4 corners=15
+text_box 392,112 61x40 "6" font=body align=centre lines=1 flags=0
+stroke 27,217 59x102 black width=1 radius=4 corners=15
+text_box 26,216 61x40 "7" font=body align=centre lines=1 flags=0
+stroke 88,217 59x102 black width=1 radius=4 corners=15
+text_box 87,216 61x40 "8" font=body align=centre lines=1 flags=0
+fill 99,260 37x5 black
+stroke 149,217 59x102 black width=1 radius=4 corners=15
+text_box 148,216 61x40 "9" font=body align=centre lines=1 flags=0
+stroke 210,217 59x102 black width=1 radius=4 corners=15
+text_box 209,216 61x40 "10" font=body align=centre lines=1 flags=0
+stroke 271,217 59x102 black width=1 radius=4 corners=15
+text_box 270,216 61x40 "11" font=body align=centre lines=1 flags=0
+stroke 332,217 59x102 black width=1 radius=4 corners=15
+text_box 331,216 61x40 "12" font=body align=centre lines=1 flags=0
+stroke 393,217 59x102 black width=1 radius=4 corners=15
+text_box 392,216 61x40 "13" font=body align=centre lines=1 flags=0
+stroke 27,321 59x102 black width=1 radius=4 corners=15
+text_box 26,320 61x40 "14" font=body align=centre lines=1 flags=0
+stroke 88,321 59x102 black width=1 radius=4 corners=15
+text_box 87,320 61x40 "15" font=body align=centre lines=1 flags=0
+fill 99,364 37x5 black
+stroke 149,321 59x102 black width=1 radius=4 corners=15
+text_box 148,320 61x40 "16" font=body align=centre lines=1 flags=0
+stroke 210,321 59x102 black width=1 radius=4 corners=15
+text_box 209,320 61x40 "17" font=body align=centre lines=1 flags=0
+stroke 271,321 59x102 black width=1 radius=4 corners=15
+text_box 270,320 61x40 "18" font=body align=centre lines=1 flags=0
+stroke 332,321 59x102 black width=1 radius=4 corners=15
+text_box 331,320 61x40 "19" font=body align=centre lines=1 flags=0
+stroke 393,321 59x102 black width=1 radius=4 corners=15
+text_box 392,320 61x40 "20" font=body align=centre lines=1 flags=0
+stroke 27,425 59x102 black width=1 radius=4 corners=15
+text_box 26,424 61x40 "21" font=body align=centre lines=1 flags=0
+stroke 88,425 59x102 black width=1 radius=4 corners=15
+fill 88,425 59x38 black
+text_box 87,424 61x40 "22" font=body align=centre lines=1 flags=2
+fill 99,468 37x5 black
+fill 99,479 37x5 black
+stroke 149,425 59x102 black width=1 radius=4 corners=15
+text_box 148,424 61x40 "23" font=body align=centre lines=1 flags=0
+fill 160,468 37x5 black
+stroke 210,425 59x102 black width=1 radius=4 corners=15
+text_box 209,424 61x40 "24" font=body align=centre lines=1 flags=0
+stroke 271,425 59x102 black width=1 radius=4 corners=15
+text_box 270,424 61x40 "25" font=body align=centre lines=1 flags=0
+fill 282,468 37x5 black
+stroke 332,425 59x102 black width=1 radius=4 corners=15
+text_box 331,424 61x40 "26" font=body align=centre lines=1 flags=0
+fill 343,468 37x5 black
+stroke 393,425 59x102 black width=1 radius=4 corners=15
+text_box 392,424 61x40 "27" font=body align=centre lines=1 flags=0
+fill 404,468 37x5 black
+stroke 27,529 59x102 black width=1 radius=4 corners=15
+text_box 26,528 61x40 "28" font=body align=centre lines=1 flags=0
+fill 38,572 37x5 black
+stroke 88,529 59x102 black width=1 radius=4 corners=15
+text_box 87,528 61x40 "29" font=body align=centre lines=1 flags=0
+fill 99,572 37x5 black
+stroke 149,529 59x102 black width=1 radius=4 corners=15
+text_box 148,528 61x40 "30" font=body align=centre lines=1 flags=0
+stroke 210,529 59x102 black width=1 radius=4 corners=15
+text_box 209,528 61x40 "31" font=body align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "December 2026" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 26,80 61x28 "Mon" font=small align=centre lines=1 flags=0
+text_box 87,80 61x28 "Tue" font=small align=centre lines=1 flags=0
+text_box 148,80 61x28 "Wed" font=small align=centre lines=1 flags=0
+text_box 209,80 61x28 "Thu" font=small align=centre lines=1 flags=0
+text_box 270,80 61x28 "Fri" font=small align=centre lines=1 flags=0
+text_box 331,80 61x28 "Sat" font=small align=centre lines=1 flags=0
+text_box 392,80 61x28 "Sun" font=small align=centre lines=1 flags=0
+stroke 88,113 59x102 black width=1 radius=4 corners=15
+text_box 87,112 61x40 "1" font=body align=centre lines=1 flags=0
+fill 99,156 37x5 black
+stroke 149,113 59x102 black width=1 radius=4 corners=15
+text_box 148,112 61x40 "2" font=body align=centre lines=1 flags=0
+stroke 210,113 59x102 black width=1 radius=4 corners=15
+text_box 209,112 61x40 "3" font=body align=centre lines=1 flags=0
+stroke 271,113 59x102 black width=1 radius=4 corners=15
+text_box 270,112 61x40 "4" font=body align=centre lines=1 flags=0
+fill 282,156 37x5 black
+stroke 332,113 59x102 black width=1 radius=4 corners=15
+text_box 331,112 61x40 "5" font=body align=centre lines=1 flags=0
+stroke 393,113 59x102 black width=1 radius=4 corners=15
+text_box 392,112 61x40 "6" font=body align=centre lines=1 flags=0
+stroke 27,217 59x102 black width=1 radius=4 corners=15
+text_box 26,216 61x40 "7" font=body align=centre lines=1 flags=0
+stroke 88,217 59x102 black width=1 radius=4 corners=15
+text_box 87,216 61x40 "8" font=body align=centre lines=1 flags=0
+fill 99,260 37x5 black
+stroke 149,217 59x102 black width=1 radius=4 corners=15
+text_box 148,216 61x40 "9" font=body align=centre lines=1 flags=0
+stroke 210,217 59x102 black width=1 radius=4 corners=15
+text_box 209,216 61x40 "10" font=body align=centre lines=1 flags=0
+stroke 271,217 59x102 black width=1 radius=4 corners=15
+text_box 270,216 61x40 "11" font=body align=centre lines=1 flags=0
+stroke 332,217 59x102 black width=1 radius=4 corners=15
+text_box 331,216 61x40 "12" font=body align=centre lines=1 flags=0
+stroke 393,217 59x102 black width=1 radius=4 corners=15
+text_box 392,216 61x40 "13" font=body align=centre lines=1 flags=0
+stroke 27,321 59x102 black width=1 radius=4 corners=15
+text_box 26,320 61x40 "14" font=body align=centre lines=1 flags=0
+stroke 88,321 59x102 black width=1 radius=4 corners=15
+text_box 87,320 61x40 "15" font=body align=centre lines=1 flags=0
+fill 99,364 37x5 black
+stroke 149,321 59x102 black width=1 radius=4 corners=15
+text_box 148,320 61x40 "16" font=body align=centre lines=1 flags=0
+stroke 210,321 59x102 black width=1 radius=4 corners=15
+text_box 209,320 61x40 "17" font=body align=centre lines=1 flags=0
+stroke 271,321 59x102 black width=1 radius=4 corners=15
+text_box 270,320 61x40 "18" font=body align=centre lines=1 flags=0
+stroke 332,321 59x102 black width=1 radius=4 corners=15
+text_box 331,320 61x40 "19" font=body align=centre lines=1 flags=0
+stroke 393,321 59x102 black width=1 radius=4 corners=15
+text_box 392,320 61x40 "20" font=body align=centre lines=1 flags=0
+stroke 27,425 59x102 black width=1 radius=4 corners=15
+text_box 26,424 61x40 "21" font=body align=centre lines=1 flags=0
+stroke 88,425 59x102 black width=1 radius=4 corners=15
+fill 88,425 59x38 black
+text_box 87,424 61x40 "22" font=body align=centre lines=1 flags=2
+fill 99,468 37x5 black
+fill 99,479 37x5 black
+stroke 149,425 59x102 black width=1 radius=4 corners=15
+text_box 148,424 61x40 "23" font=body align=centre lines=1 flags=0
+fill 160,468 37x5 black
+stroke 210,425 59x102 black width=1 radius=4 corners=15
+text_box 209,424 61x40 "24" font=body align=centre lines=1 flags=0
+stroke 271,425 59x102 black width=1 radius=4 corners=15
+text_box 270,424 61x40 "25" font=body align=centre lines=1 flags=0
+fill 282,468 37x5 black
+stroke 332,425 59x102 black width=1 radius=4 corners=15
+text_box 331,424 61x40 "26" font=body align=centre lines=1 flags=0
+fill 343,468 37x5 black
+stroke 393,425 59x102 black width=1 radius=4 corners=15
+text_box 392,424 61x40 "27" font=body align=centre lines=1 flags=0
+fill 404,468 37x5 black
+stroke 27,529 59x102 black width=1 radius=4 corners=15
+text_box 26,528 61x40 "28" font=body align=centre lines=1 flags=0
+fill 38,572 37x5 black
+stroke 88,529 59x102 black width=1 radius=4 corners=15
+text_box 87,528 61x40 "29" font=body align=centre lines=1 flags=0
+fill 99,572 37x5 black
+stroke 149,529 59x102 black width=1 radius=4 corners=15
+text_box 148,528 61x40 "30" font=body align=centre lines=1 flags=0
+stroke 210,529 59x102 black width=1 radius=4 corners=15
+text_box 209,528 61x40 "31" font=body align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Tuesday 29 December" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,130 84x26 "18:00" font=small align=left lines=1 flags=0
+text_box 34,157 84x26 "19:00" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "Swimming (moved)" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 24,196 432x40 "Friday 1 January 2027" font=body align=left lines=1 flags=1
+fill 24,234 432x2 black
+text_box 34,240 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,238 326x40 "New Year's Day" font=body align=left lines=1 flags=0
+text_box 124,275 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,305 432x1 black
+text_box 34,314 84x26 "09:00" font=small align=left lines=1 flags=0
+text_box 34,341 84x26 "10:00" font=small align=left lines=1 flags=0
+text_box 124,308 326x40 "Book club" font=body align=left lines=1 flags=0
+text_box 124,345 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,375 432x1 black
+text_box 24,380 432x40 "Tuesday 12 January 2027" font=body align=left lines=1 flags=1
+fill 24,418 432x2 black
+text_box 34,428 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,455 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,422 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,459 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,489 432x1 black
+text_box 24,494 432x40 "Tuesday 19 January 2027" font=body align=left lines=1 flags=1
+fill 24,532 432x2 black
+text_box 34,542 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,569 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "MONTH" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "TODAY" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Tuesday 29 December" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,130 84x26 "18:00" font=small align=left lines=1 flags=0
+text_box 34,157 84x26 "19:00" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "Swimming (moved)" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 24,196 432x40 "Friday 1 January 2027" font=body align=left lines=1 flags=1
+fill 24,234 432x2 black
+text_box 34,240 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,238 326x40 "New Year's Day" font=body align=left lines=1 flags=0
+text_box 124,275 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,305 432x1 black
+text_box 34,314 84x26 "09:00" font=small align=left lines=1 flags=0
+text_box 34,341 84x26 "10:00" font=small align=left lines=1 flags=0
+text_box 124,308 326x40 "Book club" font=body align=left lines=1 flags=0
+text_box 124,345 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,375 432x1 black
+text_box 24,380 432x40 "Tuesday 12 January 2027" font=body align=left lines=1 flags=1
+fill 24,418 432x2 black
+text_box 34,428 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,455 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,422 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,459 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,489 432x1 black
+text_box 24,494 432x40 "Tuesday 19 January 2027" font=body align=left lines=1 flags=1
+fill 24,532 432x2 black
+text_box 34,542 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,569 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "MONTH" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "TODAY" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Tuesday 29 December" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,130 84x26 "18:00" font=small align=left lines=1 flags=0
+text_box 34,157 84x26 "19:00" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "Swimming (moved)" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 24,196 432x40 "Friday 1 January 2027" font=body align=left lines=1 flags=1
+fill 24,234 432x2 black
+text_box 34,240 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,238 326x40 "New Year's Day" font=body align=left lines=1 flags=0
+text_box 124,275 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,305 432x1 black
+text_box 34,314 84x26 "09:00" font=small align=left lines=1 flags=0
+text_box 34,341 84x26 "10:00" font=small align=left lines=1 flags=0
+text_box 124,308 326x40 "Book club" font=body align=left lines=1 flags=0
+text_box 124,345 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,375 432x1 black
+text_box 24,380 432x40 "Tuesday 12 January 2027" font=body align=left lines=1 flags=1
+fill 24,418 432x2 black
+text_box 34,428 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,455 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,422 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,459 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,489 432x1 black
+text_box 24,494 432x40 "Tuesday 19 January 2027" font=body align=left lines=1 flags=1
+fill 24,532 432x2 black
+text_box 34,542 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,569 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "MONTH" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "TODAY" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Tuesday 29 December" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,130 84x26 "18:00" font=small align=left lines=1 flags=0
+text_box 34,157 84x26 "19:00" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "Swimming (moved)" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 24,196 432x40 "Friday 1 January 2027" font=body align=left lines=1 flags=1
+fill 24,234 432x2 black
+text_box 34,240 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,238 326x40 "New Year's Day" font=body align=left lines=1 flags=0
+text_box 124,275 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,305 432x1 black
+text_box 34,314 84x26 "09:00" font=small align=left lines=1 flags=0
+text_box 34,341 84x26 "10:00" font=small align=left lines=1 flags=0
+text_box 124,308 326x40 "Book club" font=body align=left lines=1 flags=0
+text_box 124,345 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,375 432x1 black
+text_box 24,380 432x40 "Tuesday 12 January 2027" font=body align=left lines=1 flags=1
+fill 24,418 432x2 black
+text_box 34,428 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,455 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,422 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,459 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,489 432x1 black
+text_box 24,494 432x40 "Tuesday 19 January 2027" font=body align=left lines=1 flags=1
+fill 24,532 432x2 black
+text_box 34,542 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,569 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "MONTH" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "TODAY" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Family" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,86 432x108 "Swimming" font=title align=left lines=3 flags=0
+text_box 24,199 432x40 "Tuesday 12 January 2027" font=body align=left lines=1 flags=0
+text_box 24,235 432x40 "07:30 to 08:30" font=body align=left lines=1 flags=0
+text_box 24,278 432x56 "City pool, lane 4" font=small align=left lines=2 flags=0
+fill 24,342 432x1 black
+text_box 24,352 444x40 "Bring:" font=body align=left lines=1 flags=0
+text_box 24,392 444x40 "- towel" font=body align=left lines=1 flags=0
+text_box 24,432 444x40 "- goggles" font=body align=left lines=1 flags=0
+text_box 24,492 444x40 "The pool opens at seven, and" font=body align=left lines=1 flags=0
+text_box 24,532 444x40 "the changing rooms close for" font=body align=left lines=1 flags=0
+text_box 24,572 444x40 "cleaning at nine. Lockers take a" font=body align=left lines=1 flags=0
+text_box 24,612 444x40 "coin. Lockers take a coin." font=body align=left lines=1 flags=0
+text_box 24,652 444x40 "Lockers take a coin. Lockers" font=body align=left lines=1 flags=0
+text_box 24,692 444x40 "take a coin. Lockers take a" font=body align=left lines=1 flags=0
+text_box 24,766 432x26 "Page 1" font=small align=centre lines=1 flags=0
+button_hints "Back\n\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Tuesday 29 December" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,130 84x26 "18:00" font=small align=left lines=1 flags=0
+text_box 34,157 84x26 "19:00" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "Swimming (moved)" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 24,196 432x40 "Friday 1 January 2027" font=body align=left lines=1 flags=1
+fill 24,234 432x2 black
+text_box 34,240 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,238 326x40 "New Year's Day" font=body align=left lines=1 flags=0
+text_box 124,275 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,305 432x1 black
+text_box 34,314 84x26 "09:00" font=small align=left lines=1 flags=0
+text_box 34,341 84x26 "10:00" font=small align=left lines=1 flags=0
+text_box 124,308 326x40 "Book club" font=body align=left lines=1 flags=0
+text_box 124,345 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,375 432x1 black
+text_box 24,380 432x40 "Tuesday 12 January 2027" font=body align=left lines=1 flags=1
+fill 24,418 432x2 black
+text_box 34,428 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,455 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,422 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,459 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,489 432x1 black
+text_box 24,494 432x40 "Tuesday 19 January 2027" font=body align=left lines=1 flags=1
+fill 24,532 432x2 black
+text_box 34,542 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,569 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 136x68 black radius=12 corners=15
+text_box 34,730 116x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "MONTH" font=body align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "TODAY" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Today, Tue 22 Dec" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,130 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,157 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 34,200 84x26 "15:00" font=small align=left lines=1 flags=0
+text_box 34,227 84x26 "15:30" font=small align=left lines=1 flags=0
+text_box 124,195 326x62 "Call the plumber about the kitchen tap" font=small align=left lines=2 flags=0
+fill 24,261 432x1 black
+text_box 24,266 432x40 "Tomorrow, Wed 23 Dec" font=body align=left lines=1 flags=1
+fill 24,304 432x2 black
+text_box 34,314 84x26 "19:30" font=small align=left lines=1 flags=0
+text_box 34,341 84x26 "22:30" font=small align=left lines=1 flags=0
+text_box 124,308 326x40 "Concert" font=body align=left lines=1 flags=0
+text_box 124,345 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,375 432x1 black
+text_box 24,380 432x40 "Friday 25 December" font=body align=left lines=1 flags=1
+fill 24,418 432x2 black
+text_box 34,424 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,422 326x40 "Christmas Day" font=body align=left lines=1 flags=0
+text_box 124,459 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,489 432x1 black
+text_box 24,494 432x40 "Saturday 26 December" font=body align=left lines=1 flags=1
+fill 24,532 432x2 black
+text_box 34,538 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "At grandma's" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "MONTH" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 360,12 96x48 "SETUP" font=small align=centre lines=1 flags=0
+stroke 360,12 96x48 black width=2 radius=8 corners=15
+text_box 64,8 288x58 "Tue 22 Dec, 10:00" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "Today, Tue 22 Dec" font=body align=left lines=1 flags=1
+fill 24,120 432x2 black
+text_box 34,130 84x26 "07:30" font=small align=left lines=1 flags=0
+text_box 34,157 84x26 "08:30" font=small align=left lines=1 flags=0
+text_box 124,124 326x40 "Swimming" font=body align=left lines=1 flags=0
+text_box 124,161 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,191 432x1 black
+text_box 34,200 84x26 "15:00" font=small align=left lines=1 flags=0
+text_box 34,227 84x26 "15:30" font=small align=left lines=1 flags=0
+text_box 124,195 326x62 "Call the plumber about the kitchen tap" font=small align=left lines=2 flags=0
+fill 24,261 432x1 black
+text_box 24,266 432x40 "Tomorrow, Wed 23 Dec" font=body align=left lines=1 flags=1
+fill 24,304 432x2 black
+text_box 34,314 84x26 "19:30" font=small align=left lines=1 flags=0
+text_box 34,341 84x26 "22:30" font=small align=left lines=1 flags=0
+text_box 124,308 326x40 "Concert" font=body align=left lines=1 flags=0
+text_box 124,345 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,375 432x1 black
+text_box 24,380 432x40 "Friday 25 December" font=body align=left lines=1 flags=1
+fill 24,418 432x2 black
+text_box 34,424 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,422 326x40 "Christmas Day" font=body align=left lines=1 flags=0
+text_box 124,459 326x25 "Holidays" font=small align=left lines=1 flags=0
+fill 24,489 432x1 black
+text_box 24,494 432x40 "Saturday 26 December" font=body align=left lines=1 flags=1
+fill 24,532 432x2 black
+text_box 34,538 84x60 "All day" font=small align=left lines=1 flags=0
+text_box 124,536 326x40 "At grandma's" font=body align=left lines=1 flags=0
+text_box 124,573 326x25 "Family" font=small align=left lines=1 flags=0
+fill 24,603 432x1 black
+text_box 24,686 432x26 "Updated Tue 22 Dec, 10:00" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "UPDATE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "MONTH" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SETUP" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 366,84 82x54 "SHOWN" font=small align=right lines=1 flags=0
+text_box 32,84 322x54 "Family" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 373,148 75x54 "FAILED" font=small align=right lines=1 flags=0
+text_box 32,148 329x54 "Work" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 403,212 45x54 "FILE" font=small align=right lines=1 flags=0
+text_box 32,212 359x54 "Holidays" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 328,276 120x54 "Auto: Berlin" font=small align=right lines=1 flags=0
+text_box 32,276 284x54 "Your place" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 366,340 82x54 "Monday" font=small align=right lines=1 flags=0
+text_box 32,340 322x54 "Week starts on" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 392,404 56x54 "14:30" font=small align=right lines=1 flags=0
+text_box 32,404 348x54 "Times" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 24,474 432x240 "Add a calendar by its private iCal address. Those are long: it is easier to put them in calendars.txt in this app's folder on the SD card, one a line, or to put an .ics file there. The app's page says where to find yours." font=small align=left lines=9 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "ADD A CALENDAR" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SETUP" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 366,84 82x54 "SHOWN" font=small align=right lines=1 flags=0
+text_box 32,84 322x54 "Family" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 373,148 75x54 "FAILED" font=small align=right lines=1 flags=0
+text_box 32,148 329x54 "Work" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 403,212 45x54 "FILE" font=small align=right lines=1 flags=0
+text_box 32,212 359x54 "Holidays" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 328,276 120x54 "Auto: Berlin" font=small align=right lines=1 flags=0
+text_box 32,276 284x54 "Your place" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 366,340 82x54 "Monday" font=small align=right lines=1 flags=0
+text_box 32,340 322x54 "Week starts on" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 392,404 56x54 "14:30" font=small align=right lines=1 flags=0
+text_box 32,404 348x54 "Times" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 24,474 432x240 "Add a calendar by its private iCal address. Those are long: it is easier to put them in calendars.txt in this app's folder on the SD card, one a line, or to put an .ics file there. The app's page says where to find yours." font=small align=left lines=9 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "ADD A CALENDAR" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Work" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,88 432x300 "The last update did not work. Fetched from its address when you press UPDATE. 0 events in the three months that are read." font=body align=centre lines=8 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "HIDE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "REMOVE" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Work" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,88 432x300 "The last update did not work. Fetched from its address when you press UPDATE. 0 events in the three months that are read." font=body align=centre lines=8 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "HIDE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "REMOVE" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Work" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,88 432x300 "The last update did not work. Fetched from its address when you press UPDATE. 0 events in the three months that are read." font=body align=centre lines=8 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "HIDE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "REMOVE" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Work" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,88 432x300 "The last update did not work. Fetched from its address when you press UPDATE. 0 events in the three months that are read." font=body align=centre lines=8 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "HIDE" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "REMOVE" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SETUP" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 366,84 82x54 "SHOWN" font=small align=right lines=1 flags=0
+text_box 32,84 322x54 "Family" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 373,148 75x54 "FAILED" font=small align=right lines=1 flags=0
+text_box 32,148 329x54 "Work" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 403,212 45x54 "FILE" font=small align=right lines=1 flags=0
+text_box 32,212 359x54 "Holidays" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 328,276 120x54 "Auto: Berlin" font=small align=right lines=1 flags=0
+text_box 32,276 284x54 "Your place" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 366,340 82x54 "Monday" font=small align=right lines=1 flags=0
+text_box 32,340 322x54 "Week starts on" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 392,404 56x54 "14:30" font=small align=right lines=1 flags=0
+text_box 32,404 348x54 "Times" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 24,474 432x240 "Add a calendar by its private iCal address. Those are long: it is easier to put them in calendars.txt in this app's folder on the SD card, one a line, or to put an .ics file there. The app's page says where to find yours." font=small align=left lines=9 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "ADD A CALENDAR" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Work" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,88 432x300 "The last update did not work. Fetched from its address when you press UPDATE. 0 events in the three months that are read." font=body align=centre lines=8 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "SHOW" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "REMOVE" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SETUP" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 366,84 82x54 "SHOWN" font=small align=right lines=1 flags=0
+text_box 32,84 322x54 "Family" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 373,148 75x54 "FAILED" font=small align=right lines=1 flags=0
+text_box 32,148 329x54 "Work" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 403,212 45x54 "FILE" font=small align=right lines=1 flags=0
+text_box 32,212 359x54 "Holidays" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 328,276 120x54 "Auto: Berlin" font=small align=right lines=1 flags=0
+text_box 32,276 284x54 "Your place" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 366,340 82x54 "Monday" font=small align=right lines=1 flags=0
+text_box 32,340 322x54 "Week starts on" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 392,404 56x54 "14:30" font=small align=right lines=1 flags=0
+text_box 32,404 348x54 "Times" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 24,474 432x240 "Add a calendar by its private iCal address. Those are long: it is easier to put them in calendars.txt in this app's folder on the SD card, one a line, or to put an .ics file there. The app's page says where to find yours." font=small align=left lines=9 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "ADD A CALENDAR" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh

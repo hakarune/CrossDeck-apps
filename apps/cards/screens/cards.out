@@ -1,0 +1,581 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
+stroke 372,12 84x48 black width=2 radius=8 corners=15
+text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 374,84 74x62 "BADGE" font=small align=right lines=1 flags=0
+text_box 32,84 330x62 "Ada Lovelace" font=body align=left lines=2 flags=0
+fill 24,151 432x1 black
+text_box 359,156 89x62 "PICTURE" font=small align=right lines=1 flags=0
+text_box 32,156 315x62 "Library card" font=body align=left lines=2 flags=0
+fill 24,223 432x1 black
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "IMPORT" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
+stroke 372,12 84x48 black width=2 radius=8 corners=15
+text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 374,84 74x62 "BADGE" font=small align=right lines=1 flags=0
+text_box 32,84 330x62 "Ada Lovelace" font=body align=left lines=2 flags=0
+fill 24,151 432x1 black
+text_box 359,156 89x62 "PICTURE" font=small align=right lines=1 flags=0
+text_box 32,156 315x62 "Library card" font=body align=left lines=2 flags=0
+fill 24,223 432x1 black
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "IMPORT" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
+stroke 372,12 84x48 black width=2 radius=8 corners=15
+text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 374,84 74x62 "BADGE" font=small align=right lines=1 flags=0
+text_box 32,84 330x62 "Ada Lovelace" font=body align=left lines=2 flags=0
+fill 24,151 432x1 black
+text_box 359,156 89x62 "PICTURE" font=small align=right lines=1 flags=0
+text_box 32,156 315x62 "Library card" font=body align=left lines=2 flags=0
+fill 24,223 432x1 black
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "IMPORT" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
+stroke 372,12 84x48 black width=2 radius=8 corners=15
+text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 374,84 74x62 "BADGE" font=small align=right lines=1 flags=0
+text_box 32,84 330x62 "Ada Lovelace" font=body align=left lines=2 flags=0
+fill 24,151 432x1 black
+text_box 359,156 89x62 "PICTURE" font=small align=right lines=1 flags=0
+text_box 32,156 315x62 "Library card" font=body align=left lines=2 flags=0
+fill 24,223 432x1 black
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "IMPORT" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "IMPORT" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Reading the export..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "IMPORT" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Unpacking the pictures..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "IMPORT" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "OK" font=body align=centre lines=2 flags=2
+text_box 24,88 432x618 "3 new cards, 1 picture. 1 in Catima's archive left out. The export holds your numbers: you can take it off the SD card now." font=body align=centre lines=12 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
+stroke 372,12 84x48 black width=2 radius=8 corners=15
+text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 374,84 74x62 "BADGE" font=small align=right lines=1 flags=0
+text_box 32,84 330x62 "Ada Lovelace" font=body align=left lines=2 flags=0
+fill 24,151 432x1 black
+text_box 359,156 89x62 "PICTURE" font=small align=right lines=1 flags=0
+text_box 32,156 315x62 "Library card" font=body align=left lines=2 flags=0
+fill 24,223 432x1 black
+text_box 32,228 416x62 "Cinema" font=body align=left lines=2 flags=0
+fill 24,295 432x1 black
+text_box 32,300 416x62 "Corner Books" font=body align=left lines=2 flags=0
+fill 24,367 432x1 black
+text_box 32,372 416x62 "Grocer" font=body align=left lines=2 flags=0
+fill 24,439 432x1 black
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "IMPORT" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Making the picture ready. This is only slow the first time..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Making the picture ready. This is only slow the first time..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+back_button clear
+stroke 10,10 460x778 black width=3 radius=24 corners=15
+bitmap 150,40 192x64 192x64 format=1 mode=0 color=black rotation=0
+bitmap 150,104 192x26 192x26 format=1 mode=0 color=black rotation=0
+text_box 32,148 416x46 "Engines Ltd" font=body align=centre lines=1 flags=0
+bitmap 100,209 288x64 288x64 format=1 mode=0 color=black rotation=0
+bitmap 100,273 288x64 288x64 format=1 mode=0 color=black rotation=0
+bitmap 100,337 288x64 288x64 format=1 mode=0 color=black rotation=0
+bitmap 100,401 288x64 288x64 format=1 mode=0 color=black rotation=0
+bitmap 100,465 288x24 288x24 format=1 mode=0 color=black rotation=0
+text_box 32,504 416x60 "Ada Lovelace" font=title align=centre lines=1 flags=1
+text_box 32,564 416x44 "Analyst" font=body align=centre lines=1 flags=0
+text_box 32,608 416x28 "No. 0042" font=small align=centre lines=1 flags=0
+bitmap 72,651 336x110 112x1 format=1 mode=1 color=black rotation=0
+button_hints "Back\n\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
+stroke 372,12 84x48 black width=2 radius=8 corners=15
+text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 374,84 74x62 "BADGE" font=small align=right lines=1 flags=0
+text_box 32,84 330x62 "Ada Lovelace" font=body align=left lines=2 flags=0
+fill 24,151 432x1 black
+text_box 359,156 89x62 "PICTURE" font=small align=right lines=1 flags=0
+text_box 32,156 315x62 "Library card" font=body align=left lines=2 flags=0
+fill 24,223 432x1 black
+text_box 32,228 416x62 "Cinema" font=body align=left lines=2 flags=0
+fill 24,295 432x1 black
+text_box 32,300 416x62 "Corner Books" font=body align=left lines=2 flags=0
+fill 24,367 432x1 black
+text_box 32,372 416x62 "Grocer" font=body align=left lines=2 flags=0
+fill 24,439 432x1 black
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "IMPORT" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
+stroke 372,12 84x48 black width=2 radius=8 corners=15
+text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 374,84 74x62 "BADGE" font=small align=right lines=1 flags=0
+text_box 32,84 330x62 "Ada Lovelace" font=body align=left lines=2 flags=0
+fill 24,151 432x1 black
+text_box 359,156 89x62 "PICTURE" font=small align=right lines=1 flags=0
+text_box 32,156 315x62 "Library card" font=body align=left lines=2 flags=0
+fill 24,223 432x1 black
+text_box 32,228 416x62 "Cinema" font=body align=left lines=2 flags=0
+fill 24,295 432x1 black
+text_box 32,300 416x62 "Corner Books" font=body align=left lines=2 flags=0
+fill 24,367 432x1 black
+text_box 32,372 416x62 "Grocer" font=body align=left lines=2 flags=0
+fill 24,439 432x1 black
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "IMPORT" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Making the picture ready. This is only slow the first time..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+back_button clear
+bitmap 416,25 64x768 768x64 format=1 mode=0 color=black rotation=1
+bitmap 352,25 64x768 768x64 format=1 mode=0 color=black rotation=1
+bitmap 288,25 64x768 768x64 format=1 mode=0 color=black rotation=1
+bitmap 224,25 64x768 768x64 format=1 mode=0 color=black rotation=1
+bitmap 160,25 64x768 768x64 format=1 mode=0 color=black rotation=1
+bitmap 96,25 64x768 768x64 format=1 mode=0 color=black rotation=1
+bitmap 32,25 64x768 768x64 format=1 mode=0 color=black rotation=1
+bitmap 0,25 32x768 768x32 format=1 mode=0 color=black rotation=1
+button_hints "Back\n\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
+stroke 372,12 84x48 black width=2 radius=8 corners=15
+text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 374,84 74x62 "BADGE" font=small align=right lines=1 flags=0
+text_box 32,84 330x62 "Ada Lovelace" font=body align=left lines=2 flags=0
+fill 24,151 432x1 black
+text_box 359,156 89x62 "PICTURE" font=small align=right lines=1 flags=0
+text_box 32,156 315x62 "Library card" font=body align=left lines=2 flags=0
+fill 24,223 432x1 black
+text_box 32,228 416x62 "Cinema" font=body align=left lines=2 flags=0
+fill 24,295 432x1 black
+text_box 32,300 416x62 "Corner Books" font=body align=left lines=2 flags=0
+fill 24,367 432x1 black
+text_box 32,372 416x62 "Grocer" font=body align=left lines=2 flags=0
+fill 24,439 432x1 black
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "IMPORT" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
+stroke 372,12 84x48 black width=2 radius=8 corners=15
+text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 374,84 74x62 "BADGE" font=small align=right lines=1 flags=0
+text_box 32,84 330x62 "Ada Lovelace" font=body align=left lines=2 flags=0
+fill 24,151 432x1 black
+text_box 359,156 89x62 "PICTURE" font=small align=right lines=1 flags=0
+text_box 32,156 315x62 "Library card" font=body align=left lines=2 flags=0
+fill 24,223 432x1 black
+text_box 32,228 416x62 "Cinema" font=body align=left lines=2 flags=0
+fill 24,295 432x1 black
+text_box 32,300 416x62 "Corner Books" font=body align=left lines=2 flags=0
+fill 24,367 432x1 black
+text_box 32,372 416x62 "Grocer" font=body align=left lines=2 flags=0
+fill 24,439 432x1 black
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "IMPORT" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Cinema" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+bitmap 60,280 360x135 120x15 format=1 mode=1 color=black rotation=0
+text_box 24,616 444x25 "https://example.org/member?id=123456789" font=small align=left lines=1 flags=0
+text_box 24,641 444x25 "0" font=small align=left lines=1 flags=0
+stroke 24,722 432x68 black width=2 radius=12 corners=15
+text_box 34,730 412x52 "DETAILS" font=body align=centre lines=2 flags=0
+button_hints "Back\nDetails\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
+stroke 372,12 84x48 black width=2 radius=8 corners=15
+text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 374,84 74x62 "BADGE" font=small align=right lines=1 flags=0
+text_box 32,84 330x62 "Ada Lovelace" font=body align=left lines=2 flags=0
+fill 24,151 432x1 black
+text_box 359,156 89x62 "PICTURE" font=small align=right lines=1 flags=0
+text_box 32,156 315x62 "Library card" font=body align=left lines=2 flags=0
+fill 24,223 432x1 black
+text_box 32,228 416x62 "Cinema" font=body align=left lines=2 flags=0
+fill 24,295 432x1 black
+text_box 32,300 416x62 "Corner Books" font=body align=left lines=2 flags=0
+fill 24,367 432x1 black
+text_box 32,372 416x62 "Grocer" font=body align=left lines=2 flags=0
+fill 24,439 432x1 black
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "IMPORT" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
+stroke 372,12 84x48 black width=2 radius=8 corners=15
+text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 374,84 74x62 "BADGE" font=small align=right lines=1 flags=0
+text_box 32,84 330x62 "Ada Lovelace" font=body align=left lines=2 flags=0
+fill 24,151 432x1 black
+text_box 359,156 89x62 "PICTURE" font=small align=right lines=1 flags=0
+text_box 32,156 315x62 "Library card" font=body align=left lines=2 flags=0
+fill 24,223 432x1 black
+text_box 32,228 416x62 "Cinema" font=body align=left lines=2 flags=0
+fill 24,295 432x1 black
+text_box 32,300 416x62 "Corner Books" font=body align=left lines=2 flags=0
+fill 24,367 432x1 black
+text_box 32,372 416x62 "Grocer" font=body align=left lines=2 flags=0
+fill 24,439 432x1 black
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "IMPORT" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Corner Books" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+bitmap 97,253 285x190 95x1 format=1 mode=1 color=black rotation=0
+text_box 24,622 432x60 "4006381333931" font=title align=centre lines=1 flags=0
+text_box 24,690 432x26 "1 of 2" font=small align=centre lines=1 flags=0
+stroke 24,722 432x68 black width=2 radius=12 corners=15
+text_box 34,730 412x52 "DETAILS" font=body align=centre lines=2 flags=0
+button_hints "Back\nDetails\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Making the picture ready. This is only slow the first time..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+back_button clear
+bitmap 416,25 64x768 768x64 format=1 mode=0 color=black rotation=1
+bitmap 352,25 64x768 768x64 format=1 mode=0 color=black rotation=1
+bitmap 288,25 64x768 768x64 format=1 mode=0 color=black rotation=1
+bitmap 224,25 64x768 768x64 format=1 mode=0 color=black rotation=1
+bitmap 160,25 64x768 768x64 format=1 mode=0 color=black rotation=1
+bitmap 96,25 64x768 768x64 format=1 mode=0 color=black rotation=1
+bitmap 32,25 64x768 768x64 format=1 mode=0 color=black rotation=1
+bitmap 0,25 32x768 768x32 format=1 mode=0 color=black rotation=1
+button_hints "Back\n\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
+stroke 372,12 84x48 black width=2 radius=8 corners=15
+text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 374,84 74x62 "BADGE" font=small align=right lines=1 flags=0
+text_box 32,84 330x62 "Ada Lovelace" font=body align=left lines=2 flags=0
+fill 24,151 432x1 black
+text_box 359,156 89x62 "PICTURE" font=small align=right lines=1 flags=0
+text_box 32,156 315x62 "Library card" font=body align=left lines=2 flags=0
+fill 24,223 432x1 black
+text_box 32,228 416x62 "Cinema" font=body align=left lines=2 flags=0
+fill 24,295 432x1 black
+text_box 32,300 416x62 "Corner Books" font=body align=left lines=2 flags=0
+fill 24,367 432x1 black
+text_box 32,372 416x62 "Grocer" font=body align=left lines=2 flags=0
+fill 24,439 432x1 black
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "IMPORT" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Corner Books" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+bitmap 97,253 285x190 95x1 format=1 mode=1 color=black rotation=0
+text_box 24,622 432x60 "4006381333931" font=title align=centre lines=1 flags=0
+text_box 24,690 432x26 "1 of 2" font=small align=centre lines=1 flags=0
+stroke 24,722 432x68 black width=2 radius=12 corners=15
+text_box 34,730 412x52 "DETAILS" font=body align=centre lines=2 flags=0
+button_hints "Back\nDetails\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "DETAILS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 312,84 136x54 "Corner Books" font=small align=right lines=1 flags=0
+text_box 32,84 268x54 "Name" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 291,148 157x54 "4006381333931" font=small align=right lines=1 flags=0
+text_box 32,148 247x54 "Number" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 372,212 76x54 "EAN-13" font=small align=right lines=1 flags=0
+text_box 32,212 328x54 "Barcode" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 354,276 94x54 "50 points" font=small align=right lines=1 flags=0
+text_box 32,276 310x54 "Balance" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 337,340 111x54 "2026-12-31" font=small align=right lines=1 flags=0
+text_box 32,340 293x54 "Ends" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 32,410 416x302 "Ten stamps, one free" font=small align=left lines=12 flags=0
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "BARCODE" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "NUMBER" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "DELETE" font=small align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Corner Books" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+bitmap 97,253 285x190 95x1 format=1 mode=1 color=black rotation=0
+text_box 24,622 432x60 "4006381333931" font=title align=centre lines=1 flags=0
+text_box 24,690 432x26 "1 of 2" font=small align=centre lines=1 flags=0
+stroke 24,722 432x68 black width=2 radius=12 corners=15
+text_box 34,730 412x52 "DETAILS" font=body align=centre lines=2 flags=0
+button_hints "Back\nDetails\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
+stroke 372,12 84x48 black width=2 radius=8 corners=15
+text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 374,84 74x62 "BADGE" font=small align=right lines=1 flags=0
+text_box 32,84 330x62 "Ada Lovelace" font=body align=left lines=2 flags=0
+fill 24,151 432x1 black
+text_box 359,156 89x62 "PICTURE" font=small align=right lines=1 flags=0
+text_box 32,156 315x62 "Library card" font=body align=left lines=2 flags=0
+fill 24,223 432x1 black
+text_box 32,228 416x62 "Cinema" font=body align=left lines=2 flags=0
+fill 24,295 432x1 black
+text_box 32,300 416x62 "Corner Books" font=body align=left lines=2 flags=0
+fill 24,367 432x1 black
+text_box 32,372 416x62 "Grocer" font=body align=left lines=2 flags=0
+fill 24,439 432x1 black
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "IMPORT" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
+stroke 372,12 84x48 black width=2 radius=8 corners=15
+text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 374,84 74x62 "BADGE" font=small align=right lines=1 flags=0
+text_box 32,84 330x62 "Ada Lovelace" font=body align=left lines=2 flags=0
+fill 24,151 432x1 black
+text_box 359,156 89x62 "PICTURE" font=small align=right lines=1 flags=0
+text_box 32,156 315x62 "Library card" font=body align=left lines=2 flags=0
+fill 24,223 432x1 black
+text_box 32,228 416x62 "Cinema" font=body align=left lines=2 flags=0
+fill 24,295 432x1 black
+text_box 32,300 416x62 "Corner Books" font=body align=left lines=2 flags=0
+fill 24,367 432x1 black
+text_box 32,372 416x62 "Grocer" font=body align=left lines=2 flags=0
+fill 24,439 432x1 black
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "IMPORT" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
+stroke 372,12 84x48 black width=2 radius=8 corners=15
+text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 374,84 74x62 "BADGE" font=small align=right lines=1 flags=0
+text_box 32,84 330x62 "Ada Lovelace" font=body align=left lines=2 flags=0
+fill 24,151 432x1 black
+text_box 359,156 89x62 "PICTURE" font=small align=right lines=1 flags=0
+text_box 32,156 315x62 "Library card" font=body align=left lines=2 flags=0
+fill 24,223 432x1 black
+text_box 32,228 416x62 "Cinema" font=body align=left lines=2 flags=0
+fill 24,295 432x1 black
+text_box 32,300 416x62 "Corner Books" font=body align=left lines=2 flags=0
+fill 24,367 432x1 black
+text_box 32,372 416x62 "Grocer" font=body align=left lines=2 flags=0
+fill 24,439 432x1 black
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "IMPORT" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
+stroke 372,12 84x48 black width=2 radius=8 corners=15
+text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 374,84 74x62 "BADGE" font=small align=right lines=1 flags=0
+text_box 32,84 330x62 "Ada Lovelace" font=body align=left lines=2 flags=0
+fill 24,151 432x1 black
+text_box 359,156 89x62 "PICTURE" font=small align=right lines=1 flags=0
+text_box 32,156 315x62 "Library card" font=body align=left lines=2 flags=0
+fill 24,223 432x1 black
+text_box 32,228 416x62 "Cinema" font=body align=left lines=2 flags=0
+fill 24,295 432x1 black
+text_box 32,300 416x62 "Corner Books" font=body align=left lines=2 flags=0
+fill 24,367 432x1 black
+text_box 32,372 416x62 "Grocer" font=body align=left lines=2 flags=0
+fill 24,439 432x1 black
+stroke 24,722 210x68 black width=2 radius=12 corners=15
+text_box 34,730 190x52 "ADD" font=body align=centre lines=2 flags=0
+fill_round 246,722 210x68 black radius=12 corners=15
+text_box 256,730 190x52 "IMPORT" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+exit 0

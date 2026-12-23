@@ -26,7 +26,7 @@ HEAD = """<!doctype html>
 <main>
 """
 
-FOOT = """<footer>CrossDeck Apps, GPL-3.0-or-later. Ported from CrossRetro.
+FOOT = """<footer>CrossDeck Apps, GPL-3.0-or-later. Mostly ported from CrossRetro.
 <a href="{repo}">Source on GitHub</a>.</footer>
 </main>
 </body>
@@ -91,8 +91,8 @@ def main():
     index = HEAD.format(title="CrossDeck Apps", base="")
     index += """<h1>CrossDeck Apps</h1>
 <p>Games and small apps for <a href="https://github.com/hakarune/CrossDeck">CrossDeck</a>, the e-reader firmware
-for the Xteink X4 and X4 Pro. They run in CrossDeck's app runtime, a sandbox that lets each app touch only its own
-folder and what the reader allows. Most are ported from CrossRetro.</p>
+for the Xteink X4 and X4 Pro. They run in CrossDeck's app runtime, a sandbox that keeps them away from the reader's own
+settings and passwords and from each other's code. Most are ported from CrossRetro; the others were made here.</p>
 <h2>Installing</h2>
 <p>On the reader, open the <b>Store</b>. Its catalog list starts with this one, CrossDeck Apps, read from
 <code>catalog.json</code> in this repository only when you open it. Pick an app and install it. Every download is

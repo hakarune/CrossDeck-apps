@@ -1,0 +1,181 @@
+// Host test of Cards' barcodes and files. GPL-3.0-or-later.
+#include "logic.h"
+
+#include <algorithm>
+#include <cstdio>
+#include <cstring>
+#include <string>
+#include <vector>
+
+#include "test_zip.h"
+
+using namespace cards;
+
+static int checks_ = 0;
+static int failures = 0;
+#define CHECK(c) (++checks_, (c) ? 0 : (++failures, std::printf("FAIL line %d: %s\n", __LINE__, #c)))
+static void is(const std::string& got, const std::string& want, const int line) {
+  ++checks_;
+  if (got != want) {
+    ++failures;
+    std::printf("FAIL line %d: got \"%s\", wanted \"%s\"\n", line, got.c_str(), want.c_str());
+  }
+}
+#define IS(a, b) is(a, b, __LINE__)
+
+// A code's size and the sum of its picture. The sums below were taken when
+// ZXing read every one of these codes back.
+static std::string sum(const codes::Type t, const std::string& s) {
+  static codes::Picture p;
+  if (!codes::make(t, s.c_str(), p)) return "no";
+  uint32_t h = 2166136261u;
+  for (int y = 0; y < p.h; ++y) {
+    for (int x = 0; x < p.w; ++x) h = (h ^ (p.at(x, y) ? 1u : 0u)) * 16777619u;
+  }
+  char out[40];
+  std::snprintf(out, sizeof out, "%dx%d %08x", p.w, p.h, static_cast<unsigned>(h));
+  return out;
+}
+
+static std::string date(const char* s) {
+  char out[24];
+  day(s, out, sizeof out);
+  return out;
+}
+
+int main(int argc, char**) {
+  using namespace codes;
+  const struct {
+    Type type;
+    std::string text;
+    const char* want;
+  } kCodes[] = {
+#include "test_codes.inc"
+  };
+  for (const auto& c : kCodes) {
+    if (argc > 1) {
+      std::printf("%d\t%s\t%s\n", c.type, c.text.c_str(), sum(c.type, c.text).c_str());
+    } else {
+      IS(sum(c.type, c.text), c.want);
+    }
+  }
+  if (argc > 1) return 0;
+  IS(sum(Ean13, "4006381333932"), "no");  // a wrong check digit
+  IS(sum(Ean13, "400638133393"), sum(Ean13, "4006381333931"));
+  IS(sum(Code39, "abc"), "no");
+  IS(sum(Itf, "12a"), "no");
+  IS(sum(Qr, ""), "no");
+  IS(sum(Qr, std::string(2000, 'x')), "no");
+  IS(sum(None, "1"), "no");
+  CHECK(guess("4006381333931") == Ean13 && guess("4006381333932") == Code128 && guess("036000291452") == UpcA);
+  CHECK(guess("https://example.org/member/1234567") == Qr && guess("A-12") == Code128);
+
+  char text[] =
+      "2\r\n\r\n_id\r\nFood\r\nstore\r\n\r\n_id,store,note,validfrom,expiry,balance,balancetype,cardid,barcodeid,barcodetype,headercolor,"
+      "starstatus,lastused,archive\r\n"
+      "1,\"Shop, the\",\"two\nlines \"\"q\"\"\",,1453633200000,0,,qw,,,-45147,1,1730493938,0\r\n"
+      "2,Zoo,,,,12.5,EUR,98765432,123,CODE_128,-1,0,1,1\r\n\r\ncardId,groupId\r\n1,Food\r\n";
+  Item it[10];
+  CHECK(parse(text, it, 10, false) == 2);
+  IS(it[0].f[Store], "Shop, the");
+  IS(it[0].f[Note], "two\nlines \"q\"");
+  IS(it[0].f[Number], "qw");
+  IS(it[0].f[Id], "1");
+  IS(date(it[0].f[Expiry]), "2016-01-24");
+  CHECK(kind(it[0].f[Kind]) == None && kind(it[1].f[Kind]) == Code128 && it[1].f[Archive][0] == '1');
+  IS(coded(it[0]), "qw");
+  IS(coded(it[1]), "123");
+  char out[1000];
+  int n = writeHead(out, sizeof out);
+  n = writeItem(out, n, sizeof out, it[0]);
+  n = writeItem(out, n, sizeof out, it[1]);
+  CHECK(n > 0 && static_cast<size_t>(n) == std::strlen(out));
+  Item back[10];
+  CHECK(parse(out, back, 10, false) == 2);
+  for (int f = 0; f < kSaved; ++f) {
+    IS(back[0].f[f], it[0].f[f]);
+    IS(back[1].f[f], it[1].f[f]);
+  }
+  CHECK(writeItem(out, 0, 20, it[0]) == -1);
+  char badges[] = "\xEF\xBB\xBFName,Role,Company,ID,Photo\nAda Lovelace,Analyst,Engines Ltd,42,ada.jpg\n\nBob,,,,";
+  CHECK(parse(badges, it, 10, true) == 2 && it[0].badge);
+  IS(it[0].f[Note], "Analyst");
+  IS(it[0].f[Number], "42");
+  IS(it[0].f[Photo], "ada.jpg");
+  char nothing[] = "just some words\n";
+  CHECK(parse(nothing, it, 10, false) == 0);
+  char open[] = "store,cardid\n\"never closed,1\n";
+  CHECK(parse(open, it, 10, false) == 1);
+  IS(date("2027-01-31"), "2027-01-31");
+  IS(date("1709164800000"), "2024-02-29");
+  IS(date(""), "");
+
+  for (Item& i : it) {
+    for (const char*& f : i.f) f = "";
+    i.badge = false;
+  }
+  it[0].f[Store] = "b";
+  it[1].f[Store] = "A";
+  it[2].f[Store] = "z";
+  it[2].badge = true;
+  sort(it, 3);
+  IS(std::string(it[0].f[Store]) + it[1].f[Store] + it[2].f[Store], "zAb");
+  CHECK(isPicture("a.PNG") && isPicture("b.jpeg") && !isPicture("c.csv"));
+
+  // A zip with a stored, a fixed and a dynamic file.
+  const auto at = [](const uint32_t from, uint8_t* to, const uint32_t size) {
+    int k = 0;
+    for (; k < static_cast<int>(size) && from + static_cast<uint32_t>(k) < sizeof kZip; ++k) to[k] = kZip[from + static_cast<uint32_t>(k)];
+    return k;
+  };
+  static uint8_t window[kWindow];
+  int files = 0;
+  CHECK(entries(sizeof kZip, at, [&](const Entry& e) {
+    ++files;
+    uint8_t head[30];
+    at(e.header, head, 30);
+    uint32_t pos = e.header + 30 + le(head + 26, 2) + le(head + 28, 2);
+    std::string got;
+    if (e.method == 0) {
+      got.assign(reinterpret_cast<const char*>(kZip) + pos, e.size);
+    } else {
+      const auto in = [&]() { return pos < sizeof kZip ? kZip[pos++] : -1; };
+      const auto keep = [&](const uint8_t* s, const int size) {
+        got.append(reinterpret_cast<const char*>(s), static_cast<size_t>(size));
+        return true;
+      };
+      Inflate<decltype(in), decltype(keep)> i{in, keep, window};
+      static decltype(i)::Codes room[2];
+      CHECK(i.run(room));
+    }
+    std::string want;
+    if (same(e.name, "stored.txt")) want = "as it is";
+    if (same(e.name, "short.txt")) want = "abcabcabcabcabc";
+    if (same(e.name, "long.txt")) {
+      std::string part;
+      for (int k = 0; k < 500; ++k) part += std::to_string(k * 7919 % 10007) + "\n";
+      want = part + std::string(29000, 'x') + part + std::string(5000, 'y') + part;
+    }
+    CHECK(got == want && got.size() == e.size);
+    return true;
+  }));
+  CHECK(files == 3);
+  CHECK(!entries(100, at, [](const Entry&) { return true; }));
+
+  int w = 0;
+  int h = 0;
+  const uint8_t png[26] = {0x89, 'P', 'N', 'G', 13, 10, 26, 10, 0, 0, 0, 13, 'I', 'H', 'D', 'R', 0, 0, 4, 0, 0, 0, 2, 0x58, 8, 2};
+  CHECK(pictureSize([&](uint32_t, uint8_t* to, uint32_t size) { std::memcpy(to, png, size); return static_cast<int>(size); }, w, h));
+  CHECK(w == 1024 && h == 600);
+  // Asking for this height makes the picture as large as the box allows.
+  for (const int pw : {100, 480, 1024, 2000}) {
+    for (const int ph : {90, 800, 1500}) {
+      const int ask = heightToAsk(pw, ph, 480, 700);
+      const double scale = std::max(ask * 0.6 / pw, static_cast<double>(ask) / ph);
+      CHECK(pw * scale <= 480.5 && ph * scale <= 700.5 && (pw * scale > 460 || ph * scale > 680));
+    }
+  }
+
+  std::printf("cards: %d checks, %d failures\n", checks_, failures);
+  return failures != 0;
+}

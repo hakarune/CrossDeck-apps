@@ -12,8 +12,8 @@
 <main>
 <h1>CrossDeck Apps</h1>
 <p>Games and small apps for <a href="https://github.com/hakarune/CrossDeck">CrossDeck</a>, the e-reader firmware
-for the Xteink X4 and X4 Pro. They run in CrossDeck's app runtime, a sandbox that lets each app touch only its own
-folder and what the reader allows. Most are ported from CrossRetro.</p>
+for the Xteink X4 and X4 Pro. They run in CrossDeck's app runtime, a sandbox that keeps them away from the reader's own
+settings and passwords and from each other's code. Most are ported from CrossRetro; the others were made here.</p>
 <h2>Installing</h2>
 <p>On the reader, open the <b>Store</b>. Its catalog list starts with this one, CrossDeck Apps, read from
 <code>catalog.json</code> in this repository only when you open it. Pick an app and install it. Every download is
@@ -199,6 +199,15 @@ it last read, and downloads in progress. Apps cannot read that folder.</p>
 <div class="app"><h3><a href="apps/readingstats.html">Reading Stats</a></h3>
 <p>How much you have read: this week, your streak in days, two weeks of minutes as a chart, and the books you finished this year.</p>
 <p class="meta">app, reading · <code>/plugins/io.github.hakarune.crossdeck.readingstats/</code></p></div>
+<div class="app"><h3><a href="apps/bookfinder.html">Book Finder</a></h3>
+<p>Search, browse or be surprised by Project Gutenberg&#x27;s 75,000 free books, and put them in your library.</p>
+<p class="meta">reading, wifi · <code>/plugins/io.github.hakarune.crossdeck.bookfinder/</code></p></div>
+<div class="app"><h3><a href="apps/calendar.html">Calendar</a></h3>
+<p>What is coming up in your Google, Outlook, iCloud or other calendars, by day or by month.</p>
+<p class="meta">tool · <code>/plugins/io.github.hakarune.crossdeck.calendar/</code></p></div>
+<div class="app"><h3><a href="apps/cards.html">Cards</a></h3>
+<p>Loyalty cards with their barcodes, imported from Catima or typed in, and your badges.</p>
+<p class="meta">tool · <b>needs CrossDeck 0.2.0 or later</b> · <code>/plugins/io.github.hakarune.crossdeck.cards/</code></p></div>
 <div class="app"><h3><a href="apps/study.html">Study</a></h3>
 <p>Your Anki decks on the reader: the same FSRS schedule, and every review goes back to Anki.</p>
 <p class="meta">tool, reading · <b>needs CrossDeck 0.2.0 or later</b> · <code>/plugins/io.github.hakarune.crossdeck.study/</code></p></div>
@@ -214,7 +223,7 @@ it last read, and downloads in progress. Apps cannot read that folder.</p>
 <div class="app"><h3><a href="apps/quillwild.html">Quillwild</a></h3>
 <p>Every minute you read is a step across an island of wild creatures. Meet 59 of them, ask them to join you, watch them grow and win over nine wardens.</p>
 <p class="meta">game, reading · <code>/plugins/io.github.hakarune.crossdeck.quillwild/</code></p></div>
-<footer>CrossDeck Apps, GPL-3.0-or-later. Ported from CrossRetro.
+<footer>CrossDeck Apps, GPL-3.0-or-later. Mostly ported from CrossRetro.
 <a href="https://github.com/hakarune/CrossDeck-apps">Source on GitHub</a>.</footer>
 </main>
 </body>

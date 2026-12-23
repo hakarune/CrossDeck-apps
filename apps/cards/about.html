@@ -1,0 +1,16 @@
+<p>Keeps your loyalty cards, tickets and badges, and shows their barcodes large and still for a scanner. The screen needs no light and no unlocking, and nothing ever leaves the SD card.</p>
+<h2>How to use it</h2>
+<p><b>Add</b> asks whose card it is and for the number under its barcode, and picks the most likely kind of barcode. If it looks different from the one on your card, change it under <b>Details</b>, <b>Barcode</b>. When a card has pictures, turn the page to see them.</p>
+<h2>From a phone: Catima</h2>
+<p><a href="https://catima.app/">Catima</a> is a free loyalty card app for Android. In it, choose Import/Export and export <i>without a password</i>. Copy the <code>.zip</code> to the folder below and press <b>Import</b>. Names, numbers, notes, balances, end dates and pictures come along; cards in Catima's archive are left out. Importing a newer export later brings the same cards up to date. Take the export off the SD card afterwards, as it holds all your numbers.</p>
+<h2>Badges</h2>
+<p>Put a picture of a badge or a card in the folder and it is in the list under its file's name. PNG and JPEG files up to 2,048 pixels wide work, and one that is wider than tall is turned to fill the screen.</p>
+<p>Or let the app make a badge. Write <code>badges.csv</code> with a spreadsheet: the first line names the columns, and any may be left out.</p>
+<pre>name,role,company,number,code,type,photo,logo
+Ada Lovelace,Analyst,Engines Ltd,No. 0042,EMP-0042,CODE_128,ada.jpg,logo.png</pre>
+<p><code>photo</code> and <code>logo</code> are pictures in the same folder, <code>code</code> is what the barcode holds, and <code>type</code> its kind.</p>
+<h2>Barcodes</h2>
+<p>Code 128, Code 39, Code 93, Codabar, EAN-13, EAN-8, UPC-A, UPC-E, ITF, QR code, Aztec, Data Matrix and PDF417. For MaxiCode and GS1 DataBar only the number is shown. Laser scanners read some paper-like screens poorly; if one refuses, the number can be typed in. Chips and magnetic stripes cannot be copied.</p>
+<h2>Files</h2>
+<p>All in a folder named <code>cards</code> at the top of the SD card if you make one, or else in this app's own folder. <code>cards.csv</code>: your cards, which a spreadsheet can change. <code>badges.csv</code>, pictures and Catima's export: yours to add. <code>catima-*</code>: pictures from an export. Pictures made ready for the screen are kept in the app's folder as <code>pic-*.bmp</code> and can be deleted at any time.</p>
+<p>Anyone who has the reader can see your cards, so do not keep payment cards or passwords here.</p>

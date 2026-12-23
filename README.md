@@ -3,7 +3,12 @@
 Games and apps for CrossDeck, the e-reader firmware in
 [CrossDeck](https://github.com/hakarune/CrossDeck). Each app is a small C or C++
 program built with the CrossDeck runtime SDK and run in its sandbox on the
-X4 and X4 Pro. Nearly all are ported from CrossRetro's own apps.
+X4 and X4 Pro. Most are ported from CrossRetro's own apps; a few, listed below,
+were made here. There are 67.
+
+What each app does, how to use it and the files it keeps is on the
+[apps site](https://hakarune.github.io/CrossDeck-apps/). To install one, open the
+**Store** on the reader: this catalog is in it from the start.
 
 ## Licence
 
@@ -28,6 +33,7 @@ came with them is listed in `THIRD-PARTY-NOTICES.md`.
   frame that moves between buttons on a reader without touch. See its README.
 - `common/kit.h`, `common/json.h` and `common/html.h`: the screens, Wi-Fi, JSON
   and HTML reading of the list and text apps.
+- `common/bmp.h`: reads the pictures the reader has made ready, whole or turned.
 - `common/`: headers shared by the C++ apps. `deckpp.h` has text, layout and
   save-file helpers; `common/kids/` has the menu, levels, how-to pages,
   pass-and-play and result screens every kids game shares, plus CrossRetro's
@@ -48,8 +54,8 @@ came with them is listed in `THIRD-PARTY-NOTICES.md`.
 - `tools/make_catalog.py`: builds release zips in `dist/` and refreshes the
   catalog entries with the real size and SHA-256.
 - `tests/run_screens.py`: runs every screen trace in the desktop runner, with
-  the app's own test card (`screens/card/`) and clock (`screens/time.txt`)
-  when it has them.
+  the app's own test card (`screens/card/`), clock (`screens/time.txt`) and
+  typed text (`screens/typed.txt`) when it has them.
 - `tools/check_layout.py`: plays every app with its traces and with random
   input, as a touch reader and as one with buttons only, and reports faults,
   hangs, text that is cut, missing or overlapping, and slow moves.
@@ -72,8 +78,23 @@ can be overridden. The RISC-V compiler defaults to PlatformIO's
 
 ## Apps
 
-Apps follow the roadmap order, one port per commit, each with a host logic
-test and a desktop-runner screen trace. Ported so far:
+Each has a host logic test and a desktop-runner screen trace.
+
+### Made here
+
+- **Book Finder** (`apps/bookfinder`): search or browse Project Gutenberg's
+  free books by subject, popularity or chance, read what each is about, and
+  download it to the library.
+- **Cards** (`apps/cards`): loyalty cards with their barcodes, typed in or
+  imported from a Catima export, and badges from pictures or a CSV file.
+  Thirteen kinds of barcode; the encoders are this repo's own.
+- **Calendar** (`apps/calendar`): what is coming up in Google, Outlook, iCloud
+  or any other iCal calendar, by day or by month, with repeats and time zones.
+  It reads calendars and does not change them.
+- **Quillwild** (`apps/quillwild`): cross an island by reading, and collect,
+  raise and battle 59 creatures from the free game Tuxemon.
+
+### Ported from CrossRetro
 
 - **Tic Tac Toe** (`apps/tictactoe`): two players or the perfect-play device.
 - **Doubling Tiles** (`apps/doublingtiles`): 2048, with swipes and keys, win and lose banners.
@@ -196,23 +217,19 @@ test and a desktop-runner screen trace. Ported so far:
 - **Pet** (`apps/pet`): an animal that hatches and grows as you read.
 - **Reading Quest** (`apps/readingquest`): a story of twelve books of monsters,
   fought with the minutes you read.
-- **Quillwild** (`apps/quillwild`): cross an island by reading, and collect,
-  raise and battle 59 creatures from the free game Tuxemon. Not from
-  CrossRetro.
 
 ### Which readers
 
 Every app runs on the X4, the X3 and the X4 Pro, by touch or by buttons, except
 **Drawing**, which needs the X4 Pro's touch screen and memory. Study, Drawing,
-Pet and Reading Quest need the app runtime 1.1 (`min_runtime` in the manifest),
-so CrossDeck 0.2.0 or later: Study, Pet and Reading Quest are larger than
+Pet, Reading Quest and Cards need the app runtime 1.1 (`min_runtime` in the
+manifest), so CrossDeck 0.2.0 or later: Study, Pet and Reading Quest are larger than
 the X4's memory and run from the card a piece at a time.
 
-### Still to port from CrossRetro
+### Not ported
 
-- **Games:** none on CrossRetro's shelf. Toy Battle and Underhand are in its
-  source but not on the shelf.
-- **Apps:** none.
+Everything on CrossRetro's shelf is here. Toy Battle and Underhand are in its
+source but not on the shelf, so they were left out.
 
 CrossRetro's games between two readers are not in these ports: an app cannot use
 the radio.
@@ -225,6 +242,8 @@ The emulators (Game Boy, Apple II) and the Z-machine stay out of the runtime.
 the zip attached to a GitHub release named `<name>-<version>` and carries that
 zip's size and SHA-256, so a changed app needs a new version in its
 `manifest.json`, `make packages`, and a release with the zip from `dist/`.
+`make packages` says which releases are to be made, and leaves alone the entries
+of versions already published: a rebuild rarely gives the same bytes.
 
 C++ apps are built without exceptions, RTTI or global constructors (the
 start-up code runs none), so globals take only constant initial values.

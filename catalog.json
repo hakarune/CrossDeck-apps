@@ -1061,6 +1061,58 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readingstats"
     },
     {
+      "id": "io.github.hakarune.crossdeck.bookfinder",
+      "title": "Book Finder",
+      "description": "Search, browse or be surprised by Project Gutenberg's 75,000 free books, and put them in your library.",
+      "version": "1.0.0",
+      "tags": [
+        "reading",
+        "wifi"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 17426,
+      "sha256": "f64695fac5d97dc23c75112475643fb15ff3ed8ad730c89ae2606a80c495b5e5",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/bookfinder-1.0.0/bookfinder.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/bookfinder"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.calendar",
+      "title": "Calendar",
+      "description": "What is coming up in your Google, Outlook, iCloud or other calendars, by day or by month.",
+      "version": "1.0.0",
+      "tags": [
+        "tool"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 24494,
+      "sha256": "8f394689a8f1d8209d8a93e76cb62d989e0325fcfa1feb1ad75d12f3bd7f78d0",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/calendar-1.0.0/calendar.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/calendar"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.cards",
+      "title": "Cards",
+      "description": "Loyalty cards with their barcodes, imported from Catima or typed in, and your badges.",
+      "version": "1.0.0",
+      "tags": [
+        "tool"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.1",
+      "size": 37527,
+      "sha256": "2d0194260307e2d242b1ca9cd312580d68585a88919ad9a03ee65a18614d0bfb",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/cards-1.0.0/cards.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/cards"
+    },
+    {
       "id": "io.github.hakarune.crossdeck.study",
       "title": "Study",
       "description": "Your Anki decks on the reader: the same FSRS schedule, and every review goes back to Anki.",

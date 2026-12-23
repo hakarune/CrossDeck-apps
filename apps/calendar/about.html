@@ -1,0 +1,23 @@
+<p>Shows what is coming up in the calendars you already keep somewhere else, by day or by month. It reads them only: nothing you do here changes them. Once fetched, they are there without Wi-Fi.</p>
+<h2>Where to find a calendar's address</h2>
+<p>It needs the <i>iCal</i> or <i>ICS</i> address of each calendar.</p>
+<ul>
+<li><b>Google Calendar</b>: on a computer, open Settings, pick the calendar at the left, and copy the <b>Secret address in iCal format</b>.</li>
+<li><b>Outlook.com and Microsoft 365</b>: Settings, Calendar, <b>Shared calendars</b>, publish the calendar and copy the <b>ICS</b> link. A workplace may have turned this off.</li>
+<li><b>iCloud</b>: share the calendar as a <b>Public Calendar</b> and copy its <code>webcal://</code> link.</li>
+<li>Nextcloud, Fastmail, Proton and others: look for a link to share or subscribe.</li>
+</ul>
+<p>Whoever has such an address can read that calendar, so treat it like a password. It is kept on the SD card.</p>
+<h2>Adding it</h2>
+<p>The addresses are long. The easy way is a text file named <code>calendars.txt</code> in this app's folder on the SD card, with one address a line and, after a space, a name if you like:</p>
+<pre>https://calendar.google.com/calendar/ical/.../basic.ics Home
+webcal://p01-caldav.icloud.com/published/2/... Family</pre>
+<p>Then open the app and press <b>Update</b>. Or type one under <b>Setup</b>, <b>Add a calendar</b>. An exported <code>.ics</code> file put in the same folder also works, without any address. There is room for eight.</p>
+<h2>How to use it</h2>
+<p>The first screen lists the days from today on, and pages turn to later ones. Pick an event for its place and notes. <b>Month</b> shows a month with a bar for each event, up to four a day, and picking a day lists from there. Back returns to today.</p>
+<p>Calendars change only when you press <b>Update</b>, as the reader does not fetch by itself. Changes can also be late at the source: Google and Outlook may take hours to put a new event in these links.</p>
+<p>Repeating events, moved or cancelled repeats, whole days and time zones are followed. Times show in your own place: if they are off, choose it under <b>Setup</b>, <b>Your place</b>. That is also where to choose the week's first day and 12 or 24 hour times.</p>
+<h2>Limits</h2>
+<p>About three months are read at a time, up to 420 events of them. There are no reminders, and events cannot be added.</p>
+<h2>Files</h2>
+<p>In this app's folder. <code>calendars.txt</code>: your addresses. <code>cal-*.ics</code>: the calendars as last fetched. <code>agenda.dat</code>: the days being shown, made again when missing. <code>settings.dat</code>: your choices.</p>

@@ -1,0 +1,10 @@
+{
+  "title": "Cards",
+  "description": "Loyalty cards with their barcodes, imported from Catima or typed in, and your badges.",
+  "id": "io.github.hakarune.crossdeck.cards",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["tool"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/cards",
+  "deck": {"min_runtime": "1.1"}
+}

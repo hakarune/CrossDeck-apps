@@ -4,6 +4,7 @@
 import argparse
 import hashlib
 import json
+import subprocess
 import zipfile
 from pathlib import Path
 
@@ -47,6 +48,16 @@ def build_entry(app_dir: Path, build: Path, dist: Path):
     return entry
 
 
+def published(root: Path):
+    """The committed catalog's entries by id. Their zips are out in the world, so a
+    version listed there must keep its size and SHA-256: a rebuild with a newer SDK
+    or compiler gives other bytes, and the store would refuse the download."""
+    shown = subprocess.run(["git", "show", "HEAD:catalog.json"], cwd=root, capture_output=True, encoding="utf-8")
+    if shown.returncode != 0:
+        return {}
+    return {entry["id"]: entry for entry in json.loads(shown.stdout)["apps"]}
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--build", default="build")
@@ -62,18 +73,26 @@ def main():
         existing = json.loads(catalog_path.read_text(encoding="utf-8"))
         catalog.update({k: v for k, v in existing.items() if k != "apps"})
     entries = {}
+    kept = published(root)
+    new = []
     for app_dir in sorted(p for p in (root / "apps").iterdir() if p.is_dir()):
         if not (app_dir / "manifest.json").exists():
             continue
         if not (build / app_dir.name / "app.bin").exists():
             raise SystemExit(f"missing build/{app_dir.name}/app.bin; run make first")
+        manifest = json.loads((app_dir / "manifest.json").read_text(encoding="utf-8"))
+        old = kept.get(manifest["id"])
+        if old and old["version"] == manifest["version"]:
+            entries[app_dir.name] = old
+            continue
         entries[app_dir.name] = build_entry(app_dir, build, dist)
+        new.append(f"{app_dir.name}-{manifest['version']}")
     # Roadmap phase 5 order; any other apps follow alphabetically.
-    order = ['tictactoe', 'nim', 'dotsandboxes', 'doublingtiles', 'minesweeper', 'sudoku', 'solitaire', 'freecell', 'checkers', 'matchingpairs', 'mazes', 'colouring', 'dottodot', 'lights', 'jigsaw', 'gofish', 'oldmaid', 'war', 'snakes', 'fourinarow', 'mancala', 'flipdiscs', 'knucklebones', 'hangman', 'nonograms', 'hex', 'forehead', 'spectrumguess', 'fiveletters', 'fivedice', 'fleethunt', 'hearts', 'camelmarket', 'insider', 'chess', 'go', 'shogi', 'mahjong', 'mahjongsolitaire', 'seashore', 'whodunit', 'dungeongrid', 'traintracks', 'theintercept', 'artillery', 'ballerburg', 'fourgroups', 'trivia', 'calculator', 'sign', 'notes', 'flashcards', 'bible', 'encyclopedia', 'timer', 'weather', 'rss', 'wallfind', 'readingstats', 'study', 'drawing', 'pet', 'readingquest', 'quillwild']
+    order = ['tictactoe', 'nim', 'dotsandboxes', 'doublingtiles', 'minesweeper', 'sudoku', 'solitaire', 'freecell', 'checkers', 'matchingpairs', 'mazes', 'colouring', 'dottodot', 'lights', 'jigsaw', 'gofish', 'oldmaid', 'war', 'snakes', 'fourinarow', 'mancala', 'flipdiscs', 'knucklebones', 'hangman', 'nonograms', 'hex', 'forehead', 'spectrumguess', 'fiveletters', 'fivedice', 'fleethunt', 'hearts', 'camelmarket', 'insider', 'chess', 'go', 'shogi', 'mahjong', 'mahjongsolitaire', 'seashore', 'whodunit', 'dungeongrid', 'traintracks', 'theintercept', 'artillery', 'ballerburg', 'fourgroups', 'trivia', 'calculator', 'sign', 'notes', 'flashcards', 'bible', 'encyclopedia', 'timer', 'weather', 'rss', 'wallfind', 'readingstats', 'bookfinder', 'calendar', 'cards', 'study', 'drawing', 'pet', 'readingquest', 'quillwild']
     names = [n for n in order if n in entries] + sorted(n for n in entries if n not in order)
     catalog["apps"] = [entries[n] for n in names]
-    catalog_path.write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8")
-    print(f"catalog: {len(catalog['apps'])} apps")
+    catalog_path.write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8", newline="\n")
+    print(f"catalog: {len(catalog['apps'])} apps; to release: {' '.join(new) or 'none'}")
 
 
 if __name__ == "__main__":
