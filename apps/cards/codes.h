@@ -412,7 +412,17 @@ struct Checks {
     for (int i = 0; i < n; ++i) rest[i] ^= static_cast<uint16_t>(f.mul(gen[i], lead));
   }
 };
-inline Checks checks;
+// The app has no memory to spare for work that is soon done, and lends some.
+#ifdef CARDS_LEAN
+inline uint8_t* lent = nullptr;  // kLent bytes, aligned to 4
+constexpr int kLent = sizeof(Checks) + 930 * 2;
+inline Checks& checks() { return *reinterpret_cast<Checks*>(lent); }
+#else
+inline Checks& checks() {
+  static Checks all;
+  return all;
+}
+#endif
 
 // A row of bits.
 struct Bits {
@@ -646,16 +656,16 @@ inline bool make(const char* s, Picture& p) {
   const int ecc = kEcc[level][v - 1];
   const int shorter = blocks - all % blocks;
   const int least = all / blocks - ecc;  // data in a shorter block
-  if (!checks.open(Field{8, 0x11D}, ecc, 0)) return false;
+  if (!checks().open(Field{8, 0x11D}, ecc, 0)) return false;
   int from = 0;
   for (int k = 0; k < blocks; ++k) {
     const int own = least + (k >= shorter ? 1 : 0);
-    checks.clear();
+    checks().clear();
     for (int i = 0; i < own; ++i) {
-      checks.push(work[from + i]);
+      checks().push(work[from + i]);
       work2[i < least ? i * blocks + k : least * blocks + k - shorter] = work[from + i];
     }
-    for (int i = 0; i < ecc; ++i) work2[data + i * blocks + k] = static_cast<uint8_t>(checks.rest[i]);
+    for (int i = 0; i < ecc; ++i) work2[data + i * blocks + k] = static_cast<uint8_t>(checks().rest[i]);
     from += own;
   }
 
@@ -814,9 +824,9 @@ inline bool make(const char* s, Picture& p) {
     }
     work[i] = static_cast<uint8_t>(pad);
   }
-  if (!checks.open(Field{8, 0x12D}, z->ecc, 1)) return false;
-  for (int i = 0; i < z->data; ++i) checks.push(work[i]);
-  for (int i = 0; i < z->ecc; ++i) work[z->data + i] = static_cast<uint8_t>(checks.rest[i]);
+  if (!checks().open(Field{8, 0x12D}, z->ecc, 1)) return false;
+  for (int i = 0; i < z->data; ++i) checks().push(work[i]);
+  for (int i = 0; i < z->ecc; ++i) work[z->data + i] = static_cast<uint8_t>(checks().rest[i]);
   if (!p.open(z->side, z->side)) return false;
   const int region = z->side / z->regions - 2;
   for (int i = 0; i < z->side; ++i) {
@@ -909,17 +919,17 @@ inline bool make(const char* s, Picture& p) {
   const int data = filled / word;
   const int all = room / word;
   // The message: what does not fill a word first, then data, then checks.
-  if (!checks.open(field(word), all - data, 1)) return false;
+  if (!checks().open(field(word), all - data, 1)) return false;
   {
     Bits stuffed(work2, 0);
     Bits out(work, kWork);
     out.put(0, room % word);
     for (int i = 0; i < data; ++i) {
       const int v = stuffed.word(i * word, word);
-      checks.push(v);
+      checks().push(v);
       out.put(v, word);
     }
-    for (int i = 0; i < all - data; ++i) out.put(checks.rest[i], word);
+    for (int i = 0; i < all - data; ++i) out.put(checks().rest[i], word);
     if (out.full) return false;
   }
   uint8_t modeBytes[5];
@@ -927,9 +937,9 @@ inline bool make(const char* s, Picture& p) {
   mode.put(layers - 1, compact ? 2 : 5);
   mode.put(data - 1, compact ? 6 : 11);
   const int modeWords = compact ? 2 : 4;
-  if (!checks.open(field(4), compact ? 5 : 6, 1)) return false;
-  for (int i = 0; i < modeWords; ++i) checks.push(mode.word(i * 4, 4));
-  for (int i = 0; i < checks.n; ++i) mode.put(checks.rest[i], 4);
+  if (!checks().open(field(4), compact ? 5 : 6, 1)) return false;
+  for (int i = 0; i < modeWords; ++i) checks().push(mode.word(i * 4, 4));
+  for (int i = 0; i < checks().n; ++i) mode.put(checks().rest[i], 4);
 
   const int base = (compact ? 11 : 14) + layers * 4;
   const int side = compact ? base : base + 1 + 2 * ((base / 2 - 1) / 15);
@@ -1003,9 +1013,20 @@ inline bool make(const char* s, Picture& p) {
 
 namespace pdf {
 
+// The app keeps the table on the card and points this at it when it is needed.
+#ifdef CARDS_LEAN
+inline const uint16_t (*patterns)[929] = nullptr;
+#else
+constexpr const uint16_t (*patterns)[929] = kPdfPatterns;
+#endif
+
 inline uint16_t* words() {
-  alignas(4) static uint16_t at[930];
+#ifdef CARDS_LEAN
+  return reinterpret_cast<uint16_t*>(lent + sizeof(Checks));
+#else
+  static uint16_t at[930];
   return at;
+#endif
 }
 
 inline bool make(const char* s, Picture& p) {
@@ -1048,8 +1069,8 @@ inline bool make(const char* s, Picture& p) {
   while (n < data) w[n++] = 900;
   w[0] = static_cast<uint16_t>(data);
   // Its check words are counted modulo 929, with the roots 3, 9, 27...
-  uint16_t* gen = checks.gen;
-  uint16_t* rest = checks.rest;
+  uint16_t* gen = checks().gen;
+  uint16_t* rest = checks().rest;
   for (int k = 0; k < ecc; ++k) gen[k] = rest[k] = 0;
   gen[0] = 1;  // here the lowest power first, without the leading 1
   int root = 1;
@@ -1084,9 +1105,9 @@ inline bool make(const char* s, Picture& p) {
     const int a = y / 3 * 30;
     const int of[3] = {(rows - 1) / 3, level * 3 + (rows - 1) % 3, columns - 1};
     bits(0x1FEA8, 17);
-    bits(0x10000u | kPdfPatterns[c][a + of[c]], 17);
-    for (int k = 0; k < columns; ++k) bits(0x10000u | kPdfPatterns[c][w[y * columns + k]], 17);
-    bits(0x10000u | kPdfPatterns[c][a + of[(c + 2) % 3]], 17);
+    bits(0x10000u | patterns[c][a + of[c]], 17);
+    for (int k = 0; k < columns; ++k) bits(0x10000u | patterns[c][w[y * columns + k]], 17);
+    bits(0x10000u | patterns[c][a + of[(c + 2) % 3]], 17);
     bits(0x3FA29, 18);
   }
   return true;

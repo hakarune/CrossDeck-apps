@@ -1,16 +1,32 @@
-<p>Keeps your loyalty cards, tickets and badges, and shows their barcodes large and still for a scanner. The screen needs no light and no unlocking, and nothing ever leaves the SD card.</p>
+<p>Keeps your loyalty cards, memberships, IDs, tickets and badges, and shows their barcodes large and still for a scanner. The screen needs no light and no unlocking, and nothing ever leaves the SD card.</p>
 <h2>How to use it</h2>
-<p><b>Add</b> asks whose card it is and for the number under its barcode, and picks the most likely kind of barcode. If it looks different from the one on your card, change it under <b>Details</b>, <b>Barcode</b>. When a card has pictures, turn the page to see them.</p>
+<p>The first page has your categories: <b>IDs and badges</b>, <b>Loyalty and rewards</b>, <b>Memberships</b>, <b>Tickets and passes</b>, and any of your own. With more loyalty cards than fit a page, choose a letter, then the shop. IDs are listed by group, such as work, personal and driving. Other lists open at once, and long ones have an <b>A-Z</b> button.</p>
+<p><b>Add</b> asks for a name and a number, whether there is a barcode, and where the card belongs. A card without a barcode shows its number as large as it goes. If a barcode looks different from the one on your card, change its kind under <b>Options</b>, <b>Details</b>, <b>Code</b>; <b>Move</b> there changes the category. When a card has pictures, turn the page to see them.</p>
+<h2>A card as the sleep screen</h2>
+<p>Under <b>Options</b> (on a full-screen card, tap it or press Select), <b>Show it while asleep</b> makes the card the reader's sleep screen: it stays there without using power until you change it. Set the reader's <b>Settings</b>, <b>Display</b>, <b>Sleep Screen</b> to <b>Custom</b> for it. <b>Return wallpapers</b> on the first page undoes it.</p>
+<p>Your wallpapers in <code>.sleep</code> are not moved or changed. The app writes <code>/sleep.bmp</code>, which the reader shows before any of them. If you had a <code>/sleep.bmp</code> of your own, it is kept as <code>/sleep.before-cards.bmp</code> and put back. Anyone who picks up the sleeping reader can see the card.</p>
 <h2>From a phone: Catima</h2>
-<p><a href="https://catima.app/">Catima</a> is a free loyalty card app for Android. In it, choose Import/Export and export <i>without a password</i>. Copy the <code>.zip</code> to the folder below and press <b>Import</b>. Names, numbers, notes, balances, end dates and pictures come along; cards in Catima's archive are left out. Importing a newer export later brings the same cards up to date. Take the export off the SD card afterwards, as it holds all your numbers.</p>
+<p><a href="https://catima.app/">Catima</a> is a free loyalty card app for Android. In it, choose Import/Export and export <i>without a password</i>. Copy the <code>.zip</code> to <code>cards/catima</code> on the SD card and press <b>Import</b>. Names, numbers, notes, balances, end dates, groups and pictures come along; cards in Catima's archive are left out. The pictures are kept in the same folder. A Catima group named like a category here, such as Memberships, becomes that category. Importing a newer export later brings the same cards up to date and leaves them where you moved them. Take the export off the SD card afterwards, as it holds all your numbers.</p>
+<h2>Pictures of cards</h2>
+<p>Put a picture of a card in a folder named after its category, and it is listed under its file's name. PNG and JPEG files up to 2,048 pixels wide work, and one that is wider than tall is turned to fill the screen.</p>
+<pre>cards/
+  catima/            Catima's export and its pictures
+  ids/work/          pictures: IDs and badges, group Work
+  ids/driving/
+  loyalty/
+  memberships/
+  tickets/
+  photos/            pictures that badges.csv uses, not listed
+  badges.csv</pre>
+<p>A folder with any other name makes a category of that name. Pictures directly in <code>cards</code> are listed with the IDs.</p>
 <h2>Badges</h2>
-<p>Put a picture of a badge or a card in the folder and it is in the list under its file's name. PNG and JPEG files up to 2,048 pixels wide work, and one that is wider than tall is turned to fill the screen.</p>
 <p>Or let the app make a badge. Write <code>badges.csv</code> with a spreadsheet: the first line names the columns, and any may be left out.</p>
-<pre>name,role,company,number,code,type,photo,logo
-Ada Lovelace,Analyst,Engines Ltd,No. 0042,EMP-0042,CODE_128,ada.jpg,logo.png</pre>
-<p><code>photo</code> and <code>logo</code> are pictures in the same folder, <code>code</code> is what the barcode holds, and <code>type</code> its kind.</p>
+<pre>name,role,company,number,code,type,photo,logo,category,group
+Ada Lovelace,Analyst,Engines Ltd,No. 0042,EMP-0042,CODE_128,photos/ada.jpg,photos/logo.png,IDs,Work
+Ada Lovelace,Reader,City Library,LIB 2288 0417,,,,,Memberships,</pre>
+<p><code>code</code> is what the barcode holds and <code>type</code> its kind; without a type there is no barcode, and the number is shown larger. Without a category a badge is with the IDs.</p>
 <h2>Barcodes</h2>
 <p>Code 128, Code 39, Code 93, Codabar, EAN-13, EAN-8, UPC-A, UPC-E, ITF, QR code, Aztec, Data Matrix and PDF417. For MaxiCode and GS1 DataBar only the number is shown. Laser scanners read some paper-like screens poorly; if one refuses, the number can be typed in. Chips and magnetic stripes cannot be copied.</p>
 <h2>Files</h2>
-<p>All in a folder named <code>cards</code> at the top of the SD card if you make one, or else in this app's own folder. <code>cards.csv</code>: your cards, which a spreadsheet can change. <code>badges.csv</code>, pictures and Catima's export: yours to add. <code>catima-*</code>: pictures from an export. Pictures made ready for the screen are kept in the app's folder as <code>pic-*.bmp</code> and can be deleted at any time.</p>
+<p>All in a folder named <code>cards</code> at the top of the SD card if you make one, or else in this app's own folder. <code>cards.csv</code>: your cards, which a spreadsheet can change. <code>badges.csv</code>, pictures and Catima's export: yours to add. Pictures made ready for the screen are kept in the app's folder as <code>pic-*.bmp</code> and can be deleted at any time.</p>
 <p>Anyone who has the reader can see your cards, so do not keep payment cards or passwords here.</p>

@@ -1,0 +1,12 @@
+store,note,cardid,barcodetype
+Bakery,,2201,CODE_128
+Cafe Uno,,99120031,CODE_39
+Farm Stand,,5550123,CODE_128
+Fred's Market,,4006381333931,EAN_13
+Garden Center,,G-771,QR_CODE
+Hardware Hall,,36000291452,CODE_128
+7 Days,,700700,CODE_128
+Pet Pantry,,8812,CODE_128
+Shoe Box,,31337,CODE_128
+Toy Town,,42,CODE_128
+Office Nook,Ask for the discount,4417 1234 5678 9113,

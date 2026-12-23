@@ -1,2 +1,4 @@
-Name,Role,Company,ID,Code,Type,Photo,Logo
-Ada Lovelace,Analyst,Engines Ltd,No. 0042,EMP-0042,CODE_128,ada.bmp,logo.bmp
+Name,Role,Company,ID,Code,Type,Photo,Logo,Category,Group
+Ada Lovelace,Analyst,Engines Ltd,No. 0042,EMP-0042,CODE_128,ada.bmp,logo.bmp,ID,Work
+Ada Lovelace,Reader,City Library,LIB 2288 0417,,,,,Membership,
+Night Pass,,,7781,PRESS|7781|EXP 2027-12,PDF_417,,,ID,Work

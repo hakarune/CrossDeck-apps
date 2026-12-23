@@ -27,7 +27,7 @@ inline bool ends(const char* s, const char* with) {
 
 // ---- The list ---------------------------------------------------------------------
 
-enum Field : uint8_t { Store, Note, Number, Code, Kind, Balance, Unit, Expiry, Front, Back, Company, Photo, Logo, Id, Archive, kFields };
+enum Field : uint8_t { Store, Note, Number, Code, Kind, Balance, Unit, Expiry, Front, Back, Company, Photo, Logo, Section, Group, Id, Archive, kFields };
 constexpr int kSaved = Id;  // the fields before it are written to cards.csv
 
 struct Column {
@@ -39,7 +39,8 @@ struct Column {
 constexpr Column kColumns[] = {
     {"store", Store},   {"note", Note},     {"cardid", Number},   {"barcodeid", Code},    {"barcodetype", Kind},
     {"balance", Balance}, {"balancetype", Unit}, {"expiry", Expiry}, {"front", Front},    {"back", Back},
-    {"company", Company}, {"photo", Photo}, {"logo", Logo},       {"_id", Id},            {"archive", Archive},
+    {"company", Company}, {"photo", Photo}, {"logo", Logo},       {"category", Section},  {"group", Group},
+    {"_id", Id},        {"archive", Archive},
     {"name", Store},    {"title", Note},    {"role", Note},       {"number", Number},     {"id", Number},
     {"code", Code},     {"type", Kind},
 };
@@ -96,6 +97,16 @@ struct Csv {
   }
 };
 
+// The table a Catima export ends with: which card is in which group. The first
+// of a card's groups counts.
+inline void groups(Csv& csv, char** cells, Item* items, const int count) {
+  for (int n = csv.line(cells, 2); n >= 0; n = csv.line(cells, 2)) {
+    for (int i = 0; n == 2 && i < count; ++i) {
+      if (items[i].f[Group][0] == '\0' && same(items[i].f[Id], cells[0])) items[i].f[Group] = cells[1];
+    }
+  }
+}
+
 // Reads the cards out of a CSV with a line of column names, after whatever
 // else a Catima export has before them. Answers how many.
 inline int parse(char* text, Item* out, const int cap, const bool badges) {
@@ -122,7 +133,10 @@ inline int parse(char* text, Item* out, const int cap, const bool badges) {
       continue;
     }
     if (n == 1 && cells[0][0] == '\0') {
-      if (catima && count > 0) break;  // its next table follows
+      if (catima && count > 0) {
+        groups(csv, cells, out, count);
+        break;
+      }
       continue;
     }
     if (count == cap) break;
@@ -136,6 +150,55 @@ inline int parse(char* text, Item* out, const int cap, const bool badges) {
   }
   return count;
 }
+
+// ---- Categories -------------------------------------------------------------------
+
+enum Known : int8_t { Ids, Loyalty, Memberships, Tickets, kKnown };
+struct Category {
+  const char* id;  // as cards.csv has it
+  const char* title;
+};
+constexpr Category kCategories[kKnown] = {
+    {"IDs", "IDs and badges"}, {"Loyalty", "Loyalty and rewards"}, {"Memberships", "Memberships"}, {"Tickets", "Tickets and passes"}};
+
+inline bool has(const char* s, const char* word) {
+  for (; *s != '\0'; ++s) {
+    int i = 0;
+    while (word[i] != '\0' && lower(s[i]) == word[i]) ++i;
+    if (word[i] == '\0') return true;
+  }
+  return false;
+}
+// The category a name means, or -1 for one of the reader's own.
+inline int known(const char* s) {
+  if (sameLoosely(s, "id") || sameLoosely(s, "ids") || has(s, "badge") || has(s, "licen") || has(s, "passport") || has(s, "identi")) return Ids;
+  if (has(s, "member")) return Memberships;
+  if (has(s, "loyal") || has(s, "reward")) return Loyalty;
+  if (has(s, "ticket") || sameLoosely(s, "pass") || has(s, "passes")) return Tickets;
+  return -1;
+}
+// A card's category by the name it is kept under.
+inline const char* section(const Item& it) {
+  if (it.f[Section][0] == '\0') return kCategories[it.badge ? Ids : Loyalty].id;
+  const int k = known(it.f[Section]);
+  return k >= 0 ? kCategories[k].id : it.f[Section];
+}
+inline const char* sectionTitle(const char* id) {
+  for (const Category& c : kCategories) {
+    if (same(id, c.id)) return c.title;
+  }
+  return id;
+}
+
+// What a card is listed under when jumping by letter: 'A' to 'Z', '0' for any
+// number, and '#' for the rest.
+inline char initial(const char* s) {
+  while (*s == ' ') ++s;
+  const char c = lower(*s);
+  if (c >= 'a' && c <= 'z') return static_cast<char>(c - 32);
+  return codes::isDigit(c) ? '0' : '#';
+}
+inline const char* title(const Item& it) { return it.f[Store][0] != '\0' ? it.f[Store] : it.f[Number]; }
 
 // Writes one field of a CSV line, quoted when it has to be. Answers the new
 // length, or -1 when there is no room.
@@ -211,14 +274,14 @@ inline int compare(const char* a, const char* b) {
   while (*a != '\0' && lower(*a) == lower(*b)) ++a, ++b;
   return static_cast<uint8_t>(lower(*a)) - static_cast<uint8_t>(lower(*b));
 }
-// Badges first, then cards by name.
+// By name.
 inline void sort(Item* it, const int n) {
   for (int i = 1; i < n; ++i) {
     const Item moving = it[i];
     int k = i;
     for (; k > 0; --k) {
       const Item& before = it[k - 1];
-      if (before.badge == moving.badge ? compare(before.f[Store], moving.f[Store]) <= 0 : before.badge) break;
+      if (compare(title(before), title(moving)) <= 0) break;
       it[k] = before;
     }
     it[k] = moving;

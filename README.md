@@ -89,9 +89,11 @@ Each has a host logic test and a desktop-runner screen trace.
 - **Book Finder** (`apps/bookfinder`): search or browse Project Gutenberg's
   free books by subject, popularity or chance, read what each is about, and
   download it to the library.
-- **Cards** (`apps/cards`): loyalty cards with their barcodes, typed in or
-  imported from a Catima export, and badges from pictures or a CSV file.
-  Thirteen kinds of barcode; the encoders are this repo's own.
+- **Cards** (`apps/cards`): loyalty cards, memberships, IDs and badges, typed
+  in, imported from a Catima export, or made from pictures and a CSV file, by
+  category, group and letter. Thirteen kinds of barcode; the encoders are this
+  repo's own. Any card can be the reader's sleep screen until it is taken back.
+  `tools/cards/make_data.py` makes its letters and PDF417 table (`cards.dat`).
 - **Calendar** (`apps/calendar`): what is coming up in Google, Outlook, iCloud
   or any other iCal calendar, by day or by month, with repeats and time zones.
   It reads calendars and does not change them.

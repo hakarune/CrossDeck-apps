@@ -67,7 +67,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ## Apache licence 2.0
 
 - **ZXing**, the table of PDF417 bar patterns in Cards
-  (`apps/cards/pdf417_patterns.h`, changed into a C++ array): Copyright 2006
+  (`apps/cards/pdf417_patterns.h`, changed into a C++ array, and `cards.dat`): Copyright 2006
   Jeremias Maerki in part, and ZXing Authors in part. The licence is in
   `apps/cards/files/LICENSE-APACHE.txt`.
 
@@ -75,6 +75,9 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 - **Noto Sans Symbols 2**, the suits on playing cards: SIL Open Font License
   1.1, `common/cards/OFL.txt`.
+- **Noto Sans**, the letters in Cards' sleep pictures and large numbers
+  (`apps/cards/files/cards.dat`): SIL Open Font License 1.1,
+  `apps/cards/files/LICENSE-OFL.txt`.
 - **Mahjong tile faces**, by FluffyStuff: public domain (CC0).
 
 ## Quillwild's creatures

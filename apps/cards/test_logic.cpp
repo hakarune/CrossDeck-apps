@@ -1,5 +1,6 @@
 // Host test of Cards' barcodes and files. GPL-3.0-or-later.
 #include "logic.h"
+#include "letters.h"
 
 #include <algorithm>
 #include <cstdio>
@@ -81,6 +82,8 @@ int main(int argc, char**) {
   IS(it[0].f[Note], "two\nlines \"q\"");
   IS(it[0].f[Number], "qw");
   IS(it[0].f[Id], "1");
+  IS(it[0].f[Group], "Food");
+  IS(it[1].f[Group], "");
   IS(date(it[0].f[Expiry]), "2016-01-24");
   CHECK(kind(it[0].f[Kind]) == None && kind(it[1].f[Kind]) == Code128 && it[1].f[Archive][0] == '1');
   IS(coded(it[0]), "qw");
@@ -102,6 +105,10 @@ int main(int argc, char**) {
   IS(it[0].f[Note], "Analyst");
   IS(it[0].f[Number], "42");
   IS(it[0].f[Photo], "ada.jpg");
+  char sorted[] = "name,number,category,group\nPool,77,Memberships,\nPermit,12,ids,Work\n";
+  CHECK(parse(sorted, it, 10, false) == 2 && !it[0].badge && kind(it[0].f[Kind]) == None);
+  IS(section(it[1]), "IDs");
+  IS(it[1].f[Group], "Work");
   char nothing[] = "just some words\n";
   CHECK(parse(nothing, it, 10, false) == 0);
   char open[] = "store,cardid\n\"never closed,1\n";
@@ -119,8 +126,45 @@ int main(int argc, char**) {
   it[2].f[Store] = "z";
   it[2].badge = true;
   sort(it, 3);
-  IS(std::string(it[0].f[Store]) + it[1].f[Store] + it[2].f[Store], "zAb");
+  IS(std::string(it[0].f[Store]) + it[1].f[Store] + it[2].f[Store], "Abz");
+  IS(section(it[2]), "IDs");
+  IS(section(it[0]), "Loyalty");
+  it[0].f[Section] = "Library membership";
+  IS(sectionTitle(section(it[0])), "Memberships");
+  it[0].f[Section] = "Gym";
+  IS(sectionTitle(section(it[0])), "Gym");
+  CHECK(known("ids") == Ids && known("Driving licence") == Ids && known("Passport") == Ids && known("Rewards") == Loyalty);
+  CHECK(known("Bus passes") == Tickets && known("Video") == -1 && known("") == -1);
+  CHECK(initial("fred") == 'F' && initial(" 7 Days") == '0' && initial("\xC3\x89t\xC3\xA9") == '#' && initial("") == '#');
   CHECK(isPicture("a.PNG") && isPicture("b.jpeg") && !isPicture("c.csv"));
+
+  // Letters that are all 10 wide, and a band of a picture.
+  static letters::Glyph glyphs[191 * 3 + 95];
+  for (letters::Glyph& g : glyphs) g = letters::Glyph{0, 10, 10, 0, 10};
+  const letters::Index index{glyphs};
+  const char* words = "1234 5678-90 1234567890123";
+  CHECK(index.line(words, 100, letters::Body) == words + 10);
+  CHECK(index.line(words + 13, 100, letters::Body) == words + 23);
+  CHECK(index.lines(words, 100, letters::Body) == 4 && index.lines("", 100, letters::Body) == 0);
+  CHECK(index.line(words, 5, letters::Body) == words + 1);
+  const char* odd = "\xC3\xA9\xE2\x80\x99\xF0\x9F\x98\x80\xE2";
+  CHECK(letters::next(odd, letters::Body) == 0xE9 - 160 + 95 && letters::next(odd, letters::Body) == '\'' - 32);
+  CHECK(letters::next(odd, letters::Body) == '?' - 32 && letters::next(odd, letters::Body) == '?' - 32 && *odd == '\0');
+  static uint8_t whole[40 * 4];
+  static uint8_t parts[40 * 4];
+  const uint8_t mark[] = {0xC0, 0x80, 0x80, 0x40};  // 10 wide, 2 high
+  const auto paint = [&](letters::Band b) {
+    b.clear();
+    b.picture(-3, 5, mark, 2, 10, 2, 3, 4);
+    b.picture(20, 9, mark, 2, 10, 2, 2, 3, true);
+    b.fill(25, 30, 30, 30);
+    b.fill(27, 31, 2, 2, false);
+  };
+  paint(letters::Band{whole, 31, 4, 0, 40});
+  for (int y = 0; y < 40; y += 7) paint(letters::Band{parts + y * 4, 31, 4, y, y + 7 > 40 ? 40 - y : 7});
+  CHECK(std::memcmp(whole, parts, sizeof whole) == 0);
+  const auto ink = [&](const int x, const int y) { return (whole[y * 4 + x / 8] >> (7 - x % 8) & 1) != 0; };
+  CHECK(ink(2, 5) && !ink(3, 5) && ink(24, 9) && ink(23, 27 - 1) && ink(25, 30) && !ink(27, 32) && !ink(31, 35) && ink(30, 39));
 
   // A zip with a stored, a fixed and a dynamic file.
   const auto at = [](const uint32_t from, uint8_t* to, const uint32_t size) {
