@@ -1,0 +1,14 @@
+# type | strong against | weak against
+Cosmic | Heroic Venom | Shadow
+Earth | Fire Lightning | Sky Wood
+Fire | Metal Venom Wood | Earth Fire Frost Water
+Frost | Earth Sky Wood | Frost Metal Shadow Water
+Heroic | Frost Normal Shadow | Cosmic Venom
+Lightning | Metal Sky Water | Earth Lightning Wood
+Metal | Cosmic Earth | Fire Metal Water
+Normal |  | Metal
+Shadow | Cosmic Sky | Earth Heroic Normal
+Sky | Earth Heroic Wood | Fire
+Venom | Normal Wood | Earth Metal Venom Water
+Water | Fire | Frost Water Wood
+Wood | Earth Water | Fire Venom Wood

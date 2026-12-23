@@ -1,0 +1,463 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "WHILE YOU READ" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "OK" font=body align=centre lines=2 flags=2
+text_box 24,88 432x618 "You read for 25 minutes and walked on through Dogear Meadow.\nAgnite is now level 10.\nCapiti is now level 9.\nTumbleworm is now level 8.\n\nYou found 1 Tea, 1 Smelling Salts.\n\nYou met 3 others on the path.\n\nPim Tolliver is waiting for you." font=small align=centre lines=12 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "A NEW MOVE" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+bitmap 144,110 192x192 192x192 format=1 mode=0 color=black rotation=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "OK" font=body align=centre lines=2 flags=2
+text_box 24,320 432x382 "Agnite has learned Fire Ball.\n\nFire, spirit 45" font=body align=centre lines=9 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 378,12 78x48 "Help" font=small align=centre lines=1 flags=0
+stroke 378,12 78x48 black width=2 radius=8 corners=15
+text_box 64,8 306x58 "QUILLWILD" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,78 432x51 "Dogear Meadow" font=title align=left lines=1 flags=0
+text_box 24,126 432x58 "Every page here has a corner turned down, to mark where somebody stopped." font=small align=left lines=2 flags=0
+text_box 24,216 432x28 "Pim Tolliver waits at the end of the path." font=small align=left lines=1 flags=0
+bitmap 24,252 192x192 192x192 format=1 mode=0 color=black rotation=0
+text_box 232,261 224x40 "Agnite" font=body align=left lines=1 flags=1
+text_box 232,300 224x30 "Level 10" font=small align=left lines=1 flags=0
+stroke 232,334 224x20 black width=2 radius=4 corners=15
+fill 236,338 216x12 black
+text_box 232,356 224x30 "33 / 33 hearts" font=small align=left lines=1 flags=0
+text_box 232,392 224x28 "and 2 more with you" font=small align=left lines=1 flags=0
+fill_round 24,458 432x72 black radius=12 corners=15
+text_box 34,466 412x56 "A wild Aardorn, level 3" font=body align=centre lines=2 flags=2
+text_box 24,534 432x28 "and 3 more on the path" font=small align=centre lines=1 flags=0
+stroke 24,568 432x72 black width=2 radius=12 corners=15
+text_box 34,576 412x56 "Battle Pim Tolliver" font=body align=centre lines=2 flags=0
+stroke 24,722 99x68 black width=2 radius=12 corners=15
+text_box 34,730 79x52 "Team" font=small align=centre lines=2 flags=0
+stroke 135,722 99x68 black width=2 radius=12 corners=15
+text_box 145,730 79x52 "Bag" font=small align=centre lines=2 flags=0
+stroke 246,722 99x68 black width=2 radius=12 corners=15
+text_box 256,730 79x52 "Guide" font=small align=centre lines=2 flags=0
+stroke 357,722 99x68 black width=2 radius=12 corners=15
+text_box 367,730 79x52 "Map" font=small align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Dogear Meadow" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,79 224x40 "Aardorn" font=body align=left lines=1 flags=1
+text_box 24,118 224x30 "Level 3" font=small align=left lines=1 flags=0
+stroke 24,152 224x20 black width=2 radius=4 corners=15
+fill 28,156 216x12 black
+text_box 24,174 224x30 "16 / 16 hearts" font=small align=left lines=1 flags=0
+bitmap 264,78 192x192 192x192 format=1 mode=0 color=black rotation=0
+bitmap 24,206 192x192 192x192 format=1 mode=0 color=black rotation=0
+text_box 232,267 224x40 "Agnite" font=body align=left lines=1 flags=1
+text_box 232,306 224x30 "Level 10" font=small align=left lines=1 flags=0
+stroke 232,340 224x20 black width=2 radius=4 corners=15
+fill 236,344 216x12 black
+text_box 232,362 224x30 "33 / 33 hearts" font=small align=left lines=1 flags=0
+fill 24,398 432x2 black
+text_box 24,404 432x170 "A wild Aardorn looks up." font=small align=left lines=12 flags=0
+stroke 24,580 210x62 black width=2 radius=10 corners=15
+text_box 32,579 194x40 "Gnaw" font=body align=centre lines=1 flags=0
+text_box 27,614 204x25 "Normal 40" font=small align=centre lines=1 flags=0
+stroke 246,580 210x62 black width=2 radius=10 corners=15
+text_box 254,579 194x40 "Fume" font=body align=centre lines=1 flags=0
+text_box 249,614 204x25 "might up" font=small align=centre lines=1 flags=0
+stroke 24,650 210x62 black width=2 radius=10 corners=15
+text_box 32,649 194x40 "Fire Claw" font=body align=centre lines=1 flags=0
+text_box 27,684 204x25 "Fire 60" font=small align=centre lines=1 flags=0
+stroke 246,650 210x62 black width=2 radius=10 corners=15
+text_box 254,649 194x40 "Fire Ball" font=body align=centre lines=1 flags=0
+text_box 249,684 204x25 "Fire 45" font=small align=centre lines=1 flags=0
+fill_round 24,722 99x68 black radius=12 corners=15
+text_box 34,730 79x52 "Page" font=body align=centre lines=2 flags=2
+stroke 135,722 99x68 black width=2 radius=12 corners=15
+text_box 145,730 79x52 "Bag" font=body align=centre lines=2 flags=0
+stroke 246,722 99x68 black width=2 radius=12 corners=15
+text_box 256,730 79x52 "Team" font=body align=centre lines=2 flags=0
+stroke 357,722 99x68 black width=2 radius=12 corners=15
+text_box 367,730 79x52 "Run" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Dogear Meadow" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,79 224x40 "Aardorn" font=body align=left lines=1 flags=1
+text_box 24,118 224x30 "Level 3" font=small align=left lines=1 flags=0
+stroke 24,152 224x20 black width=2 radius=4 corners=15
+fill 28,156 81x12 black
+text_box 24,174 224x30 "6 / 16 hearts" font=small align=left lines=1 flags=0
+bitmap 264,78 192x192 192x192 format=1 mode=0 color=black rotation=0
+bitmap 24,206 192x192 192x192 format=1 mode=0 color=black rotation=0
+text_box 232,267 224x40 "Agnite" font=body align=left lines=1 flags=1
+text_box 232,306 224x30 "Level 10" font=small align=left lines=1 flags=0
+stroke 232,340 224x20 black width=2 radius=4 corners=15
+fill 236,344 196x12 black
+text_box 232,362 224x30 "30 / 33 hearts" font=small align=left lines=1 flags=0
+fill 24,398 432x2 black
+text_box 24,404 432x170 "Agnite uses Gnaw.\nThe wild Aardorn uses Gnaw." font=small align=left lines=12 flags=0
+stroke 24,580 210x62 black width=2 radius=10 corners=15
+text_box 32,579 194x40 "Gnaw" font=body align=centre lines=1 flags=0
+text_box 27,614 204x25 "Normal 40" font=small align=centre lines=1 flags=0
+stroke 246,580 210x62 black width=2 radius=10 corners=15
+text_box 254,579 194x40 "Fume" font=body align=centre lines=1 flags=0
+text_box 249,614 204x25 "might up" font=small align=centre lines=1 flags=0
+stroke 24,650 210x62 black width=2 radius=10 corners=15
+text_box 32,649 194x40 "Fire Claw" font=body align=centre lines=1 flags=0
+text_box 27,684 204x25 "Fire 60" font=small align=centre lines=1 flags=0
+stroke 246,650 210x62 black width=2 radius=10 corners=15
+text_box 254,649 194x40 "Fire Ball" font=body align=centre lines=1 flags=0
+text_box 249,684 204x25 "Fire 45" font=small align=centre lines=1 flags=0
+fill_round 24,722 99x68 black radius=12 corners=15
+text_box 34,730 79x52 "Page" font=body align=centre lines=2 flags=2
+stroke 135,722 99x68 black width=2 radius=12 corners=15
+text_box 145,730 79x52 "Bag" font=body align=centre lines=2 flags=0
+stroke 246,722 99x68 black width=2 radius=12 corners=15
+text_box 256,730 79x52 "Team" font=body align=centre lines=2 flags=0
+stroke 357,722 99x68 black width=2 radius=12 corners=15
+text_box 367,730 79x52 "Run" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Dogear Meadow" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,79 224x40 "Aardorn" font=body align=left lines=1 flags=1
+text_box 24,118 224x30 "Level 3, fainted" font=small align=left lines=1 flags=0
+stroke 24,152 224x20 black width=2 radius=4 corners=15
+text_box 24,174 224x30 "0 / 16 hearts" font=small align=left lines=1 flags=0
+bitmap 24,206 192x192 192x192 format=1 mode=0 color=black rotation=0
+text_box 232,267 224x40 "Agnite" font=body align=left lines=1 flags=1
+text_box 232,306 224x30 "Level 10" font=small align=left lines=1 flags=0
+stroke 232,340 224x20 black width=2 radius=4 corners=15
+fill 236,344 196x12 black
+text_box 232,362 224x30 "30 / 33 hearts" font=small align=left lines=1 flags=0
+fill 24,398 432x2 black
+text_box 24,404 432x310 "Agnite uses Gnaw.\nThe wild Aardorn faints." font=body align=left lines=12 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "Go on" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Dogear Meadow" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,79 224x40 "Aardorn" font=body align=left lines=1 flags=1
+text_box 24,118 224x30 "Level 3, fainted" font=small align=left lines=1 flags=0
+stroke 24,152 224x20 black width=2 radius=4 corners=15
+text_box 24,174 224x30 "0 / 16 hearts" font=small align=left lines=1 flags=0
+bitmap 24,206 192x192 192x192 format=1 mode=0 color=black rotation=0
+text_box 232,267 224x40 "Agnite" font=body align=left lines=1 flags=1
+text_box 232,306 224x30 "Level 10" font=small align=left lines=1 flags=0
+stroke 232,340 224x20 black width=2 radius=4 corners=15
+fill 236,344 196x12 black
+text_box 232,362 224x30 "30 / 33 hearts" font=small align=left lines=1 flags=0
+fill 24,398 432x2 black
+text_box 24,404 432x310 "Agnite uses Gnaw.\nThe wild Aardorn faints." font=body align=left lines=12 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "Go on" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Dogear Meadow" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,79 224x40 "Aardorn" font=body align=left lines=1 flags=1
+text_box 24,118 224x30 "Level 3, fainted" font=small align=left lines=1 flags=0
+stroke 24,152 224x20 black width=2 radius=4 corners=15
+text_box 24,174 224x30 "0 / 16 hearts" font=small align=left lines=1 flags=0
+bitmap 24,206 192x192 192x192 format=1 mode=0 color=black rotation=0
+text_box 232,267 224x40 "Agnite" font=body align=left lines=1 flags=1
+text_box 232,306 224x30 "Level 10" font=small align=left lines=1 flags=0
+stroke 232,340 224x20 black width=2 radius=4 corners=15
+fill 236,344 196x12 black
+text_box 232,362 224x30 "30 / 33 hearts" font=small align=left lines=1 flags=0
+fill 24,398 432x2 black
+text_box 24,404 432x310 "Agnite uses Gnaw.\nThe wild Aardorn faints." font=body align=left lines=12 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "Go on" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 378,12 78x48 "Help" font=small align=centre lines=1 flags=0
+stroke 378,12 78x48 black width=2 radius=8 corners=15
+text_box 64,8 306x58 "QUILLWILD" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,78 432x51 "Dogear Meadow" font=title align=left lines=1 flags=0
+text_box 24,126 432x58 "Every page here has a corner turned down, to mark where somebody stopped." font=small align=left lines=2 flags=0
+text_box 24,216 432x28 "Pim Tolliver waits at the end of the path." font=small align=left lines=1 flags=0
+bitmap 24,252 192x192 192x192 format=1 mode=0 color=black rotation=0
+text_box 232,261 224x40 "Agnite" font=body align=left lines=1 flags=1
+text_box 232,300 224x30 "Level 10" font=small align=left lines=1 flags=0
+stroke 232,334 224x20 black width=2 radius=4 corners=15
+fill 236,338 196x12 black
+text_box 232,356 224x30 "30 / 33 hearts" font=small align=left lines=1 flags=0
+text_box 232,392 224x28 "and 2 more with you" font=small align=left lines=1 flags=0
+fill_round 24,458 432x72 black radius=12 corners=15
+text_box 34,466 412x56 "A wild Tumbleworm, level 4" font=body align=centre lines=2 flags=2
+text_box 24,534 432x28 "and 2 more on the path" font=small align=centre lines=1 flags=0
+stroke 24,568 432x72 black width=2 radius=12 corners=15
+text_box 34,576 412x56 "Battle Pim Tolliver" font=body align=centre lines=2 flags=0
+stroke 24,722 99x68 black width=2 radius=12 corners=15
+text_box 34,730 79x52 "Team" font=small align=centre lines=2 flags=0
+stroke 135,722 99x68 black width=2 radius=12 corners=15
+text_box 145,730 79x52 "Bag" font=small align=centre lines=2 flags=0
+stroke 246,722 99x68 black width=2 radius=12 corners=15
+text_box 256,730 79x52 "Guide" font=small align=centre lines=2 flags=0
+stroke 357,722 99x68 black width=2 radius=12 corners=15
+text_box 367,730 79x52 "Map" font=small align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 325,12 131x48 "In your guide" font=small align=right lines=1 flags=0
+text_box 64,8 253x58 "Dogear Meadow" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,79 224x40 "Tumbleworm" font=body align=left lines=1 flags=1
+text_box 24,118 224x30 "Level 4" font=small align=left lines=1 flags=0
+stroke 24,152 224x20 black width=2 radius=4 corners=15
+fill 28,156 216x12 black
+text_box 24,174 224x30 "19 / 19 hearts" font=small align=left lines=1 flags=0
+bitmap 264,78 192x192 192x192 format=1 mode=0 color=black rotation=0
+bitmap 24,206 192x192 192x192 format=1 mode=0 color=black rotation=0
+text_box 232,267 224x40 "Agnite" font=body align=left lines=1 flags=1
+text_box 232,306 224x30 "Level 10" font=small align=left lines=1 flags=0
+stroke 232,340 224x20 black width=2 radius=4 corners=15
+fill 236,344 196x12 black
+text_box 232,362 224x30 "30 / 33 hearts" font=small align=left lines=1 flags=0
+fill 24,398 432x2 black
+text_box 24,404 432x170 "A wild Tumbleworm looks up." font=small align=left lines=12 flags=0
+stroke 24,580 210x62 black width=2 radius=10 corners=15
+text_box 32,579 194x40 "Gnaw" font=body align=centre lines=1 flags=0
+text_box 27,614 204x25 "Normal 40" font=small align=centre lines=1 flags=0
+stroke 246,580 210x62 black width=2 radius=10 corners=15
+text_box 254,579 194x40 "Fume" font=body align=centre lines=1 flags=0
+text_box 249,614 204x25 "might up" font=small align=centre lines=1 flags=0
+stroke 24,650 210x62 black width=2 radius=10 corners=15
+text_box 32,649 194x40 "Fire Claw" font=body align=centre lines=1 flags=0
+text_box 27,684 204x25 "Fire 60, strong" font=small align=centre lines=1 flags=0
+stroke 246,650 210x62 black width=2 radius=10 corners=15
+text_box 254,649 194x40 "Fire Ball" font=body align=centre lines=1 flags=0
+text_box 249,684 204x25 "Fire 45, strong" font=small align=centre lines=1 flags=0
+fill_round 24,722 99x68 black radius=12 corners=15
+text_box 34,730 79x52 "Page" font=body align=centre lines=2 flags=2
+stroke 135,722 99x68 black width=2 radius=12 corners=15
+text_box 145,730 79x52 "Bag" font=body align=centre lines=2 flags=0
+stroke 246,722 99x68 black width=2 radius=12 corners=15
+text_box 256,730 79x52 "Team" font=body align=centre lines=2 flags=0
+stroke 357,722 99x68 black width=2 radius=12 corners=15
+text_box 367,730 79x52 "Run" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "LEAVE?" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "Stay" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "Leave" font=body align=centre lines=2 flags=0
+text_box 24,88 432x618 "The battle ends and nothing is won." font=body align=centre lines=12 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "LEAVE?" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "Stay" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "Leave" font=body align=centre lines=2 flags=0
+text_box 24,88 432x618 "The battle ends and nothing is won." font=body align=centre lines=12 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "LEAVE?" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "Stay" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "Leave" font=body align=centre lines=2 flags=0
+text_box 24,88 432x618 "The battle ends and nothing is won." font=body align=centre lines=12 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 325,12 131x48 "In your guide" font=small align=right lines=1 flags=0
+text_box 64,8 253x58 "Dogear Meadow" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,79 224x40 "Tumbleworm" font=body align=left lines=1 flags=1
+text_box 24,118 224x30 "Level 4" font=small align=left lines=1 flags=0
+stroke 24,152 224x20 black width=2 radius=4 corners=15
+fill 28,156 216x12 black
+text_box 24,174 224x30 "19 / 19 hearts" font=small align=left lines=1 flags=0
+bitmap 264,78 192x192 192x192 format=1 mode=0 color=black rotation=0
+bitmap 24,206 192x192 192x192 format=1 mode=0 color=black rotation=0
+text_box 232,267 224x40 "Agnite" font=body align=left lines=1 flags=1
+text_box 232,306 224x30 "Level 10" font=small align=left lines=1 flags=0
+stroke 232,340 224x20 black width=2 radius=4 corners=15
+fill 236,344 196x12 black
+text_box 232,362 224x30 "30 / 33 hearts" font=small align=left lines=1 flags=0
+fill 24,398 432x2 black
+text_box 24,404 432x170 "A wild Tumbleworm looks up." font=small align=left lines=12 flags=0
+stroke 24,580 210x62 black width=2 radius=10 corners=15
+text_box 32,579 194x40 "Gnaw" font=body align=centre lines=1 flags=0
+text_box 27,614 204x25 "Normal 40" font=small align=centre lines=1 flags=0
+stroke 246,580 210x62 black width=2 radius=10 corners=15
+text_box 254,579 194x40 "Fume" font=body align=centre lines=1 flags=0
+text_box 249,614 204x25 "might up" font=small align=centre lines=1 flags=0
+stroke 24,650 210x62 black width=2 radius=10 corners=15
+text_box 32,649 194x40 "Fire Claw" font=body align=centre lines=1 flags=0
+text_box 27,684 204x25 "Fire 60, strong" font=small align=centre lines=1 flags=0
+stroke 246,650 210x62 black width=2 radius=10 corners=15
+text_box 254,649 194x40 "Fire Ball" font=body align=centre lines=1 flags=0
+text_box 249,684 204x25 "Fire 45, strong" font=small align=centre lines=1 flags=0
+fill_round 24,722 99x68 black radius=12 corners=15
+text_box 34,730 79x52 "Page" font=body align=centre lines=2 flags=2
+stroke 135,722 99x68 black width=2 radius=12 corners=15
+text_box 145,730 79x52 "Bag" font=body align=centre lines=2 flags=0
+stroke 246,722 99x68 black width=2 radius=12 corners=15
+text_box 256,730 79x52 "Team" font=body align=centre lines=2 flags=0
+stroke 357,722 99x68 black width=2 radius=12 corners=15
+text_box 367,730 79x52 "Run" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 325,12 131x48 "In your guide" font=small align=right lines=1 flags=0
+text_box 64,8 253x58 "Dogear Meadow" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,79 224x40 "Tumbleworm" font=body align=left lines=1 flags=1
+text_box 24,118 224x30 "Level 4" font=small align=left lines=1 flags=0
+stroke 24,152 224x20 black width=2 radius=4 corners=15
+fill 28,156 113x12 black
+text_box 24,174 224x30 "10 / 19 hearts" font=small align=left lines=1 flags=0
+bitmap 264,78 192x192 192x192 format=1 mode=0 color=black rotation=0
+bitmap 24,206 192x192 192x192 format=1 mode=0 color=black rotation=0
+text_box 232,267 224x40 "Agnite" font=body align=left lines=1 flags=1
+text_box 232,306 224x30 "Level 10" font=small align=left lines=1 flags=0
+stroke 232,340 224x20 black width=2 radius=4 corners=15
+fill 236,344 183x12 black
+text_box 232,362 224x30 "28 / 33 hearts" font=small align=left lines=1 flags=0
+fill 24,398 432x2 black
+text_box 24,404 432x170 "Agnite uses Gnaw.\nThe wild Tumbleworm uses Strike." font=small align=left lines=12 flags=0
+stroke 24,580 210x62 black width=2 radius=10 corners=15
+text_box 32,579 194x40 "Gnaw" font=body align=centre lines=1 flags=0
+text_box 27,614 204x25 "Normal 40" font=small align=centre lines=1 flags=0
+stroke 246,580 210x62 black width=2 radius=10 corners=15
+text_box 254,579 194x40 "Fume" font=body align=centre lines=1 flags=0
+text_box 249,614 204x25 "might up" font=small align=centre lines=1 flags=0
+stroke 24,650 210x62 black width=2 radius=10 corners=15
+text_box 32,649 194x40 "Fire Claw" font=body align=centre lines=1 flags=0
+text_box 27,684 204x25 "Fire 60, strong" font=small align=centre lines=1 flags=0
+stroke 246,650 210x62 black width=2 radius=10 corners=15
+text_box 254,649 194x40 "Fire Ball" font=body align=centre lines=1 flags=0
+text_box 249,684 204x25 "Fire 45, strong" font=small align=centre lines=1 flags=0
+fill_round 24,722 99x68 black radius=12 corners=15
+text_box 34,730 79x52 "Page" font=body align=centre lines=2 flags=2
+stroke 135,722 99x68 black width=2 radius=12 corners=15
+text_box 145,730 79x52 "Bag" font=body align=centre lines=2 flags=0
+stroke 246,722 99x68 black width=2 radius=12 corners=15
+text_box 256,730 79x52 "Team" font=body align=centre lines=2 flags=0
+stroke 357,722 99x68 black width=2 radius=12 corners=15
+text_box 367,730 79x52 "Run" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "LEAVE?" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "Stay" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "Leave" font=body align=centre lines=2 flags=0
+text_box 24,88 432x618 "The battle ends and nothing is won." font=body align=centre lines=12 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 325,12 131x48 "In your guide" font=small align=right lines=1 flags=0
+text_box 64,8 253x58 "Dogear Meadow" font=body align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,79 224x40 "Tumbleworm" font=body align=left lines=1 flags=1
+text_box 24,118 224x30 "Level 4" font=small align=left lines=1 flags=0
+stroke 24,152 224x20 black width=2 radius=4 corners=15
+fill 28,156 113x12 black
+text_box 24,174 224x30 "10 / 19 hearts" font=small align=left lines=1 flags=0
+bitmap 264,78 192x192 192x192 format=1 mode=0 color=black rotation=0
+bitmap 24,206 192x192 192x192 format=1 mode=0 color=black rotation=0
+text_box 232,267 224x40 "Agnite" font=body align=left lines=1 flags=1
+text_box 232,306 224x30 "Level 10" font=small align=left lines=1 flags=0
+stroke 232,340 224x20 black width=2 radius=4 corners=15
+fill 236,344 183x12 black
+text_box 232,362 224x30 "28 / 33 hearts" font=small align=left lines=1 flags=0
+fill 24,398 432x2 black
+text_box 24,404 432x170 "Agnite uses Gnaw.\nThe wild Tumbleworm uses Strike." font=small align=left lines=12 flags=0
+stroke 24,580 210x62 black width=2 radius=10 corners=15
+text_box 32,579 194x40 "Gnaw" font=body align=centre lines=1 flags=0
+text_box 27,614 204x25 "Normal 40" font=small align=centre lines=1 flags=0
+stroke 246,580 210x62 black width=2 radius=10 corners=15
+text_box 254,579 194x40 "Fume" font=body align=centre lines=1 flags=0
+text_box 249,614 204x25 "might up" font=small align=centre lines=1 flags=0
+stroke 24,650 210x62 black width=2 radius=10 corners=15
+text_box 32,649 194x40 "Fire Claw" font=body align=centre lines=1 flags=0
+text_box 27,684 204x25 "Fire 60, strong" font=small align=centre lines=1 flags=0
+stroke 246,650 210x62 black width=2 radius=10 corners=15
+text_box 254,649 194x40 "Fire Ball" font=body align=centre lines=1 flags=0
+text_box 249,684 204x25 "Fire 45, strong" font=small align=centre lines=1 flags=0
+fill_round 24,722 99x68 black radius=12 corners=15
+text_box 34,730 79x52 "Page" font=body align=centre lines=2 flags=2
+stroke 135,722 99x68 black width=2 radius=12 corners=15
+text_box 145,730 79x52 "Bag" font=body align=centre lines=2 flags=0
+stroke 246,722 99x68 black width=2 radius=12 corners=15
+text_box 256,730 79x52 "Team" font=body align=centre lines=2 flags=0
+stroke 357,722 99x68 black width=2 radius=12 corners=15
+text_box 367,730 79x52 "Run" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh

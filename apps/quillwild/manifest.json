@@ -1,0 +1,10 @@
+{
+  "title": "Quillwild",
+  "description": "Every minute you read is a step across an island of wild creatures. Meet 59 of them, ask them to join you, watch them grow and win over nine wardens.",
+  "id": "io.github.hakarune.crossdeck.quillwild",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["game", "reading"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/quillwild",
+  "deck": {"min_runtime": "1.0"}
+}

@@ -1,0 +1,60 @@
+# number | name | type | second type | heart might guard spirit speed | ease of catching (0-255) | grows into | at level | moves (level:number) | about
+1 | Agnite | Fire | - | 54 54 62 54 51 | 190 | 2 | 24 | 1:1 1:2 4:3 10:4 13:5 22:6 25:7 28:8 31:9 | It is playful, but must be taught early on to keep its fire in check.
+2 | Agnidon | Fire | - | 67 67 77 67 62 | 90 | 3 | 36 | 1:1 1:2 4:3 10:4 13:5 22:6 25:7 28:8 31:9 | It prefers four legs, but can stand on two to open doors, push over trees or hold things.
+3 | Agnigon | Fire | Shadow | 80 80 91 80 74 | 45 | 0 | 0 | 1:1 1:2 4:3 10:4 13:5 22:6 25:7 31:9 37:10 | It is called a 'false dragon', because it appears to be a dragon, but actually evolved from a different line of ancient reptiles.
+4 | Dollfin | Water | - | 70 54 70 54 39 | 190 | 5 | 26 | 1:11 1:12 7:13 13:14 | Each one follows a ship from place to place, exploring the world.
+5 | Bigfin | Water | - | 86 67 86 67 48 | 90 | 0 | 0 | 1:11 1:12 7:13 13:14 16:15 19:16 25:17 31:18 55:19 | A whole ecosystem exists on its back, so it tries not to go underwater.
+6 | Anoleaf | Wood | - | 54 70 54 39 54 | 190 | 7 | 18 | 1:20 1:21 4:22 7:23 13:24 25:25 31:26 40:27 46:28 | It considers the plants growing near it to be its brothers and sisters.
+7 | Gectile | Wood | - | 48 48 58 86 81 | 90 | 8 | 36 | 1:20 1:21 4:22 7:23 13:24 25:25 31:26 40:27 46:28 | It is so quick and light that it can walk on leaves.
+8 | Velocitile | Wood | - | 58 58 69 102 97 | 45 | 0 | 0 | 1:20 1:21 4:22 7:23 13:24 25:25 31:26 40:27 46:28 | It can outrun a bullet, but only when it has warmed up.
+9 | Bamboon | Wood | Heroic | 48 67 67 67 77 | 90 | 0 | 0 | 1:29 1:30 1:31 7:32 22:33 25:34 28:8 31:35 34:36 | It fights with its bamboo staff, which it also uses for balance.
+10 | Eyenemy | Cosmic | - | 54 39 54 70 54 | 190 | 11 | 18 | 1:37 1:38 4:39 7:40 25:41 28:42 31:43 55:19 | It feeds on beautiful views and other spectacular sights.
+11 | Eyesore | Cosmic | - | 67 48 67 86 67 | 90 | 0 | 0 | 1:37 1:38 4:39 7:40 25:41 28:42 31:43 55:19 | It remembers everything it has ever seen, but not the order that it has seen it in.
+12 | Axolightl | Water | - | 47 39 39 70 66 | 190 | 0 | 0 | 1:17 1:44 4:38 7:45 13:46 16:47 19:12 25:48 28:11 | It lights the deep waters with its tail, marking a safe shelter for fish.
+13 | Djinnbo | Fire | Shadow | 48 48 58 86 81 | 120 | 0 | 0 | 1:49 1:4 4:3 16:50 19:51 28:52 31:53 37:54 40:10 | It is mistakenly believed that it is a human who died in a fire. Actually, its relatives did.
+14 | Pigabyte | Metal | Normal | 86 48 86 86 48 | 120 | 0 | 0 | 1:55 1:56 4:57 7:40 13:58 19:59 25:37 28:60 31:61 | Scientists found that the best computers have organic implants.
+15 | Lambert | Wood | - | 39 54 54 54 62 | 190 | 16 | 24 | 1:62 1:63 4:64 7:25 28:65 31:66 34:38 43:67 46:68 | It is placed in its nut by its parent, who then sends it into the world.
+16 | Legko | Wood | - | 67 48 67 86 67 | 90 | 17 | 36 | 1:62 1:63 4:64 7:25 28:65 31:66 34:38 43:67 46:68 | Long thought to be legless, its leaves are actually vestigial limbs.
+17 | Moloch | Wood | Heroic | 91 102 91 58 69 | 45 | 0 | 0 | 1:62 1:63 4:64 7:25 28:65 31:66 34:38 46:68 52:69 | It can stiffen or soften its skin to respond to friends and foes.
+18 | Propellercat | Normal | Sky | 48 86 58 48 81 | 120 | 0 | 0 | 1:70 1:71 4:72 7:73 13:74 16:59 19:75 25:60 28:76 | Is it a new species, or just the pet of an inventor?
+19 | Dune Pincher | Normal | - | 77 48 77 86 58 | 120 | 0 | 0 | 1:12 1:77 4:15 7:64 13:78 16:48 19:38 25:79 40:11 | These hermits will wrap themselves in whatever is closest. In the desert, that is the burial shrouds of long-dead pharaohs.
+20 | Cateye | Cosmic | - | 58 86 48 48 81 | 120 | 0 | 0 | 1:37 1:41 4:80 7:81 13:40 16:82 19:83 28:39 37:84 | They say it blinks once a year, in honor of summer's end.
+21 | Foxfire | Fire | - | 54 70 54 39 54 | 190 | 0 | 0 | 1:4 1:2 4:72 7:85 13:34 16:47 19:51 37:9 40:54 | FOXFIRE cubs are found in fires that burned out overnight. No one knows where they come from.
+22 | Arthrobolt | Lightning | Metal | 58 58 69 102 97 | 45 | 0 | 0 | 1:37 1:86 4:87 7:30 10:88 19:89 25:90 37:91 43:92 | It feels uncomfortable commanding its fellow NUT and BOLT, and usually runs away. But then the NUT and BOLT have no one to instruct them.
+23 | Tux | Frost | Heroic | 48 86 58 48 81 | 120 | 0 | 0 | 1:93 1:14 4:78 7:12 13:16 16:17 19:13 28:94 31:45 | Most comfortable in arctic climes, TUX hunt weaker prey by leaping upon it, and crack open the shells or armor of stronger prey by sliding it along the ice into hard rocks.
+24 | Dandylion | Wood | - | 58 86 48 48 81 | 90 | 0 | 0 | 1:95 7:96 13:97 25:7 28:34 31:8 | It gives birth to one litter in its life. Then it wanders the world trying to find them.
+25 | Hydrone | Metal | Water | 48 48 58 86 81 | 120 | 0 | 0 | 1:74 1:98 4:81 7:88 13:99 16:75 19:66 25:100 31:57 | It utilizes an experimental technology that creates power from water.
+26 | Sludgehog | Earth | Wood | 86 86 86 48 48 | 120 | 0 | 0 | 1:62 1:101 4:7 7:67 13:77 19:27 28:102 37:103 40:28 | It lives in rubbish, and eats it too. Its spikes seem sharp, but it can soften them at will.
+27 | Tumbleworm | Venom | - | 62 39 62 70 47 | 190 | 0 | 0 | 1:73 1:104 4:40 7:105 13:106 25:39 28:65 31:24 | When they have outgrown their honeycomb eggs, they drop to the ground face first.
+28 | Wrougon | Metal | - | 54 54 62 54 51 | 190 | 29 | 32 | 1:107 1:37 4:108 7:109 13:88 16:73 40:110 43:87 46:56 | Each WROUGON is born with a patch of rust larger than the patch of its parents.
+29 | Allagon | Metal | - | 67 67 77 67 62 | 90 | 30 | 54 | 1:107 1:37 4:108 7:109 13:88 16:73 40:110 43:87 46:56 | ALLAGON are drawn to relics made from the metals left behind by their ancestors, and will be violent to retrieve them.
+30 | Ferricran | Metal | - | 80 80 91 80 74 | 45 | 0 | 0 | 1:107 1:37 4:108 7:109 13:88 16:73 40:110 43:87 46:56 | Once, the FERRICRAN were covered all over with adamantine scales, and had wings of mithril.
+31 | Chloragon | Wood | - | 54 54 62 54 51 | 190 | 32 | 32 | 1:111 1:112 4:113 7:114 16:115 31:26 37:34 40:72 61:116 | It hatches when an ancient egg is planted in fertile soil. When the eggs run out, there will be no more CHLORAGON.
+32 | Sapragon | Wood | - | 67 67 77 67 62 | 90 | 33 | 54 | 1:111 1:112 4:113 7:114 16:115 31:26 37:34 40:72 61:116 | In olden times, each element had a mighty dragon - but those creatures have diminished and are rare in these days.
+33 | Dragarbor | Wood | Cosmic | 80 80 91 80 74 | 45 | 0 | 0 | 1:111 1:112 4:113 7:114 16:115 31:26 37:34 40:72 61:116 | When it feels it is coming to the end of its life, it travels to a graveyard where it plants itself. Its tail flower grows forever.
+34 | Tweesher | Frost | - | 39 70 47 39 66 | 190 | 35 | 24 | 1:117 1:93 4:118 7:14 13:119 28:120 31:121 46:79 52:46 | The colder the weather, the harder its beak. At below 0 degrees, it is harder than diamond.
+35 | Heronquak | Frost | Sky | 48 86 58 48 81 | 90 | 36 | 36 | 1:117 1:93 4:118 7:14 13:119 28:120 31:121 46:79 52:46 | The crystal on its chest is mistaken for a diamond by poachers. It melts when it is removed from HERONQUAK's body.
+36 | Eaglace | Frost | Sky | 58 102 69 58 97 | 45 | 0 | 0 | 1:117 1:93 4:118 7:14 28:120 31:121 46:79 52:46 61:122 | When it takes flight, clouds form. When it claps its wings, hail falls.
+37 | Merlicun | Cosmic | Normal | 54 70 54 39 54 | 190 | 38 | 20 | 1:4 1:3 4:88 7:85 13:23 16:6 28:55 31:52 37:123 | Merlicun is a hardy insect that has evolved to be efficient at both attack and defense. They gather in the tree canopies of ancient forests to feed on fruits and leaves.
+38 | Firomenis | Metal | Cosmic | 67 67 77 67 62 | 90 | 0 | 0 | 1:4 1:3 4:88 7:85 13:23 16:6 25:124 28:55 37:123 | These tuxemon are large and tough from the many years spent as a MERLICUN. Their jaws can crush through trees and bones, and their flight is strong enough to carry people.
+39 | Aardorn | Normal | - | 54 70 54 39 54 | 190 | 0 | 0 | 1:1 1:125 7:126 10:22 13:77 16:115 19:21 25:127 28:128 | When born it is placed in an anthill and left to eat its way out.
+40 | Cairfrey | Normal | - | 70 39 70 70 39 | 190 | 41 | 32 | 1:101 1:15 4:127 7:32 13:113 16:88 19:129 25:81 40:106 | A jolly piece of furniture who awoke one morning and decided to explore.
+41 | Possessun | Shadow | - | 86 48 86 86 48 | 90 | 0 | 0 | 1:101 1:15 4:127 7:32 13:113 16:88 19:129 25:81 28:130 | It is a ghost that inhabits a dead CAIRFREY.
+42 | Capiti | Normal | - | 39 54 54 54 62 | 190 | 0 | 0 | 1:131 1:72 4:62 7:65 13:132 16:118 19:133 25:134 31:25 | It looks like a baby, but some specimens have been found that are hundreds of years old.
+43 | Cardiling | Fire | Sky | 39 70 47 39 66 | 190 | 44 | 18 | 1:70 1:123 7:50 10:85 13:3 25:6 28:66 31:135 46:54 | One wouldn't expect it to breathe fire, until it does.
+44 | Cardiwing | Fire | Sky | 48 86 58 48 81 | 90 | 45 | 36 | 1:70 1:123 7:50 10:85 13:3 25:6 28:66 31:135 46:54 | Its song is remarkable, but few dare keep an explosive songbird.
+45 | Cardinale | Fire | Sky | 58 102 69 58 97 | 45 | 0 | 0 | 1:70 1:123 7:50 10:85 13:3 25:6 28:66 31:135 46:54 | It hates all predators with a passion, and makes war with them and their young when it can.
+46 | Chillimp | Frost | Heroic | 62 70 62 39 47 | 190 | 47 | 18 | 1:117 1:131 4:79 7:14 13:46 25:12 28:120 40:45 | It is rumored to live atop snowy mountains, but no clear photo of it has ever been taken.
+47 | Snowrilla | Frost | Heroic | 77 86 77 48 58 | 90 | 0 | 0 | 1:117 1:131 4:79 7:14 13:46 25:12 28:120 40:45 | It delights in playing tag with skiers on desolate slopes.
+48 | Corvix | Sky | - | 48 86 58 48 81 | 90 | 0 | 0 | 1:70 1:93 4:84 7:74 13:34 25:39 28:110 40:136 46:122 | It arms its wings with bone shards from its victims.
+49 | Vamporm | Venom | Shadow | 62 39 62 70 47 | 190 | 50 | 9 | 1:137 1:38 4:15 7:16 10:115 13:11 16:128 19:97 55:10 | It thirsts for blood, but must make do with tree sap.
+50 | Dracune | Venom | Shadow | 86 48 86 86 48 | 90 | 51 | 12 | 1:137 1:38 4:15 7:16 10:115 13:11 16:128 19:97 55:10 | It is immobile during the day, but can wriggle and bite at night.
+51 | Fluttaflap | Sky | Shadow | 91 58 91 102 69 | 45 | 0 | 0 | 1:137 1:38 4:15 7:16 10:115 13:11 16:128 19:97 55:10 | It feeds on impurities, so it returns purified blood to those it sucks on.
+52 | Noctula | Sky | Shadow | 39 70 47 39 66 | 190 | 53 | 18 | 1:44 1:138 4:11 7:16 13:139 25:17 31:79 | It eats fruit and PIPIS eat bugs, so despite living in close proximity they do not compete.
+53 | Noctalo | Sky | Shadow | 48 86 58 48 81 | 90 | 0 | 0 | 1:44 1:138 4:11 7:16 13:139 25:17 31:79 55:10 | It inhabits only places abandoned by humans - castles, graveyards and sewers.
+54 | Nostray | Water | - | 70 54 54 54 47 | 190 | 0 | 0 | 1:137 1:79 4:16 7:11 13:12 25:14 28:140 31:18 40:46 | It can smell anything in the ocean, no matter how far away.
+55 | Selket | Earth | Venom | 62 39 62 70 47 | 190 | 56 | 18 | 1:30 1:141 4:81 7:49 13:139 25:129 28:96 31:142 | Lying in wait beneath the sand, they can feel their prey through the vibrations of their footsteps.
+56 | Selmatek | Earth | Venom | 77 48 77 86 58 | 90 | 0 | 0 | 1:30 1:141 4:81 7:49 13:139 25:129 28:96 31:142 | Kept by the ancient kings of the deserts, SELMATEK served as watchdogs, hunting companions and - now - defenders against grave robbers.
+57 | Spycozeus | Wood | - | 67 86 67 48 67 | 120 | 0 | 0 | 1:69 1:25 4:56 7:87 13:123 16:59 19:65 25:143 28:39 | The whispered communications of the forest are given physical form in SPYCOZEUS, which thinks like the trees.
+58 | Zunna | Normal | - | 86 48 86 86 48 | 120 | 0 | 0 | 1:106 1:11 4:73 7:75 13:144 16:88 19:40 25:57 37:30 | Cheerful ZUNNA sucks up all the food it can find into its stomach.
+59 | Conifrost | Wood | Frost | 86 48 86 86 48 | 120 | 0 | 0 | 1:79 4:24 7:120 13:17 16:26 19:78 28:121 37:46 43:45 | If it sneezes, an avalanche occurs. It has a permanent sniffle.

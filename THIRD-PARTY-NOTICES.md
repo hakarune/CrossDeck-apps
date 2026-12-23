@@ -20,6 +20,9 @@ CrossRetro, which carries work by others. This is the part of it used here.
 - **michi** (Go's playout patterns): Copyright (c) 2014 Petr Baudis, encoded as
   in **ArduGO**, Copyright (c) 2026 Jay Chan. The patterns are from Gelly, Wang,
   Munos and Teytaud (2006).
+- **xteink-pokemon-game**, by Vu Truong, whose battle rules Quillwild's are
+  adapted from (`apps/quillwild/logic.h`): Copyright (c) 2025 Dave Allie,
+  Copyright (c) 2025 CrossPoint Reader organization.
 - **Feather**, some of the Lucide icons below: Copyright (c) 2013-present Cole
   Bemis.
 
@@ -65,6 +68,15 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 - **Noto Sans Symbols 2**, the suits on playing cards: SIL Open Font License
   1.1, `common/cards/OFL.txt`.
 - **Mahjong tile faces**, by FluffyStuff: public domain (CC0).
+
+## Quillwild's creatures
+
+The creatures, moves and pictures in `apps/quillwild/files/pack` are from
+**Tuxemon** (github.com/Tuxemon/Tuxemon), changed for the app by
+`tools/quillwild/make_pack.py`. The text is under the GNU GPL version 3, like
+this repo. The pictures belong to their artists: 57 are under CC BY-SA 4.0,
+Aardorn under CC BY-SA 3.0 and Tux under CC BY 3.0. Each artist is named, with
+a link to the licence, in `apps/quillwild/files/pack/CREDITS.txt`.
 
 ## Bible's verse tables
 

@@ -1,0 +1,145 @@
+# number | name | type | might, spirit or aid | power | hits in 100 | effect | chance in 100
+1 | Gnaw | Normal | might | 40 | 100 | - | 0
+2 | Fume | Normal | aid | 0 | 95 | own-might | 100
+3 | Fire Claw | Fire | might | 60 | 75 | burn | 20
+4 | Fire Ball | Fire | spirit | 45 | 90 | - | 0
+5 | Saber | Metal | might | 75 | 80 | - | 0
+6 | Kindling Flame | Fire | spirit | 75 | 80 | own-might | 30
+7 | Energy Claws | Lightning | might | 75 | 75 | own-speed | 30
+8 | All In | Heroic | might | 95 | 75 | drain | 100
+9 | Supernova | Fire | spirit | 95 | 70 | - | 0
+10 | Shadow Blast | Shadow | spirit | 90 | 85 | drain | 100
+11 | Goad | Normal | might | 60 | 80 | - | 0
+12 | Flood | Water | spirit | 55 | 80 | - | 0
+13 | Grinding | Earth | might | 75 | 75 | - | 0
+14 | Flow | Water | might | 60 | 80 | - | 0
+15 | Refresh | Normal | aid | 0 | 95 | heal | 100
+16 | Font | Water | spirit | 45 | 100 | drain | 100
+17 | Starfall | Cosmic | spirit | 45 | 100 | own-spirit | 30
+18 | Water Blast | Water | spirit | 75 | 100 | - | 0
+19 | Energy Beam | Normal | spirit | 95 | 85 | burn | 40
+20 | Leaf Stab | Wood | spirit | 45 | 90 | burn | 40
+21 | Feint | Normal | might | 40 | 100 | - | 0
+22 | Assault | Normal | might | 60 | 90 | - | 0
+23 | Chameleon | Wood | aid | 0 | 95 | own-guard | 100
+24 | Whirlwind | Sky | spirit | 45 | 100 | - | 0
+25 | Splinter | Wood | might | 45 | 100 | muddle | 20
+26 | Leaf Barrage | Wood | might | 45 | 90 | - | 0
+27 | Needle | Metal | spirit | 80 | 90 | - | 0
+28 | Thorn Burst | Wood | spirit | 95 | 90 | snare | 20
+29 | Stick | Wood | might | 50 | 95 | - | 0
+30 | Clamp On | Normal | aid | 0 | 95 | own-guard | 100
+31 | Staff Smash | Metal | might | 80 | 75 | - | 0
+32 | Mending | Metal | aid | 0 | 95 | heal | 100
+33 | Stabilo | Wood | spirit | 35 | 75 | - | 0
+34 | One-Two | Heroic | might | 65 | 80 | - | 0
+35 | Woodsmash | Heroic | might | 95 | 85 | - | 0
+36 | Give All | Heroic | might | 95 | 100 | - | 0
+37 | Bullet | Metal | spirit | 45 | 100 | - | 0
+38 | Spit Poison | Venom | spirit | 45 | 100 | poison | 20
+39 | Amnesia | Cosmic | might | 75 | 80 | foe-speed | 30
+40 | Sleep Bomb | Cosmic | might | 75 | 75 | sleep | 20
+41 | Eyebite | Shadow | aid | 0 | 95 | foe-speed | 100
+42 | Breath | Cosmic | aid | 0 | 65 | sleep | 100
+43 | Dreamwalk | Cosmic | spirit | 90 | 100 | - | 0
+44 | Midnight Mantle | Shadow | spirit | 45 | 80 | - | 0
+45 | Frostbite | Frost | might | 95 | 75 | poison | 40
+46 | Snowstorm | Frost | might | 95 | 55 | foe-speed | 30
+47 | Torch | Fire | might | 50 | 90 | snare | 20
+48 | Ice Shield | Frost | aid | 0 | 95 | own-guard | 100
+49 | Petrify | Earth | aid | 0 | 80 | snare | 100
+50 | Tinder | Fire | aid | 0 | 95 | burn | 100
+51 | Lava | Fire | spirit | 95 | 80 | burn | 40
+52 | Magma | Fire | spirit | 50 | 80 | - | 0
+53 | Wall Fire | Fire | might | 65 | 75 | own-guard | 30
+54 | Flamethrower | Fire | spirit | 75 | 80 | burn | 40
+55 | Sunburst | Fire | spirit | 40 | 90 | muddle | 20
+56 | Wall of Steel | Metal | might | 45 | 100 | own-guard | 30
+57 | Shrapnel | Metal | spirit | 80 | 55 | - | 0
+58 | Meltdown | Venom | might | 90 | 70 | poison | 20
+59 | Beam | Heroic | spirit | 45 | 100 | muddle | 20
+60 | Bubble Trap | Cosmic | might | 75 | 70 | snare | 20
+61 | Rift Dash | Lightning | might | 40 | 70 | - | 0
+62 | Sting | Venom | might | 45 | 95 | poison | 40
+63 | Blossom | Wood | spirit | 45 | 85 | drain | 100
+64 | Poison Courtship | Venom | aid | 0 | 95 | poison | 100
+65 | Overgrowth | Wood | spirit | 75 | 80 | snare | 20
+66 | Peregrine | Sky | might | 60 | 80 | - | 0
+67 | Thunderball | Earth | might | 75 | 100 | snare | 10
+68 | Shadow Boxing | Heroic | might | 45 | 100 | - | 0
+69 | Invictus | Heroic | might | 45 | 95 | own-might | 30
+70 | Wing Tip | Sky | might | 45 | 100 | - | 0
+71 | Blade | Metal | might | 45 | 100 | - | 0
+72 | Fluff Up | Normal | aid | 0 | 95 | heal | 100
+73 | Strike | Normal | spirit | 45 | 100 | - | 0
+74 | Slice | Metal | might | 45 | 90 | - | 0
+75 | Perfect Cut | Metal | spirit | 55 | 100 | - | 0
+76 | Tip | Metal | might | 75 | 95 | poison | 40
+77 | Sand Spray | Earth | might | 45 | 100 | muddle | 20
+78 | Mobbing | Shadow | might | 60 | 100 | - | 0
+79 | Chill Mist | Frost | spirit | 55 | 80 | - | 0
+80 | Mind Vise | Cosmic | might | 40 | 100 | snare | 20
+81 | Crystal | Cosmic | spirit | 40 | 90 | - | 0
+82 | Ruby | Cosmic | might | 80 | 80 | - | 0
+83 | Acid | Venom | spirit | 50 | 100 | - | 0
+84 | Lineage | Cosmic | might | 55 | 95 | - | 0
+85 | Breathe Fire | Fire | spirit | 75 | 80 | - | 0
+86 | Static Field | Lightning | aid | 0 | 95 | foe-speed | 100
+87 | Shuriken | Metal | spirit | 75 | 80 | own-guard | 30
+88 | Muddle | Cosmic | might | 40 | 100 | - | 0
+89 | Surge | Lightning | spirit | 45 | 100 | - | 0
+90 | Thunderclap | Lightning | spirit | 45 | 95 | foe-speed | 30
+91 | Magnetic Body | Metal | might | 95 | 95 | snare | 20
+92 | Laser Beam | Lightning | spirit | 95 | 90 | muddle | 20
+93 | Peck | Sky | might | 45 | 100 | - | 0
+94 | Tux Attack | Frost | might | 65 | 100 | - | 0
+95 | Pollen Blast | Wood | spirit | 55 | 100 | muddle | 20
+96 | Fester | Venom | might | 75 | 100 | poison | 40
+97 | Sleeping Powder | Cosmic | aid | 0 | 65 | sleep | 100
+98 | Lightning Spheres | Lightning | spirit | 45 | 90 | - | 0
+99 | Radiance | Heroic | spirit | 80 | 95 | - | 0
+100 | Time Crisis | Cosmic | spirit | 80 | 75 | foe-speed | 30
+101 | Pseudopod | Venom | might | 45 | 100 | poison | 40
+102 | Lust | Cosmic | aid | 0 | 80 | muddle | 100
+103 | Stonehenge | Earth | might | 85 | 80 | - | 0
+104 | Web | Venom | might | 45 | 100 | snare | 20
+105 | Platinum | Metal | might | 60 | 70 | own-spirit | 30
+106 | Constrict | Normal | spirit | 45 | 100 | snare | 20
+107 | Tail Lash | Normal | might | 45 | 100 | snare | 20
+108 | Viper | Venom | spirit | 95 | 75 | - | 0
+109 | Insanity | Cosmic | aid | 0 | 95 | own-guard | 100
+110 | Rust Bomb | Metal | spirit | 75 | 60 | poison | 40
+111 | Ram | Normal | might | 55 | 100 | - | 0
+112 | Flower Armor | Wood | aid | 0 | 95 | own-guard | 100
+113 | Greenstone | Earth | might | 80 | 60 | - | 0
+114 | Negation | Normal | aid | 0 | 95 | poison | 100
+115 | Hibernate | Normal | aid | 0 | 95 | heal | 100
+116 | Flower Bloom | Wood | spirit | 95 | 90 | - | 0
+117 | Ice Claw | Frost | might | 45 | 100 | - | 0
+118 | Orbs | Cosmic | spirit | 65 | 95 | - | 0
+119 | Energy Field | Lightning | aid | 0 | 95 | own-speed | 100
+120 | Icicle Spear | Frost | might | 75 | 75 | - | 0
+121 | Biting Winds | Sky | spirit | 45 | 100 | foe-guard | 30
+122 | Tornado | Sky | spirit | 95 | 75 | foe-speed | 30
+123 | Arcane Eye | Cosmic | aid | 0 | 95 | own-guard | 100
+124 | Webs Wind | Sky | spirit | 25 | 90 | foe-speed | 30
+125 | Evasion | Heroic | aid | 0 | 95 | own-spirit | 100
+126 | Lick Lash | Normal | might | 55 | 95 | snare | 20
+127 | Stampede | Normal | might | 45 | 95 | - | 0
+128 | Tonguespear | Normal | might | 80 | 75 | drain | 100
+129 | Quicksand | Earth | might | 75 | 80 | snare | 20
+130 | Muck | Venom | might | 65 | 80 | - | 0
+131 | Punch | Heroic | might | 55 | 90 | - | 0
+132 | Walls | Earth | might | 40 | 100 | own-guard | 30
+133 | Changeling | Cosmic | aid | 0 | 95 | heal | 100
+134 | Phantasmal Force | Shadow | might | 40 | 90 | - | 0
+135 | Ten Thousand Feathers | Sky | spirit | 95 | 85 | own-speed | 30
+136 | One Million Talons | Sky | might | 95 | 95 | snare | 20
+137 | Proboscis | Normal | might | 40 | 100 | drain | 50
+138 | Rot | Venom | aid | 0 | 95 | poison | 100
+139 | Take Cover | Normal | aid | 0 | 95 | own-speed | 100
+140 | Kraken | Water | might | 80 | 80 | - | 0
+141 | Rock | Earth | might | 55 | 100 | - | 0
+142 | Avalanche | Earth | spirit | 75 | 75 | foe-speed | 30
+143 | Terror | Cosmic | aid | 0 | 80 | snare | 100
+144 | Roll | Normal | might | 45 | 90 | own-guard | 30

@@ -3,7 +3,7 @@
 Games and apps for CrossDeck, the e-reader firmware in
 [CrossDeck](https://github.com/hakarune/CrossDeck). Each app is a small C or C++
 program built with the CrossDeck runtime SDK and run in its sandbox on the
-X4 and X4 Pro. The apps are ported from CrossRetro's own apps.
+X4 and X4 Pro. Nearly all are ported from CrossRetro's own apps.
 
 ## Licence
 
@@ -42,6 +42,8 @@ came with them is listed in `THIRD-PARTY-NOTICES.md`.
 - `tools/render_trace.py`: draws a screen of desktop-runner output as a PNG,
   to check a layout by eye (needs Pillow).
 - `tools/sudoku/make_bank.cpp`: makes Sudoku's puzzle bank.
+- `tools/quillwild/make_pack.py`: makes Quillwild's creatures and pictures from
+  a Tuxemon checkout (needs PyYAML and Pillow).
 - `tools/make_dungeons.cpp`: makes Dungeon Grid's levels.
 - `tools/make_catalog.py`: builds release zips in `dist/` and refreshes the
   catalog entries with the real size and SHA-256.
@@ -194,6 +196,9 @@ test and a desktop-runner screen trace. Ported so far:
 - **Pet** (`apps/pet`): an animal that hatches and grows as you read.
 - **Reading Quest** (`apps/readingquest`): a story of twelve books of monsters,
   fought with the minutes you read.
+- **Quillwild** (`apps/quillwild`): cross an island by reading, and collect,
+  raise and battle 59 creatures from the free game Tuxemon. Not from
+  CrossRetro.
 
 ### Which readers
 
