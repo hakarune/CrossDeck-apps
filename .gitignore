@@ -1,6 +1,7 @@
 # Build output
 build/
 dist/
+/docs/packages/
 __pycache__/
 *.pyc
 

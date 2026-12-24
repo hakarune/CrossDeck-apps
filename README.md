@@ -59,6 +59,10 @@ came with them is listed in `THIRD-PARTY-NOTICES.md`.
 - `tools/make_dungeons.cpp`: makes Dungeon Grid's levels.
 - `tools/make_catalog.py`: builds release zips in `dist/` and refreshes the
   catalog entries with the real size and SHA-256.
+- `tools/mirror_packages.py`: run by the Pages workflow; copies every package
+  from its release to the site, where the catalog's `mirror` links point. The
+  store tries them when a release download fails, and a browser emulator needs
+  them.
 - `tests/run_screens.py`: runs every screen trace in the desktop runner, with
   the app's own test card (`screens/card/`), clock (`screens/time.txt`) and
   typed text (`screens/typed.txt`) when it has them.

@@ -20,7 +20,8 @@
       "size": 2553,
       "sha256": "72212520f418c37699f19e8a07a9392f6db92ac3a0445a2f9e0e369f5d39f19a",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/tictactoe-1.0.0/tictactoe.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/tictactoe"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/tictactoe",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/tictactoe-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.nim",
@@ -38,7 +39,8 @@
       "size": 6597,
       "sha256": "45ec91c440525352108069714f69695fc0afed51d3f3f6ba2836b72ce2d4623b",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/nim-1.0.1/nim.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/nim"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/nim",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/nim-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.dotsandboxes",
@@ -56,7 +58,8 @@
       "size": 7536,
       "sha256": "8126a7c0057b8e8e1ed428e5c42aebd907ddcefdb9aeb1955e6ca0d902c96605",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/dotsandboxes-1.0.1/dotsandboxes.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/dotsandboxes"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/dotsandboxes",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/dotsandboxes-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.doublingtiles",
@@ -74,7 +77,8 @@
       "size": 2348,
       "sha256": "89a32a474ab53fa8621945c48d6f8abe20ee0b921bb5b6a000a707e771d91d60",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/doublingtiles-1.0.0/doublingtiles.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/doublingtiles"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/doublingtiles",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/doublingtiles-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.minesweeper",
@@ -91,7 +95,8 @@
       "size": 2561,
       "sha256": "41ef5abda789c64f013dbf5d1616f00424e406f4294278fa6b3c892ec7c564b7",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/minesweeper-1.0.0/minesweeper.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/minesweeper"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/minesweeper",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/minesweeper-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.sudoku",
@@ -109,7 +114,8 @@
       "size": 21936,
       "sha256": "b6bd9923382331473a9eabc01ab4ce78fbaef53bd6777fc36a88913eb0d0a835",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/sudoku-1.0.1/sudoku.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/sudoku"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/sudoku",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/sudoku-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.solitaire",
@@ -127,7 +133,8 @@
       "size": 9929,
       "sha256": "77ff634ebb9cd34dec3897b8be020fd4b06514addfb92eb87b96d092d0776ff1",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/solitaire-1.0.1/solitaire.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/solitaire"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/solitaire",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/solitaire-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.freecell",
@@ -145,7 +152,8 @@
       "size": 9636,
       "sha256": "0c0f1c79baea49ce3556151060ec259204f3b4a4f036c5148096a249d8fddb47",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/freecell-1.0.1/freecell.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/freecell"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/freecell",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/freecell-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.checkers",
@@ -163,7 +171,8 @@
       "size": 7466,
       "sha256": "799ff629118afc4d24cef2b2e8481fba2299c3030366fc49c47d9508f5447a14",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/checkers-1.0.1/checkers.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/checkers"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/checkers",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/checkers-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.matchingpairs",
@@ -181,7 +190,8 @@
       "size": 20671,
       "sha256": "d278d1ce7be770e9ce300ab47424df0f100b53f3409e8fc22a67cdc22230dcc6",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/matchingpairs-1.0.0/matchingpairs.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/matchingpairs"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/matchingpairs",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/matchingpairs-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.mazes",
@@ -199,7 +209,8 @@
       "size": 19997,
       "sha256": "ee9bbfec7b1ef081455fdb17139ff96aea99ece2a338d06e2abe8679ab6fa172",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/mazes-1.0.1/mazes.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mazes"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mazes",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/mazes-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.colouring",
@@ -217,7 +228,8 @@
       "size": 19771,
       "sha256": "7aebbe42b67da5f7f24d65ce51704ad37cd96bb346fef51bfd60dcae0da7a2f7",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/colouring-1.0.1/colouring.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/colouring"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/colouring",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/colouring-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.dottodot",
@@ -235,7 +247,8 @@
       "size": 19247,
       "sha256": "55879a06b06d0a000beef564cded875d967124926952fe17caa1e024b4c97196",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/dottodot-1.0.1/dottodot.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/dottodot"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/dottodot",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/dottodot-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.lights",
@@ -253,7 +266,8 @@
       "size": 6775,
       "sha256": "78cf260cb3aa9431e3f743a43dfaef625f60b504c03bc7b729f895e99ad07a18",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/lights-1.0.1/lights.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/lights"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/lights",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/lights-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.jigsaw",
@@ -271,7 +285,8 @@
       "size": 25240,
       "sha256": "7678a5c794ddbe026a7f844e989cd03ef5355ccf043ff7149df76cdbda8666a6",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/jigsaw-1.0.1/jigsaw.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/jigsaw"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/jigsaw",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/jigsaw-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.gofish",
@@ -289,7 +304,8 @@
       "size": 21721,
       "sha256": "6ea44808187c1af5a4865471c8d64b3a12bc7b573269421596cff0fe350a8e62",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/gofish-1.0.1/gofish.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/gofish"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/gofish",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/gofish-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.oldmaid",
@@ -307,7 +323,8 @@
       "size": 21062,
       "sha256": "9c3c127e65f0e45656ce5cce82d0ea045778bd120a175a0dab64a0738ef79add",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/oldmaid-1.0.1/oldmaid.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/oldmaid"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/oldmaid",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/oldmaid-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.war",
@@ -325,7 +342,8 @@
       "size": 7163,
       "sha256": "18a2dc15d1263ce0a74abb58671e44e2e5f26575b3ffa99f6c3904d9abdea54e",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/war-1.0.1/war.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/war"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/war",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/war-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.snakes",
@@ -343,7 +361,8 @@
       "size": 7140,
       "sha256": "7df2499de8d9dcffbcf48bff75f3e3d1604b3a7b43e5aa8c95add585a8b4b9f5",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/snakes-1.0.1/snakes.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/snakes"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/snakes",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/snakes-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.fourinarow",
@@ -361,7 +380,8 @@
       "size": 6913,
       "sha256": "e64e9a6e746a1b8280e49ccc51da0570e66855f6291913cf7efb1c43304c6f70",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fourinarow-1.0.0/fourinarow.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fourinarow"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fourinarow",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/fourinarow-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.mancala",
@@ -379,7 +399,8 @@
       "size": 8399,
       "sha256": "91afd4bfef2afe6fd4b1c4bc7457e09bdd29edc91ab7f7c65982efcc3dbbe65e",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/mancala-1.0.1/mancala.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mancala"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mancala",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/mancala-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.flipdiscs",
@@ -397,7 +418,8 @@
       "size": 7433,
       "sha256": "abbcec3700fcdde75ec059e6108cb2853789976becb18969837d44cb717f3ecc",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/flipdiscs-1.0.0/flipdiscs.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/flipdiscs"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/flipdiscs",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/flipdiscs-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.knucklebones",
@@ -415,7 +437,8 @@
       "size": 8286,
       "sha256": "9e542b7a3afdb1f20bae18743b559899175c60ccdd01e726d448d8c278cd873a",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/knucklebones-1.0.1/knucklebones.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/knucklebones"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/knucklebones",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/knucklebones-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.hangman",
@@ -433,7 +456,8 @@
       "size": 8239,
       "sha256": "280486e7fafe9860d2cea81a9ee5500f89269d98471008c6fdb4d0f82444ae98",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/hangman-1.0.1/hangman.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hangman"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hangman",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/hangman-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.nonograms",
@@ -451,7 +475,8 @@
       "size": 14533,
       "sha256": "d9ae47e4b964bcca8cc939abffde3f97f4287b99ccd080b9d3f957d2bbcbedaf",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/nonograms-1.0.0/nonograms.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/nonograms"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/nonograms",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/nonograms-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.hex",
@@ -469,7 +494,8 @@
       "size": 20349,
       "sha256": "c55c5d3bcc88252b66bd32933b86f323e0b18d79f2c90c01e901ddfbf86773d1",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/hex-1.0.1/hex.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hex"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hex",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/hex-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.forehead",
@@ -487,7 +513,8 @@
       "size": 26571,
       "sha256": "423c9bcbd83fdebc8886e78b7d07c2d65799d3392c445f743be72311ddb009e5",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/forehead-1.0.1/forehead.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/forehead"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/forehead",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/forehead-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.spectrumguess",
@@ -505,7 +532,8 @@
       "size": 16548,
       "sha256": "b5b839676e076bc7af7a64eeffc31feb23bbdde42207774e307674d9f5e15159",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/spectrumguess-1.0.0/spectrumguess.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/spectrumguess"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/spectrumguess",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/spectrumguess-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.fiveletters",
@@ -523,7 +551,8 @@
       "size": 17456,
       "sha256": "d733b6efc9e3f36b86978fc12a50ae3fbb66c4b9420494edb97f3936deec269d",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fiveletters-1.0.0/fiveletters.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fiveletters"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fiveletters",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/fiveletters-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.fivedice",
@@ -541,7 +570,8 @@
       "size": 12760,
       "sha256": "ba8240ce6786087ff4c3e9ccf6211f01cdf5bc58d38d9d815873ed15a38af71d",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fivedice-1.0.0/fivedice.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fivedice"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fivedice",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/fivedice-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.fleethunt",
@@ -559,7 +589,8 @@
       "size": 11799,
       "sha256": "3673146fc5c38fb4a6194dc47a30fc858acc9e54165399421573fdffdd563a63",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fleethunt-1.0.0/fleethunt.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fleethunt"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fleethunt",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/fleethunt-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.hearts",
@@ -577,7 +608,8 @@
       "size": 16942,
       "sha256": "8b87f68f43e37d03ed106a18ba5c98fe2a252b8116032379bb66cd895df5d072",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/hearts-1.0.1/hearts.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hearts"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hearts",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/hearts-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.camelmarket",
@@ -595,7 +627,8 @@
       "size": 16308,
       "sha256": "2706bd192529002c52416d76cf2538b08cf7ac883dafa3aff7e486e88bd0ee23",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/camelmarket-1.0.0/camelmarket.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/camelmarket"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/camelmarket",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/camelmarket-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.insider",
@@ -613,7 +646,8 @@
       "size": 14856,
       "sha256": "72701a243fd297bfb95aa4befee5474645ddc9a7c4429dc8e2135a222167ce10",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/insider-1.0.1/insider.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/insider"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/insider",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/insider-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.chess",
@@ -631,7 +665,8 @@
       "size": 49871,
       "sha256": "d633254af62af41f54e59dd41f5060714306ff4f52fe29a1e3b891419588cf84",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/chess-1.0.0/chess.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/chess"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/chess",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/chess-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.go",
@@ -649,7 +684,8 @@
       "size": 55375,
       "sha256": "378a528a29904c388b27af948665a5cedf739379567e020b50c5af77ac1b87d4",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/go-1.0.0/go.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/go"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/go",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/go-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.shogi",
@@ -667,7 +703,8 @@
       "size": 48084,
       "sha256": "544a81e86d858c7aea82fcc87fbc01c03636fbfd2504dbc7acf4b778978d8ce7",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/shogi-1.0.0/shogi.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/shogi"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/shogi",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/shogi-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.mahjong",
@@ -685,7 +722,8 @@
       "size": 57694,
       "sha256": "0e8987af203cc129be63140135075cda9e65d98038c195f16ec0231dc8ce7966",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/mahjong-1.0.0/mahjong.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mahjong"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mahjong",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/mahjong-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.mahjongsolitaire",
@@ -703,7 +741,8 @@
       "size": 50236,
       "sha256": "584d898b51cb61bc23916faeeaa2ff89cb74fdfb5e8fd53e65975dd81abd345c",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/mahjongsolitaire-1.0.0/mahjongsolitaire.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mahjongsolitaire"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mahjongsolitaire",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/mahjongsolitaire-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.seashore",
@@ -721,7 +760,8 @@
       "size": 57842,
       "sha256": "aba8de0d39c11ca4fef35b83660187d6c9a147aee2182d1fa13f4bd24b1ab2c8",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/seashore-1.0.0/seashore.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/seashore"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/seashore",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/seashore-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.whodunit",
@@ -739,7 +779,8 @@
       "size": 49523,
       "sha256": "629f6576cbf9744866bbf4422b3fad83e28274f6b163f5a0c6f99d267b89ce65",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/whodunit-1.0.0/whodunit.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/whodunit"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/whodunit",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/whodunit-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.dungeongrid",
@@ -757,7 +798,8 @@
       "size": 37594,
       "sha256": "bf95ee0be370549ea09af256932988876e8a7008449e464a0f5fa98730fe35df",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/dungeongrid-1.0.0/dungeongrid.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/dungeongrid"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/dungeongrid",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/dungeongrid-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.traintracks",
@@ -775,7 +817,8 @@
       "size": 45891,
       "sha256": "3ef443bbcbfe0f89a62aaf74c0cd35a0a8b5a177499c392440e91fdb99b20551",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/traintracks-1.0.0/traintracks.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/traintracks"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/traintracks",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/traintracks-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.theintercept",
@@ -793,7 +836,8 @@
       "size": 36505,
       "sha256": "ecc5855be7d0f87d82bb83fdfc1e4b2e984606a9b75a0ccc99e17302c893de3d",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/theintercept-1.0.0/theintercept.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/theintercept"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/theintercept",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/theintercept-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.artillery",
@@ -810,7 +854,8 @@
       "size": 49453,
       "sha256": "9257d4f59b403cc196567aeb2fb004fb5521ea6750cd5a143588562099213755",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/artillery-1.0.0/artillery.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/artillery"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/artillery",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/artillery-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.ballerburg",
@@ -827,7 +872,8 @@
       "size": 52498,
       "sha256": "55577df1c6b4f105c9d1a6bbd4d2f123760340e03102140692504624f35f6c2c",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/ballerburg-1.0.0/ballerburg.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/ballerburg"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/ballerburg",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/ballerburg-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.fourgroups",
@@ -845,7 +891,8 @@
       "size": 13562,
       "sha256": "8b8bcf2ed5df8cc7eebd240498121deb19e1946caa3b95b4b82ad45f38539533",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fourgroups-1.0.1/fourgroups.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fourgroups"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fourgroups",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/fourgroups-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.trivia",
@@ -864,7 +911,8 @@
       "size": 9253,
       "sha256": "2e05de35010659f999448a2b687a64d8b31827d93c515a3e51cb18a5f300109a",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/trivia-1.0.1/trivia.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/trivia"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/trivia",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/trivia-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.calculator",
@@ -881,7 +929,8 @@
       "size": 7729,
       "sha256": "57fc703d5ead559239b0b2e36bac7f4a0ea491a16de5a0671d76025031d9d373",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/calculator-1.0.1/calculator.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/calculator"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/calculator",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/calculator-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.sign",
@@ -898,7 +947,8 @@
       "size": 6333,
       "sha256": "eeade78bacc810014cf607d31f0137b9473a74bcd87b84591f48c79b4b868473",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/sign-1.0.1/sign.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/sign"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/sign",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/sign-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.notes",
@@ -915,7 +965,8 @@
       "size": 10255,
       "sha256": "044045c282bd42619fc9d2821a91f072423ebc56ac549216b71596f42014486a",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/notes-1.0.0/notes.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/notes"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/notes",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/notes-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.flashcards",
@@ -933,7 +984,8 @@
       "size": 23572,
       "sha256": "1048682b5a7f5ba3a0a3e6f0b6f99689a503295538e20c2a5f671e143d9b43ac",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/flashcards-1.0.0/flashcards.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/flashcards"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/flashcards",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/flashcards-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.bible",
@@ -950,7 +1002,8 @@
       "size": 24558,
       "sha256": "62789e65cc7ed645ad6e39261b4554c02eb016e1b87f89daa5b8b0879c9acd52",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/bible-1.0.0/bible.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/bible"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/bible",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/bible-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.encyclopedia",
@@ -968,7 +1021,8 @@
       "size": 26441,
       "sha256": "81b04396788c36142f87163d4f0e1bcc393298340f0e63f304339f2d8b8da962",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/encyclopedia-1.0.0/encyclopedia.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/encyclopedia"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/encyclopedia",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/encyclopedia-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.timer",
@@ -986,7 +1040,8 @@
       "size": 7140,
       "sha256": "82df414f032ed5d7fe219fbfac2a273690fd5c3834ec794eedf9f97628e5b75f",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/timer-1.0.0/timer.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/timer"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/timer",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/timer-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.weather",
@@ -1004,7 +1059,8 @@
       "size": 13333,
       "sha256": "585116d0eb9b355a62630f57bb11cefc0203fb76a6a0375adb16a25d0d832d84",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/weather-1.0.1/weather.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/weather"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/weather",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/weather-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.rss",
@@ -1022,7 +1078,8 @@
       "size": 18767,
       "sha256": "463ac8efaec2b46535b3332b57fb0cb182947651f01f11babe8074af63a21eb5",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/rss-1.0.0/rss.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/rss"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/rss",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/rss-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.wallfind",
@@ -1040,7 +1097,8 @@
       "size": 9155,
       "sha256": "b7f718446df58a82b1d3d23764c18f84c3010d36f3a9fdaea794345547f915e5",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/wallfind-1.0.0/wallfind.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/wallfind"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/wallfind",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/wallfind-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.readingstats",
@@ -1058,7 +1116,8 @@
       "size": 6867,
       "sha256": "f5fe9d91c566f488967b59c45f0fe1ecc1a35dff6f73edfe8872a19a3da93414",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readingstats-1.0.0/readingstats.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readingstats"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readingstats",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/readingstats-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.bookfinder",
@@ -1076,7 +1135,8 @@
       "size": 17426,
       "sha256": "f64695fac5d97dc23c75112475643fb15ff3ed8ad730c89ae2606a80c495b5e5",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/bookfinder-1.0.0/bookfinder.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/bookfinder"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/bookfinder",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/bookfinder-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.calendar",
@@ -1093,7 +1153,8 @@
       "size": 24494,
       "sha256": "8f394689a8f1d8209d8a93e76cb62d989e0325fcfa1feb1ad75d12f3bd7f78d0",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/calendar-1.0.0/calendar.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/calendar"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/calendar",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/calendar-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.cards",
@@ -1110,7 +1171,8 @@
       "size": 67420,
       "sha256": "e8f2130d827a8b9565633d272170214b56ae467a995a9ab7d6770616ecb518d4",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/cards-1.2.0/cards.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/cards"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/cards",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/cards-1.2.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.study",
@@ -1128,7 +1190,8 @@
       "size": 66643,
       "sha256": "16d9a185527bf21255ea2f83b2997e77d1bf36fa9a324ae22fefdcfb37ac8457",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/study-1.0.0/study.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/study"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/study",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/study-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.drawing",
@@ -1147,7 +1210,8 @@
       "size": 10956,
       "sha256": "26c76b74b136d64b9b315fe035f74fab4c6167e6a74a9d67ba5c851399e91073",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/drawing-1.0.0/drawing.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/drawing"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/drawing",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/drawing-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.pet",
@@ -1165,7 +1229,8 @@
       "size": 2107482,
       "sha256": "3fcedda35228f990f5f88cf02a63fe8c2e255fe51d82ec17f45b097e552ffbf6",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/pet-1.0.0/pet.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/pet"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/pet",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/pet-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.readingquest",
@@ -1183,7 +1248,8 @@
       "size": 6618806,
       "sha256": "cb4ecbbcdd43051179eedea159e24b58abe92eae205e3fdad8203863db1536b6",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readingquest-1.0.0/readingquest.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readingquest"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readingquest",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/readingquest-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.quillwild",
@@ -1201,7 +1267,8 @@
       "size": 170831,
       "sha256": "7bbbcff3126b74e0d4e49cd8c77a0efb5f3b8b1d127b6a0b09784a826071f4ac",
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/quillwild-1.0.0/quillwild.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/quillwild"
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/quillwild",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/quillwild-1.0.0.zip"
     }
   ]
 }

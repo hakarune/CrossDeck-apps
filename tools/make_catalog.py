@@ -9,6 +9,8 @@ import zipfile
 from pathlib import Path
 
 REPO_URL = "https://github.com/hakarune/CrossDeck-apps"
+# Filled by tools/mirror_packages.py when the site is published.
+MIRROR_URL = "https://hakarune.github.io/CrossDeck-apps/packages"
 
 
 def build_entry(app_dir: Path, build: Path, dist: Path):
@@ -90,6 +92,9 @@ def main():
     # Roadmap phase 5 order; any other apps follow alphabetically.
     order = ['tictactoe', 'nim', 'dotsandboxes', 'doublingtiles', 'minesweeper', 'sudoku', 'solitaire', 'freecell', 'checkers', 'matchingpairs', 'mazes', 'colouring', 'dottodot', 'lights', 'jigsaw', 'gofish', 'oldmaid', 'war', 'snakes', 'fourinarow', 'mancala', 'flipdiscs', 'knucklebones', 'hangman', 'nonograms', 'hex', 'forehead', 'spectrumguess', 'fiveletters', 'fivedice', 'fleethunt', 'hearts', 'camelmarket', 'insider', 'chess', 'go', 'shogi', 'mahjong', 'mahjongsolitaire', 'seashore', 'whodunit', 'dungeongrid', 'traintracks', 'theintercept', 'artillery', 'ballerburg', 'fourgroups', 'trivia', 'calculator', 'sign', 'notes', 'flashcards', 'bible', 'encyclopedia', 'timer', 'weather', 'rss', 'wallfind', 'readingstats', 'bookfinder', 'calendar', 'cards', 'study', 'drawing', 'pet', 'readingquest', 'quillwild']
     names = [n for n in order if n in entries] + sorted(n for n in entries if n not in order)
+    for name in names:
+        entry = entries[name]
+        entry["mirror"] = f"{MIRROR_URL}/{name}-{entry['version']}.zip"
     catalog["apps"] = [entries[n] for n in names]
     catalog_path.write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(f"catalog: {len(catalog['apps'])} apps; to release: {' '.join(new) or 'none'}")
