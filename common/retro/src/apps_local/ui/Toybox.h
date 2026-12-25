@@ -59,7 +59,7 @@ inline void blit1bpp(const GfxRenderer& renderer, const uint8_t* bitmap, const i
   fui::GfxRendererTarget(renderer).bitmap(
       fui::makeRect(static_cast<int16_t>(x), static_cast<int16_t>(y), static_cast<int16_t>(size),
                     static_cast<int16_t>(size)),
-      fui::BitmapRef{bitmap, side, side, fui::BitmapFormat::Mask1}, fui::BitmapMode::Contain,
+      fui::BitmapRef{bitmap, side, side, fui::BitmapFormat::BW1}, fui::BitmapMode::Contain,
       fui::Paint::solid(ink ? fui::Color::Black : fui::Color::White),
       turned ? fui::Rotation::R180 : fui::Rotation::None);
 }
