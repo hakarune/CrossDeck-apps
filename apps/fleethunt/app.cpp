@@ -2,6 +2,7 @@
 // CrossRetro's, renamed; this file draws the menus, the placement grid and the
 // firing board, and reads taps and buttons. GPL-3.0-or-later.
 #include "deckpp.h"
+#include "emblem.h"
 #include "logic.h"
 
 namespace bs = bship;
@@ -675,8 +676,7 @@ void drawMenu(App& a) {
   const int gap = 12;
   const int total = rows * rowH + (rows - 1) * gap;
   const int areaTop = top() + smallH + 14;
-  int y = areaTop + (bottom() - areaTop - total) / 2;
-  if (y < areaTop) y = areaTop;
+  int y = emblem_above(areaTop, bottom(), total);
   for (int i = 0; i < rows; ++i) {
     const ui::Rect r{24, y, w - 48, rowH};
     a.menuRows[i] = r;

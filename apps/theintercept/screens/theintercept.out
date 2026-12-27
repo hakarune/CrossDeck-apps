@@ -14,7 +14,8 @@ text_box 28,600 424x62 "START OVER" font=body align=left lines=1 flags=0
 fill 16,666 448x62 white
 stroke 16,666 448x62 black width=1 radius=0 corners=15
 text_box 28,666 424x62 "ABOUT" font=body align=left lines=1 flags=0
-text_box 16,131 448x200 "BLETCHLEY PARK, 1942. A PART IS MISSING FROM THE BOMBE, AND YOU ARE THE ONE THEY ARE WAITING TO QUESTION. AN INTERACTIVE STORY BY INKLE." font=body align=centre lines=6 flags=0
+bitmap 192,127 96x96 96x96 format=1 mode=0 color=black rotation=0
+text_box 16,243 448x200 "BLETCHLEY PARK, 1942. A PART IS MISSING FROM THE BOMBE, AND YOU ARE THE ONE THEY ARE WAITING TO QUESTION. AN INTERACTIVE STORY BY INKLE." font=body align=centre lines=6 flags=0
 stroke 19,537 442x56 white width=2 radius=0 corners=0
 stroke 16,534 448x62 black width=4 radius=0 corners=0
 button_hints "Back\nSelect\nPrev\nNext"
@@ -146,7 +147,8 @@ text_box 28,603 424x62 "START OVER" font=body align=left lines=1 flags=0
 fill 16,669 448x62 white
 stroke 16,669 448x62 black width=1 radius=0 corners=15
 text_box 28,669 424x62 "ABOUT" font=body align=left lines=1 flags=0
-text_box 16,131 448x200 "BLETCHLEY PARK, 1942. A PART IS MISSING FROM THE BOMBE, AND YOU ARE THE ONE THEY ARE WAITING TO QUESTION. AN INTERACTIVE STORY BY INKLE." font=body align=centre lines=6 flags=0
+bitmap 192,127 96x96 96x96 format=1 mode=0 color=black rotation=0
+text_box 16,243 448x200 "BLETCHLEY PARK, 1942. A PART IS MISSING FROM THE BOMBE, AND YOU ARE THE ONE THEY ARE WAITING TO QUESTION. AN INTERACTIVE STORY BY INKLE." font=body align=centre lines=6 flags=0
 stroke 19,672 442x56 white width=2 radius=0 corners=0
 stroke 16,669 448x62 black width=4 radius=0 corners=0
 button_hints "Back\nSelect\nPrev\nNext"

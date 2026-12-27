@@ -2,9 +2,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 363,12 93x48 "MENU" font=small align=centre lines=1 flags=0
 stroke 363,12 93x48 black width=2 radius=8 corners=15
-text_box 64,8 291x58 "Springfield" font=title align=left lines=1 flags=0
+text_box 124,8 231x58 "Springfield" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,78 432x28 "Illinois, United States" font=small align=left lines=1 flags=0
 bitmap 24,120 100x100 88x88 format=1 mode=0 color=black rotation=0
@@ -95,9 +96,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 363,12 93x48 "MENU" font=small align=centre lines=1 flags=0
 stroke 363,12 93x48 black width=2 radius=8 corners=15
-text_box 64,8 291x58 "Springfield" font=title align=left lines=1 flags=0
+text_box 124,8 231x58 "Springfield" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,78 432x28 "Illinois, United States" font=small align=left lines=1 flags=0
 bitmap 24,120 100x100 88x88 format=1 mode=0 color=black rotation=0
@@ -154,9 +156,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 363,12 93x48 "MENU" font=small align=centre lines=1 flags=0
 stroke 363,12 93x48 black width=2 radius=8 corners=15
-text_box 64,8 291x58 "Springfield" font=title align=left lines=1 flags=0
+text_box 124,8 231x58 "Springfield" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,78 432x28 "Illinois, United States" font=small align=left lines=1 flags=0
 bitmap 24,120 100x100 88x88 format=1 mode=0 color=black rotation=0
@@ -213,9 +216,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 363,12 93x48 "MENU" font=small align=centre lines=1 flags=0
 stroke 363,12 93x48 black width=2 radius=8 corners=15
-text_box 64,8 291x58 "Springfield" font=title align=left lines=1 flags=0
+text_box 124,8 231x58 "Springfield" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,78 432x28 "Illinois, United States" font=small align=left lines=1 flags=0
 bitmap 24,120 100x100 88x88 format=1 mode=0 color=black rotation=0
@@ -288,9 +292,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 363,12 93x48 "MENU" font=small align=centre lines=1 flags=0
 stroke 363,12 93x48 black width=2 radius=8 corners=15
-text_box 64,8 291x58 "Springfield" font=title align=left lines=1 flags=0
+text_box 124,8 231x58 "Springfield" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,78 432x28 "Illinois, United States" font=small align=left lines=1 flags=0
 bitmap 24,120 100x100 88x88 format=1 mode=0 color=black rotation=0

@@ -48,8 +48,8 @@ SOFTWARE.
 ## ISC licence
 
 **Lucide** icons (`common/retro/src/apps_local/ui/ToyboxIcons.h`,
-`apps/weather/icons.h`, `apps/study/ui/StudyIcons.h`, and some in Pet and
-Reading Quest): Copyright (c)
+`apps/weather/icons.h`, `apps/study/ui/StudyIcons.h`, some of the app icons in
+`art/icons`, and some in Pet and Reading Quest): Copyright (c)
 2026 Lucide Icons and Contributors.
 
 Permission to use, copy, modify, and/or distribute this software for any

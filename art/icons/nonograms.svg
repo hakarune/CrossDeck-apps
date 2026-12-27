@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="64" height="64" fill="currentColor">
+  
+  <path fill-rule="evenodd" d="M4 3a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1H4zm1 2h14v14H5V5z" />
+  
+  <rect x="11" y="7" width="2" height="2" rx="0.5" />
+  <rect x="15" y="7" width="2" height="2" rx="0.5" />
+  <rect x="7" y="11" width="2" height="2" rx="0.5" />
+  <rect x="7" y="15" width="2" height="2" rx="0.5" />
+  
+  <rect x="11" y="11" width="2.5" height="2.5" rx="0.5" />
+  <rect x="14.5" y="11" width="2.5" height="2.5" rx="0.5" />
+  <rect x="11" y="14.5" width="2.5" height="2.5" rx="0.5" />
+  <rect x="14.5" y="14.5" width="2.5" height="2.5" rx="0.5" />
+</svg>

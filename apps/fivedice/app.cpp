@@ -2,6 +2,7 @@
 // opponent are CrossRetro's, renamed; this file draws the cards and dice and
 // reads taps and buttons. GPL-3.0-or-later.
 #include "deckpp.h"
+#include "emblem.h"
 #include "logic.h"
 
 namespace yz = fivedice;
@@ -406,13 +407,15 @@ void drawMenu(App& a) {
     drawRowButton(r, i == 0 ? "PLAY" : "HOW TO PLAY", i == a.menuSelected);
   }
 
+  if (a.played == 0) emblem_above(ruleY, listTop, 0);
   if (a.played > 0) {
-    const int areaTop = ruleY + 8;
+    int areaTop = ruleY + 8;
     const int areaBottom = listTop - 8;
     const bool hasHand = a.fiveKinds > 0 && a.fiveKindFace >= 1 && a.fiveKindFace <= yz::kFaces;
     int dieSize = diceSizeFor(w);
     if (dieSize > 44) dieSize = 44;
     const int blockH = lhS + 2 + lhT + (hasHand ? 8 + dieSize + 4 + lhS : 0);
+    areaTop += emblem_row(areaTop, areaBottom - areaTop - blockH);
     int top = areaTop;
     if (areaBottom > areaTop + blockH) top = areaTop + (areaBottom - areaTop - blockH) / 2;
 

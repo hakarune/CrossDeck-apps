@@ -1,39 +1,41 @@
 clear
 text_box 0,12 480x51 "FOREHEAD" font=title align=centre lines=1 flags=0
-fill_round 24,167 432x150 light-grey radius=12 corners=15
-stroke 24,167 432x150 black width=3 radius=12 corners=15
-text_box 38,177 348x55 "ANIMALS" font=title align=left lines=1 flags=1
-text_box 38,236 348x29 "NOISES AND WALKS COUNT" font=small align=left lines=1 flags=0
-text_box 38,278 348x29 "NEW" font=small align=left lines=1 flags=0
-triangle 398,224 398,260 434,242 black
-stroke 24,329 432x120 black width=2 radius=12 corners=15
-text_box 24,329 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
-text_box 24,457 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
-stroke 24,504 432x56 black width=2 radius=12 corners=15
-text_box 24,504 432x56 "CATEGORY: ANIMALS" font=body align=centre lines=1 flags=1
-stroke 24,572 432x56 black width=2 radius=12 corners=15
-text_box 24,572 432x56 "ROUND: 60 SECONDS" font=body align=centre lines=1 flags=1
-stroke 24,640 432x56 black width=2 radius=12 corners=15
-text_box 24,640 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,81 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,251 432x150 light-grey radius=12 corners=15
+stroke 24,251 432x150 black width=3 radius=12 corners=15
+text_box 38,261 348x55 "ANIMALS" font=title align=left lines=1 flags=1
+text_box 38,320 348x29 "NOISES AND WALKS COUNT" font=small align=left lines=1 flags=0
+text_box 38,362 348x29 "NEW" font=small align=left lines=1 flags=0
+triangle 398,308 398,344 434,326 black
+stroke 24,413 432x120 black width=2 radius=12 corners=15
+text_box 24,413 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
+text_box 24,541 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
+stroke 24,588 432x56 black width=2 radius=12 corners=15
+text_box 24,588 432x56 "CATEGORY: ANIMALS" font=body align=centre lines=1 flags=1
+stroke 24,656 432x56 black width=2 radius=12 corners=15
+text_box 24,656 432x56 "ROUND: 60 SECONDS" font=body align=centre lines=1 flags=1
+stroke 24,724 432x56 black width=2 radius=12 corners=15
+text_box 24,724 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "FOREHEAD" font=title align=centre lines=1 flags=0
-stroke 24,167 432x150 black width=2 radius=12 corners=15
-text_box 38,177 348x55 "ANIMALS" font=title align=left lines=1 flags=1
-text_box 38,236 348x29 "NOISES AND WALKS COUNT" font=small align=left lines=1 flags=0
-text_box 38,278 348x29 "NEW" font=small align=left lines=1 flags=0
-triangle 398,224 398,260 434,242 black
-stroke 24,329 432x120 black width=2 radius=12 corners=15
-text_box 24,329 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
-text_box 24,457 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
-fill_round 24,504 432x56 light-grey radius=12 corners=15
-stroke 24,504 432x56 black width=3 radius=12 corners=15
-text_box 24,504 432x56 "CATEGORY: ANIMALS" font=body align=centre lines=1 flags=1
-stroke 24,572 432x56 black width=2 radius=12 corners=15
-text_box 24,572 432x56 "ROUND: 60 SECONDS" font=body align=centre lines=1 flags=1
-stroke 24,640 432x56 black width=2 radius=12 corners=15
-text_box 24,640 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,81 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,251 432x150 black width=2 radius=12 corners=15
+text_box 38,261 348x55 "ANIMALS" font=title align=left lines=1 flags=1
+text_box 38,320 348x29 "NOISES AND WALKS COUNT" font=small align=left lines=1 flags=0
+text_box 38,362 348x29 "NEW" font=small align=left lines=1 flags=0
+triangle 398,308 398,344 434,326 black
+stroke 24,413 432x120 black width=2 radius=12 corners=15
+text_box 24,413 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
+text_box 24,541 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
+fill_round 24,588 432x56 light-grey radius=12 corners=15
+stroke 24,588 432x56 black width=3 radius=12 corners=15
+text_box 24,588 432x56 "CATEGORY: ANIMALS" font=body align=centre lines=1 flags=1
+stroke 24,656 432x56 black width=2 radius=12 corners=15
+text_box 24,656 432x56 "ROUND: 60 SECONDS" font=body align=centre lines=1 flags=1
+stroke 24,724 432x56 black width=2 radius=12 corners=15
+text_box 24,724 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
@@ -106,78 +108,82 @@ button_hints "Menu\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "FOREHEAD" font=title align=centre lines=1 flags=0
-stroke 24,167 432x150 black width=2 radius=12 corners=15
-text_box 38,177 348x55 "ACT IT OUT" font=title align=left lines=1 flags=1
-text_box 38,236 348x29 "NO TALKING. NONE." font=small align=left lines=1 flags=0
-text_box 38,278 348x29 "NEW" font=small align=left lines=1 flags=0
-triangle 398,224 398,260 434,242 black
-stroke 24,329 432x120 black width=2 radius=12 corners=15
-text_box 24,329 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
-text_box 24,457 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
-fill_round 24,504 432x56 light-grey radius=12 corners=15
-stroke 24,504 432x56 black width=3 radius=12 corners=15
-text_box 24,504 432x56 "CATEGORY: ACT IT OUT" font=body align=centre lines=1 flags=1
-stroke 24,572 432x56 black width=2 radius=12 corners=15
-text_box 24,572 432x56 "ROUND: 60 SECONDS" font=body align=centre lines=1 flags=1
-stroke 24,640 432x56 black width=2 radius=12 corners=15
-text_box 24,640 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,81 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,251 432x150 black width=2 radius=12 corners=15
+text_box 38,261 348x55 "ACT IT OUT" font=title align=left lines=1 flags=1
+text_box 38,320 348x29 "NO TALKING. NONE." font=small align=left lines=1 flags=0
+text_box 38,362 348x29 "NEW" font=small align=left lines=1 flags=0
+triangle 398,308 398,344 434,326 black
+stroke 24,413 432x120 black width=2 radius=12 corners=15
+text_box 24,413 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
+text_box 24,541 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
+fill_round 24,588 432x56 light-grey radius=12 corners=15
+stroke 24,588 432x56 black width=3 radius=12 corners=15
+text_box 24,588 432x56 "CATEGORY: ACT IT OUT" font=body align=centre lines=1 flags=1
+stroke 24,656 432x56 black width=2 radius=12 corners=15
+text_box 24,656 432x56 "ROUND: 60 SECONDS" font=body align=centre lines=1 flags=1
+stroke 24,724 432x56 black width=2 radius=12 corners=15
+text_box 24,724 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "FOREHEAD" font=title align=centre lines=1 flags=0
-stroke 24,167 432x150 black width=2 radius=12 corners=15
-text_box 38,177 348x55 "ACT IT OUT" font=title align=left lines=1 flags=1
-text_box 38,236 348x29 "NO TALKING. NONE." font=small align=left lines=1 flags=0
-text_box 38,278 348x29 "NEW" font=small align=left lines=1 flags=0
-triangle 398,224 398,260 434,242 black
-stroke 24,329 432x120 black width=2 radius=12 corners=15
-text_box 24,329 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
-text_box 24,457 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
-stroke 24,504 432x56 black width=2 radius=12 corners=15
-text_box 24,504 432x56 "CATEGORY: ACT IT OUT" font=body align=centre lines=1 flags=1
-fill_round 24,572 432x56 light-grey radius=12 corners=15
-stroke 24,572 432x56 black width=3 radius=12 corners=15
-text_box 24,572 432x56 "ROUND: 60 SECONDS" font=body align=centre lines=1 flags=1
-stroke 24,640 432x56 black width=2 radius=12 corners=15
-text_box 24,640 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,81 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,251 432x150 black width=2 radius=12 corners=15
+text_box 38,261 348x55 "ACT IT OUT" font=title align=left lines=1 flags=1
+text_box 38,320 348x29 "NO TALKING. NONE." font=small align=left lines=1 flags=0
+text_box 38,362 348x29 "NEW" font=small align=left lines=1 flags=0
+triangle 398,308 398,344 434,326 black
+stroke 24,413 432x120 black width=2 radius=12 corners=15
+text_box 24,413 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
+text_box 24,541 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
+stroke 24,588 432x56 black width=2 radius=12 corners=15
+text_box 24,588 432x56 "CATEGORY: ACT IT OUT" font=body align=centre lines=1 flags=1
+fill_round 24,656 432x56 light-grey radius=12 corners=15
+stroke 24,656 432x56 black width=3 radius=12 corners=15
+text_box 24,656 432x56 "ROUND: 60 SECONDS" font=body align=centre lines=1 flags=1
+stroke 24,724 432x56 black width=2 radius=12 corners=15
+text_box 24,724 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "FOREHEAD" font=title align=centre lines=1 flags=0
-stroke 24,167 432x150 black width=2 radius=12 corners=15
-text_box 38,177 348x55 "ACT IT OUT" font=title align=left lines=1 flags=1
-text_box 38,236 348x29 "NO TALKING. NONE." font=small align=left lines=1 flags=0
-text_box 38,278 348x29 "NEW" font=small align=left lines=1 flags=0
-triangle 398,224 398,260 434,242 black
-stroke 24,329 432x120 black width=2 radius=12 corners=15
-text_box 24,329 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
-text_box 24,457 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
-stroke 24,504 432x56 black width=2 radius=12 corners=15
-text_box 24,504 432x56 "CATEGORY: ACT IT OUT" font=body align=centre lines=1 flags=1
-fill_round 24,572 432x56 light-grey radius=12 corners=15
-stroke 24,572 432x56 black width=3 radius=12 corners=15
-text_box 24,572 432x56 "ROUND: 90 SECONDS" font=body align=centre lines=1 flags=1
-stroke 24,640 432x56 black width=2 radius=12 corners=15
-text_box 24,640 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,81 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,251 432x150 black width=2 radius=12 corners=15
+text_box 38,261 348x55 "ACT IT OUT" font=title align=left lines=1 flags=1
+text_box 38,320 348x29 "NO TALKING. NONE." font=small align=left lines=1 flags=0
+text_box 38,362 348x29 "NEW" font=small align=left lines=1 flags=0
+triangle 398,308 398,344 434,326 black
+stroke 24,413 432x120 black width=2 radius=12 corners=15
+text_box 24,413 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
+text_box 24,541 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
+stroke 24,588 432x56 black width=2 radius=12 corners=15
+text_box 24,588 432x56 "CATEGORY: ACT IT OUT" font=body align=centre lines=1 flags=1
+fill_round 24,656 432x56 light-grey radius=12 corners=15
+stroke 24,656 432x56 black width=3 radius=12 corners=15
+text_box 24,656 432x56 "ROUND: 90 SECONDS" font=body align=centre lines=1 flags=1
+stroke 24,724 432x56 black width=2 radius=12 corners=15
+text_box 24,724 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "FOREHEAD" font=title align=centre lines=1 flags=0
-stroke 24,167 432x150 black width=2 radius=12 corners=15
-text_box 38,177 348x55 "ACT IT OUT" font=title align=left lines=1 flags=1
-text_box 38,236 348x29 "NO TALKING. NONE." font=small align=left lines=1 flags=0
-text_box 38,278 348x29 "NEW" font=small align=left lines=1 flags=0
-triangle 398,224 398,260 434,242 black
-stroke 24,329 432x120 black width=2 radius=12 corners=15
-text_box 24,329 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
-text_box 24,457 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
-stroke 24,504 432x56 black width=2 radius=12 corners=15
-text_box 24,504 432x56 "CATEGORY: ACT IT OUT" font=body align=centre lines=1 flags=1
-stroke 24,572 432x56 black width=2 radius=12 corners=15
-text_box 24,572 432x56 "ROUND: 90 SECONDS" font=body align=centre lines=1 flags=1
-fill_round 24,640 432x56 light-grey radius=12 corners=15
-stroke 24,640 432x56 black width=3 radius=12 corners=15
-text_box 24,640 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,81 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,251 432x150 black width=2 radius=12 corners=15
+text_box 38,261 348x55 "ACT IT OUT" font=title align=left lines=1 flags=1
+text_box 38,320 348x29 "NO TALKING. NONE." font=small align=left lines=1 flags=0
+text_box 38,362 348x29 "NEW" font=small align=left lines=1 flags=0
+triangle 398,308 398,344 434,326 black
+stroke 24,413 432x120 black width=2 radius=12 corners=15
+text_box 24,413 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
+text_box 24,541 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
+stroke 24,588 432x56 black width=2 radius=12 corners=15
+text_box 24,588 432x56 "CATEGORY: ACT IT OUT" font=body align=centre lines=1 flags=1
+stroke 24,656 432x56 black width=2 radius=12 corners=15
+text_box 24,656 432x56 "ROUND: 90 SECONDS" font=body align=centre lines=1 flags=1
+fill_round 24,724 432x56 light-grey radius=12 corners=15
+stroke 24,724 432x56 black width=3 radius=12 corners=15
+text_box 24,724 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
@@ -228,40 +234,42 @@ button_hints "Menu\nNext\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "FOREHEAD" font=title align=centre lines=1 flags=0
-stroke 24,167 432x150 black width=2 radius=12 corners=15
-text_box 38,177 348x55 "ACT IT OUT" font=title align=left lines=1 flags=1
-text_box 38,236 348x29 "NO TALKING. NONE." font=small align=left lines=1 flags=0
-text_box 38,278 348x29 "NEW" font=small align=left lines=1 flags=0
-triangle 398,224 398,260 434,242 black
-stroke 24,329 432x120 black width=2 radius=12 corners=15
-text_box 24,329 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
-text_box 24,457 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
-stroke 24,504 432x56 black width=2 radius=12 corners=15
-text_box 24,504 432x56 "CATEGORY: ACT IT OUT" font=body align=centre lines=1 flags=1
-stroke 24,572 432x56 black width=2 radius=12 corners=15
-text_box 24,572 432x56 "ROUND: 90 SECONDS" font=body align=centre lines=1 flags=1
-fill_round 24,640 432x56 light-grey radius=12 corners=15
-stroke 24,640 432x56 black width=3 radius=12 corners=15
-text_box 24,640 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,81 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,251 432x150 black width=2 radius=12 corners=15
+text_box 38,261 348x55 "ACT IT OUT" font=title align=left lines=1 flags=1
+text_box 38,320 348x29 "NO TALKING. NONE." font=small align=left lines=1 flags=0
+text_box 38,362 348x29 "NEW" font=small align=left lines=1 flags=0
+triangle 398,308 398,344 434,326 black
+stroke 24,413 432x120 black width=2 radius=12 corners=15
+text_box 24,413 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
+text_box 24,541 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
+stroke 24,588 432x56 black width=2 radius=12 corners=15
+text_box 24,588 432x56 "CATEGORY: ACT IT OUT" font=body align=centre lines=1 flags=1
+stroke 24,656 432x56 black width=2 radius=12 corners=15
+text_box 24,656 432x56 "ROUND: 90 SECONDS" font=body align=centre lines=1 flags=1
+fill_round 24,724 432x56 light-grey radius=12 corners=15
+stroke 24,724 432x56 black width=3 radius=12 corners=15
+text_box 24,724 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "FOREHEAD" font=title align=centre lines=1 flags=0
-fill_round 24,167 432x150 light-grey radius=12 corners=15
-stroke 24,167 432x150 black width=3 radius=12 corners=15
-text_box 38,177 348x55 "ACT IT OUT" font=title align=left lines=1 flags=1
-text_box 38,236 348x29 "NO TALKING. NONE." font=small align=left lines=1 flags=0
-text_box 38,278 348x29 "NEW" font=small align=left lines=1 flags=0
-triangle 398,224 398,260 434,242 black
-stroke 24,329 432x120 black width=2 radius=12 corners=15
-text_box 24,329 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
-text_box 24,457 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
-stroke 24,504 432x56 black width=2 radius=12 corners=15
-text_box 24,504 432x56 "CATEGORY: ACT IT OUT" font=body align=centre lines=1 flags=1
-stroke 24,572 432x56 black width=2 radius=12 corners=15
-text_box 24,572 432x56 "ROUND: 90 SECONDS" font=body align=centre lines=1 flags=1
-stroke 24,640 432x56 black width=2 radius=12 corners=15
-text_box 24,640 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,81 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,251 432x150 light-grey radius=12 corners=15
+stroke 24,251 432x150 black width=3 radius=12 corners=15
+text_box 38,261 348x55 "ACT IT OUT" font=title align=left lines=1 flags=1
+text_box 38,320 348x29 "NO TALKING. NONE." font=small align=left lines=1 flags=0
+text_box 38,362 348x29 "NEW" font=small align=left lines=1 flags=0
+triangle 398,308 398,344 434,326 black
+stroke 24,413 432x120 black width=2 radius=12 corners=15
+text_box 24,413 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
+text_box 24,541 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
+stroke 24,588 432x56 black width=2 radius=12 corners=15
+text_box 24,588 432x56 "CATEGORY: ACT IT OUT" font=body align=centre lines=1 flags=1
+stroke 24,656 432x56 black width=2 radius=12 corners=15
+text_box 24,656 432x56 "ROUND: 90 SECONDS" font=body align=centre lines=1 flags=1
+stroke 24,724 432x56 black width=2 radius=12 corners=15
+text_box 24,724 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
@@ -386,21 +394,22 @@ button_hints "Menu\nGot it\nPass\nGot it"
 refresh
 clear
 text_box 0,12 480x51 "FOREHEAD" font=title align=centre lines=1 flags=0
-fill_round 24,167 432x150 light-grey radius=12 corners=15
-stroke 24,167 432x150 black width=3 radius=12 corners=15
-text_box 38,177 348x55 "ACT IT OUT" font=title align=left lines=1 flags=1
-text_box 38,236 348x29 "NO TALKING. NONE." font=small align=left lines=1 flags=0
-text_box 38,278 348x29 "NEW" font=small align=left lines=1 flags=0
-triangle 398,224 398,260 434,242 black
-stroke 24,329 432x120 black width=2 radius=12 corners=15
-text_box 24,329 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
-text_box 24,457 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
-stroke 24,504 432x56 black width=2 radius=12 corners=15
-text_box 24,504 432x56 "CATEGORY: ACT IT OUT" font=body align=centre lines=1 flags=1
-stroke 24,572 432x56 black width=2 radius=12 corners=15
-text_box 24,572 432x56 "ROUND: 90 SECONDS" font=body align=centre lines=1 flags=1
-stroke 24,640 432x56 black width=2 radius=12 corners=15
-text_box 24,640 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,81 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,251 432x150 light-grey radius=12 corners=15
+stroke 24,251 432x150 black width=3 radius=12 corners=15
+text_box 38,261 348x55 "ACT IT OUT" font=title align=left lines=1 flags=1
+text_box 38,320 348x29 "NO TALKING. NONE." font=small align=left lines=1 flags=0
+text_box 38,362 348x29 "NEW" font=small align=left lines=1 flags=0
+triangle 398,308 398,344 434,326 black
+stroke 24,413 432x120 black width=2 radius=12 corners=15
+text_box 24,413 432x120 "YOUR SCORES SHOW UP HERE" font=small align=centre lines=1 flags=0
+text_box 24,541 432x29 "NO ROUNDS PLAYED YET" font=small align=left lines=1 flags=0
+stroke 24,588 432x56 black width=2 radius=12 corners=15
+text_box 24,588 432x56 "CATEGORY: ACT IT OUT" font=body align=centre lines=1 flags=1
+stroke 24,656 432x56 black width=2 radius=12 corners=15
+text_box 24,656 432x56 "ROUND: 90 SECONDS" font=body align=centre lines=1 flags=1
+stroke 24,724 432x56 black width=2 radius=12 corners=15
+text_box 24,724 432x56 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 exit 0

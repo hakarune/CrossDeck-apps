@@ -57,8 +57,13 @@ came with them is listed in `THIRD-PARTY-NOTICES.md`.
 - `tools/quillwild/make_pack.py`: makes Quillwild's creatures and pictures from
   a Tuxemon checkout (needs PyYAML and Pillow).
 - `tools/make_dungeons.cpp`: makes Dungeon Grid's levels.
-- `tools/make_catalog.py`: builds release zips in `dist/` and refreshes the
-  catalog entries with the real size and SHA-256.
+- `art/icons/`: every app's icon, as an SVG with the app's folder name.
+- `tools/make_icons.py`: makes each app's `icon.bmp` (for the store and the
+  shelves) and `app_icon.h` (for its own screens, through `common/emblem.h`) from
+  those. Run it after changing one (needs Inkscape and Pillow).
+- `tools/make_catalog.py`: builds release zips in `dist/`, refreshes the
+  catalog entries with the real size and SHA-256, and writes `icons.bin`, the
+  icons of all apps in one file for the store.
 - `tools/mirror_packages.py`: run by the Pages workflow; copies every package
   from its release to the site, where the catalog's `mirror` links point. The
   store tries them when a release download fails, and a browser emulator needs

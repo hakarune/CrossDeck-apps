@@ -6,6 +6,7 @@
 #pragma once
 
 #include "deckpp.h"
+#include "emblem.h"
 
 namespace kit {
 
@@ -53,6 +54,12 @@ inline void begin(const char* title, const char* right = nullptr, const int righ
              DSN_COLOR_BLACK);
     dsn_back_button(0, 0, 64, kBarH);
     x = 64;
+  }
+  // The app's picture goes before the title of its opening screen only.
+  static const char* opening = title;
+  if (title == opening) {
+    emblem_draw(x, (kBarH - 48) / 2 - 1, 48);
+    x += 48 + 12;
   }
   int rightW = 0;
   if (right != nullptr && right[0] != '\0') {

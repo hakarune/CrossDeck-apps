@@ -1,6 +1,8 @@
 // From CrossRetro's InterceptScreens.cpp. GPL-3.0-or-later.
 #include "InterceptScreens.h"
 
+#include "retro_emblem.h"
+
 #include "../ui/ToyboxBackChrome.h"
 
 namespace interceptui {
@@ -65,6 +67,7 @@ void buildMenu(toybox::Screen& screen, const Model& model) {
   lead.font = toybox::kBodyFont;
   lead.align = fui::TextAlign::Center;
   lead.maxLines = 6;
+  emblem::row(screen, screen.contentRect().height - 250);
   const fui::Rect area = screen.body();
   screen.target().text(fui::makeRect(area.x, static_cast<int16_t>(area.y + toybox::kGutter), area.width, 200),
                        "BLETCHLEY PARK, 1942. A PART IS MISSING FROM THE BOMBE, AND YOU ARE THE ONE THEY ARE "

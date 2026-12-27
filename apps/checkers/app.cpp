@@ -2,6 +2,7 @@
 // CrossRetro's CheckersCore, CheckersBrain and CheckersFlow, unchanged; this
 // file draws the board and reads taps and buttons. GPL-3.0-or-later.
 #include "deckpp.h"
+#include "emblem.h"
 #include "logic.h"
 
 namespace ck = checkers;
@@ -214,7 +215,7 @@ void drawMenu() {
   const int w = ui::width();
   const int rowH = ui::lineHeight(DSN_FONT_BODY) + 28;
   const int rows = menuRowCount() + 1;
-  int y = top() + (bottom() - top()) / 2 - (rows * rowH + (rows - 1) * 14) / 2;
+  int y = emblem_above(top(), bottom(), rows * rowH + (rows - 1) * 14);
   for (int i = 0; i < rows; ++i) {
     const ui::Rect r{24, y, w - 48, rowH};
     if (i < 4) menuRows[i] = r;

@@ -7,6 +7,7 @@
 #pragma once
 
 #include "deckpp.h"
+#include "emblem.h"
 #include "kids/KidsCommon.h"
 
 namespace kidsdeck {
@@ -121,7 +122,7 @@ inline void drawMenu(const Game& g) {
   const int rowH = ui::lineHeight(DSN_FONT_BODY) + 28;
   const int gap = 14;
   const int total = x.rowCount * rowH + (x.rowCount - 1) * gap;
-  int y = top() + (bottom() - top() - total) / 2;
+  int y = emblem_above(top(), bottom(), total);
   for (int i = 0; i < x.rowCount; ++i) {
     const ui::Rect r{kMargin, y, w - 2 * kMargin, rowH};
     x.rowRects[i] = r;

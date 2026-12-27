@@ -18,6 +18,7 @@ text_box 145,561 190x40 "OPEN A CASE" font=body align=centre lines=1 flags=2
 text_box 16,119 448x51 "A NEW CASE" font=title align=left lines=1 flags=0
 text_box 16,172 448x25 "3 OF EACH, PLAIN CLUES" font=small align=left lines=1 flags=0
 text_box 16,209 448x25 "NO CASE OPEN." font=small align=left lines=1 flags=0
+bitmap 160,310 160x160 160x160 format=1 mode=0 color=black rotation=0
 stroke 19,685 442x56 white width=2 radius=0 corners=0
 stroke 16,682 448x62 black width=4 radius=0 corners=0
 button_hints "Back\nSelect\nPrev\nNext"
@@ -81,6 +82,7 @@ text_box 145,561 190x40 "OPEN A CASE" font=body align=centre lines=1 flags=2
 text_box 16,119 448x51 "A NEW CASE" font=title align=left lines=1 flags=0
 text_box 16,172 448x25 "3 OF EACH, PLAIN CLUES" font=small align=left lines=1 flags=0
 text_box 16,209 448x25 "NO CASE OPEN." font=small align=left lines=1 flags=0
+bitmap 160,310 160x160 160x160 format=1 mode=0 color=black rotation=0
 stroke 19,553 442x56 white width=2 radius=0 corners=0
 stroke 16,550 448x62 black width=4 radius=0 corners=0
 button_hints "Back\nSelect\nPrev\nNext"

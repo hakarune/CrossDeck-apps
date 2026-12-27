@@ -1,5 +1,6 @@
 clear
 text_box 0,12 480x51 "DOUBLING TILES" font=title align=centre lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 0,69 480x40 "Score 0" font=body align=centre lines=1 flags=0
 stroke 24,131 108x108 dark-grey width=1 radius=0 corners=0
 stroke 132,131 108x108 dark-grey width=1 radius=0 corners=0
@@ -26,6 +27,7 @@ button_hints "Back\nNew\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "DOUBLING TILES" font=title align=centre lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 0,69 480x40 "Score 0" font=body align=centre lines=1 flags=0
 stroke 24,131 108x108 dark-grey width=1 radius=0 corners=0
 fill 135,134 102x102 light-grey
@@ -54,6 +56,7 @@ button_hints "Back\nNew\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "DOUBLING TILES" font=title align=centre lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 0,69 480x40 "Score 4" font=body align=centre lines=1 flags=0
 stroke 24,131 108x108 dark-grey width=1 radius=0 corners=0
 stroke 132,131 108x108 dark-grey width=1 radius=0 corners=0
@@ -82,6 +85,7 @@ button_hints "Back\nNew\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "DOUBLING TILES" font=title align=centre lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 0,69 480x40 "Score 4" font=body align=centre lines=1 flags=0
 stroke 24,131 108x108 dark-grey width=1 radius=0 corners=0
 stroke 132,131 108x108 dark-grey width=1 radius=0 corners=0
@@ -112,6 +116,7 @@ button_hints "Back\nNew\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "DOUBLING TILES" font=title align=centre lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 0,69 480x40 "Score 4" font=body align=centre lines=1 flags=0
 stroke 24,131 108x108 dark-grey width=1 radius=0 corners=0
 stroke 132,131 108x108 dark-grey width=1 radius=0 corners=0
@@ -144,6 +149,7 @@ button_hints "Back\nNew\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "DOUBLING TILES" font=title align=centre lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 0,69 480x40 "Score 0" font=body align=centre lines=1 flags=0
 stroke 24,131 108x108 dark-grey width=1 radius=0 corners=0
 stroke 132,131 108x108 dark-grey width=1 radius=0 corners=0

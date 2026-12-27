@@ -3,11 +3,12 @@ text_box 0,12 480x51 "SPECTRUM GUESS" font=title align=centre lines=1 flags=0
 text_box 24,71 432x29 "NO SESSION RUNNING" font=small align=centre lines=1 flags=0
 text_box 24,102 432x29 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
 fill 24,137 432x2 black
-fill_round 24,395 432x68 light-grey radius=12 corners=15
-stroke 24,395 432x68 black width=3 radius=12 corners=15
-text_box 24,395 432x68 "START" font=body align=centre lines=1 flags=1
-stroke 24,477 432x68 black width=2 radius=12 corners=15
-text_box 24,477 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,253 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,527 432x68 light-grey radius=12 corners=15
+stroke 24,527 432x68 black width=3 radius=12 corners=15
+text_box 24,527 432x68 "START" font=body align=centre lines=1 flags=1
+stroke 24,609 432x68 black width=2 radius=12 corners=15
+text_box 24,609 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
@@ -323,13 +324,14 @@ text_box 0,12 480x51 "SPECTRUM GUESS" font=title align=centre lines=1 flags=0
 text_box 24,71 432x29 "THIS SESSION: 0 PTS IN 0 ROUNDS" font=small align=centre lines=1 flags=0
 text_box 24,102 432x29 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
 fill 24,137 432x2 black
-fill_round 24,354 432x68 light-grey radius=12 corners=15
-stroke 24,354 432x68 black width=3 radius=12 corners=15
-text_box 24,354 432x68 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
-stroke 24,436 432x68 black width=2 radius=12 corners=15
-text_box 24,436 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-stroke 24,518 432x68 black width=2 radius=12 corners=15
-text_box 24,518 432x68 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
+bitmap 160,226 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,473 432x68 light-grey radius=12 corners=15
+stroke 24,473 432x68 black width=3 radius=12 corners=15
+text_box 24,473 432x68 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+stroke 24,555 432x68 black width=2 radius=12 corners=15
+text_box 24,555 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+stroke 24,637 432x68 black width=2 radius=12 corners=15
+text_box 24,637 432x68 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
@@ -337,13 +339,14 @@ text_box 0,12 480x51 "SPECTRUM GUESS" font=title align=centre lines=1 flags=0
 text_box 24,71 432x29 "THIS SESSION: 0 PTS IN 0 ROUNDS" font=small align=centre lines=1 flags=0
 text_box 24,102 432x29 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
 fill 24,137 432x2 black
-stroke 24,354 432x68 black width=2 radius=12 corners=15
-text_box 24,354 432x68 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
-fill_round 24,436 432x68 light-grey radius=12 corners=15
-stroke 24,436 432x68 black width=3 radius=12 corners=15
-text_box 24,436 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-stroke 24,518 432x68 black width=2 radius=12 corners=15
-text_box 24,518 432x68 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
+bitmap 160,226 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,473 432x68 black width=2 radius=12 corners=15
+text_box 24,473 432x68 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+fill_round 24,555 432x68 light-grey radius=12 corners=15
+stroke 24,555 432x68 black width=3 radius=12 corners=15
+text_box 24,555 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+stroke 24,637 432x68 black width=2 radius=12 corners=15
+text_box 24,637 432x68 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
@@ -363,13 +366,14 @@ text_box 0,12 480x51 "SPECTRUM GUESS" font=title align=centre lines=1 flags=0
 text_box 24,71 432x29 "THIS SESSION: 0 PTS IN 0 ROUNDS" font=small align=centre lines=1 flags=0
 text_box 24,102 432x29 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
 fill 24,137 432x2 black
-stroke 24,354 432x68 black width=2 radius=12 corners=15
-text_box 24,354 432x68 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
-fill_round 24,436 432x68 light-grey radius=12 corners=15
-stroke 24,436 432x68 black width=3 radius=12 corners=15
-text_box 24,436 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-stroke 24,518 432x68 black width=2 radius=12 corners=15
-text_box 24,518 432x68 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
+bitmap 160,226 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,473 432x68 black width=2 radius=12 corners=15
+text_box 24,473 432x68 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+fill_round 24,555 432x68 light-grey radius=12 corners=15
+stroke 24,555 432x68 black width=3 radius=12 corners=15
+text_box 24,555 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+stroke 24,637 432x68 black width=2 radius=12 corners=15
+text_box 24,637 432x68 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
@@ -377,13 +381,14 @@ text_box 0,12 480x51 "SPECTRUM GUESS" font=title align=centre lines=1 flags=0
 text_box 24,71 432x29 "THIS SESSION: 0 PTS IN 0 ROUNDS" font=small align=centre lines=1 flags=0
 text_box 24,102 432x29 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
 fill 24,137 432x2 black
-stroke 24,354 432x68 black width=2 radius=12 corners=15
-text_box 24,354 432x68 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
-stroke 24,436 432x68 black width=2 radius=12 corners=15
-text_box 24,436 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,518 432x68 light-grey radius=12 corners=15
-stroke 24,518 432x68 black width=3 radius=12 corners=15
-text_box 24,518 432x68 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
+bitmap 160,226 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,473 432x68 black width=2 radius=12 corners=15
+text_box 24,473 432x68 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+stroke 24,555 432x68 black width=2 radius=12 corners=15
+text_box 24,555 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,637 432x68 light-grey radius=12 corners=15
+stroke 24,637 432x68 black width=3 radius=12 corners=15
+text_box 24,637 432x68 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
@@ -405,13 +410,14 @@ text_box 0,12 480x51 "SPECTRUM GUESS" font=title align=centre lines=1 flags=0
 text_box 24,71 432x29 "THIS SESSION: 0 PTS IN 0 ROUNDS" font=small align=centre lines=1 flags=0
 text_box 24,102 432x29 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
 fill 24,137 432x2 black
-stroke 24,354 432x68 black width=2 radius=12 corners=15
-text_box 24,354 432x68 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
-stroke 24,436 432x68 black width=2 radius=12 corners=15
-text_box 24,436 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,518 432x68 light-grey radius=12 corners=15
-stroke 24,518 432x68 black width=3 radius=12 corners=15
-text_box 24,518 432x68 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
+bitmap 160,226 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,473 432x68 black width=2 radius=12 corners=15
+text_box 24,473 432x68 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+stroke 24,555 432x68 black width=2 radius=12 corners=15
+text_box 24,555 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,637 432x68 light-grey radius=12 corners=15
+stroke 24,637 432x68 black width=3 radius=12 corners=15
+text_box 24,637 432x68 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
@@ -419,13 +425,14 @@ text_box 0,12 480x51 "SPECTRUM GUESS" font=title align=centre lines=1 flags=0
 text_box 24,71 432x29 "THIS SESSION: 0 PTS IN 0 ROUNDS" font=small align=centre lines=1 flags=0
 text_box 24,102 432x29 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
 fill 24,137 432x2 black
-stroke 24,354 432x68 black width=2 radius=12 corners=15
-text_box 24,354 432x68 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
-fill_round 24,436 432x68 light-grey radius=12 corners=15
-stroke 24,436 432x68 black width=3 radius=12 corners=15
-text_box 24,436 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-stroke 24,518 432x68 black width=2 radius=12 corners=15
-text_box 24,518 432x68 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
+bitmap 160,226 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,473 432x68 black width=2 radius=12 corners=15
+text_box 24,473 432x68 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+fill_round 24,555 432x68 light-grey radius=12 corners=15
+stroke 24,555 432x68 black width=3 radius=12 corners=15
+text_box 24,555 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+stroke 24,637 432x68 black width=2 radius=12 corners=15
+text_box 24,637 432x68 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
@@ -433,13 +440,14 @@ text_box 0,12 480x51 "SPECTRUM GUESS" font=title align=centre lines=1 flags=0
 text_box 24,71 432x29 "THIS SESSION: 0 PTS IN 0 ROUNDS" font=small align=centre lines=1 flags=0
 text_box 24,102 432x29 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
 fill 24,137 432x2 black
-fill_round 24,354 432x68 light-grey radius=12 corners=15
-stroke 24,354 432x68 black width=3 radius=12 corners=15
-text_box 24,354 432x68 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
-stroke 24,436 432x68 black width=2 radius=12 corners=15
-text_box 24,436 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-stroke 24,518 432x68 black width=2 radius=12 corners=15
-text_box 24,518 432x68 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
+bitmap 160,226 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,473 432x68 light-grey radius=12 corners=15
+stroke 24,473 432x68 black width=3 radius=12 corners=15
+text_box 24,473 432x68 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+stroke 24,555 432x68 black width=2 radius=12 corners=15
+text_box 24,555 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+stroke 24,637 432x68 black width=2 radius=12 corners=15
+text_box 24,637 432x68 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
@@ -457,13 +465,14 @@ text_box 0,12 480x51 "SPECTRUM GUESS" font=title align=centre lines=1 flags=0
 text_box 24,71 432x29 "THIS SESSION: 0 PTS IN 0 ROUNDS" font=small align=centre lines=1 flags=0
 text_box 24,102 432x29 "ALL TIME: 0 ROUNDS, -- PTS/ROUND" font=small align=centre lines=1 flags=0
 fill 24,137 432x2 black
-fill_round 24,354 432x68 light-grey radius=12 corners=15
-stroke 24,354 432x68 black width=3 radius=12 corners=15
-text_box 24,354 432x68 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
-stroke 24,436 432x68 black width=2 radius=12 corners=15
-text_box 24,436 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-stroke 24,518 432x68 black width=2 radius=12 corners=15
-text_box 24,518 432x68 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
+bitmap 160,226 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,473 432x68 light-grey radius=12 corners=15
+stroke 24,473 432x68 black width=3 radius=12 corners=15
+text_box 24,473 432x68 "PLAY ROUND 2" font=body align=centre lines=1 flags=1
+stroke 24,555 432x68 black width=2 radius=12 corners=15
+text_box 24,555 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+stroke 24,637 432x68 black width=2 radius=12 corners=15
+text_box 24,637 432x68 "SEE THE SCORE SO FAR" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 exit 0

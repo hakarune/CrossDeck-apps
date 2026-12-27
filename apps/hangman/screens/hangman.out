@@ -1,13 +1,14 @@
 clear
 text_box 0,12 480x51 "HANGMAN" font=title align=centre lines=1 flags=0
 text_box 24,67 432x27 "NO WORD LISTS ON THE CARD" font=small align=centre lines=1 flags=0
-fill_round 24,330 432x68 light-grey radius=12 corners=15
-stroke 24,330 432x68 black width=3 radius=12 corners=15
-text_box 24,330 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,412 432x68 black width=2 radius=12 corners=15
-text_box 24,412 432x68 "WORD LIST: EVERYDAY" font=body align=centre lines=1 flags=1
-stroke 24,494 432x68 black width=2 radius=12 corners=15
-text_box 24,494 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,201 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,458 432x68 light-grey radius=12 corners=15
+stroke 24,458 432x68 black width=3 radius=12 corners=15
+text_box 24,458 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,540 432x68 black width=2 radius=12 corners=15
+text_box 24,540 432x68 "WORD LIST: EVERYDAY" font=body align=centre lines=1 flags=1
+stroke 24,622 432x68 black width=2 radius=12 corners=15
+text_box 24,622 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
@@ -377,13 +378,14 @@ refresh
 clear
 text_box 0,12 480x51 "HANGMAN" font=title align=centre lines=1 flags=0
 text_box 24,67 432x27 "NO WORD LISTS ON THE CARD" font=small align=centre lines=1 flags=0
-fill_round 24,330 432x68 light-grey radius=12 corners=15
-stroke 24,330 432x68 black width=3 radius=12 corners=15
-text_box 24,330 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,412 432x68 black width=2 radius=12 corners=15
-text_box 24,412 432x68 "WORD LIST: EVERYDAY" font=body align=centre lines=1 flags=1
-stroke 24,494 432x68 black width=2 radius=12 corners=15
-text_box 24,494 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,201 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,458 432x68 light-grey radius=12 corners=15
+stroke 24,458 432x68 black width=3 radius=12 corners=15
+text_box 24,458 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,540 432x68 black width=2 radius=12 corners=15
+text_box 24,540 432x68 "WORD LIST: EVERYDAY" font=body align=centre lines=1 flags=1
+stroke 24,622 432x68 black width=2 radius=12 corners=15
+text_box 24,622 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 exit 0

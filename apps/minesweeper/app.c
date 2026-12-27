@@ -1,5 +1,6 @@
 /* Minesweeper for CrossDeck. Ported from CrossRetro's minesweeper. GPL-3.0-or-later. */
 #include "deck.h"
+#include "emblem.h"
 #include "logic.h"
 
 #define MARGIN 12
@@ -46,6 +47,7 @@ static void draw(void) {
   static const char playing_msg[] = "Hold Confirm to flag";
   dsn_clear();
   dsn_text_box(0, 12, w, title_h, title, (uint32_t)(sizeof title - 1), DSN_FONT_TITLE, DSN_ALIGN_CENTER, 1, 0);
+  emblem_draw(16, 12 + title_h / 2 - 24, 48);
   for (int r = 0; r < MS_ROWS; ++r) {
     for (int c = 0; c < MS_COLS; ++c) {
       const int i = r * MS_COLS + c;

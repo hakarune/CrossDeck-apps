@@ -2,6 +2,7 @@
 // ForeheadCore and ForeheadWords, unchanged; this file draws the screens and
 // reads taps and buttons. GPL-3.0-or-later.
 #include "deckpp.h"
+#include "emblem.h"
 #include "logic.h"
 
 namespace fh = forehead;
@@ -221,8 +222,7 @@ void drawMenu() {
   const int totalH = lhSmall + 4;
   const int rowsH = 3 * rowH + 2 * rowGap;
   const int blockH = cardH + 12 + chartH + 8 + totalH + 18 + rowsH;
-  int yStart = top() + (bottom() - top() - blockH) / 2;
-  if (yStart < top()) yStart = top();
+  const int yStart = emblem_above(top(), bottom(), blockH);
 
   const fh::CategoryInfo& info = fh::kCategories[category];
   playCard = ui::Rect{m, yStart, w - 2 * m, cardH};

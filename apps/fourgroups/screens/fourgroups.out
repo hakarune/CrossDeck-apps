@@ -2,8 +2,9 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 398,12 58x48 "0 / 40" font=small align=right lines=1 flags=0
-text_box 64,8 326x58 "FOUR GROUPS" font=title align=left lines=1 flags=0
+text_box 124,8 266x58 "FOUR GROUPS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,110 432x200 "Sixteen words hide four groups of four. Find what each four have in common." font=body align=centre lines=5 flags=0
 fill_round 24,350 432x84 black radius=12 corners=15
@@ -394,8 +395,9 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 398,12 58x48 "0 / 40" font=small align=right lines=1 flags=0
-text_box 64,8 326x58 "FOUR GROUPS" font=title align=left lines=1 flags=0
+text_box 124,8 266x58 "FOUR GROUPS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,110 432x200 "Sixteen words hide four groups of four. Find what each four have in common." font=body align=centre lines=5 flags=0
 fill_round 24,350 432x84 black radius=12 corners=15

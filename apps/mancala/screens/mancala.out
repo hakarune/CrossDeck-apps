@@ -1,18 +1,19 @@
 clear
 text_box 0,12 480x51 "MANCALA" font=title align=centre lines=1 flags=0
-fill_round 24,192 432x68 light-grey radius=12 corners=15
-stroke 24,192 432x68 black width=3 radius=12 corners=15
-text_box 24,192 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
-stroke 24,274 432x68 black width=2 radius=12 corners=15
-text_box 24,274 432x68 "NEW GAME" font=body align=centre lines=1 flags=1
-stroke 24,356 432x68 black width=2 radius=12 corners=15
-text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-stroke 24,438 432x68 black width=2 radius=12 corners=15
-text_box 24,438 432x68 "FIRST: YOU" font=body align=centre lines=1 flags=1
-stroke 24,520 432x68 black width=2 radius=12 corners=15
-text_box 24,520 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,602 432x68 black width=2 radius=12 corners=15
-text_box 24,602 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,98 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,285 432x68 light-grey radius=12 corners=15
+stroke 24,285 432x68 black width=3 radius=12 corners=15
+text_box 24,285 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,367 432x68 black width=2 radius=12 corners=15
+text_box 24,367 432x68 "NEW GAME" font=body align=centre lines=1 flags=1
+stroke 24,449 432x68 black width=2 radius=12 corners=15
+text_box 24,449 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,531 432x68 black width=2 radius=12 corners=15
+text_box 24,531 432x68 "FIRST: YOU" font=body align=centre lines=1 flags=1
+stroke 24,613 432x68 black width=2 radius=12 corners=15
+text_box 24,613 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,695 432x68 black width=2 radius=12 corners=15
+text_box 24,695 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
@@ -100,19 +101,20 @@ button_hints "Menu\nSow\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "MANCALA" font=title align=centre lines=1 flags=0
-fill_round 24,192 432x68 light-grey radius=12 corners=15
-stroke 24,192 432x68 black width=3 radius=12 corners=15
-text_box 24,192 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
-stroke 24,274 432x68 black width=2 radius=12 corners=15
-text_box 24,274 432x68 "NEW GAME" font=body align=centre lines=1 flags=1
-stroke 24,356 432x68 black width=2 radius=12 corners=15
-text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-stroke 24,438 432x68 black width=2 radius=12 corners=15
-text_box 24,438 432x68 "FIRST: YOU" font=body align=centre lines=1 flags=1
-stroke 24,520 432x68 black width=2 radius=12 corners=15
-text_box 24,520 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,602 432x68 black width=2 radius=12 corners=15
-text_box 24,602 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,98 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,285 432x68 light-grey radius=12 corners=15
+stroke 24,285 432x68 black width=3 radius=12 corners=15
+text_box 24,285 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,367 432x68 black width=2 radius=12 corners=15
+text_box 24,367 432x68 "NEW GAME" font=body align=centre lines=1 flags=1
+stroke 24,449 432x68 black width=2 radius=12 corners=15
+text_box 24,449 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,531 432x68 black width=2 radius=12 corners=15
+text_box 24,531 432x68 "FIRST: YOU" font=body align=centre lines=1 flags=1
+stroke 24,613 432x68 black width=2 radius=12 corners=15
+text_box 24,613 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,695 432x68 black width=2 radius=12 corners=15
+text_box 24,695 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
@@ -290,53 +292,56 @@ button_hints "Menu\nSow\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "MANCALA" font=title align=centre lines=1 flags=0
-stroke 24,192 432x68 black width=2 radius=12 corners=15
-text_box 24,192 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
-stroke 24,274 432x68 black width=2 radius=12 corners=15
-text_box 24,274 432x68 "NEW GAME" font=body align=centre lines=1 flags=1
-fill_round 24,356 432x68 light-grey radius=12 corners=15
-stroke 24,356 432x68 black width=3 radius=12 corners=15
-text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-stroke 24,438 432x68 black width=2 radius=12 corners=15
-text_box 24,438 432x68 "FIRST: YOU" font=body align=centre lines=1 flags=1
-stroke 24,520 432x68 black width=2 radius=12 corners=15
-text_box 24,520 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,602 432x68 black width=2 radius=12 corners=15
-text_box 24,602 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,98 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,285 432x68 black width=2 radius=12 corners=15
+text_box 24,285 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
+stroke 24,367 432x68 black width=2 radius=12 corners=15
+text_box 24,367 432x68 "NEW GAME" font=body align=centre lines=1 flags=1
+fill_round 24,449 432x68 light-grey radius=12 corners=15
+stroke 24,449 432x68 black width=3 radius=12 corners=15
+text_box 24,449 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,531 432x68 black width=2 radius=12 corners=15
+text_box 24,531 432x68 "FIRST: YOU" font=body align=centre lines=1 flags=1
+stroke 24,613 432x68 black width=2 radius=12 corners=15
+text_box 24,613 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,695 432x68 black width=2 radius=12 corners=15
+text_box 24,695 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "MANCALA" font=title align=centre lines=1 flags=0
-stroke 24,192 432x68 black width=2 radius=12 corners=15
-text_box 24,192 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
-stroke 24,274 432x68 black width=2 radius=12 corners=15
-text_box 24,274 432x68 "NEW GAME" font=body align=centre lines=1 flags=1
-stroke 24,356 432x68 black width=2 radius=12 corners=15
-text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-stroke 24,438 432x68 black width=2 radius=12 corners=15
-text_box 24,438 432x68 "FIRST: YOU" font=body align=centre lines=1 flags=1
-fill_round 24,520 432x68 light-grey radius=12 corners=15
-stroke 24,520 432x68 black width=3 radius=12 corners=15
-text_box 24,520 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
-stroke 24,602 432x68 black width=2 radius=12 corners=15
-text_box 24,602 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,98 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,285 432x68 black width=2 radius=12 corners=15
+text_box 24,285 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
+stroke 24,367 432x68 black width=2 radius=12 corners=15
+text_box 24,367 432x68 "NEW GAME" font=body align=centre lines=1 flags=1
+stroke 24,449 432x68 black width=2 radius=12 corners=15
+text_box 24,449 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,531 432x68 black width=2 radius=12 corners=15
+text_box 24,531 432x68 "FIRST: YOU" font=body align=centre lines=1 flags=1
+fill_round 24,613 432x68 light-grey radius=12 corners=15
+stroke 24,613 432x68 black width=3 radius=12 corners=15
+text_box 24,613 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
+stroke 24,695 432x68 black width=2 radius=12 corners=15
+text_box 24,695 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "MANCALA" font=title align=centre lines=1 flags=0
-stroke 24,192 432x68 black width=2 radius=12 corners=15
-text_box 24,192 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
-stroke 24,274 432x68 black width=2 radius=12 corners=15
-text_box 24,274 432x68 "NEW GAME" font=body align=centre lines=1 flags=1
-stroke 24,356 432x68 black width=2 radius=12 corners=15
-text_box 24,356 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
-stroke 24,438 432x68 black width=2 radius=12 corners=15
-text_box 24,438 432x68 "FIRST: YOU" font=body align=centre lines=1 flags=1
-stroke 24,520 432x68 black width=2 radius=12 corners=15
-text_box 24,520 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
-fill_round 24,602 432x68 light-grey radius=12 corners=15
-stroke 24,602 432x68 black width=3 radius=12 corners=15
-text_box 24,602 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,98 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,285 432x68 black width=2 radius=12 corners=15
+text_box 24,285 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
+stroke 24,367 432x68 black width=2 radius=12 corners=15
+text_box 24,367 432x68 "NEW GAME" font=body align=centre lines=1 flags=1
+stroke 24,449 432x68 black width=2 radius=12 corners=15
+text_box 24,449 432x68 "TWO PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,531 432x68 black width=2 radius=12 corners=15
+text_box 24,531 432x68 "FIRST: YOU" font=body align=centre lines=1 flags=1
+stroke 24,613 432x68 black width=2 radius=12 corners=15
+text_box 24,613 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
+fill_round 24,695 432x68 light-grey radius=12 corners=15
+stroke 24,695 432x68 black width=3 radius=12 corners=15
+text_box 24,695 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 exit 0

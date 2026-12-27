@@ -1,6 +1,8 @@
 // From CrossRetro's MurdleScreens.cpp. GPL-3.0-or-later.
 #include "WhodunitScreens.h"
 
+#include "retro_emblem.h"
+
 #include <Retro.h>
 
 #include <cstdio>
@@ -977,6 +979,8 @@ void buildMenu(toybox::Screen& screen, const MenuModel& model) {
     // rather than drawn as an empty ornament.
     target.text(fui::makeRect(body.x, y, body.width, lh), "NO CASE OPEN.",
                 styled(toybox::kTileFont, fui::TextAlign::Left));
+    y = static_cast<int16_t>(y + lh);
+    emblem::centred(screen, fui::makeRect(body.x, y, body.width, static_cast<int16_t>(body.bottom() - y)));
     return;
   }
 

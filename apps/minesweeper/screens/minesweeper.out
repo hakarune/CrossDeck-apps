@@ -1,5 +1,6 @@
 clear
 text_box 0,12 480x51 "Minesweeper" font=title align=centre lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 fill 14,125 53x53 light-grey
 stroke 12,123 57x57 dark-grey width=1 radius=0 corners=0
 fill 71,125 53x53 light-grey
@@ -166,6 +167,7 @@ button_hints "Back\nDig\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "Minesweeper" font=title align=centre lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 fill 14,125 53x53 light-grey
 stroke 12,123 57x57 dark-grey width=1 radius=0 corners=0
 fill 71,125 53x53 light-grey
@@ -333,6 +335,7 @@ button_hints "Back\nDig\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "Minesweeper" font=title align=centre lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 fill 14,125 53x53 light-grey
 stroke 12,123 57x57 dark-grey width=1 radius=0 corners=0
 fill 71,125 53x53 light-grey
@@ -500,6 +503,7 @@ button_hints "Back\nDig\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "Minesweeper" font=title align=centre lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 fill 14,125 53x53 light-grey
 stroke 12,123 57x57 dark-grey width=1 radius=0 corners=0
 fill 71,125 53x53 light-grey

@@ -3,6 +3,10 @@
 
 #include "GoScreens.h"
 
+// The app is close to its limit of memory: no room for the largest picture.
+#define EMBLEM_LARGEST 96
+#include "retro_emblem.h"
+
 #include <cstdio>
 #include <cstdlib>
 
@@ -343,7 +347,11 @@ void buildMenu(toybox::Screen& screen, const MenuModel& model) {
   toybox::iconAtRowRight(screen, listBand, static_cast<int>(MenuRow::Settings), 0, icon_go_settings_32,
                          selected == static_cast<int>(MenuRow::Settings));
 
-  if (model.boardPoints == nullptr) return;
+  if (model.boardPoints == nullptr) {
+    const auto below = static_cast<int16_t>(line.bottom() + 6 + toybox::kRule);
+    emblem::centred(screen, fui::makeRect(content.x, below, content.width, static_cast<int16_t>(listBand.y - below)));
+    return;
+  }
 
   // The board itself, and it is the GAME IN PROGRESS when there is one. This
   // space held the last finished game only, so a device with a game half played

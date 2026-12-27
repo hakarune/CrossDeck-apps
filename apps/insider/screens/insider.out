@@ -1,46 +1,47 @@
 clear
 text_box 0,12 480x51 "INSIDER" font=title align=centre lines=1 flags=0
-stroke 24,71 64x64 black width=2 radius=12 corners=15
-text_box 24,71 64x64 "-" font=body align=centre lines=1 flags=1
-stroke 392,71 64x64 black width=2 radius=12 corners=15
-text_box 392,71 64x64 "+" font=body align=centre lines=1 flags=1
-text_box 96,71 288x64 "5 PLAYERS" font=title align=centre lines=1 flags=1
-fill 24,147 432x2 black
-text_box 24,159 432x54 "0 ROUNDS, 0 CAUGHT, 0 GOT AWAY, 0 RAN OUT" font=small align=left lines=2 flags=0
-text_box 24,223 432x29 "AT THE TABLE" font=small align=centre lines=1 flags=1
-fill_round 103,258 50x50 white radius=10 corners=15
-stroke 103,258 50x50 black width=2 radius=10 corners=15
-text_box 103,258 50x51 "1" font=title align=centre lines=1 flags=1
-fill_round 159,258 50x50 white radius=10 corners=15
-stroke 159,258 50x50 black width=2 radius=10 corners=15
-text_box 159,258 50x51 "2" font=title align=centre lines=1 flags=1
-fill_round 215,258 50x50 white radius=10 corners=15
-stroke 215,258 50x50 black width=2 radius=10 corners=15
-text_box 215,258 50x51 "3" font=title align=centre lines=1 flags=1
-fill_round 271,258 50x50 white radius=10 corners=15
-stroke 271,258 50x50 black width=2 radius=10 corners=15
-text_box 271,258 50x51 "4" font=title align=centre lines=1 flags=1
-fill_round 327,258 50x50 white radius=10 corners=15
-stroke 327,258 50x50 black width=2 radius=10 corners=15
-text_box 327,258 50x51 "5" font=title align=centre lines=1 flags=1
-text_box 24,326 432x29 "LAST 16 ROUNDS" font=small align=centre lines=1 flags=1
-fill_round 27,361 48x48 light-grey radius=4 corners=15
-fill_round 81,361 48x48 light-grey radius=4 corners=15
-fill_round 135,361 48x48 light-grey radius=4 corners=15
-fill_round 189,361 48x48 light-grey radius=4 corners=15
-fill_round 243,361 48x48 light-grey radius=4 corners=15
-fill_round 297,361 48x48 light-grey radius=4 corners=15
-fill_round 351,361 48x48 light-grey radius=4 corners=15
-fill_round 405,361 48x48 light-grey radius=4 corners=15
-fill_round 27,415 48x48 light-grey radius=4 corners=15
-fill_round 81,415 48x48 light-grey radius=4 corners=15
-fill_round 135,415 48x48 light-grey radius=4 corners=15
-fill_round 189,415 48x48 light-grey radius=4 corners=15
-fill_round 243,415 48x48 light-grey radius=4 corners=15
-fill_round 297,415 48x48 light-grey radius=4 corners=15
-fill_round 351,415 48x48 light-grey radius=4 corners=15
-fill_round 405,415 48x48 light-grey radius=4 corners=15
-text_box 24,481 432x29 "FOUR TO EIGHT PLAYERS, ONE DEVICE." font=small align=centre lines=1 flags=0
+bitmap 192,79 96x96 96x96 format=1 mode=0 color=black rotation=0
+stroke 24,183 64x64 black width=2 radius=12 corners=15
+text_box 24,183 64x64 "-" font=body align=centre lines=1 flags=1
+stroke 392,183 64x64 black width=2 radius=12 corners=15
+text_box 392,183 64x64 "+" font=body align=centre lines=1 flags=1
+text_box 96,183 288x64 "5 PLAYERS" font=title align=centre lines=1 flags=1
+fill 24,259 432x2 black
+text_box 24,271 432x54 "0 ROUNDS, 0 CAUGHT, 0 GOT AWAY, 0 RAN OUT" font=small align=left lines=2 flags=0
+text_box 24,335 432x29 "AT THE TABLE" font=small align=centre lines=1 flags=1
+fill_round 103,370 50x50 white radius=10 corners=15
+stroke 103,370 50x50 black width=2 radius=10 corners=15
+text_box 103,370 50x51 "1" font=title align=centre lines=1 flags=1
+fill_round 159,370 50x50 white radius=10 corners=15
+stroke 159,370 50x50 black width=2 radius=10 corners=15
+text_box 159,370 50x51 "2" font=title align=centre lines=1 flags=1
+fill_round 215,370 50x50 white radius=10 corners=15
+stroke 215,370 50x50 black width=2 radius=10 corners=15
+text_box 215,370 50x51 "3" font=title align=centre lines=1 flags=1
+fill_round 271,370 50x50 white radius=10 corners=15
+stroke 271,370 50x50 black width=2 radius=10 corners=15
+text_box 271,370 50x51 "4" font=title align=centre lines=1 flags=1
+fill_round 327,370 50x50 white radius=10 corners=15
+stroke 327,370 50x50 black width=2 radius=10 corners=15
+text_box 327,370 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 24,438 432x29 "LAST 16 ROUNDS" font=small align=centre lines=1 flags=1
+fill_round 27,473 48x48 light-grey radius=4 corners=15
+fill_round 81,473 48x48 light-grey radius=4 corners=15
+fill_round 135,473 48x48 light-grey radius=4 corners=15
+fill_round 189,473 48x48 light-grey radius=4 corners=15
+fill_round 243,473 48x48 light-grey radius=4 corners=15
+fill_round 297,473 48x48 light-grey radius=4 corners=15
+fill_round 351,473 48x48 light-grey radius=4 corners=15
+fill_round 405,473 48x48 light-grey radius=4 corners=15
+fill_round 27,527 48x48 light-grey radius=4 corners=15
+fill_round 81,527 48x48 light-grey radius=4 corners=15
+fill_round 135,527 48x48 light-grey radius=4 corners=15
+fill_round 189,527 48x48 light-grey radius=4 corners=15
+fill_round 243,527 48x48 light-grey radius=4 corners=15
+fill_round 297,527 48x48 light-grey radius=4 corners=15
+fill_round 351,527 48x48 light-grey radius=4 corners=15
+fill_round 405,527 48x48 light-grey radius=4 corners=15
+text_box 24,593 432x29 "FOUR TO EIGHT PLAYERS, ONE DEVICE." font=small align=centre lines=1 flags=0
 fill_round 24,664 432x64 light-grey radius=12 corners=15
 stroke 24,664 432x64 black width=3 radius=12 corners=15
 text_box 24,664 432x64 "DEAL" font=body align=centre lines=1 flags=1
@@ -50,48 +51,49 @@ button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "INSIDER" font=title align=centre lines=1 flags=0
-stroke 24,71 64x64 black width=2 radius=12 corners=15
-text_box 24,71 64x64 "-" font=body align=centre lines=1 flags=1
-fill_round 392,71 64x64 light-grey radius=12 corners=15
-stroke 392,71 64x64 black width=3 radius=12 corners=15
-text_box 392,71 64x64 "+" font=body align=centre lines=1 flags=1
-text_box 96,71 288x64 "5 PLAYERS" font=title align=centre lines=1 flags=1
-fill 24,147 432x2 black
-text_box 24,159 432x54 "0 ROUNDS, 0 CAUGHT, 0 GOT AWAY, 0 RAN OUT" font=small align=left lines=2 flags=0
-text_box 24,223 432x29 "AT THE TABLE" font=small align=centre lines=1 flags=1
-fill_round 103,258 50x50 white radius=10 corners=15
-stroke 103,258 50x50 black width=2 radius=10 corners=15
-text_box 103,258 50x51 "1" font=title align=centre lines=1 flags=1
-fill_round 159,258 50x50 white radius=10 corners=15
-stroke 159,258 50x50 black width=2 radius=10 corners=15
-text_box 159,258 50x51 "2" font=title align=centre lines=1 flags=1
-fill_round 215,258 50x50 white radius=10 corners=15
-stroke 215,258 50x50 black width=2 radius=10 corners=15
-text_box 215,258 50x51 "3" font=title align=centre lines=1 flags=1
-fill_round 271,258 50x50 white radius=10 corners=15
-stroke 271,258 50x50 black width=2 radius=10 corners=15
-text_box 271,258 50x51 "4" font=title align=centre lines=1 flags=1
-fill_round 327,258 50x50 white radius=10 corners=15
-stroke 327,258 50x50 black width=2 radius=10 corners=15
-text_box 327,258 50x51 "5" font=title align=centre lines=1 flags=1
-text_box 24,326 432x29 "LAST 16 ROUNDS" font=small align=centre lines=1 flags=1
-fill_round 27,361 48x48 light-grey radius=4 corners=15
-fill_round 81,361 48x48 light-grey radius=4 corners=15
-fill_round 135,361 48x48 light-grey radius=4 corners=15
-fill_round 189,361 48x48 light-grey radius=4 corners=15
-fill_round 243,361 48x48 light-grey radius=4 corners=15
-fill_round 297,361 48x48 light-grey radius=4 corners=15
-fill_round 351,361 48x48 light-grey radius=4 corners=15
-fill_round 405,361 48x48 light-grey radius=4 corners=15
-fill_round 27,415 48x48 light-grey radius=4 corners=15
-fill_round 81,415 48x48 light-grey radius=4 corners=15
-fill_round 135,415 48x48 light-grey radius=4 corners=15
-fill_round 189,415 48x48 light-grey radius=4 corners=15
-fill_round 243,415 48x48 light-grey radius=4 corners=15
-fill_round 297,415 48x48 light-grey radius=4 corners=15
-fill_round 351,415 48x48 light-grey radius=4 corners=15
-fill_round 405,415 48x48 light-grey radius=4 corners=15
-text_box 24,481 432x29 "FOUR TO EIGHT PLAYERS, ONE DEVICE." font=small align=centre lines=1 flags=0
+bitmap 192,79 96x96 96x96 format=1 mode=0 color=black rotation=0
+stroke 24,183 64x64 black width=2 radius=12 corners=15
+text_box 24,183 64x64 "-" font=body align=centre lines=1 flags=1
+fill_round 392,183 64x64 light-grey radius=12 corners=15
+stroke 392,183 64x64 black width=3 radius=12 corners=15
+text_box 392,183 64x64 "+" font=body align=centre lines=1 flags=1
+text_box 96,183 288x64 "5 PLAYERS" font=title align=centre lines=1 flags=1
+fill 24,259 432x2 black
+text_box 24,271 432x54 "0 ROUNDS, 0 CAUGHT, 0 GOT AWAY, 0 RAN OUT" font=small align=left lines=2 flags=0
+text_box 24,335 432x29 "AT THE TABLE" font=small align=centre lines=1 flags=1
+fill_round 103,370 50x50 white radius=10 corners=15
+stroke 103,370 50x50 black width=2 radius=10 corners=15
+text_box 103,370 50x51 "1" font=title align=centre lines=1 flags=1
+fill_round 159,370 50x50 white radius=10 corners=15
+stroke 159,370 50x50 black width=2 radius=10 corners=15
+text_box 159,370 50x51 "2" font=title align=centre lines=1 flags=1
+fill_round 215,370 50x50 white radius=10 corners=15
+stroke 215,370 50x50 black width=2 radius=10 corners=15
+text_box 215,370 50x51 "3" font=title align=centre lines=1 flags=1
+fill_round 271,370 50x50 white radius=10 corners=15
+stroke 271,370 50x50 black width=2 radius=10 corners=15
+text_box 271,370 50x51 "4" font=title align=centre lines=1 flags=1
+fill_round 327,370 50x50 white radius=10 corners=15
+stroke 327,370 50x50 black width=2 radius=10 corners=15
+text_box 327,370 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 24,438 432x29 "LAST 16 ROUNDS" font=small align=centre lines=1 flags=1
+fill_round 27,473 48x48 light-grey radius=4 corners=15
+fill_round 81,473 48x48 light-grey radius=4 corners=15
+fill_round 135,473 48x48 light-grey radius=4 corners=15
+fill_round 189,473 48x48 light-grey radius=4 corners=15
+fill_round 243,473 48x48 light-grey radius=4 corners=15
+fill_round 297,473 48x48 light-grey radius=4 corners=15
+fill_round 351,473 48x48 light-grey radius=4 corners=15
+fill_round 405,473 48x48 light-grey radius=4 corners=15
+fill_round 27,527 48x48 light-grey radius=4 corners=15
+fill_round 81,527 48x48 light-grey radius=4 corners=15
+fill_round 135,527 48x48 light-grey radius=4 corners=15
+fill_round 189,527 48x48 light-grey radius=4 corners=15
+fill_round 243,527 48x48 light-grey radius=4 corners=15
+fill_round 297,527 48x48 light-grey radius=4 corners=15
+fill_round 351,527 48x48 light-grey radius=4 corners=15
+fill_round 405,527 48x48 light-grey radius=4 corners=15
+text_box 24,593 432x29 "FOUR TO EIGHT PLAYERS, ONE DEVICE." font=small align=centre lines=1 flags=0
 stroke 24,664 432x64 black width=2 radius=12 corners=15
 text_box 24,664 432x64 "DEAL" font=body align=centre lines=1 flags=1
 stroke 24,740 432x52 black width=2 radius=12 corners=15
@@ -100,51 +102,52 @@ button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "INSIDER" font=title align=centre lines=1 flags=0
-stroke 24,71 64x64 black width=2 radius=12 corners=15
-text_box 24,71 64x64 "-" font=body align=centre lines=1 flags=1
-fill_round 392,71 64x64 light-grey radius=12 corners=15
-stroke 392,71 64x64 black width=3 radius=12 corners=15
-text_box 392,71 64x64 "+" font=body align=centre lines=1 flags=1
-text_box 96,71 288x64 "6 PLAYERS" font=title align=centre lines=1 flags=1
-fill 24,147 432x2 black
-text_box 24,159 432x54 "0 ROUNDS, 0 CAUGHT, 0 GOT AWAY, 0 RAN OUT" font=small align=left lines=2 flags=0
-text_box 24,223 432x29 "AT THE TABLE" font=small align=centre lines=1 flags=1
-fill_round 75,258 50x50 white radius=10 corners=15
-stroke 75,258 50x50 black width=2 radius=10 corners=15
-text_box 75,258 50x51 "1" font=title align=centre lines=1 flags=1
-fill_round 131,258 50x50 white radius=10 corners=15
-stroke 131,258 50x50 black width=2 radius=10 corners=15
-text_box 131,258 50x51 "2" font=title align=centre lines=1 flags=1
-fill_round 187,258 50x50 white radius=10 corners=15
-stroke 187,258 50x50 black width=2 radius=10 corners=15
-text_box 187,258 50x51 "3" font=title align=centre lines=1 flags=1
-fill_round 243,258 50x50 white radius=10 corners=15
-stroke 243,258 50x50 black width=2 radius=10 corners=15
-text_box 243,258 50x51 "4" font=title align=centre lines=1 flags=1
-fill_round 299,258 50x50 white radius=10 corners=15
-stroke 299,258 50x50 black width=2 radius=10 corners=15
-text_box 299,258 50x51 "5" font=title align=centre lines=1 flags=1
-fill_round 355,258 50x50 white radius=10 corners=15
-stroke 355,258 50x50 black width=2 radius=10 corners=15
-text_box 355,258 50x51 "6" font=title align=centre lines=1 flags=1
-text_box 24,326 432x29 "LAST 16 ROUNDS" font=small align=centre lines=1 flags=1
-fill_round 27,361 48x48 light-grey radius=4 corners=15
-fill_round 81,361 48x48 light-grey radius=4 corners=15
-fill_round 135,361 48x48 light-grey radius=4 corners=15
-fill_round 189,361 48x48 light-grey radius=4 corners=15
-fill_round 243,361 48x48 light-grey radius=4 corners=15
-fill_round 297,361 48x48 light-grey radius=4 corners=15
-fill_round 351,361 48x48 light-grey radius=4 corners=15
-fill_round 405,361 48x48 light-grey radius=4 corners=15
-fill_round 27,415 48x48 light-grey radius=4 corners=15
-fill_round 81,415 48x48 light-grey radius=4 corners=15
-fill_round 135,415 48x48 light-grey radius=4 corners=15
-fill_round 189,415 48x48 light-grey radius=4 corners=15
-fill_round 243,415 48x48 light-grey radius=4 corners=15
-fill_round 297,415 48x48 light-grey radius=4 corners=15
-fill_round 351,415 48x48 light-grey radius=4 corners=15
-fill_round 405,415 48x48 light-grey radius=4 corners=15
-text_box 24,481 432x29 "FOUR TO EIGHT PLAYERS, ONE DEVICE." font=small align=centre lines=1 flags=0
+bitmap 192,79 96x96 96x96 format=1 mode=0 color=black rotation=0
+stroke 24,183 64x64 black width=2 radius=12 corners=15
+text_box 24,183 64x64 "-" font=body align=centre lines=1 flags=1
+fill_round 392,183 64x64 light-grey radius=12 corners=15
+stroke 392,183 64x64 black width=3 radius=12 corners=15
+text_box 392,183 64x64 "+" font=body align=centre lines=1 flags=1
+text_box 96,183 288x64 "6 PLAYERS" font=title align=centre lines=1 flags=1
+fill 24,259 432x2 black
+text_box 24,271 432x54 "0 ROUNDS, 0 CAUGHT, 0 GOT AWAY, 0 RAN OUT" font=small align=left lines=2 flags=0
+text_box 24,335 432x29 "AT THE TABLE" font=small align=centre lines=1 flags=1
+fill_round 75,370 50x50 white radius=10 corners=15
+stroke 75,370 50x50 black width=2 radius=10 corners=15
+text_box 75,370 50x51 "1" font=title align=centre lines=1 flags=1
+fill_round 131,370 50x50 white radius=10 corners=15
+stroke 131,370 50x50 black width=2 radius=10 corners=15
+text_box 131,370 50x51 "2" font=title align=centre lines=1 flags=1
+fill_round 187,370 50x50 white radius=10 corners=15
+stroke 187,370 50x50 black width=2 radius=10 corners=15
+text_box 187,370 50x51 "3" font=title align=centre lines=1 flags=1
+fill_round 243,370 50x50 white radius=10 corners=15
+stroke 243,370 50x50 black width=2 radius=10 corners=15
+text_box 243,370 50x51 "4" font=title align=centre lines=1 flags=1
+fill_round 299,370 50x50 white radius=10 corners=15
+stroke 299,370 50x50 black width=2 radius=10 corners=15
+text_box 299,370 50x51 "5" font=title align=centre lines=1 flags=1
+fill_round 355,370 50x50 white radius=10 corners=15
+stroke 355,370 50x50 black width=2 radius=10 corners=15
+text_box 355,370 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 24,438 432x29 "LAST 16 ROUNDS" font=small align=centre lines=1 flags=1
+fill_round 27,473 48x48 light-grey radius=4 corners=15
+fill_round 81,473 48x48 light-grey radius=4 corners=15
+fill_round 135,473 48x48 light-grey radius=4 corners=15
+fill_round 189,473 48x48 light-grey radius=4 corners=15
+fill_round 243,473 48x48 light-grey radius=4 corners=15
+fill_round 297,473 48x48 light-grey radius=4 corners=15
+fill_round 351,473 48x48 light-grey radius=4 corners=15
+fill_round 405,473 48x48 light-grey radius=4 corners=15
+fill_round 27,527 48x48 light-grey radius=4 corners=15
+fill_round 81,527 48x48 light-grey radius=4 corners=15
+fill_round 135,527 48x48 light-grey radius=4 corners=15
+fill_round 189,527 48x48 light-grey radius=4 corners=15
+fill_round 243,527 48x48 light-grey radius=4 corners=15
+fill_round 297,527 48x48 light-grey radius=4 corners=15
+fill_round 351,527 48x48 light-grey radius=4 corners=15
+fill_round 405,527 48x48 light-grey radius=4 corners=15
+text_box 24,593 432x29 "FOUR TO EIGHT PLAYERS, ONE DEVICE." font=small align=centre lines=1 flags=0
 stroke 24,664 432x64 black width=2 radius=12 corners=15
 text_box 24,664 432x64 "DEAL" font=body align=centre lines=1 flags=1
 stroke 24,740 432x52 black width=2 radius=12 corners=15
@@ -153,51 +156,52 @@ button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "INSIDER" font=title align=centre lines=1 flags=0
-fill_round 24,71 64x64 light-grey radius=12 corners=15
-stroke 24,71 64x64 black width=3 radius=12 corners=15
-text_box 24,71 64x64 "-" font=body align=centre lines=1 flags=1
-stroke 392,71 64x64 black width=2 radius=12 corners=15
-text_box 392,71 64x64 "+" font=body align=centre lines=1 flags=1
-text_box 96,71 288x64 "6 PLAYERS" font=title align=centre lines=1 flags=1
-fill 24,147 432x2 black
-text_box 24,159 432x54 "0 ROUNDS, 0 CAUGHT, 0 GOT AWAY, 0 RAN OUT" font=small align=left lines=2 flags=0
-text_box 24,223 432x29 "AT THE TABLE" font=small align=centre lines=1 flags=1
-fill_round 75,258 50x50 white radius=10 corners=15
-stroke 75,258 50x50 black width=2 radius=10 corners=15
-text_box 75,258 50x51 "1" font=title align=centre lines=1 flags=1
-fill_round 131,258 50x50 white radius=10 corners=15
-stroke 131,258 50x50 black width=2 radius=10 corners=15
-text_box 131,258 50x51 "2" font=title align=centre lines=1 flags=1
-fill_round 187,258 50x50 white radius=10 corners=15
-stroke 187,258 50x50 black width=2 radius=10 corners=15
-text_box 187,258 50x51 "3" font=title align=centre lines=1 flags=1
-fill_round 243,258 50x50 white radius=10 corners=15
-stroke 243,258 50x50 black width=2 radius=10 corners=15
-text_box 243,258 50x51 "4" font=title align=centre lines=1 flags=1
-fill_round 299,258 50x50 white radius=10 corners=15
-stroke 299,258 50x50 black width=2 radius=10 corners=15
-text_box 299,258 50x51 "5" font=title align=centre lines=1 flags=1
-fill_round 355,258 50x50 white radius=10 corners=15
-stroke 355,258 50x50 black width=2 radius=10 corners=15
-text_box 355,258 50x51 "6" font=title align=centre lines=1 flags=1
-text_box 24,326 432x29 "LAST 16 ROUNDS" font=small align=centre lines=1 flags=1
-fill_round 27,361 48x48 light-grey radius=4 corners=15
-fill_round 81,361 48x48 light-grey radius=4 corners=15
-fill_round 135,361 48x48 light-grey radius=4 corners=15
-fill_round 189,361 48x48 light-grey radius=4 corners=15
-fill_round 243,361 48x48 light-grey radius=4 corners=15
-fill_round 297,361 48x48 light-grey radius=4 corners=15
-fill_round 351,361 48x48 light-grey radius=4 corners=15
-fill_round 405,361 48x48 light-grey radius=4 corners=15
-fill_round 27,415 48x48 light-grey radius=4 corners=15
-fill_round 81,415 48x48 light-grey radius=4 corners=15
-fill_round 135,415 48x48 light-grey radius=4 corners=15
-fill_round 189,415 48x48 light-grey radius=4 corners=15
-fill_round 243,415 48x48 light-grey radius=4 corners=15
-fill_round 297,415 48x48 light-grey radius=4 corners=15
-fill_round 351,415 48x48 light-grey radius=4 corners=15
-fill_round 405,415 48x48 light-grey radius=4 corners=15
-text_box 24,481 432x29 "FOUR TO EIGHT PLAYERS, ONE DEVICE." font=small align=centre lines=1 flags=0
+bitmap 192,79 96x96 96x96 format=1 mode=0 color=black rotation=0
+fill_round 24,183 64x64 light-grey radius=12 corners=15
+stroke 24,183 64x64 black width=3 radius=12 corners=15
+text_box 24,183 64x64 "-" font=body align=centre lines=1 flags=1
+stroke 392,183 64x64 black width=2 radius=12 corners=15
+text_box 392,183 64x64 "+" font=body align=centre lines=1 flags=1
+text_box 96,183 288x64 "6 PLAYERS" font=title align=centre lines=1 flags=1
+fill 24,259 432x2 black
+text_box 24,271 432x54 "0 ROUNDS, 0 CAUGHT, 0 GOT AWAY, 0 RAN OUT" font=small align=left lines=2 flags=0
+text_box 24,335 432x29 "AT THE TABLE" font=small align=centre lines=1 flags=1
+fill_round 75,370 50x50 white radius=10 corners=15
+stroke 75,370 50x50 black width=2 radius=10 corners=15
+text_box 75,370 50x51 "1" font=title align=centre lines=1 flags=1
+fill_round 131,370 50x50 white radius=10 corners=15
+stroke 131,370 50x50 black width=2 radius=10 corners=15
+text_box 131,370 50x51 "2" font=title align=centre lines=1 flags=1
+fill_round 187,370 50x50 white radius=10 corners=15
+stroke 187,370 50x50 black width=2 radius=10 corners=15
+text_box 187,370 50x51 "3" font=title align=centre lines=1 flags=1
+fill_round 243,370 50x50 white radius=10 corners=15
+stroke 243,370 50x50 black width=2 radius=10 corners=15
+text_box 243,370 50x51 "4" font=title align=centre lines=1 flags=1
+fill_round 299,370 50x50 white radius=10 corners=15
+stroke 299,370 50x50 black width=2 radius=10 corners=15
+text_box 299,370 50x51 "5" font=title align=centre lines=1 flags=1
+fill_round 355,370 50x50 white radius=10 corners=15
+stroke 355,370 50x50 black width=2 radius=10 corners=15
+text_box 355,370 50x51 "6" font=title align=centre lines=1 flags=1
+text_box 24,438 432x29 "LAST 16 ROUNDS" font=small align=centre lines=1 flags=1
+fill_round 27,473 48x48 light-grey radius=4 corners=15
+fill_round 81,473 48x48 light-grey radius=4 corners=15
+fill_round 135,473 48x48 light-grey radius=4 corners=15
+fill_round 189,473 48x48 light-grey radius=4 corners=15
+fill_round 243,473 48x48 light-grey radius=4 corners=15
+fill_round 297,473 48x48 light-grey radius=4 corners=15
+fill_round 351,473 48x48 light-grey radius=4 corners=15
+fill_round 405,473 48x48 light-grey radius=4 corners=15
+fill_round 27,527 48x48 light-grey radius=4 corners=15
+fill_round 81,527 48x48 light-grey radius=4 corners=15
+fill_round 135,527 48x48 light-grey radius=4 corners=15
+fill_round 189,527 48x48 light-grey radius=4 corners=15
+fill_round 243,527 48x48 light-grey radius=4 corners=15
+fill_round 297,527 48x48 light-grey radius=4 corners=15
+fill_round 351,527 48x48 light-grey radius=4 corners=15
+fill_round 405,527 48x48 light-grey radius=4 corners=15
+text_box 24,593 432x29 "FOUR TO EIGHT PLAYERS, ONE DEVICE." font=small align=centre lines=1 flags=0
 stroke 24,664 432x64 black width=2 radius=12 corners=15
 text_box 24,664 432x64 "DEAL" font=body align=centre lines=1 flags=1
 stroke 24,740 432x52 black width=2 radius=12 corners=15
@@ -206,48 +210,49 @@ button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "INSIDER" font=title align=centre lines=1 flags=0
-fill_round 24,71 64x64 light-grey radius=12 corners=15
-stroke 24,71 64x64 black width=3 radius=12 corners=15
-text_box 24,71 64x64 "-" font=body align=centre lines=1 flags=1
-stroke 392,71 64x64 black width=2 radius=12 corners=15
-text_box 392,71 64x64 "+" font=body align=centre lines=1 flags=1
-text_box 96,71 288x64 "5 PLAYERS" font=title align=centre lines=1 flags=1
-fill 24,147 432x2 black
-text_box 24,159 432x54 "0 ROUNDS, 0 CAUGHT, 0 GOT AWAY, 0 RAN OUT" font=small align=left lines=2 flags=0
-text_box 24,223 432x29 "AT THE TABLE" font=small align=centre lines=1 flags=1
-fill_round 103,258 50x50 white radius=10 corners=15
-stroke 103,258 50x50 black width=2 radius=10 corners=15
-text_box 103,258 50x51 "1" font=title align=centre lines=1 flags=1
-fill_round 159,258 50x50 white radius=10 corners=15
-stroke 159,258 50x50 black width=2 radius=10 corners=15
-text_box 159,258 50x51 "2" font=title align=centre lines=1 flags=1
-fill_round 215,258 50x50 white radius=10 corners=15
-stroke 215,258 50x50 black width=2 radius=10 corners=15
-text_box 215,258 50x51 "3" font=title align=centre lines=1 flags=1
-fill_round 271,258 50x50 white radius=10 corners=15
-stroke 271,258 50x50 black width=2 radius=10 corners=15
-text_box 271,258 50x51 "4" font=title align=centre lines=1 flags=1
-fill_round 327,258 50x50 white radius=10 corners=15
-stroke 327,258 50x50 black width=2 radius=10 corners=15
-text_box 327,258 50x51 "5" font=title align=centre lines=1 flags=1
-text_box 24,326 432x29 "LAST 16 ROUNDS" font=small align=centre lines=1 flags=1
-fill_round 27,361 48x48 light-grey radius=4 corners=15
-fill_round 81,361 48x48 light-grey radius=4 corners=15
-fill_round 135,361 48x48 light-grey radius=4 corners=15
-fill_round 189,361 48x48 light-grey radius=4 corners=15
-fill_round 243,361 48x48 light-grey radius=4 corners=15
-fill_round 297,361 48x48 light-grey radius=4 corners=15
-fill_round 351,361 48x48 light-grey radius=4 corners=15
-fill_round 405,361 48x48 light-grey radius=4 corners=15
-fill_round 27,415 48x48 light-grey radius=4 corners=15
-fill_round 81,415 48x48 light-grey radius=4 corners=15
-fill_round 135,415 48x48 light-grey radius=4 corners=15
-fill_round 189,415 48x48 light-grey radius=4 corners=15
-fill_round 243,415 48x48 light-grey radius=4 corners=15
-fill_round 297,415 48x48 light-grey radius=4 corners=15
-fill_round 351,415 48x48 light-grey radius=4 corners=15
-fill_round 405,415 48x48 light-grey radius=4 corners=15
-text_box 24,481 432x29 "FOUR TO EIGHT PLAYERS, ONE DEVICE." font=small align=centre lines=1 flags=0
+bitmap 192,79 96x96 96x96 format=1 mode=0 color=black rotation=0
+fill_round 24,183 64x64 light-grey radius=12 corners=15
+stroke 24,183 64x64 black width=3 radius=12 corners=15
+text_box 24,183 64x64 "-" font=body align=centre lines=1 flags=1
+stroke 392,183 64x64 black width=2 radius=12 corners=15
+text_box 392,183 64x64 "+" font=body align=centre lines=1 flags=1
+text_box 96,183 288x64 "5 PLAYERS" font=title align=centre lines=1 flags=1
+fill 24,259 432x2 black
+text_box 24,271 432x54 "0 ROUNDS, 0 CAUGHT, 0 GOT AWAY, 0 RAN OUT" font=small align=left lines=2 flags=0
+text_box 24,335 432x29 "AT THE TABLE" font=small align=centre lines=1 flags=1
+fill_round 103,370 50x50 white radius=10 corners=15
+stroke 103,370 50x50 black width=2 radius=10 corners=15
+text_box 103,370 50x51 "1" font=title align=centre lines=1 flags=1
+fill_round 159,370 50x50 white radius=10 corners=15
+stroke 159,370 50x50 black width=2 radius=10 corners=15
+text_box 159,370 50x51 "2" font=title align=centre lines=1 flags=1
+fill_round 215,370 50x50 white radius=10 corners=15
+stroke 215,370 50x50 black width=2 radius=10 corners=15
+text_box 215,370 50x51 "3" font=title align=centre lines=1 flags=1
+fill_round 271,370 50x50 white radius=10 corners=15
+stroke 271,370 50x50 black width=2 radius=10 corners=15
+text_box 271,370 50x51 "4" font=title align=centre lines=1 flags=1
+fill_round 327,370 50x50 white radius=10 corners=15
+stroke 327,370 50x50 black width=2 radius=10 corners=15
+text_box 327,370 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 24,438 432x29 "LAST 16 ROUNDS" font=small align=centre lines=1 flags=1
+fill_round 27,473 48x48 light-grey radius=4 corners=15
+fill_round 81,473 48x48 light-grey radius=4 corners=15
+fill_round 135,473 48x48 light-grey radius=4 corners=15
+fill_round 189,473 48x48 light-grey radius=4 corners=15
+fill_round 243,473 48x48 light-grey radius=4 corners=15
+fill_round 297,473 48x48 light-grey radius=4 corners=15
+fill_round 351,473 48x48 light-grey radius=4 corners=15
+fill_round 405,473 48x48 light-grey radius=4 corners=15
+fill_round 27,527 48x48 light-grey radius=4 corners=15
+fill_round 81,527 48x48 light-grey radius=4 corners=15
+fill_round 135,527 48x48 light-grey radius=4 corners=15
+fill_round 189,527 48x48 light-grey radius=4 corners=15
+fill_round 243,527 48x48 light-grey radius=4 corners=15
+fill_round 297,527 48x48 light-grey radius=4 corners=15
+fill_round 351,527 48x48 light-grey radius=4 corners=15
+fill_round 405,527 48x48 light-grey radius=4 corners=15
+text_box 24,593 432x29 "FOUR TO EIGHT PLAYERS, ONE DEVICE." font=small align=centre lines=1 flags=0
 stroke 24,664 432x64 black width=2 radius=12 corners=15
 text_box 24,664 432x64 "DEAL" font=body align=centre lines=1 flags=1
 stroke 24,740 432x52 black width=2 radius=12 corners=15
@@ -256,48 +261,49 @@ button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "INSIDER" font=title align=centre lines=1 flags=0
-stroke 24,71 64x64 black width=2 radius=12 corners=15
-text_box 24,71 64x64 "-" font=body align=centre lines=1 flags=1
-fill_round 392,71 64x64 light-grey radius=12 corners=15
-stroke 392,71 64x64 black width=3 radius=12 corners=15
-text_box 392,71 64x64 "+" font=body align=centre lines=1 flags=1
-text_box 96,71 288x64 "5 PLAYERS" font=title align=centre lines=1 flags=1
-fill 24,147 432x2 black
-text_box 24,159 432x54 "0 ROUNDS, 0 CAUGHT, 0 GOT AWAY, 0 RAN OUT" font=small align=left lines=2 flags=0
-text_box 24,223 432x29 "AT THE TABLE" font=small align=centre lines=1 flags=1
-fill_round 103,258 50x50 white radius=10 corners=15
-stroke 103,258 50x50 black width=2 radius=10 corners=15
-text_box 103,258 50x51 "1" font=title align=centre lines=1 flags=1
-fill_round 159,258 50x50 white radius=10 corners=15
-stroke 159,258 50x50 black width=2 radius=10 corners=15
-text_box 159,258 50x51 "2" font=title align=centre lines=1 flags=1
-fill_round 215,258 50x50 white radius=10 corners=15
-stroke 215,258 50x50 black width=2 radius=10 corners=15
-text_box 215,258 50x51 "3" font=title align=centre lines=1 flags=1
-fill_round 271,258 50x50 white radius=10 corners=15
-stroke 271,258 50x50 black width=2 radius=10 corners=15
-text_box 271,258 50x51 "4" font=title align=centre lines=1 flags=1
-fill_round 327,258 50x50 white radius=10 corners=15
-stroke 327,258 50x50 black width=2 radius=10 corners=15
-text_box 327,258 50x51 "5" font=title align=centre lines=1 flags=1
-text_box 24,326 432x29 "LAST 16 ROUNDS" font=small align=centre lines=1 flags=1
-fill_round 27,361 48x48 light-grey radius=4 corners=15
-fill_round 81,361 48x48 light-grey radius=4 corners=15
-fill_round 135,361 48x48 light-grey radius=4 corners=15
-fill_round 189,361 48x48 light-grey radius=4 corners=15
-fill_round 243,361 48x48 light-grey radius=4 corners=15
-fill_round 297,361 48x48 light-grey radius=4 corners=15
-fill_round 351,361 48x48 light-grey radius=4 corners=15
-fill_round 405,361 48x48 light-grey radius=4 corners=15
-fill_round 27,415 48x48 light-grey radius=4 corners=15
-fill_round 81,415 48x48 light-grey radius=4 corners=15
-fill_round 135,415 48x48 light-grey radius=4 corners=15
-fill_round 189,415 48x48 light-grey radius=4 corners=15
-fill_round 243,415 48x48 light-grey radius=4 corners=15
-fill_round 297,415 48x48 light-grey radius=4 corners=15
-fill_round 351,415 48x48 light-grey radius=4 corners=15
-fill_round 405,415 48x48 light-grey radius=4 corners=15
-text_box 24,481 432x29 "FOUR TO EIGHT PLAYERS, ONE DEVICE." font=small align=centre lines=1 flags=0
+bitmap 192,79 96x96 96x96 format=1 mode=0 color=black rotation=0
+stroke 24,183 64x64 black width=2 radius=12 corners=15
+text_box 24,183 64x64 "-" font=body align=centre lines=1 flags=1
+fill_round 392,183 64x64 light-grey radius=12 corners=15
+stroke 392,183 64x64 black width=3 radius=12 corners=15
+text_box 392,183 64x64 "+" font=body align=centre lines=1 flags=1
+text_box 96,183 288x64 "5 PLAYERS" font=title align=centre lines=1 flags=1
+fill 24,259 432x2 black
+text_box 24,271 432x54 "0 ROUNDS, 0 CAUGHT, 0 GOT AWAY, 0 RAN OUT" font=small align=left lines=2 flags=0
+text_box 24,335 432x29 "AT THE TABLE" font=small align=centre lines=1 flags=1
+fill_round 103,370 50x50 white radius=10 corners=15
+stroke 103,370 50x50 black width=2 radius=10 corners=15
+text_box 103,370 50x51 "1" font=title align=centre lines=1 flags=1
+fill_round 159,370 50x50 white radius=10 corners=15
+stroke 159,370 50x50 black width=2 radius=10 corners=15
+text_box 159,370 50x51 "2" font=title align=centre lines=1 flags=1
+fill_round 215,370 50x50 white radius=10 corners=15
+stroke 215,370 50x50 black width=2 radius=10 corners=15
+text_box 215,370 50x51 "3" font=title align=centre lines=1 flags=1
+fill_round 271,370 50x50 white radius=10 corners=15
+stroke 271,370 50x50 black width=2 radius=10 corners=15
+text_box 271,370 50x51 "4" font=title align=centre lines=1 flags=1
+fill_round 327,370 50x50 white radius=10 corners=15
+stroke 327,370 50x50 black width=2 radius=10 corners=15
+text_box 327,370 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 24,438 432x29 "LAST 16 ROUNDS" font=small align=centre lines=1 flags=1
+fill_round 27,473 48x48 light-grey radius=4 corners=15
+fill_round 81,473 48x48 light-grey radius=4 corners=15
+fill_round 135,473 48x48 light-grey radius=4 corners=15
+fill_round 189,473 48x48 light-grey radius=4 corners=15
+fill_round 243,473 48x48 light-grey radius=4 corners=15
+fill_round 297,473 48x48 light-grey radius=4 corners=15
+fill_round 351,473 48x48 light-grey radius=4 corners=15
+fill_round 405,473 48x48 light-grey radius=4 corners=15
+fill_round 27,527 48x48 light-grey radius=4 corners=15
+fill_round 81,527 48x48 light-grey radius=4 corners=15
+fill_round 135,527 48x48 light-grey radius=4 corners=15
+fill_round 189,527 48x48 light-grey radius=4 corners=15
+fill_round 243,527 48x48 light-grey radius=4 corners=15
+fill_round 297,527 48x48 light-grey radius=4 corners=15
+fill_round 351,527 48x48 light-grey radius=4 corners=15
+fill_round 405,527 48x48 light-grey radius=4 corners=15
+text_box 24,593 432x29 "FOUR TO EIGHT PLAYERS, ONE DEVICE." font=small align=centre lines=1 flags=0
 stroke 24,664 432x64 black width=2 radius=12 corners=15
 text_box 24,664 432x64 "DEAL" font=body align=centre lines=1 flags=1
 stroke 24,740 432x52 black width=2 radius=12 corners=15
@@ -306,47 +312,48 @@ button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "INSIDER" font=title align=centre lines=1 flags=0
-stroke 24,71 64x64 black width=2 radius=12 corners=15
-text_box 24,71 64x64 "-" font=body align=centre lines=1 flags=1
-stroke 392,71 64x64 black width=2 radius=12 corners=15
-text_box 392,71 64x64 "+" font=body align=centre lines=1 flags=1
-text_box 96,71 288x64 "5 PLAYERS" font=title align=centre lines=1 flags=1
-fill 24,147 432x2 black
-text_box 24,159 432x54 "0 ROUNDS, 0 CAUGHT, 0 GOT AWAY, 0 RAN OUT" font=small align=left lines=2 flags=0
-text_box 24,223 432x29 "AT THE TABLE" font=small align=centre lines=1 flags=1
-fill_round 103,258 50x50 white radius=10 corners=15
-stroke 103,258 50x50 black width=2 radius=10 corners=15
-text_box 103,258 50x51 "1" font=title align=centre lines=1 flags=1
-fill_round 159,258 50x50 white radius=10 corners=15
-stroke 159,258 50x50 black width=2 radius=10 corners=15
-text_box 159,258 50x51 "2" font=title align=centre lines=1 flags=1
-fill_round 215,258 50x50 white radius=10 corners=15
-stroke 215,258 50x50 black width=2 radius=10 corners=15
-text_box 215,258 50x51 "3" font=title align=centre lines=1 flags=1
-fill_round 271,258 50x50 white radius=10 corners=15
-stroke 271,258 50x50 black width=2 radius=10 corners=15
-text_box 271,258 50x51 "4" font=title align=centre lines=1 flags=1
-fill_round 327,258 50x50 white radius=10 corners=15
-stroke 327,258 50x50 black width=2 radius=10 corners=15
-text_box 327,258 50x51 "5" font=title align=centre lines=1 flags=1
-text_box 24,326 432x29 "LAST 16 ROUNDS" font=small align=centre lines=1 flags=1
-fill_round 27,361 48x48 light-grey radius=4 corners=15
-fill_round 81,361 48x48 light-grey radius=4 corners=15
-fill_round 135,361 48x48 light-grey radius=4 corners=15
-fill_round 189,361 48x48 light-grey radius=4 corners=15
-fill_round 243,361 48x48 light-grey radius=4 corners=15
-fill_round 297,361 48x48 light-grey radius=4 corners=15
-fill_round 351,361 48x48 light-grey radius=4 corners=15
-fill_round 405,361 48x48 light-grey radius=4 corners=15
-fill_round 27,415 48x48 light-grey radius=4 corners=15
-fill_round 81,415 48x48 light-grey radius=4 corners=15
-fill_round 135,415 48x48 light-grey radius=4 corners=15
-fill_round 189,415 48x48 light-grey radius=4 corners=15
-fill_round 243,415 48x48 light-grey radius=4 corners=15
-fill_round 297,415 48x48 light-grey radius=4 corners=15
-fill_round 351,415 48x48 light-grey radius=4 corners=15
-fill_round 405,415 48x48 light-grey radius=4 corners=15
-text_box 24,481 432x29 "FOUR TO EIGHT PLAYERS, ONE DEVICE." font=small align=centre lines=1 flags=0
+bitmap 192,79 96x96 96x96 format=1 mode=0 color=black rotation=0
+stroke 24,183 64x64 black width=2 radius=12 corners=15
+text_box 24,183 64x64 "-" font=body align=centre lines=1 flags=1
+stroke 392,183 64x64 black width=2 radius=12 corners=15
+text_box 392,183 64x64 "+" font=body align=centre lines=1 flags=1
+text_box 96,183 288x64 "5 PLAYERS" font=title align=centre lines=1 flags=1
+fill 24,259 432x2 black
+text_box 24,271 432x54 "0 ROUNDS, 0 CAUGHT, 0 GOT AWAY, 0 RAN OUT" font=small align=left lines=2 flags=0
+text_box 24,335 432x29 "AT THE TABLE" font=small align=centre lines=1 flags=1
+fill_round 103,370 50x50 white radius=10 corners=15
+stroke 103,370 50x50 black width=2 radius=10 corners=15
+text_box 103,370 50x51 "1" font=title align=centre lines=1 flags=1
+fill_round 159,370 50x50 white radius=10 corners=15
+stroke 159,370 50x50 black width=2 radius=10 corners=15
+text_box 159,370 50x51 "2" font=title align=centre lines=1 flags=1
+fill_round 215,370 50x50 white radius=10 corners=15
+stroke 215,370 50x50 black width=2 radius=10 corners=15
+text_box 215,370 50x51 "3" font=title align=centre lines=1 flags=1
+fill_round 271,370 50x50 white radius=10 corners=15
+stroke 271,370 50x50 black width=2 radius=10 corners=15
+text_box 271,370 50x51 "4" font=title align=centre lines=1 flags=1
+fill_round 327,370 50x50 white radius=10 corners=15
+stroke 327,370 50x50 black width=2 radius=10 corners=15
+text_box 327,370 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 24,438 432x29 "LAST 16 ROUNDS" font=small align=centre lines=1 flags=1
+fill_round 27,473 48x48 light-grey radius=4 corners=15
+fill_round 81,473 48x48 light-grey radius=4 corners=15
+fill_round 135,473 48x48 light-grey radius=4 corners=15
+fill_round 189,473 48x48 light-grey radius=4 corners=15
+fill_round 243,473 48x48 light-grey radius=4 corners=15
+fill_round 297,473 48x48 light-grey radius=4 corners=15
+fill_round 351,473 48x48 light-grey radius=4 corners=15
+fill_round 405,473 48x48 light-grey radius=4 corners=15
+fill_round 27,527 48x48 light-grey radius=4 corners=15
+fill_round 81,527 48x48 light-grey radius=4 corners=15
+fill_round 135,527 48x48 light-grey radius=4 corners=15
+fill_round 189,527 48x48 light-grey radius=4 corners=15
+fill_round 243,527 48x48 light-grey radius=4 corners=15
+fill_round 297,527 48x48 light-grey radius=4 corners=15
+fill_round 351,527 48x48 light-grey radius=4 corners=15
+fill_round 405,527 48x48 light-grey radius=4 corners=15
+text_box 24,593 432x29 "FOUR TO EIGHT PLAYERS, ONE DEVICE." font=small align=centre lines=1 flags=0
 fill_round 24,664 432x64 light-grey radius=12 corners=15
 stroke 24,664 432x64 black width=3 radius=12 corners=15
 text_box 24,664 432x64 "DEAL" font=body align=centre lines=1 flags=1
@@ -706,48 +713,49 @@ button_hints "Menu\nReveal\n\n"
 refresh
 clear
 text_box 0,12 480x51 "INSIDER" font=title align=centre lines=1 flags=0
-stroke 24,71 64x64 black width=2 radius=12 corners=15
-text_box 24,71 64x64 "-" font=body align=centre lines=1 flags=1
-stroke 392,71 64x64 black width=2 radius=12 corners=15
-text_box 392,71 64x64 "+" font=body align=centre lines=1 flags=1
-text_box 96,71 288x64 "5 PLAYERS" font=title align=centre lines=1 flags=1
-fill 24,147 432x2 black
-text_box 24,159 432x54 "1 ROUNDS, 0 CAUGHT, 1 GOT AWAY, 0 RAN OUT" font=small align=left lines=2 flags=0
-text_box 24,223 432x29 "AT THE TABLE" font=small align=centre lines=1 flags=1
-fill_round 103,258 50x50 white radius=10 corners=15
-stroke 103,258 50x50 black width=2 radius=10 corners=15
-text_box 103,258 50x51 "1" font=title align=centre lines=1 flags=1
-fill_round 159,258 50x50 white radius=10 corners=15
-stroke 159,258 50x50 black width=2 radius=10 corners=15
-text_box 159,258 50x51 "2" font=title align=centre lines=1 flags=1
-fill_round 215,258 50x50 white radius=10 corners=15
-stroke 215,258 50x50 black width=2 radius=10 corners=15
-text_box 215,258 50x51 "3" font=title align=centre lines=1 flags=1
-fill_round 271,258 50x50 white radius=10 corners=15
-stroke 271,258 50x50 black width=2 radius=10 corners=15
-text_box 271,258 50x51 "4" font=title align=centre lines=1 flags=1
-fill_round 327,258 50x50 white radius=10 corners=15
-stroke 327,258 50x50 black width=2 radius=10 corners=15
-text_box 327,258 50x51 "5" font=title align=centre lines=1 flags=1
-text_box 24,326 432x29 "LAST 16 ROUNDS" font=small align=centre lines=1 flags=1
-fill_round 27,361 48x48 light-grey radius=4 corners=15
-fill_round 81,361 48x48 light-grey radius=4 corners=15
-fill_round 135,361 48x48 light-grey radius=4 corners=15
-fill_round 189,361 48x48 light-grey radius=4 corners=15
-fill_round 243,361 48x48 light-grey radius=4 corners=15
-fill_round 297,361 48x48 light-grey radius=4 corners=15
-fill_round 351,361 48x48 light-grey radius=4 corners=15
-fill_round 405,361 48x48 light-grey radius=4 corners=15
-fill_round 27,415 48x48 light-grey radius=4 corners=15
-fill_round 81,415 48x48 light-grey radius=4 corners=15
-fill_round 135,415 48x48 light-grey radius=4 corners=15
-fill_round 189,415 48x48 light-grey radius=4 corners=15
-fill_round 243,415 48x48 light-grey radius=4 corners=15
-fill_round 297,415 48x48 light-grey radius=4 corners=15
-fill_round 351,415 48x48 light-grey radius=4 corners=15
-fill_round 405,415 48x48 white radius=4 corners=15
-stroke 405,415 48x48 black width=2 radius=4 corners=15
-text_box 24,481 432x29 "FOUR TO EIGHT PLAYERS, ONE DEVICE." font=small align=centre lines=1 flags=0
+bitmap 192,79 96x96 96x96 format=1 mode=0 color=black rotation=0
+stroke 24,183 64x64 black width=2 radius=12 corners=15
+text_box 24,183 64x64 "-" font=body align=centre lines=1 flags=1
+stroke 392,183 64x64 black width=2 radius=12 corners=15
+text_box 392,183 64x64 "+" font=body align=centre lines=1 flags=1
+text_box 96,183 288x64 "5 PLAYERS" font=title align=centre lines=1 flags=1
+fill 24,259 432x2 black
+text_box 24,271 432x54 "1 ROUNDS, 0 CAUGHT, 1 GOT AWAY, 0 RAN OUT" font=small align=left lines=2 flags=0
+text_box 24,335 432x29 "AT THE TABLE" font=small align=centre lines=1 flags=1
+fill_round 103,370 50x50 white radius=10 corners=15
+stroke 103,370 50x50 black width=2 radius=10 corners=15
+text_box 103,370 50x51 "1" font=title align=centre lines=1 flags=1
+fill_round 159,370 50x50 white radius=10 corners=15
+stroke 159,370 50x50 black width=2 radius=10 corners=15
+text_box 159,370 50x51 "2" font=title align=centre lines=1 flags=1
+fill_round 215,370 50x50 white radius=10 corners=15
+stroke 215,370 50x50 black width=2 radius=10 corners=15
+text_box 215,370 50x51 "3" font=title align=centre lines=1 flags=1
+fill_round 271,370 50x50 white radius=10 corners=15
+stroke 271,370 50x50 black width=2 radius=10 corners=15
+text_box 271,370 50x51 "4" font=title align=centre lines=1 flags=1
+fill_round 327,370 50x50 white radius=10 corners=15
+stroke 327,370 50x50 black width=2 radius=10 corners=15
+text_box 327,370 50x51 "5" font=title align=centre lines=1 flags=1
+text_box 24,438 432x29 "LAST 16 ROUNDS" font=small align=centre lines=1 flags=1
+fill_round 27,473 48x48 light-grey radius=4 corners=15
+fill_round 81,473 48x48 light-grey radius=4 corners=15
+fill_round 135,473 48x48 light-grey radius=4 corners=15
+fill_round 189,473 48x48 light-grey radius=4 corners=15
+fill_round 243,473 48x48 light-grey radius=4 corners=15
+fill_round 297,473 48x48 light-grey radius=4 corners=15
+fill_round 351,473 48x48 light-grey radius=4 corners=15
+fill_round 405,473 48x48 light-grey radius=4 corners=15
+fill_round 27,527 48x48 light-grey radius=4 corners=15
+fill_round 81,527 48x48 light-grey radius=4 corners=15
+fill_round 135,527 48x48 light-grey radius=4 corners=15
+fill_round 189,527 48x48 light-grey radius=4 corners=15
+fill_round 243,527 48x48 light-grey radius=4 corners=15
+fill_round 297,527 48x48 light-grey radius=4 corners=15
+fill_round 351,527 48x48 light-grey radius=4 corners=15
+fill_round 405,527 48x48 white radius=4 corners=15
+stroke 405,527 48x48 black width=2 radius=4 corners=15
+text_box 24,593 432x29 "FOUR TO EIGHT PLAYERS, ONE DEVICE." font=small align=centre lines=1 flags=0
 fill_round 24,664 432x64 light-grey radius=12 corners=15
 stroke 24,664 432x64 black width=3 radius=12 corners=15
 text_box 24,664 432x64 "DEAL" font=body align=centre lines=1 flags=1

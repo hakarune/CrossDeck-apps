@@ -2,7 +2,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
 text_box 32,128 416x26 "By title or author" font=small align=left lines=1 flags=0
@@ -32,7 +33,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
 text_box 32,128 416x26 "By title or author" font=small align=left lines=1 flags=0
@@ -62,7 +64,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
 button_hints "Back\n\n\n"
@@ -109,7 +112,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
 button_hints "Back\n\n\n"
@@ -118,7 +122,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,92 432x688 "Reading about the book..." font=body align=centre lines=8 flags=0
 button_hints "Back\n\n\n"
@@ -127,7 +132,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 bitmap 26,88 160x240 160x240 format=1 mode=0 color=black rotation=0
 stroke 24,86 148x244 black width=2 radius=0 corners=0
@@ -158,7 +164,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
 button_hints "Back\n\n\n"
@@ -167,7 +174,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,92 432x688 "Downloading Pride and Prejudice, 570 KB..." font=body align=centre lines=8 flags=0
 button_hints "Back\n\n\n"
@@ -202,7 +210,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 bitmap 26,88 160x240 160x240 format=1 mode=0 color=black rotation=0
 stroke 24,86 148x244 black width=2 radius=0 corners=0
@@ -233,7 +242,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 bitmap 26,88 160x240 160x240 format=1 mode=0 color=black rotation=0
 stroke 24,86 148x244 black width=2 radius=0 corners=0
@@ -260,7 +270,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 bitmap 26,88 160x240 160x240 format=1 mode=0 color=black rotation=0
 stroke 24,86 148x244 black width=2 radius=0 corners=0
@@ -287,7 +298,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
 button_hints "Back\n\n\n"
@@ -336,7 +348,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
 text_box 32,128 416x26 "By title or author" font=small align=left lines=1 flags=0

@@ -2,6 +2,7 @@
 // CrossRetro's MancalaCore and MancalaBrain, unchanged; this file draws the
 // board and reads taps and buttons. GPL-3.0-or-later.
 #include "deckpp.h"
+#include "emblem.h"
 #include "logic.h"
 
 namespace m = mancala;
@@ -349,7 +350,7 @@ void drawMenu() {
   const int rowH = ui::lineHeight(DSN_FONT_BODY) + 28;
   const int gap = 14;
   const int total = kMenuRows * rowH + (kMenuRows - 1) * gap;
-  int y = top() + (bottom() - top()) / 2 - total / 2;
+  int y = emblem_above(top(), bottom(), total);
   for (int i = 0; i < kMenuRows; ++i) {
     const ui::Rect r{24, y, w - 48, rowH};
     menuRows[i] = r;

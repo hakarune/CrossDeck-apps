@@ -1,6 +1,7 @@
 clear
 text_box 0,12 480x51 "NONOGRAMS" font=title align=centre lines=1 flags=0
 text_box 0,25 468x25 "0/199" font=small align=right lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 fill_round 24,71 102x56 black radius=12 corners=15
 stroke 24,71 102x56 black width=2 radius=12 corners=15
 text_box 24,77 102x25 "5x5" font=small align=centre lines=1 flags=3
@@ -90,6 +91,7 @@ refresh
 clear
 text_box 0,12 480x51 "NONOGRAMS" font=title align=centre lines=1 flags=0
 text_box 0,25 468x25 "0/199" font=small align=right lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 fill_round 24,71 102x56 white radius=12 corners=15
 stroke 24,71 102x56 black width=1 radius=12 corners=15
 text_box 24,77 102x25 "5x5" font=small align=centre lines=1 flags=1
@@ -183,6 +185,7 @@ refresh
 clear
 text_box 0,12 480x51 "NONOGRAMS" font=title align=centre lines=1 flags=0
 text_box 0,25 468x25 "0/199" font=small align=right lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 fill_round 24,71 102x56 white radius=12 corners=15
 stroke 24,71 102x56 black width=1 radius=12 corners=15
 text_box 24,77 102x25 "5x5" font=small align=centre lines=1 flags=1
@@ -272,6 +275,7 @@ refresh
 clear
 text_box 0,12 480x51 "NONOGRAMS" font=title align=centre lines=1 flags=0
 text_box 0,25 468x25 "0/199" font=small align=right lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 fill_round 24,71 102x56 black radius=12 corners=15
 stroke 24,71 102x56 black width=2 radius=12 corners=15
 text_box 24,77 102x25 "5x5" font=small align=centre lines=1 flags=3
@@ -891,6 +895,7 @@ refresh
 clear
 text_box 0,12 480x51 "NONOGRAMS" font=title align=centre lines=1 flags=0
 text_box 0,25 468x25 "0/199" font=small align=right lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 fill_round 24,71 102x56 black radius=12 corners=15
 stroke 24,71 102x56 black width=2 radius=12 corners=15
 text_box 24,77 102x25 "5x5" font=small align=centre lines=1 flags=3
@@ -989,6 +994,7 @@ refresh
 clear
 text_box 0,12 480x51 "NONOGRAMS" font=title align=centre lines=1 flags=0
 text_box 0,25 468x25 "0/199" font=small align=right lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 fill_round 24,71 102x56 black radius=12 corners=15
 stroke 24,71 102x56 black width=2 radius=12 corners=15
 text_box 24,77 102x25 "5x5" font=small align=centre lines=1 flags=3
@@ -1087,6 +1093,7 @@ refresh
 clear
 text_box 0,12 480x51 "NONOGRAMS" font=title align=centre lines=1 flags=0
 text_box 0,25 468x25 "0/199" font=small align=right lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 fill_round 24,71 102x56 black radius=12 corners=15
 stroke 24,71 102x56 black width=2 radius=12 corners=15
 text_box 24,77 102x25 "5x5" font=small align=centre lines=1 flags=3
@@ -1237,6 +1244,7 @@ refresh
 clear
 text_box 0,12 480x51 "NONOGRAMS" font=title align=centre lines=1 flags=0
 text_box 0,25 468x25 "0/199" font=small align=right lines=1 flags=0
+bitmap 16,13 48x48 48x48 format=1 mode=0 color=black rotation=0
 fill_round 24,71 102x56 black radius=12 corners=15
 stroke 24,71 102x56 black width=2 radius=12 corners=15
 text_box 24,77 102x25 "5x5" font=small align=centre lines=1 flags=3

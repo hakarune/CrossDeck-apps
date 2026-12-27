@@ -1,28 +1,29 @@
 clear
 text_box 0,12 480x51 "FIVE LETTERS" font=title align=centre lines=1 flags=0
 fill 24,65 432x2 black
-text_box 24,73 432x55 "28 SEP 2026" font=title align=centre lines=1 flags=1
-text_box 24,132 432x42 "NOT STARTED" font=body align=centre lines=1 flags=0
-text_box 24,180 432x29 "0 PLAYED   0 WON   STREAK 0" font=small align=centre lines=1 flags=0
-text_box 24,217 20x26 "1" font=small align=centre lines=1 flags=0
-stroke 52,217 358x26 black width=1 radius=0 corners=0
-text_box 418,217 34x26 "0" font=small align=centre lines=1 flags=0
-text_box 24,247 20x26 "2" font=small align=centre lines=1 flags=0
-stroke 52,247 358x26 black width=1 radius=0 corners=0
-text_box 418,247 34x26 "0" font=small align=centre lines=1 flags=0
-text_box 24,277 20x26 "3" font=small align=centre lines=1 flags=0
-stroke 52,277 358x26 black width=1 radius=0 corners=0
-text_box 418,277 34x26 "0" font=small align=centre lines=1 flags=0
-text_box 24,307 20x26 "4" font=small align=centre lines=1 flags=0
-stroke 52,307 358x26 black width=1 radius=0 corners=0
-text_box 418,307 34x26 "0" font=small align=centre lines=1 flags=0
-text_box 24,337 20x26 "5" font=small align=centre lines=1 flags=0
-stroke 52,337 358x26 black width=1 radius=0 corners=0
-text_box 418,337 34x26 "0" font=small align=centre lines=1 flags=0
-text_box 24,367 20x26 "6" font=small align=centre lines=1 flags=0
-stroke 52,367 358x26 black width=1 radius=0 corners=0
-text_box 418,367 34x26 "0" font=small align=centre lines=1 flags=0
-text_box 24,399 432x29 "GUESSES PER WIN" font=small align=centre lines=1 flags=0
+bitmap 192,81 96x96 96x96 format=1 mode=0 color=black rotation=0
+text_box 24,185 432x55 "28 SEP 2026" font=title align=centre lines=1 flags=1
+text_box 24,244 432x42 "NOT STARTED" font=body align=centre lines=1 flags=0
+text_box 24,292 432x29 "0 PLAYED   0 WON   STREAK 0" font=small align=centre lines=1 flags=0
+text_box 24,329 20x26 "1" font=small align=centre lines=1 flags=0
+stroke 52,329 358x26 black width=1 radius=0 corners=0
+text_box 418,329 34x26 "0" font=small align=centre lines=1 flags=0
+text_box 24,359 20x26 "2" font=small align=centre lines=1 flags=0
+stroke 52,359 358x26 black width=1 radius=0 corners=0
+text_box 418,359 34x26 "0" font=small align=centre lines=1 flags=0
+text_box 24,389 20x26 "3" font=small align=centre lines=1 flags=0
+stroke 52,389 358x26 black width=1 radius=0 corners=0
+text_box 418,389 34x26 "0" font=small align=centre lines=1 flags=0
+text_box 24,419 20x26 "4" font=small align=centre lines=1 flags=0
+stroke 52,419 358x26 black width=1 radius=0 corners=0
+text_box 418,419 34x26 "0" font=small align=centre lines=1 flags=0
+text_box 24,449 20x26 "5" font=small align=centre lines=1 flags=0
+stroke 52,449 358x26 black width=1 radius=0 corners=0
+text_box 418,449 34x26 "0" font=small align=centre lines=1 flags=0
+text_box 24,479 20x26 "6" font=small align=centre lines=1 flags=0
+stroke 52,479 358x26 black width=1 radius=0 corners=0
+text_box 418,479 34x26 "0" font=small align=centre lines=1 flags=0
+text_box 24,511 432x29 "GUESSES PER WIN" font=small align=centre lines=1 flags=0
 fill_round 24,560 432x68 light-grey radius=12 corners=15
 stroke 24,560 432x68 black width=3 radius=12 corners=15
 text_box 24,560 432x68 "PLAY TODAY" font=body align=centre lines=1 flags=1
@@ -115,28 +116,29 @@ refresh
 clear
 text_box 0,12 480x51 "FIVE LETTERS" font=title align=centre lines=1 flags=0
 fill 24,65 432x2 black
-text_box 24,73 432x55 "28 SEP 2026" font=title align=centre lines=1 flags=1
-text_box 24,132 432x42 "NOT STARTED" font=body align=centre lines=1 flags=0
-text_box 24,180 432x29 "0 PLAYED   0 WON   STREAK 0" font=small align=centre lines=1 flags=0
-text_box 24,217 20x26 "1" font=small align=centre lines=1 flags=0
-stroke 52,217 358x26 black width=1 radius=0 corners=0
-text_box 418,217 34x26 "0" font=small align=centre lines=1 flags=0
-text_box 24,247 20x26 "2" font=small align=centre lines=1 flags=0
-stroke 52,247 358x26 black width=1 radius=0 corners=0
-text_box 418,247 34x26 "0" font=small align=centre lines=1 flags=0
-text_box 24,277 20x26 "3" font=small align=centre lines=1 flags=0
-stroke 52,277 358x26 black width=1 radius=0 corners=0
-text_box 418,277 34x26 "0" font=small align=centre lines=1 flags=0
-text_box 24,307 20x26 "4" font=small align=centre lines=1 flags=0
-stroke 52,307 358x26 black width=1 radius=0 corners=0
-text_box 418,307 34x26 "0" font=small align=centre lines=1 flags=0
-text_box 24,337 20x26 "5" font=small align=centre lines=1 flags=0
-stroke 52,337 358x26 black width=1 radius=0 corners=0
-text_box 418,337 34x26 "0" font=small align=centre lines=1 flags=0
-text_box 24,367 20x26 "6" font=small align=centre lines=1 flags=0
-stroke 52,367 358x26 black width=1 radius=0 corners=0
-text_box 418,367 34x26 "0" font=small align=centre lines=1 flags=0
-text_box 24,399 432x29 "GUESSES PER WIN" font=small align=centre lines=1 flags=0
+bitmap 192,81 96x96 96x96 format=1 mode=0 color=black rotation=0
+text_box 24,185 432x55 "28 SEP 2026" font=title align=centre lines=1 flags=1
+text_box 24,244 432x42 "NOT STARTED" font=body align=centre lines=1 flags=0
+text_box 24,292 432x29 "0 PLAYED   0 WON   STREAK 0" font=small align=centre lines=1 flags=0
+text_box 24,329 20x26 "1" font=small align=centre lines=1 flags=0
+stroke 52,329 358x26 black width=1 radius=0 corners=0
+text_box 418,329 34x26 "0" font=small align=centre lines=1 flags=0
+text_box 24,359 20x26 "2" font=small align=centre lines=1 flags=0
+stroke 52,359 358x26 black width=1 radius=0 corners=0
+text_box 418,359 34x26 "0" font=small align=centre lines=1 flags=0
+text_box 24,389 20x26 "3" font=small align=centre lines=1 flags=0
+stroke 52,389 358x26 black width=1 radius=0 corners=0
+text_box 418,389 34x26 "0" font=small align=centre lines=1 flags=0
+text_box 24,419 20x26 "4" font=small align=centre lines=1 flags=0
+stroke 52,419 358x26 black width=1 radius=0 corners=0
+text_box 418,419 34x26 "0" font=small align=centre lines=1 flags=0
+text_box 24,449 20x26 "5" font=small align=centre lines=1 flags=0
+stroke 52,449 358x26 black width=1 radius=0 corners=0
+text_box 418,449 34x26 "0" font=small align=centre lines=1 flags=0
+text_box 24,479 20x26 "6" font=small align=centre lines=1 flags=0
+stroke 52,479 358x26 black width=1 radius=0 corners=0
+text_box 418,479 34x26 "0" font=small align=centre lines=1 flags=0
+text_box 24,511 432x29 "GUESSES PER WIN" font=small align=centre lines=1 flags=0
 fill_round 24,560 432x68 light-grey radius=12 corners=15
 stroke 24,560 432x68 black width=3 radius=12 corners=15
 text_box 24,560 432x68 "PLAY TODAY" font=body align=centre lines=1 flags=1

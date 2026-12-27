@@ -1,5 +1,6 @@
 clear
 text_box 0,12 480x51 "Tic Tac Toe" font=title align=centre lines=1 flags=0
+bitmap 160,100 160x160 160x160 format=1 mode=0 color=black rotation=0
 fill 28,336 424x64 light-grey
 stroke 28,336 424x64 black width=2 radius=0 corners=0
 text_box 28,348 424x40 "Play vs Device" font=body align=centre lines=1 flags=0
@@ -60,6 +61,7 @@ button_hints "Back\nPlace\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "Tic Tac Toe" font=title align=centre lines=1 flags=0
+bitmap 160,100 160x160 160x160 format=1 mode=0 color=black rotation=0
 fill 28,336 424x64 light-grey
 stroke 28,336 424x64 black width=2 radius=0 corners=0
 text_box 28,348 424x40 "Play vs Device" font=body align=centre lines=1 flags=0

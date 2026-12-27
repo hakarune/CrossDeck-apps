@@ -2,6 +2,7 @@
 // renamed; this file draws the picker, the board and the win screen and reads
 // taps and buttons. GPL-3.0-or-later.
 #include "deckpp.h"
+#include "emblem.h"
 #include "logic.h"
 
 namespace {
@@ -344,6 +345,7 @@ void drawMenu() {
   ui::Str<16> prog;
   progressLabel(prog);
   drawTitle("NONOGRAMS", prog.c_str());
+  emblem_draw(16, 12 + ui::lineHeight(DSN_FONT_TITLE) / 2 - 24, 48);
 
   const SizeGroups g = sizeGroups();
   const int per = menuPerPage();

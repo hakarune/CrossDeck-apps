@@ -8,3 +8,5 @@
 *.idx binary
 *.dir binary
 *.zst binary
+*.bin binary
+*.bmp binary

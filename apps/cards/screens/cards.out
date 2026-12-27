@@ -2,9 +2,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
-text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+text_box 124,8 240x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 424,84 24x74 "3" font=small align=right lines=1 flags=0
 text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
@@ -28,9 +29,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
-text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+text_box 124,8 240x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 424,84 24x74 "3" font=small align=right lines=1 flags=0
 text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
@@ -54,9 +56,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
-text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+text_box 124,8 240x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 424,84 24x74 "3" font=small align=right lines=1 flags=0
 text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
@@ -109,9 +112,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
-text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+text_box 124,8 240x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 424,84 24x74 "6" font=small align=right lines=1 flags=0
 text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
@@ -135,9 +139,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
-text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+text_box 124,8 240x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 424,84 24x74 "6" font=small align=right lines=1 flags=0
 text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
@@ -551,9 +556,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
-text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+text_box 124,8 240x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 424,84 24x74 "6" font=small align=right lines=1 flags=0
 text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
@@ -723,9 +729,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
-text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+text_box 124,8 240x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 424,84 24x74 "6" font=small align=right lines=1 flags=0
 text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
@@ -751,9 +758,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
-text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+text_box 124,8 240x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 424,84 24x74 "6" font=small align=right lines=1 flags=0
 text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
@@ -779,9 +787,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
-text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+text_box 124,8 240x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 424,84 24x74 "6" font=small align=right lines=1 flags=0
 text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
@@ -807,9 +816,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
-text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+text_box 124,8 240x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 424,84 24x74 "6" font=small align=right lines=1 flags=0
 text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0
@@ -835,7 +845,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "CARDS" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,92 432x688 "One moment..." font=body align=centre lines=8 flags=0
 button_hints "Back\n\n\n"
@@ -855,9 +866,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 372,12 84x48 "HELP" font=small align=centre lines=1 flags=0
 stroke 372,12 84x48 black width=2 radius=8 corners=15
-text_box 64,8 300x58 "CARDS" font=title align=left lines=1 flags=0
+text_box 124,8 240x58 "CARDS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 424,84 24x74 "6" font=small align=right lines=1 flags=0
 text_box 32,84 380x74 "IDs and badges" font=body align=left lines=2 flags=0

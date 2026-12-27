@@ -4,6 +4,7 @@
 // GPL-3.0-or-later.
 #include "cards/CardSuits.h"
 #include "deckpp.h"
+#include "emblem.h"
 #include "logic.h"
 
 namespace {
@@ -907,10 +908,9 @@ void drawMenu() {
   const int rows = menuRowsCount();
   menuRowCount = rows;
   const int total = rows * rowH + (rows - 1) * gap;
-  const int areaTop = top() + 20;
-  const int areaBottom = bottom() - 80;
-  int y = areaTop + (areaBottom - areaTop - total) / 2;
-  if (y < areaTop) y = areaTop;
+  const int areaTop = top();
+  const int areaBottom = bottom() - 64;
+  int y = emblem_above(areaTop, areaBottom, total);
   for (int i = 0; i < rows; ++i) {
     const ui::Rect r{m, y, W - 2 * m, rowH};
     menuRowHit[i] = toHit(r);

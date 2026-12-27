@@ -4,6 +4,7 @@
 // puzzle takes seconds even on a desktop in the app runtime.
 // GPL-3.0-or-later.
 #include "deckpp.h"
+#include "emblem.h"
 #include "bank.h"
 #include "logic.h"
 
@@ -127,7 +128,7 @@ void drawMenu() {
   title("SUDOKU");
   const int w = ui::width();
   const int rowH = ui::lineHeight(DSN_FONT_BODY) + 28;
-  int y = top() + (bottom() - top()) / 2 - (3 * rowH + 2 * 14) / 2;
+  int y = emblem_above(top(), bottom() - 48, 3 * (rowH + 14) + ui::lineHeight(DSN_FONT_BODY) + 8);
   for (int i = 0; i < 3; ++i) {
     const ui::Rect r{24, y, w - 48, rowH};
     menuRows[i] = r;

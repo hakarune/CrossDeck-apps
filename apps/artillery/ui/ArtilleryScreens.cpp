@@ -1,6 +1,8 @@
 // From CrossRetro's ArtilleryScreens.cpp. GPL-3.0-or-later.
 #include "ArtilleryScreens.h"
 
+#include "retro_emblem.h"
+
 #include <cmath>
 #include <cstdio>
 
@@ -438,6 +440,10 @@ void buildMenu(toybox::Screen& screen, const MenuModel& model) {
                                                                             : model.selected;
   list.selectedIndex = static_cast<int16_t>(selected);
   list.action = ActionMenuRow;
+  emblem::row(screen, screen.contentRect().height -
+                          fui::listContentHeight(screen.target(), screen.frame().assets(), screen.contentRect(),
+                                                 screen.resolveListProps(list)),
+              6 + toybox::kRule);
   // The rest of the screen, not count * kRowHeight: kRowHeight is a row's
   // minimum, and a row with a subtitle grows past it (label line, subtitle line
   // and padding), so a list sized from it held one row fewer than the menu.

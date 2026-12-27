@@ -3,6 +3,7 @@
 // unchanged; this file owns the screens, privacy pass, timer and save.
 // GPL-3.0-or-later.
 #include "deckpp.h"
+#include "emblem.h"
 #include "logic.h"
 
 namespace {
@@ -410,6 +411,16 @@ void drawMenu() {
   int y = topY();
 
   const int step = 64;
+  const int gap = 6;
+  int chip = 50;
+  if (players * chip + (players - 1) * gap > avail) chip = (avail - (players - 1) * gap) / players;
+  const int cell = (avail - 7 * 6) / 8;
+  const int howH = 52;
+  const int dealH = 64;
+  const int btnGap = 12;
+  // Everything below as far as the last line of text, and the two buttons.
+  const int text = (step + 24) + (lhSmall * 2 + 14) + 2 * (lhSmall + 10) + (chip + 18) + (2 * cell + 24) + (lhSmall + 8);
+  y += emblem_row(y, bottomY() - howH - btnGap - dealH - y - text);
   menuMinus = ui::Rect{m, y, step, step};
   menuPlus = ui::Rect{w - m - step, y, step, step};
   drawSelectable(menuMinus, "-", menuSelected == 0);
@@ -432,9 +443,6 @@ void drawMenu() {
   ui::text(ui::Rect{m, y, avail, lhSmall + 4}, "AT THE TABLE", DSN_FONT_SMALL, DSN_ALIGN_CENTER, 1, DSN_TEXT_BOLD);
   y += lhSmall + 10;
 
-  const int gap = 6;
-  int chip = 50;
-  if (players * chip + (players - 1) * gap > avail) chip = (avail - (players - 1) * gap) / players;
   const int chairsW = players * chip + (players - 1) * gap;
   const int chairsX = m + (avail - chairsW) / 2;
   for (int i = 0; i < players; ++i) {
@@ -446,7 +454,6 @@ void drawMenu() {
            DSN_TEXT_BOLD);
   y += lhSmall + 10;
 
-  const int cell = (avail - 7 * 6) / 8;
   const int gridW = 8 * cell + 7 * 6;
   const int gridH = 2 * cell + 6;
   const ui::Rect grid{m + (avail - gridW) / 2, y, gridW, gridH};
@@ -455,9 +462,6 @@ void drawMenu() {
   ui::text(ui::Rect{m, grid.y + grid.h + 18, avail, lhSmall + 4}, "FOUR TO EIGHT PLAYERS, ONE DEVICE.", DSN_FONT_SMALL,
            DSN_ALIGN_CENTER, 1, 0);
 
-  const int howH = 52;
-  const int dealH = 64;
-  const int btnGap = 12;
   const int bottom = bottomY();
   menuHow = ui::Rect{m, bottom - howH, avail, howH};
   menuDeal = ui::Rect{m, menuHow.y - btnGap - dealH, avail, dealH};

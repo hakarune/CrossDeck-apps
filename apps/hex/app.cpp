@@ -3,6 +3,7 @@
 // this file draws the rhombus board and reads taps and buttons.
 // GPL-3.0-or-later.
 #include "deckpp.h"
+#include "emblem.h"
 #include "logic.h"
 
 namespace hx = hex;
@@ -722,8 +723,7 @@ void drawMenu(App& a) {
   const int gap = 12;
   const int total = kMenuRows * rowH + (kMenuRows - 1) * gap;
   const int areaTop = top() + smallH + 12;
-  int y = areaTop + (bottom() - areaTop - total) / 2;
-  if (y < areaTop) y = areaTop;
+  int y = emblem_above(areaTop, bottom(), total);
   for (int i = 0; i < kMenuRows; ++i) {
     const ui::Rect r{24, y, w - 48, rowH};
     a.menuRows[i] = r;

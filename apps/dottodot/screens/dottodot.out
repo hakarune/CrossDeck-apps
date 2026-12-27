@@ -1,12 +1,13 @@
 clear
 text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
-fill_round 24,317 432x68 light-grey radius=12 corners=15
-stroke 24,317 432x68 black width=3 radius=12 corners=15
-text_box 24,317 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,399 432x68 black width=2 radius=12 corners=15
-text_box 24,399 432x68 "LEVEL: 10 DOTS" font=body align=centre lines=1 flags=1
-stroke 24,481 432x68 black width=2 radius=12 corners=15
-text_box 24,481 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,183 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,451 432x68 light-grey radius=12 corners=15
+stroke 24,451 432x68 black width=3 radius=12 corners=15
+text_box 24,451 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,533 432x68 black width=2 radius=12 corners=15
+text_box 24,533 432x68 "LEVEL: 10 DOTS" font=body align=centre lines=1 flags=1
+stroke 24,615 432x68 black width=2 radius=12 corners=15
+text_box 24,615 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
@@ -268,13 +269,14 @@ button_hints "Menu\nAgain\n\n"
 refresh
 clear
 text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
-fill_round 24,317 432x68 light-grey radius=12 corners=15
-stroke 24,317 432x68 black width=3 radius=12 corners=15
-text_box 24,317 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,399 432x68 black width=2 radius=12 corners=15
-text_box 24,399 432x68 "LEVEL: 10 DOTS" font=body align=centre lines=1 flags=1
-stroke 24,481 432x68 black width=2 radius=12 corners=15
-text_box 24,481 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,183 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,451 432x68 light-grey radius=12 corners=15
+stroke 24,451 432x68 black width=3 radius=12 corners=15
+text_box 24,451 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,533 432x68 black width=2 radius=12 corners=15
+text_box 24,533 432x68 "LEVEL: 10 DOTS" font=body align=centre lines=1 flags=1
+stroke 24,615 432x68 black width=2 radius=12 corners=15
+text_box 24,615 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
@@ -380,13 +382,14 @@ button_hints "Menu\nJoin\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "DOT TO DOT" font=title align=centre lines=1 flags=0
-fill_round 24,317 432x68 light-grey radius=12 corners=15
-stroke 24,317 432x68 black width=3 radius=12 corners=15
-text_box 24,317 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,399 432x68 black width=2 radius=12 corners=15
-text_box 24,399 432x68 "LEVEL: 10 DOTS" font=body align=centre lines=1 flags=1
-stroke 24,481 432x68 black width=2 radius=12 corners=15
-text_box 24,481 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,183 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,451 432x68 light-grey radius=12 corners=15
+stroke 24,451 432x68 black width=3 radius=12 corners=15
+text_box 24,451 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,533 432x68 black width=2 radius=12 corners=15
+text_box 24,533 432x68 "LEVEL: 10 DOTS" font=body align=centre lines=1 flags=1
+stroke 24,615 432x68 black width=2 radius=12 corners=15
+text_box 24,615 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 exit 0

@@ -1,177 +1,188 @@
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-fill_round 24,256 432x68 light-grey radius=12 corners=15
-stroke 24,256 432x68 black width=3 radius=12 corners=15
-text_box 24,256 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,336 432x68 black width=2 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
-stroke 24,416 432x68 black width=2 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,496 432x68 black width=2 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
-stroke 24,576 432x68 black width=2 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,358 432x68 light-grey radius=12 corners=15
+stroke 24,358 432x68 black width=3 radius=12 corners=15
+text_box 24,358 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
+stroke 24,518 432x68 black width=2 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,598 432x68 black width=2 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
+stroke 24,678 432x68 black width=2 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-stroke 24,256 432x68 black width=2 radius=12 corners=15
-text_box 24,256 432x68 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,336 432x68 light-grey radius=12 corners=15
-stroke 24,336 432x68 black width=3 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
-stroke 24,416 432x68 black width=2 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,496 432x68 black width=2 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
-stroke 24,576 432x68 black width=2 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,438 432x68 light-grey radius=12 corners=15
+stroke 24,438 432x68 black width=3 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
+stroke 24,518 432x68 black width=2 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,598 432x68 black width=2 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
+stroke 24,678 432x68 black width=2 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-stroke 24,256 432x68 black width=2 radius=12 corners=15
-text_box 24,256 432x68 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,336 432x68 light-grey radius=12 corners=15
-stroke 24,336 432x68 black width=3 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: 2 PLAYERS" font=body align=centre lines=1 flags=1
-stroke 24,416 432x68 black width=2 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: --" font=body align=centre lines=1 flags=1
-stroke 24,496 432x68 black width=2 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: --" font=body align=centre lines=1 flags=1
-stroke 24,576 432x68 black width=2 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,438 432x68 light-grey radius=12 corners=15
+stroke 24,438 432x68 black width=3 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: 2 PLAYERS" font=body align=centre lines=1 flags=1
+stroke 24,518 432x68 black width=2 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: --" font=body align=centre lines=1 flags=1
+stroke 24,598 432x68 black width=2 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: --" font=body align=centre lines=1 flags=1
+stroke 24,678 432x68 black width=2 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-stroke 24,256 432x68 black width=2 radius=12 corners=15
-text_box 24,256 432x68 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,336 432x68 light-grey radius=12 corners=15
-stroke 24,336 432x68 black width=3 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
-stroke 24,416 432x68 black width=2 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,496 432x68 black width=2 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
-stroke 24,576 432x68 black width=2 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,438 432x68 light-grey radius=12 corners=15
+stroke 24,438 432x68 black width=3 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
+stroke 24,518 432x68 black width=2 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,598 432x68 black width=2 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
+stroke 24,678 432x68 black width=2 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-stroke 24,256 432x68 black width=2 radius=12 corners=15
-text_box 24,256 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,336 432x68 black width=2 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
-fill_round 24,416 432x68 light-grey radius=12 corners=15
-stroke 24,416 432x68 black width=3 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,496 432x68 black width=2 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
-stroke 24,576 432x68 black width=2 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
+fill_round 24,518 432x68 light-grey radius=12 corners=15
+stroke 24,518 432x68 black width=3 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,598 432x68 black width=2 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
+stroke 24,678 432x68 black width=2 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-stroke 24,256 432x68 black width=2 radius=12 corners=15
-text_box 24,256 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,336 432x68 black width=2 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
-fill_round 24,416 432x68 light-grey radius=12 corners=15
-stroke 24,416 432x68 black width=3 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
-stroke 24,496 432x68 black width=2 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
-stroke 24,576 432x68 black width=2 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
+fill_round 24,518 432x68 light-grey radius=12 corners=15
+stroke 24,518 432x68 black width=3 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
+stroke 24,598 432x68 black width=2 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
+stroke 24,678 432x68 black width=2 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-stroke 24,256 432x68 black width=2 radius=12 corners=15
-text_box 24,256 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,336 432x68 black width=2 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
-fill_round 24,416 432x68 light-grey radius=12 corners=15
-stroke 24,416 432x68 black width=3 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,496 432x68 black width=2 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
-stroke 24,576 432x68 black width=2 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
+fill_round 24,518 432x68 light-grey radius=12 corners=15
+stroke 24,518 432x68 black width=3 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,598 432x68 black width=2 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
+stroke 24,678 432x68 black width=2 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-stroke 24,256 432x68 black width=2 radius=12 corners=15
-text_box 24,256 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,336 432x68 black width=2 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
-stroke 24,416 432x68 black width=2 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-fill_round 24,496 432x68 light-grey radius=12 corners=15
-stroke 24,496 432x68 black width=3 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
-stroke 24,576 432x68 black width=2 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
+stroke 24,518 432x68 black width=2 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+fill_round 24,598 432x68 light-grey radius=12 corners=15
+stroke 24,598 432x68 black width=3 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
+stroke 24,678 432x68 black width=2 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-stroke 24,256 432x68 black width=2 radius=12 corners=15
-text_box 24,256 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,336 432x68 black width=2 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
-stroke 24,416 432x68 black width=2 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-fill_round 24,496 432x68 light-grey radius=12 corners=15
-stroke 24,496 432x68 black width=3 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: WHITE" font=body align=centre lines=1 flags=1
-stroke 24,576 432x68 black width=2 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
+stroke 24,518 432x68 black width=2 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+fill_round 24,598 432x68 light-grey radius=12 corners=15
+stroke 24,598 432x68 black width=3 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: WHITE" font=body align=centre lines=1 flags=1
+stroke 24,678 432x68 black width=2 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-stroke 24,256 432x68 black width=2 radius=12 corners=15
-text_box 24,256 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,336 432x68 black width=2 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
-stroke 24,416 432x68 black width=2 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-fill_round 24,496 432x68 light-grey radius=12 corners=15
-stroke 24,496 432x68 black width=3 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
-stroke 24,576 432x68 black width=2 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
+stroke 24,518 432x68 black width=2 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+fill_round 24,598 432x68 light-grey radius=12 corners=15
+stroke 24,598 432x68 black width=3 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
+stroke 24,678 432x68 black width=2 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-stroke 24,256 432x68 black width=2 radius=12 corners=15
-text_box 24,256 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,336 432x68 black width=2 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
-stroke 24,416 432x68 black width=2 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,496 432x68 black width=2 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
-fill_round 24,576 432x68 light-grey radius=12 corners=15
-stroke 24,576 432x68 black width=3 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
+stroke 24,518 432x68 black width=2 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,598 432x68 black width=2 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
+fill_round 24,678 432x68 light-grey radius=12 corners=15
+stroke 24,678 432x68 black width=3 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
@@ -195,81 +206,86 @@ refresh
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-stroke 24,256 432x68 black width=2 radius=12 corners=15
-text_box 24,256 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,336 432x68 black width=2 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
-stroke 24,416 432x68 black width=2 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,496 432x68 black width=2 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
-fill_round 24,576 432x68 light-grey radius=12 corners=15
-stroke 24,576 432x68 black width=3 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
+stroke 24,518 432x68 black width=2 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,598 432x68 black width=2 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
+fill_round 24,678 432x68 light-grey radius=12 corners=15
+stroke 24,678 432x68 black width=3 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-stroke 24,256 432x68 black width=2 radius=12 corners=15
-text_box 24,256 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,336 432x68 black width=2 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
-stroke 24,416 432x68 black width=2 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-fill_round 24,496 432x68 light-grey radius=12 corners=15
-stroke 24,496 432x68 black width=3 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
-stroke 24,576 432x68 black width=2 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
+stroke 24,518 432x68 black width=2 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+fill_round 24,598 432x68 light-grey radius=12 corners=15
+stroke 24,598 432x68 black width=3 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
+stroke 24,678 432x68 black width=2 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-stroke 24,256 432x68 black width=2 radius=12 corners=15
-text_box 24,256 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,336 432x68 black width=2 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
-fill_round 24,416 432x68 light-grey radius=12 corners=15
-stroke 24,416 432x68 black width=3 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,496 432x68 black width=2 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
-stroke 24,576 432x68 black width=2 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
+fill_round 24,518 432x68 light-grey radius=12 corners=15
+stroke 24,518 432x68 black width=3 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,598 432x68 black width=2 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
+stroke 24,678 432x68 black width=2 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-stroke 24,256 432x68 black width=2 radius=12 corners=15
-text_box 24,256 432x68 "PLAY" font=body align=centre lines=1 flags=1
-fill_round 24,336 432x68 light-grey radius=12 corners=15
-stroke 24,336 432x68 black width=3 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
-stroke 24,416 432x68 black width=2 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,496 432x68 black width=2 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
-stroke 24,576 432x68 black width=2 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,358 432x68 black width=2 radius=12 corners=15
+text_box 24,358 432x68 "PLAY" font=body align=centre lines=1 flags=1
+fill_round 24,438 432x68 light-grey radius=12 corners=15
+stroke 24,438 432x68 black width=3 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
+stroke 24,518 432x68 black width=2 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,598 432x68 black width=2 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
+stroke 24,678 432x68 black width=2 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-fill_round 24,256 432x68 light-grey radius=12 corners=15
-stroke 24,256 432x68 black width=3 radius=12 corners=15
-text_box 24,256 432x68 "PLAY" font=body align=centre lines=1 flags=1
-stroke 24,336 432x68 black width=2 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
-stroke 24,416 432x68 black width=2 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,496 432x68 black width=2 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
-stroke 24,576 432x68 black width=2 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,358 432x68 light-grey radius=12 corners=15
+stroke 24,358 432x68 black width=3 radius=12 corners=15
+text_box 24,358 432x68 "PLAY" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
+stroke 24,518 432x68 black width=2 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,598 432x68 black width=2 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
+stroke 24,678 432x68 black width=2 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
@@ -13260,17 +13276,18 @@ refresh
 clear
 text_box 0,12 480x51 "HEX" font=title align=centre lines=1 flags=0
 text_box 0,71 480x25 "NO GAMES PLAYED YET" font=small align=centre lines=1 flags=0
-fill_round 24,256 432x68 light-grey radius=12 corners=15
-stroke 24,256 432x68 black width=3 radius=12 corners=15
-text_box 24,256 432x68 "RESUME GAME" font=body align=centre lines=1 flags=1
-stroke 24,336 432x68 black width=2 radius=12 corners=15
-text_box 24,336 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
-stroke 24,416 432x68 black width=2 radius=12 corners=15
-text_box 24,416 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,496 432x68 black width=2 radius=12 corners=15
-text_box 24,496 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
-stroke 24,576 432x68 black width=2 radius=12 corners=15
-text_box 24,576 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,153 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,358 432x68 light-grey radius=12 corners=15
+stroke 24,358 432x68 black width=3 radius=12 corners=15
+text_box 24,358 432x68 "RESUME GAME" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "OPPONENT: COMPUTER" font=body align=centre lines=1 flags=1
+stroke 24,518 432x68 black width=2 radius=12 corners=15
+text_box 24,518 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,598 432x68 black width=2 radius=12 corners=15
+text_box 24,598 432x68 "YOU PLAY: BLACK" font=body align=centre lines=1 flags=1
+stroke 24,678 432x68 black width=2 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 exit 0

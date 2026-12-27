@@ -2,9 +2,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
 stroke 366,12 90x48 black width=2 radius=8 corners=15
-text_box 64,8 294x58 "Drawing 1" font=title align=left lines=1 flags=0
+text_box 124,8 234x58 "Drawing 1" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 fill 24,82 67x56 white
 fill_round 24,82 67x56 black radius=10 corners=15
@@ -42,9 +43,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
 stroke 366,12 90x48 black width=2 radius=8 corners=15
-text_box 64,8 294x58 "Drawing 1" font=title align=left lines=1 flags=0
+text_box 124,8 234x58 "Drawing 1" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 fill 24,82 67x56 white
 fill_round 24,82 67x56 black radius=10 corners=15
@@ -71,9 +73,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
 stroke 366,12 90x48 black width=2 radius=8 corners=15
-text_box 64,8 294x58 "Drawing 1" font=title align=left lines=1 flags=0
+text_box 124,8 234x58 "Drawing 1" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 fill 24,82 67x56 white
 stroke 24,82 67x56 black width=2 radius=10 corners=15
@@ -109,9 +112,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
 stroke 366,12 90x48 black width=2 radius=8 corners=15
-text_box 64,8 294x58 "Drawing 1" font=title align=left lines=1 flags=0
+text_box 124,8 234x58 "Drawing 1" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 fill 24,82 67x56 white
 stroke 24,82 67x56 black width=2 radius=10 corners=15
@@ -138,9 +142,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
 stroke 366,12 90x48 black width=2 radius=8 corners=15
-text_box 64,8 294x58 "Drawing 1" font=title align=left lines=1 flags=0
+text_box 124,8 234x58 "Drawing 1" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 fill 24,82 67x56 white
 stroke 24,82 67x56 black width=2 radius=10 corners=15
@@ -167,9 +172,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
 stroke 366,12 90x48 black width=2 radius=8 corners=15
-text_box 64,8 294x58 "Drawing 1" font=title align=left lines=1 flags=0
+text_box 124,8 234x58 "Drawing 1" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 fill 24,82 67x56 white
 fill_round 24,82 67x56 black radius=10 corners=15
@@ -196,9 +202,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
 stroke 366,12 90x48 black width=2 radius=8 corners=15
-text_box 64,8 294x58 "Drawing 1" font=title align=left lines=1 flags=0
+text_box 124,8 234x58 "Drawing 1" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 fill 24,82 67x56 white
 fill_round 24,82 67x56 black radius=10 corners=15
@@ -241,9 +248,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
 stroke 366,12 90x48 black width=2 radius=8 corners=15
-text_box 64,8 294x58 "Drawing 1" font=title align=left lines=1 flags=0
+text_box 124,8 234x58 "Drawing 1" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 fill 24,82 67x56 white
 fill_round 24,82 67x56 black radius=10 corners=15
@@ -285,9 +293,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
 stroke 366,12 90x48 black width=2 radius=8 corners=15
-text_box 64,8 294x58 "Drawing 2" font=title align=left lines=1 flags=0
+text_box 124,8 234x58 "Drawing 2" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 fill 24,82 67x56 white
 fill_round 24,82 67x56 black radius=10 corners=15
@@ -319,9 +328,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
 stroke 366,12 90x48 black width=2 radius=8 corners=15
-text_box 64,8 294x58 "Drawing 2" font=title align=left lines=1 flags=0
+text_box 124,8 234x58 "Drawing 2" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 fill 24,82 67x56 white
 fill_round 24,82 67x56 black radius=10 corners=15
@@ -408,9 +418,10 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 366,12 90x48 "Pages" font=small align=centre lines=1 flags=0
 stroke 366,12 90x48 black width=2 radius=8 corners=15
-text_box 64,8 294x58 "Drawing 2" font=title align=left lines=1 flags=0
+text_box 124,8 234x58 "Drawing 2" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 fill 24,82 67x56 white
 fill_round 24,82 67x56 black radius=10 corners=15

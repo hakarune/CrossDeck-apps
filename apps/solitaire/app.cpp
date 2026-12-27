@@ -3,6 +3,7 @@
 // shared suit art, and reads taps and buttons. GPL-3.0-or-later.
 #include "cards/CardSuits.h"
 #include "deckpp.h"
+#include "emblem.h"
 #include "logic.h"
 
 namespace sol = solitaire;
@@ -312,7 +313,7 @@ void drawMenu() {
   title("SOLITAIRE");
   const int w = ui::width();
   const int rowH = ui::lineHeight(DSN_FONT_BODY) + 28;
-  int y = top() + (bottom() - top()) / 2 - (3 * rowH + 28) / 2;
+  int y = emblem_above(top(), bottom() - 48, 3 * (rowH + 14) + 2 * ui::lineHeight(DSN_FONT_SMALL) + 8);
   for (int i = 0; i < 3; ++i) {
     const ui::Rect r{24, y, w - 48, rowH};
     menuRows[i] = r;

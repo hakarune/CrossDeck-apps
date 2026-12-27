@@ -1,91 +1,98 @@
 clear
 text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
-fill_round 24,315 432x68 light-grey radius=12 corners=15
-stroke 24,315 432x68 black width=3 radius=12 corners=15
-text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-stroke 24,397 432x68 black width=2 radius=12 corners=15
-text_box 24,397 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,479 432x68 black width=2 radius=12 corners=15
-text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,561 432x48 "" font=small align=centre lines=1 flags=0
+bitmap 160,144 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,377 432x68 light-grey radius=12 corners=15
+stroke 24,377 432x68 black width=3 radius=12 corners=15
+text_box 24,377 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+stroke 24,459 432x68 black width=2 radius=12 corners=15
+text_box 24,459 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,541 432x68 black width=2 radius=12 corners=15
+text_box 24,541 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,623 432x48 "" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,315 432x68 black width=2 radius=12 corners=15
-text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,397 432x68 light-grey radius=12 corners=15
-stroke 24,397 432x68 black width=3 radius=12 corners=15
-text_box 24,397 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,479 432x68 black width=2 radius=12 corners=15
-text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,561 432x48 "" font=small align=centre lines=1 flags=0
+bitmap 160,144 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,377 432x68 black width=2 radius=12 corners=15
+text_box 24,377 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,459 432x68 light-grey radius=12 corners=15
+stroke 24,459 432x68 black width=3 radius=12 corners=15
+text_box 24,459 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,541 432x68 black width=2 radius=12 corners=15
+text_box 24,541 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,623 432x48 "" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,315 432x68 black width=2 radius=12 corners=15
-text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,397 432x68 light-grey radius=12 corners=15
-stroke 24,397 432x68 black width=3 radius=12 corners=15
-text_box 24,397 432x68 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
-stroke 24,479 432x68 black width=2 radius=12 corners=15
-text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,561 432x48 "" font=small align=centre lines=1 flags=0
+bitmap 160,144 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,377 432x68 black width=2 radius=12 corners=15
+text_box 24,377 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,459 432x68 light-grey radius=12 corners=15
+stroke 24,459 432x68 black width=3 radius=12 corners=15
+text_box 24,459 432x68 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
+stroke 24,541 432x68 black width=2 radius=12 corners=15
+text_box 24,541 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,623 432x48 "" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,315 432x68 black width=2 radius=12 corners=15
-text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,397 432x68 light-grey radius=12 corners=15
-stroke 24,397 432x68 black width=3 radius=12 corners=15
-text_box 24,397 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
-stroke 24,479 432x68 black width=2 radius=12 corners=15
-text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,561 432x48 "" font=small align=centre lines=1 flags=0
+bitmap 160,144 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,377 432x68 black width=2 radius=12 corners=15
+text_box 24,377 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,459 432x68 light-grey radius=12 corners=15
+stroke 24,459 432x68 black width=3 radius=12 corners=15
+text_box 24,459 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
+stroke 24,541 432x68 black width=2 radius=12 corners=15
+text_box 24,541 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,623 432x48 "" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,315 432x68 black width=2 radius=12 corners=15
-text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,397 432x68 light-grey radius=12 corners=15
-stroke 24,397 432x68 black width=3 radius=12 corners=15
-text_box 24,397 432x68 "LEVEL: EXPERT" font=body align=centre lines=1 flags=1
-stroke 24,479 432x68 black width=2 radius=12 corners=15
-text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,561 432x48 "" font=small align=centre lines=1 flags=0
+bitmap 160,144 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,377 432x68 black width=2 radius=12 corners=15
+text_box 24,377 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,459 432x68 light-grey radius=12 corners=15
+stroke 24,459 432x68 black width=3 radius=12 corners=15
+text_box 24,459 432x68 "LEVEL: EXPERT" font=body align=centre lines=1 flags=1
+stroke 24,541 432x68 black width=2 radius=12 corners=15
+text_box 24,541 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,623 432x48 "" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,315 432x68 black width=2 radius=12 corners=15
-text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,397 432x68 light-grey radius=12 corners=15
-stroke 24,397 432x68 black width=3 radius=12 corners=15
-text_box 24,397 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,479 432x68 black width=2 radius=12 corners=15
-text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,561 432x48 "" font=small align=centre lines=1 flags=0
+bitmap 160,144 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,377 432x68 black width=2 radius=12 corners=15
+text_box 24,377 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,459 432x68 light-grey radius=12 corners=15
+stroke 24,459 432x68 black width=3 radius=12 corners=15
+text_box 24,459 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,541 432x68 black width=2 radius=12 corners=15
+text_box 24,541 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,623 432x48 "" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
-fill_round 24,315 432x68 light-grey radius=12 corners=15
-stroke 24,315 432x68 black width=3 radius=12 corners=15
-text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-stroke 24,397 432x68 black width=2 radius=12 corners=15
-text_box 24,397 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,479 432x68 black width=2 radius=12 corners=15
-text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,561 432x48 "" font=small align=centre lines=1 flags=0
+bitmap 160,144 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,377 432x68 light-grey radius=12 corners=15
+stroke 24,377 432x68 black width=3 radius=12 corners=15
+text_box 24,377 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+stroke 24,459 432x68 black width=2 radius=12 corners=15
+text_box 24,459 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,541 432x68 black width=2 radius=12 corners=15
+text_box 24,541 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,623 432x48 "" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
@@ -1816,105 +1823,113 @@ button_hints "Menu\nWrite\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
-fill_round 24,315 432x68 light-grey radius=12 corners=15
-stroke 24,315 432x68 black width=3 radius=12 corners=15
-text_box 24,315 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
-stroke 24,397 432x68 black width=2 radius=12 corners=15
-text_box 24,397 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,479 432x68 black width=2 radius=12 corners=15
-text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,561 432x48 "50 CELLS LEFT" font=small align=centre lines=1 flags=0
+bitmap 160,144 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,377 432x68 light-grey radius=12 corners=15
+stroke 24,377 432x68 black width=3 radius=12 corners=15
+text_box 24,377 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
+stroke 24,459 432x68 black width=2 radius=12 corners=15
+text_box 24,459 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,541 432x68 black width=2 radius=12 corners=15
+text_box 24,541 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,623 432x48 "50 CELLS LEFT" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,315 432x68 black width=2 radius=12 corners=15
-text_box 24,315 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
-fill_round 24,397 432x68 light-grey radius=12 corners=15
-stroke 24,397 432x68 black width=3 radius=12 corners=15
-text_box 24,397 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,479 432x68 black width=2 radius=12 corners=15
-text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,561 432x48 "50 CELLS LEFT" font=small align=centre lines=1 flags=0
+bitmap 160,144 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,377 432x68 black width=2 radius=12 corners=15
+text_box 24,377 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
+fill_round 24,459 432x68 light-grey radius=12 corners=15
+stroke 24,459 432x68 black width=3 radius=12 corners=15
+text_box 24,459 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,541 432x68 black width=2 radius=12 corners=15
+text_box 24,541 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,623 432x48 "50 CELLS LEFT" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,315 432x68 black width=2 radius=12 corners=15
-text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,397 432x68 light-grey radius=12 corners=15
-stroke 24,397 432x68 black width=3 radius=12 corners=15
-text_box 24,397 432x68 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
-stroke 24,479 432x68 black width=2 radius=12 corners=15
-text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,561 432x48 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
+bitmap 160,144 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,377 432x68 black width=2 radius=12 corners=15
+text_box 24,377 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,459 432x68 light-grey radius=12 corners=15
+stroke 24,459 432x68 black width=3 radius=12 corners=15
+text_box 24,459 432x68 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
+stroke 24,541 432x68 black width=2 radius=12 corners=15
+text_box 24,541 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,623 432x48 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,315 432x68 black width=2 radius=12 corners=15
-text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,397 432x68 light-grey radius=12 corners=15
-stroke 24,397 432x68 black width=3 radius=12 corners=15
-text_box 24,397 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
-stroke 24,479 432x68 black width=2 radius=12 corners=15
-text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,561 432x48 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
+bitmap 160,144 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,377 432x68 black width=2 radius=12 corners=15
+text_box 24,377 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,459 432x68 light-grey radius=12 corners=15
+stroke 24,459 432x68 black width=3 radius=12 corners=15
+text_box 24,459 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
+stroke 24,541 432x68 black width=2 radius=12 corners=15
+text_box 24,541 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,623 432x48 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,315 432x68 black width=2 radius=12 corners=15
-text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,397 432x68 light-grey radius=12 corners=15
-stroke 24,397 432x68 black width=3 radius=12 corners=15
-text_box 24,397 432x68 "LEVEL: EXPERT" font=body align=centre lines=1 flags=1
-stroke 24,479 432x68 black width=2 radius=12 corners=15
-text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,561 432x48 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
+bitmap 160,144 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,377 432x68 black width=2 radius=12 corners=15
+text_box 24,377 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,459 432x68 light-grey radius=12 corners=15
+stroke 24,459 432x68 black width=3 radius=12 corners=15
+text_box 24,459 432x68 "LEVEL: EXPERT" font=body align=centre lines=1 flags=1
+stroke 24,541 432x68 black width=2 radius=12 corners=15
+text_box 24,541 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,623 432x48 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,315 432x68 black width=2 radius=12 corners=15
-text_box 24,315 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
-fill_round 24,397 432x68 light-grey radius=12 corners=15
-stroke 24,397 432x68 black width=3 radius=12 corners=15
-text_box 24,397 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
-stroke 24,479 432x68 black width=2 radius=12 corners=15
-text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,561 432x48 "50 CELLS LEFT" font=small align=centre lines=1 flags=0
+bitmap 160,144 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,377 432x68 black width=2 radius=12 corners=15
+text_box 24,377 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
+fill_round 24,459 432x68 light-grey radius=12 corners=15
+stroke 24,459 432x68 black width=3 radius=12 corners=15
+text_box 24,459 432x68 "LEVEL: EASY" font=body align=centre lines=1 flags=1
+stroke 24,541 432x68 black width=2 radius=12 corners=15
+text_box 24,541 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,623 432x48 "50 CELLS LEFT" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,315 432x68 black width=2 radius=12 corners=15
-text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,397 432x68 light-grey radius=12 corners=15
-stroke 24,397 432x68 black width=3 radius=12 corners=15
-text_box 24,397 432x68 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
-stroke 24,479 432x68 black width=2 radius=12 corners=15
-text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,561 432x48 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
+bitmap 160,144 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,377 432x68 black width=2 radius=12 corners=15
+text_box 24,377 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,459 432x68 light-grey radius=12 corners=15
+stroke 24,459 432x68 black width=3 radius=12 corners=15
+text_box 24,459 432x68 "LEVEL: MEDIUM" font=body align=centre lines=1 flags=1
+stroke 24,541 432x68 black width=2 radius=12 corners=15
+text_box 24,541 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,623 432x48 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "SUDOKU" font=title align=centre lines=1 flags=0
-stroke 24,315 432x68 black width=2 radius=12 corners=15
-text_box 24,315 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
-fill_round 24,397 432x68 light-grey radius=12 corners=15
-stroke 24,397 432x68 black width=3 radius=12 corners=15
-text_box 24,397 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
-stroke 24,479 432x68 black width=2 radius=12 corners=15
-text_box 24,479 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
-text_box 24,561 432x48 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
+bitmap 160,144 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,377 432x68 black width=2 radius=12 corners=15
+text_box 24,377 432x68 "NEW PUZZLE" font=body align=centre lines=1 flags=1
+fill_round 24,459 432x68 light-grey radius=12 corners=15
+stroke 24,459 432x68 black width=3 radius=12 corners=15
+text_box 24,459 432x68 "LEVEL: HARD" font=body align=centre lines=1 flags=1
+stroke 24,541 432x68 black width=2 radius=12 corners=15
+text_box 24,541 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+text_box 24,623 432x48 "REPLACES YOUR EASY GAME" font=small align=centre lines=1 flags=0
 text_box 24,752 432x32 "SOLVED: 0" font=small align=centre lines=1 flags=0
 button_hints "Exit\nSelect\nUp\nDown"
 refresh

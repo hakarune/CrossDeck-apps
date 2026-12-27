@@ -1,5 +1,6 @@
 /* Tic Tac Toe for CrossDeck. Ported from CrossRetro's tictactoe. GPL-3.0-or-later. */
 #include "deck.h"
+#include "emblem.h"
 #include "logic.h"
 
 #define MARGIN 28
@@ -47,6 +48,7 @@ static void draw_menu(void) {
   dsn_text_box(0, 12, w, title_h, title, (uint32_t)(sizeof title - 1), DSN_FONT_TITLE, DSN_ALIGN_CENTER, 1, 0);
   const int row_h = body_h + 24;
   const int top = h / 2 - row_h;
+  emblem_above(12 + title_h, top, 0);
   for (int i = 0; i < 2; ++i) {
     const int y = top + i * (row_h + 12);
     const int x = MARGIN;

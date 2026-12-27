@@ -9,22 +9,23 @@ text_box 276,8 188x40 "CPU NORMAL" font=body align=right lines=1 flags=2
 text_box 66,8 197x40 "BALLERBURG" font=body align=left lines=1 flags=3
 text_box 16,99 448x26 "HIT THE KING OR THE MAGAZINE" font=small align=left lines=1 flags=0
 fill 16,131 448x3 black
-fill 16,125 448x62 black
-text_box 28,136 241x40 "PLAY COMPUTER" font=body align=left lines=1 flags=2
-fill 16,191 448x62 white
-stroke 16,191 448x62 black width=1 radius=0 corners=15
-text_box 362,191 90x62 "NORMAL" font=small align=right lines=1 flags=0
-text_box 28,191 324x62 "DIFFICULTY" font=body align=left lines=1 flags=0
-fill 16,257 448x62 white
-stroke 16,257 448x62 black width=1 radius=0 corners=15
-text_box 401,257 51x62 "KEEP" font=small align=right lines=1 flags=0
-text_box 28,257 363x62 "CASTLE" font=body align=left lines=1 flags=0
-fill 16,323 448x62 white
-stroke 16,323 448x62 black width=1 radius=0 corners=15
-text_box 28,323 424x62 "TWO PLAYERS" font=body align=left lines=1 flags=0
-fill 16,389 448x62 white
-stroke 16,389 448x62 black width=1 radius=0 corners=15
-text_box 28,389 424x62 "HOW TO PLAY" font=body align=left lines=1 flags=0
+bitmap 160,142 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill 16,310 448x62 black
+text_box 28,321 241x40 "PLAY COMPUTER" font=body align=left lines=1 flags=2
+fill 16,376 448x62 white
+stroke 16,376 448x62 black width=1 radius=0 corners=15
+text_box 362,376 90x62 "NORMAL" font=small align=right lines=1 flags=0
+text_box 28,376 324x62 "DIFFICULTY" font=body align=left lines=1 flags=0
+fill 16,442 448x62 white
+stroke 16,442 448x62 black width=1 radius=0 corners=15
+text_box 401,442 51x62 "KEEP" font=small align=right lines=1 flags=0
+text_box 28,442 363x62 "CASTLE" font=body align=left lines=1 flags=0
+fill 16,508 448x62 white
+stroke 16,508 448x62 black width=1 radius=0 corners=15
+text_box 28,508 424x62 "TWO PLAYERS" font=body align=left lines=1 flags=0
+fill 16,574 448x62 white
+stroke 16,574 448x62 black width=1 radius=0 corners=15
+text_box 28,574 424x62 "HOW TO PLAY" font=body align=left lines=1 flags=0
 button_hints "Back\nSelect\nUp\nDown"
 refresh
 clear
@@ -1357,21 +1358,22 @@ text_box 276,8 188x40 "CPU NORMAL" font=body align=right lines=1 flags=2
 text_box 66,8 197x40 "BALLERBURG" font=body align=left lines=1 flags=3
 text_box 16,99 448x26 "HIT THE KING OR THE MAGAZINE" font=small align=left lines=1 flags=0
 fill 16,131 448x3 black
-fill 16,125 448x62 black
-text_box 28,136 241x40 "PLAY COMPUTER" font=body align=left lines=1 flags=2
-fill 16,191 448x62 white
-stroke 16,191 448x62 black width=1 radius=0 corners=15
-text_box 362,191 90x62 "NORMAL" font=small align=right lines=1 flags=0
-text_box 28,191 324x62 "DIFFICULTY" font=body align=left lines=1 flags=0
-fill 16,257 448x62 white
-stroke 16,257 448x62 black width=1 radius=0 corners=15
-text_box 401,257 51x62 "KEEP" font=small align=right lines=1 flags=0
-text_box 28,257 363x62 "CASTLE" font=body align=left lines=1 flags=0
-fill 16,323 448x62 white
-stroke 16,323 448x62 black width=1 radius=0 corners=15
-text_box 28,323 424x62 "TWO PLAYERS" font=body align=left lines=1 flags=0
-fill 16,389 448x62 white
-stroke 16,389 448x62 black width=1 radius=0 corners=15
-text_box 28,389 424x62 "HOW TO PLAY" font=body align=left lines=1 flags=0
+bitmap 160,142 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill 16,310 448x62 black
+text_box 28,321 241x40 "PLAY COMPUTER" font=body align=left lines=1 flags=2
+fill 16,376 448x62 white
+stroke 16,376 448x62 black width=1 radius=0 corners=15
+text_box 362,376 90x62 "NORMAL" font=small align=right lines=1 flags=0
+text_box 28,376 324x62 "DIFFICULTY" font=body align=left lines=1 flags=0
+fill 16,442 448x62 white
+stroke 16,442 448x62 black width=1 radius=0 corners=15
+text_box 401,442 51x62 "KEEP" font=small align=right lines=1 flags=0
+text_box 28,442 363x62 "CASTLE" font=body align=left lines=1 flags=0
+fill 16,508 448x62 white
+stroke 16,508 448x62 black width=1 radius=0 corners=15
+text_box 28,508 424x62 "TWO PLAYERS" font=body align=left lines=1 flags=0
+fill 16,574 448x62 white
+stroke 16,574 448x62 black width=1 radius=0 corners=15
+text_box 28,574 424x62 "HOW TO PLAY" font=body align=left lines=1 flags=0
 button_hints "Back\nSelect\nUp\nDown"
 refresh

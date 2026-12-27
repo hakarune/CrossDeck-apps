@@ -3,6 +3,7 @@
 // portrait and reads taps and buttons. GPL-3.0-or-later.
 #include "cards/cardface.h"
 #include "deckpp.h"
+#include "emblem.h"
 #include "logic.h"
 
 namespace fc = freecell;
@@ -214,7 +215,7 @@ void drawMenu() {
   const int rows = hasGame() ? 3 : 2;
   static const char* const kResume[3] = {"CONTINUE", "NEW DEAL", "HOW TO PLAY"};
   static const char* const kFresh[2] = {"NEW DEAL", "HOW TO PLAY"};
-  int y = top() + (bottom() - top()) / 2 - (rows * rowH + (rows - 1) * 14) / 2;
+  int y = emblem_above(top(), bottom() - 48, rows * (rowH + 14) + ui::lineHeight(DSN_FONT_SMALL) + 8);
   for (int i = 0; i < rows; ++i) {
     const ui::Rect r{24, y, w - 48, rowH};
     menuRows[i] = r;

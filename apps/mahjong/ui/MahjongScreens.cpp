@@ -1,6 +1,10 @@
 // From CrossRetro's MahjongScreens.cpp. GPL-3.0-or-later.
 #include "MahjongScreens.h"
 
+// The app is close to its limit of memory: no room for the largest picture.
+#define EMBLEM_LARGEST 96
+#include "retro_emblem.h"
+
 #include <cstdio>
 #include <cstring>
 
@@ -333,9 +337,10 @@ void buildMenu(toybox::Screen& screen, const Model& model) {
   const int count = static_cast<int>(MenuRow::Count);
   const int16_t listHeight =
       static_cast<int16_t>(count * toybox::kRowHeight + (count - 1) * toybox::kGutter / 2 + toybox::kGutter);
-  const fui::Rect content = screen.contentRect();
-  const int16_t listTop = static_cast<int16_t>(content.bottom() - listHeight);
   screen.list(list, listHeight, fui::LayoutAnchor::Bottom);
+  emblem::row(screen, screen.contentRect().height - 80);
+  const fui::Rect content = screen.contentRect();
+  const int16_t listTop = content.bottom();
 
   // A winning hand as the ornament: four sets and a pair.
   const uint8_t sample[14] = {0, 1, 2, 13, 14, 15, 22, 22, 22, 31, 31, 31, 27, 27};

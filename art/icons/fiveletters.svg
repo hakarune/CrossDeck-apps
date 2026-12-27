@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="currentColor">
+  <defs>
+    <mask id="wordle-cutout">
+      <rect width="64" height="64" fill="white" />
+
+      
+      
+      <path fill="black" d="M16.2 14.2c-2.2 0-3.8 1.6-3.8 3.8s1.6 3.8 3.8 3.8c1.5 0 2.8-.8 3.4-2h-3.4v-1.8h5.3v.4c0 2.6-2 4.6-4.7 4.6-3.2 0-5.8-2.6-5.8-5.8s2.6-5.8 5.8-5.8c1.8 0 3.4.8 4.4 2.1l-1.5 1.2c-.6-.9-1.6-1.5-3.1-1.5z" />
+      <path fill="black" d="M32 12.2l4.4 9.6h-2.1l-.8-1.9h-3l-.8 1.9h-2.1l4.4-9.6zm0 4.3l-.8 1.8h1.6l-.8-1.8z" />
+      <path fill="black" d="M42.2 12.2h2.1l2.7 4.2 2.7-4.2h2.1v9.6h-1.9v-6.4l-2.9 4.4-2.9-4.4v6.4h-1.9v-9.6z" />
+
+      
+      <path fill="black" d="M12.5 27.2h7v1.8h-5v2h4.2v1.8h-4.2v2.2h5v1.8h-7v-9.4z" />
+      <path fill="black" d="M32.4 27c1.6 0 2.9.6 3.8 1.6l-1.4 1.3c-.6-.7-1.4-1.1-2.4-1.1-1.2 0-2 .6-2 1.4 0 .8.6 1.2 2.3 1.6 2.3.5 3.6 1.4 3.6 3.3 0 2-1.7 3.5-4.1 3.5-1.9 0-3.5-.7-4.4-1.9l1.4-1.4c.7.9 1.7 1.4 3 1.4 1.3 0 2.1-.6 2.1-1.5 0-.8-.6-1.3-2.4-1.7-2.2-.5-3.5-1.4-3.5-3.2 0-1.9 1.6-3.3 3.9-3.3z" />
+      <path fill="black" d="M42.4 27.2h9.2v1.8h-3.6v7.6h-2v-7.6h-3.6v-1.8z" />
+
+      
+      <path fill="black" d="M10.4 42.2h2l1.6 6.2 1.8-6.2h1.6l1.8 6.2 1.6-6.2h2l-2.6 9.6h-1.8l-1.8-6.1-1.8 6.1h-1.8l-2.5-9.6z" />
+      <path fill="black" d="M31 42.2h2v9.6h-2v-9.6z" />
+      <path fill="black" d="M42.4 42.2h1.9l4.3 6.2v-6.2h1.9v9.6h-1.8l-4.4-6.3v6.3h-1.9v-9.6z" />
+    </mask>
+
+    
+    <mask id="wordle-shaded-tiles">
+      <rect width="64" height="64" fill="black" />
+      
+      <rect x="25.5" y="25.5" width="13" height="13" rx="2" fill="white" />
+      <rect x="40.5" y="40.5" width="13" height="13" rx="2" fill="white" />
+    </mask>
+  </defs>
+
+  
+  <g mask="url(#wordle-cutout)">
+    
+    <rect x="10.5" y="10.5" width="13" height="13" rx="2" />
+    <rect x="25.5" y="10.5" width="13" height="13" rx="2" />
+    <rect x="40.5" y="10.5" width="13" height="13" rx="2" />
+
+    
+    <rect x="10.5" y="25.5" width="13" height="13" rx="2" />
+    <rect x="25.5" y="25.5" width="13" height="13" rx="2" />
+    <rect x="40.5" y="25.5" width="13" height="13" rx="2" />
+
+    
+    <rect x="10.5" y="40.5" width="13" height="13" rx="2" />
+    <rect x="25.5" y="40.5" width="13" height="13" rx="2" />
+    <rect x="40.5" y="40.5" width="13" height="13" rx="2" />
+  </g>
+
+  
+  <rect x="8" y="8" width="48" height="48" opacity="0.35" mask="url(#wordle-shaded-tiles)" />
+</svg>

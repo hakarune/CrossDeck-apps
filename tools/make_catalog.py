@@ -4,6 +4,7 @@
 import argparse
 import hashlib
 import json
+import struct
 import subprocess
 import zipfile
 from pathlib import Path
@@ -11,6 +12,8 @@ from pathlib import Path
 REPO_URL = "https://github.com/hakarune/CrossDeck-apps"
 # Filled by tools/mirror_packages.py when the site is published.
 MIRROR_URL = "https://hakarune.github.io/CrossDeck-apps/packages"
+ICONS_URL = "https://raw.githubusercontent.com/hakarune/CrossDeck-apps/main/icons.bin"
+ICON_SIDE = 96
 
 
 def build_entry(app_dir: Path, build: Path, dist: Path):
@@ -22,7 +25,7 @@ def build_entry(app_dir: Path, build: Path, dist: Path):
     version = manifest["version"]
     tag = f"{name}-{version}"
     zip_path = dist / f"{name}.zip"
-    files = [(app_dir / "manifest.json", "manifest.json"), (binary, "app.bin")]
+    files = [(app_dir / "manifest.json", "manifest.json"), (binary, "app.bin"), (app_dir / "icon.bmp", "icon.bmp")]
     shipped = app_dir / "files"
     files += [(path, path.relative_to(shipped).as_posix()) for path in sorted(shipped.rglob("*")) if path.is_file()]
     with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
@@ -48,6 +51,35 @@ def build_entry(app_dir: Path, build: Path, dist: Path):
         if key in manifest:
             entry[key] = manifest[key]
     return entry
+
+
+def app_key(app_id: str):
+    """32-bit FNV-1a, as CrossDeck's src/store/AppIconFormat.cpp has it."""
+    key = 2166136261
+    for byte in app_id.encode("utf-8"):
+        key = ((key ^ byte) * 16777619) & 0xFFFFFFFF
+    return key
+
+
+def write_icons(root: Path, names):
+    """Every app's icon in one file, so that the store can show an app that is not
+    installed, or that was installed before it had an icon. The format is described
+    in CrossDeck's src/store/AppIconFormat.h."""
+    icons = {}
+    for name in names:
+        app_dir = root / "apps" / name
+        data = (app_dir / "icon.bmp").read_bytes()
+        bits = data[struct.unpack_from("<I", data, 10)[0]:]
+        if len(bits) != ICON_SIDE * ICON_SIDE // 8:
+            raise SystemExit(f"{name}: icon.bmp is not {ICON_SIDE} x {ICON_SIDE} in black and white")
+        key = app_key(json.loads((app_dir / "manifest.json").read_text(encoding="utf-8"))["id"])
+        if key in icons:
+            raise SystemExit(f"{name}: another app has the same icon key")
+        icons[key] = bits
+    keys = sorted(icons)
+    data = struct.pack(f"<4sBBH{len(keys)}I", b"CDIC", 1, ICON_SIDE, len(keys), *keys) + b"".join(icons[k] for k in keys)
+    (root / "icons.bin").write_bytes(data)
+    return {"url": ICONS_URL, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()}
 
 
 def published(root: Path):
@@ -95,6 +127,8 @@ def main():
     for name in names:
         entry = entries[name]
         entry["mirror"] = f"{MIRROR_URL}/{name}-{entry['version']}.zip"
+    catalog.pop("apps")
+    catalog["icons"] = write_icons(root, names)
     catalog["apps"] = [entries[n] for n in names]
     catalog_path.write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(f"catalog: {len(catalog['apps'])} apps; to release: {' '.join(new) or 'none'}")

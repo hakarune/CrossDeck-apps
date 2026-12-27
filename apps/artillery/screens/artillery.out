@@ -9,20 +9,21 @@ text_box 276,13 188x40 "CPU NORMAL" font=body align=right lines=1 flags=2
 text_box 66,2 204x51 "ARTILLERY" font=title align=left lines=1 flags=3
 text_box 16,99 448x26 "THREE HITS DESTROY A CASTLE" font=small align=left lines=1 flags=0
 fill 16,131 448x3 black
-fill 16,125 448x65 black
-text_box 28,125 241x40 "PLAY COMPUTER" font=body align=left lines=1 flags=2
-text_box 28,165 310x25 "YOU AGAINST THE COMPUTER" font=small align=left lines=1 flags=2
-fill 16,194 448x62 white
-stroke 16,194 448x62 black width=1 radius=0 corners=15
-text_box 362,194 90x62 "NORMAL" font=small align=right lines=1 flags=0
-text_box 28,194 324x62 "DIFFICULTY" font=body align=left lines=1 flags=0
-fill 16,260 448x65 white
-stroke 16,260 448x65 black width=1 radius=0 corners=15
-text_box 28,260 424x40 "TWO PLAYERS" font=body align=left lines=1 flags=0
-text_box 28,300 424x25 "PASS AND PLAY" font=small align=left lines=1 flags=0
-fill 16,329 448x62 white
-stroke 16,329 448x62 black width=1 radius=0 corners=15
-text_box 28,329 424x62 "HOW TO PLAY" font=body align=left lines=1 flags=0
+bitmap 160,142 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill 16,310 448x65 black
+text_box 28,310 241x40 "PLAY COMPUTER" font=body align=left lines=1 flags=2
+text_box 28,350 310x25 "YOU AGAINST THE COMPUTER" font=small align=left lines=1 flags=2
+fill 16,379 448x62 white
+stroke 16,379 448x62 black width=1 radius=0 corners=15
+text_box 362,379 90x62 "NORMAL" font=small align=right lines=1 flags=0
+text_box 28,379 324x62 "DIFFICULTY" font=body align=left lines=1 flags=0
+fill 16,445 448x65 white
+stroke 16,445 448x65 black width=1 radius=0 corners=15
+text_box 28,445 424x40 "TWO PLAYERS" font=body align=left lines=1 flags=0
+text_box 28,485 424x25 "PASS AND PLAY" font=small align=left lines=1 flags=0
+fill 16,514 448x62 white
+stroke 16,514 448x62 black width=1 radius=0 corners=15
+text_box 28,514 424x62 "HOW TO PLAY" font=body align=left lines=1 flags=0
 button_hints "Back\nSelect\nUp\nDown"
 refresh
 clear
@@ -4350,19 +4351,20 @@ text_box 276,13 188x40 "CPU NORMAL" font=body align=right lines=1 flags=2
 text_box 66,2 204x51 "ARTILLERY" font=title align=left lines=1 flags=3
 text_box 16,99 448x26 "THREE HITS DESTROY A CASTLE" font=small align=left lines=1 flags=0
 fill 16,131 448x3 black
-fill 16,125 448x65 black
-text_box 28,125 241x40 "PLAY COMPUTER" font=body align=left lines=1 flags=2
-text_box 28,165 310x25 "YOU AGAINST THE COMPUTER" font=small align=left lines=1 flags=2
-fill 16,194 448x62 white
-stroke 16,194 448x62 black width=1 radius=0 corners=15
-text_box 362,194 90x62 "NORMAL" font=small align=right lines=1 flags=0
-text_box 28,194 324x62 "DIFFICULTY" font=body align=left lines=1 flags=0
-fill 16,260 448x65 white
-stroke 16,260 448x65 black width=1 radius=0 corners=15
-text_box 28,260 424x40 "TWO PLAYERS" font=body align=left lines=1 flags=0
-text_box 28,300 424x25 "PASS AND PLAY" font=small align=left lines=1 flags=0
-fill 16,329 448x62 white
-stroke 16,329 448x62 black width=1 radius=0 corners=15
-text_box 28,329 424x62 "HOW TO PLAY" font=body align=left lines=1 flags=0
+bitmap 160,142 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill 16,310 448x65 black
+text_box 28,310 241x40 "PLAY COMPUTER" font=body align=left lines=1 flags=2
+text_box 28,350 310x25 "YOU AGAINST THE COMPUTER" font=small align=left lines=1 flags=2
+fill 16,379 448x62 white
+stroke 16,379 448x62 black width=1 radius=0 corners=15
+text_box 362,379 90x62 "NORMAL" font=small align=right lines=1 flags=0
+text_box 28,379 324x62 "DIFFICULTY" font=body align=left lines=1 flags=0
+fill 16,445 448x65 white
+stroke 16,445 448x65 black width=1 radius=0 corners=15
+text_box 28,445 424x40 "TWO PLAYERS" font=body align=left lines=1 flags=0
+text_box 28,485 424x25 "PASS AND PLAY" font=small align=left lines=1 flags=0
+fill 16,514 448x62 white
+stroke 16,514 448x62 black width=1 radius=0 corners=15
+text_box 28,514 424x62 "HOW TO PLAY" font=body align=left lines=1 flags=0
 button_hints "Back\nSelect\nUp\nDown"
 refresh

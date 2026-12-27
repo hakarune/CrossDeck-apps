@@ -2,7 +2,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "RSS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,78 432x636 "No posts yet. UPDATE reads your feeds over Wi-Fi." font=body align=centre lines=5 flags=0
 fill_round 24,722 136x68 black radius=12 corners=15
@@ -17,7 +18,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "RSS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
 button_hints "Back\n\n\n"
@@ -26,7 +28,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "RSS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,92 432x688 "Reading garden.example... 1 of 3" font=body align=centre lines=8 flags=0
 button_hints "Back\n\n\n"
@@ -35,7 +38,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "RSS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,92 432x688 "Reading trains.example... 2 of 3" font=body align=centre lines=8 flags=0
 button_hints "Back\n\n\n"
@@ -44,7 +48,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "RSS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,92 432x688 "Reading gone.example... 3 of 3" font=body align=centre lines=8 flags=0
 button_hints "Back\n\n\n"
@@ -53,7 +58,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "RSS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 fill 4,106 10x10 black
 text_box 28,80 424x60 "The 9:15 returns" font=body align=left lines=2 flags=0
@@ -109,7 +115,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "RSS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
 button_hints "Back\n\n\n"
@@ -118,7 +125,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "RSS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,92 432x688 "Reading the page..." font=body align=centre lines=8 flags=0
 button_hints "Back\n\n\n"
@@ -151,7 +159,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "RSS" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "RSS" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 28,80 424x60 "The 9:15 returns" font=body align=left lines=2 flags=0
 text_box 28,140 424x25 "Branch Lines" font=small align=left lines=1 flags=0

@@ -3,6 +3,7 @@
 // this file owns the screen, the button and touch input, and the saved game.
 // GPL-3.0-or-later.
 #include "deckpp.h"
+#include "emblem.h"
 #include "logic.h"
 
 namespace wl = spectrumguess;
@@ -476,8 +477,7 @@ class Game {
     const int rowH = lhB + 28;
     const int gap = 14;
     const int total = rows * rowH + (rows - 1) * gap;
-    int start = y + 12 + (bottomY() - (y + 12) - total) / 2;
-    if (start < y + 12) start = y + 12;
+    const int start = emblem_above(y + 2, bottomY(), total);
     for (int i = 0; i < rows; ++i) {
       const ui::Rect r{m, start + i * (rowH + gap), w - 2 * m, rowH};
       menuRows[i] = r;

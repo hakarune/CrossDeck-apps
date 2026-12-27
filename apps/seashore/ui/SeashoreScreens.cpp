@@ -1,6 +1,10 @@
 // From CrossRetro's SeaSaltScreens.cpp. GPL-3.0-or-later.
 #include "SeashoreScreens.h"
 
+// The app is close to its limit of memory: no room for the largest picture.
+#define EMBLEM_LARGEST 96
+#include "retro_emblem.h"
+
 #include <cstdio>
 #include <initializer_list>
 
@@ -305,6 +309,8 @@ fui::Rect buildStartMenu(toybox::Screen& screen, const StartModel& model) {
   const int16_t listHeight =
       static_cast<int16_t>(count * toybox::kRowHeight + (count - 1) * toybox::kGutter / 2 + toybox::kGutter);
   screen.list(list, listHeight, fui::LayoutAnchor::Bottom);
+  // The caller's table of cards takes the rest.
+  emblem::row(screen, screen.contentRect().height - 7 * 44, 6 + toybox::kRule);
 
   return screen.body();
 }

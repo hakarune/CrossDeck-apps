@@ -2,45 +2,48 @@ clear
 text_box 0,12 480x51 "FLEET HUNT" font=title align=centre lines=1 flags=0
 text_box 24,71 432x25 "PLAYED 0   WON 0   STREAK 0" font=small align=left lines=1 flags=0
 fill 24,100 432x2 black
-fill_round 24,297 432x68 light-grey radius=12 corners=15
-stroke 24,297 432x68 black width=3 radius=12 corners=15
-text_box 24,297 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
-stroke 24,377 432x68 black width=2 radius=12 corners=15
-text_box 24,377 432x68 "TWO PLAYERS - PASS AND PLAY" font=small align=centre lines=1 flags=1
-stroke 24,457 432x68 black width=2 radius=12 corners=15
-text_box 24,457 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,537 432x68 black width=2 radius=12 corners=15
-text_box 24,537 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,181 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,412 432x68 light-grey radius=12 corners=15
+stroke 24,412 432x68 black width=3 radius=12 corners=15
+text_box 24,412 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,492 432x68 black width=2 radius=12 corners=15
+text_box 24,492 432x68 "TWO PLAYERS - PASS AND PLAY" font=small align=centre lines=1 flags=1
+stroke 24,572 432x68 black width=2 radius=12 corners=15
+text_box 24,572 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,652 432x68 black width=2 radius=12 corners=15
+text_box 24,652 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "FLEET HUNT" font=title align=centre lines=1 flags=0
 text_box 24,71 432x25 "PLAYED 0   WON 0   STREAK 0" font=small align=left lines=1 flags=0
 fill 24,100 432x2 black
-stroke 24,297 432x68 black width=2 radius=12 corners=15
-text_box 24,297 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
-fill_round 24,377 432x68 light-grey radius=12 corners=15
-stroke 24,377 432x68 black width=3 radius=12 corners=15
-text_box 24,377 432x68 "TWO PLAYERS - PASS AND PLAY" font=small align=centre lines=1 flags=1
-stroke 24,457 432x68 black width=2 radius=12 corners=15
-text_box 24,457 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,537 432x68 black width=2 radius=12 corners=15
-text_box 24,537 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,181 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 24,412 432x68 black width=2 radius=12 corners=15
+text_box 24,412 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+fill_round 24,492 432x68 light-grey radius=12 corners=15
+stroke 24,492 432x68 black width=3 radius=12 corners=15
+text_box 24,492 432x68 "TWO PLAYERS - PASS AND PLAY" font=small align=centre lines=1 flags=1
+stroke 24,572 432x68 black width=2 radius=12 corners=15
+text_box 24,572 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,652 432x68 black width=2 radius=12 corners=15
+text_box 24,652 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
 text_box 0,12 480x51 "FLEET HUNT" font=title align=centre lines=1 flags=0
 text_box 24,71 432x25 "PLAYED 0   WON 0   STREAK 0" font=small align=left lines=1 flags=0
 fill 24,100 432x2 black
-fill_round 24,297 432x68 light-grey radius=12 corners=15
-stroke 24,297 432x68 black width=3 radius=12 corners=15
-text_box 24,297 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
-stroke 24,377 432x68 black width=2 radius=12 corners=15
-text_box 24,377 432x68 "TWO PLAYERS - PASS AND PLAY" font=small align=centre lines=1 flags=1
-stroke 24,457 432x68 black width=2 radius=12 corners=15
-text_box 24,457 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,537 432x68 black width=2 radius=12 corners=15
-text_box 24,537 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,181 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,412 432x68 light-grey radius=12 corners=15
+stroke 24,412 432x68 black width=3 radius=12 corners=15
+text_box 24,412 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,492 432x68 black width=2 radius=12 corners=15
+text_box 24,492 432x68 "TWO PLAYERS - PASS AND PLAY" font=small align=centre lines=1 flags=1
+stroke 24,572 432x68 black width=2 radius=12 corners=15
+text_box 24,572 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,652 432x68 black width=2 radius=12 corners=15
+text_box 24,652 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 clear
@@ -355,17 +358,18 @@ clear
 text_box 0,12 480x51 "FLEET HUNT" font=title align=centre lines=1 flags=0
 text_box 24,71 432x25 "PLAYED 0   WON 0   STREAK 0" font=small align=left lines=1 flags=0
 fill 24,100 432x2 black
-fill_round 24,257 432x68 light-grey radius=12 corners=15
-stroke 24,257 432x68 black width=3 radius=12 corners=15
-text_box 24,257 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
-stroke 24,337 432x68 black width=2 radius=12 corners=15
-text_box 24,337 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
-stroke 24,417 432x68 black width=2 radius=12 corners=15
-text_box 24,417 432x68 "TWO PLAYERS - PASS AND PLAY" font=small align=centre lines=1 flags=1
-stroke 24,497 432x68 black width=2 radius=12 corners=15
-text_box 24,497 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
-stroke 24,577 432x68 black width=2 radius=12 corners=15
-text_box 24,577 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
+bitmap 160,154 160x160 160x160 format=1 mode=0 color=black rotation=0
+fill_round 24,358 432x68 light-grey radius=12 corners=15
+stroke 24,358 432x68 black width=3 radius=12 corners=15
+text_box 24,358 432x68 "CONTINUE" font=body align=centre lines=1 flags=1
+stroke 24,438 432x68 black width=2 radius=12 corners=15
+text_box 24,438 432x68 "PLAY THE DEVICE" font=body align=centre lines=1 flags=1
+stroke 24,518 432x68 black width=2 radius=12 corners=15
+text_box 24,518 432x68 "TWO PLAYERS - PASS AND PLAY" font=small align=centre lines=1 flags=1
+stroke 24,598 432x68 black width=2 radius=12 corners=15
+text_box 24,598 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
+stroke 24,678 432x68 black width=2 radius=12 corners=15
+text_box 24,678 432x68 "HOW TO PLAY" font=body align=centre lines=1 flags=1
 button_hints "Exit\nSelect\nPrev\nNext"
 refresh
 exit 0

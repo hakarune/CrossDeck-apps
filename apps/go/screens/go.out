@@ -15,6 +15,7 @@ stroke 16,668 448x62 black width=1 radius=0 corners=15
 text_box 28,668 424x62 "SETTINGS" font=body align=left lines=1 flags=0
 bitmap 408,617 32x32 32x32 format=0 mode=0 color=white rotation=0
 bitmap 408,683 32x32 32x32 format=0 mode=0 color=black rotation=0
+bitmap 192,330 96x96 96x96 format=1 mode=0 color=black rotation=0
 stroke 19,605 442x56 white width=2 radius=0 corners=0
 stroke 16,602 448x62 black width=4 radius=0 corners=0
 button_hints "Back\nSelect\nPrev\nNext"

@@ -2,6 +2,7 @@
 // renamed; this file draws the menu, game, calendar archive and how-to
 // screens, and reads taps and buttons. GPL-3.0-or-later.
 #include "deckpp.h"
+#include "emblem.h"
 #include "logic.h"
 #include "words.h"
 
@@ -931,7 +932,13 @@ void drawMenu() {
   ui::text(ui::Rect{0, 12, w, lhTitle}, "FIVE LETTERS", DSN_FONT_TITLE);
   ui::fill(ui::Rect{m, 12 + lhTitle + 2, w - 2 * m, 2}, DSN_COLOR_BLACK);
 
+  const bool chart = ui::height() >= 650;
+  const int rowH = lhBody + 28;
+  const int gap = 12;
+  const int menuH = 3 * rowH + 2 * gap;
   int y = 12 + lhTitle + 10;
+  const int text = (lhTitle + 8) + (lhBody + 8) + (lhSmall + 12) + (chart ? wl::kRows * 30 + 2 + lhSmall + 12 : 0);
+  y += emblem_row(y, bottomY() - menuH - y - text);
   ui::Str<32> date;
   if (newestDayCached >= 0) {
     formatDayLong(newestDayCached, date);
@@ -967,7 +974,7 @@ void drawMenu() {
   y += lhSmall + 12;
 
   int menuMinTop = y;
-  if (ui::height() >= 650) {
+  if (chart) {
     int most = 1;
     for (int i = 0; i < wl::kRows; ++i) {
       if (stats.wins[i] > most) most = stats.wins[i];
@@ -998,9 +1005,6 @@ void drawMenu() {
     menuMinTop = captionY + lhSmall + 12;
   }
 
-  const int rowH = lhBody + 28;
-  const int gap = 12;
-  const int menuH = 3 * rowH + 2 * gap;
   int menuTop = bottomY() - menuH;
   if (menuTop < menuMinTop) menuTop = menuMinTop;
   for (int i = 0; i < 3; ++i) {

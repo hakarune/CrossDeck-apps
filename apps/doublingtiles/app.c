@@ -1,5 +1,6 @@
 /* Doubling Tiles (2048) for CrossDeck. Ported from CrossRetro. GPL-3.0-or-later. */
 #include "deck.h"
+#include "emblem.h"
 #include "logic.h"
 
 #define MARGIN 24
@@ -54,6 +55,7 @@ static void draw(void) {
 
   dsn_clear();
   dsn_text_box(0, 12, w, title_h, title, (uint32_t)(sizeof title - 1), DSN_FONT_TITLE, DSN_ALIGN_CENTER, 1, 0);
+  emblem_draw(16, 12 + title_h / 2 - 24, 48);
   dsn_text_box(0, 12 + title_h + 6, w, body_h, score_text, (uint32_t)deck_strlen(score_text), DSN_FONT_BODY,
                DSN_ALIGN_CENTER, 1, 0);
 

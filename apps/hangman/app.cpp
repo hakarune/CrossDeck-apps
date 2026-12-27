@@ -2,6 +2,7 @@
 // HangmanCore, HangmanFlow and HangmanWords, unchanged; this file draws the
 // gallows, word blanks and keyboard, and reads taps and buttons. GPL-3.0-or-later.
 #include "deckpp.h"
+#include "emblem.h"
 #include "logic.h"
 
 namespace hm = hangman;
@@ -314,7 +315,7 @@ void drawMenu() {
   const int rowH = lhBody + 28;
   const int gap = 14;
   const int total = 3 * rowH + 2 * gap;
-  int y = areaTop + (bottomY() - areaTop - total) / 2;
+  int y = emblem_above(areaTop, bottomY(), total);
   for (int i = 0; i < 3; ++i) {
     const ui::Rect r{m, y, w - 2 * m, rowH};
     menuRows[i] = r;

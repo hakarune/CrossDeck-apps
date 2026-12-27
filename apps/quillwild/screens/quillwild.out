@@ -2,7 +2,8 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "WHILE YOU READ" font=title align=left lines=1 flags=0
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "WHILE YOU READ" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 fill_round 24,722 432x68 black radius=12 corners=15
 text_box 34,730 412x52 "OK" font=body align=centre lines=2 flags=2
