@@ -28,8 +28,9 @@ came with them is listed in `THIRD-PARTY-NOTICES.md`.
   output).
 - `apps/<name>/ui/`: in the apps that keep CrossRetro's own screens, its
   activity and screen code; the rules beside it are the only part the host test
-  builds. `app_mem` and `app_stack` files set an app's memory;
-  an `app_cache` file makes it a paged app, whose code stays on the card.
+  builds. `app_mem` and `app_stack` files set an app's memory, and
+  `app_flags` adds compiler flags; an `app_cache` file makes it a paged app,
+  whose code stays on the card.
 - `common/retro/`: what those screens stand on: small versions of CrossRetro's
   renderer, input, storage and Toybox helpers over the runtime SDK, and the
   frame that moves between buttons on a reader without touch. See its README.
@@ -97,15 +98,18 @@ Each has a host logic test and a desktop-runner screen trace.
 
 ### Made here
 
-- **Book Finder** (`apps/bookfinder`): search or browse Project Gutenberg's
-  free books by subject, popularity or chance, read what each is about, and
-  download it to the library.
+- **Book Finder** (`apps/bookfinder`): search Project Gutenberg, Wikisource
+  and the Internet Archive for free books, or browse Project Gutenberg's by
+  subject, popularity or chance, read what each is about, and download it to
+  the library.
 - **Cards** (`apps/cards`): loyalty cards, memberships, IDs and badges, typed
   in, imported from a Catima export, or made from pictures and a CSV file, by
   category, group and letter. Logos and pictures come along from Catima, and
-  licences, permits and insurance sort themselves with the IDs. Thirteen kinds of barcode; the encoders are this
-  repo's own. Any card can be the reader's sleep screen until it is taken back.
-  `tools/cards/make_data.py` makes its letters and PDF417 table (`cards.dat`).
+  licences, permits and insurance sort themselves with the IDs. Badges make
+  the most of the parts they have, on a choice of backgrounds. Thirteen kinds
+  of barcode; the encoders are this repo's own. Any card can be the reader's
+  sleep screen until it is taken back. `tools/cards/make_data.py` makes its
+  letters and PDF417 table (`cards.dat`).
 - **Calendar** (`apps/calendar`): what is coming up in Google, Outlook, iCloud
   or any other iCal calendar, by day or by month, with repeats and time zones.
   It reads calendars and does not change them.

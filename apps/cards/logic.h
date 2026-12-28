@@ -4,6 +4,8 @@
 
 #include <stdint.h>
 
+#include <initializer_list>
+
 #include "codes.h"
 
 namespace cards {
@@ -27,7 +29,7 @@ inline bool ends(const char* s, const char* with) {
 
 // ---- The list ---------------------------------------------------------------------
 
-enum Field : uint8_t { Store, Note, Number, Code, Kind, Balance, Unit, Expiry, Front, Back, Company, Photo, Logo, Section, Group, Id, Archive, kFields };
+enum Field : uint8_t { Store, Note, Number, Code, Kind, Balance, Unit, Expiry, Front, Back, Company, Photo, Logo, Section, Group, Id, Archive, Background, kFields };
 constexpr int kSaved = Id;  // the fields before it are written to cards.csv
 
 struct Column {
@@ -42,7 +44,7 @@ constexpr Column kColumns[] = {
     {"company", Company}, {"photo", Photo}, {"logo", Logo},       {"category", Section},  {"group", Group},
     {"_id", Id},        {"archive", Archive},
     {"name", Store},    {"title", Note},    {"role", Note},       {"number", Number},     {"id", Number},
-    {"code", Code},     {"type", Kind},
+    {"code", Code},     {"type", Kind},     {"background", Background},
 };
 
 struct Item {
@@ -568,5 +570,120 @@ inline int heightToAsk(const int w, const int h, const int boxW, const int boxH)
   const int ask = byWidth < nh ? byWidth : nh;
   return ask < 2 ? 2 : ask > 2048 ? 2048 : ask;
 }
+
+// ---- A badge --------------------------------------------------------------------------------------
+
+// What a badge has, and how tall each part would like to be; 0 for none.
+struct Parts {
+  int logo = 0;   // as wide as the badge
+  int photo = 0;  // at most kPhoto
+  bool company = false, name = false, role = false, number = false;
+  bool code = false, square = false;
+};
+// How tall each part gets, from top to bottom.
+struct Shape {
+  int logo = 0, company = 0, photo = 0, name = 0, role = 0, number = 0, code = 0;
+  int letters = 0;        // 0 small, 1 middling, 2 large
+  bool headline = false;  // the company stands where the logo would
+  bool big = false;       // the name in the largest letters
+};
+constexpr int kLogo = 280;      // the tallest logo
+constexpr int kTallLogo = 320;  // and where no company is named, or no photo shown
+constexpr int kPhoto = 320;
+constexpr int kLeastPhoto = 150;
+constexpr int kSquare = 170;  // a QR code: 200 without a number above it, or without a logo
+constexpr int kBadgeGap = 8;
+
+// Shares out `room` rows. With a logo and a photo the letters are small. The
+// room of a missing company goes to the logo, that of a missing number to the
+// code, and what is left makes the rest larger.
+inline Shape shape(const Parts& p, const int room) {
+  constexpr int kCompany[] = {40, 46, 58};
+  constexpr int kName[] = {42, 60, 60};
+  constexpr int kRole[] = {28, 44, 58};
+  constexpr int kNumber[] = {26, 28, 40};
+  const auto least = [](const int a, const int b) { return a < b ? a : b; };
+  const auto most = [](const int a, const int b) { return a > b ? a : b; };
+  Shape s;
+  s.headline = p.company && p.logo == 0;
+  const auto words = [&](const int size) {
+    s.letters = size;
+    s.company = !p.company ? 0 : s.headline ? 96 : kCompany[size];
+    s.name = p.name ? kName[size] : 0;
+    s.role = p.role ? kRole[size] : 0;
+    // Without a barcode the number is what gets read.
+    s.number = !p.number ? 0 : p.code ? kNumber[size] : 60;
+    return s.company + s.name + s.role + s.number;
+  };
+  s.code = !p.code ? 0 : p.square ? kSquare + (p.number && p.logo > 0 ? 0 : 30) : p.number ? 110 : 140;
+  const int free = room - 6 * kBadgeGap - s.code;
+  int left = free - words(0);
+  // Letters one size up, as long as `rest` rows stay free.
+  const auto grow = [&](const int rest) {
+    const int before = s.letters;
+    if (before == 2) return;
+    const int now = free - s.logo - s.photo - words(before + 1);
+    if (now >= rest) {
+      left = now;
+    } else {
+      words(before);
+    }
+  };
+  if (p.photo > 0) {
+    s.logo = least(least(p.logo, p.company ? kLogo : kTallLogo), most(left - kLeastPhoto, 0));
+    left -= s.logo;
+    grow(190);
+    s.photo = least(p.photo, left);
+    left -= s.photo;
+    const int more = least(p.logo - s.logo, left);
+    s.logo += more;
+    left -= more;
+    if (s.letters == 1) grow(0);
+  } else {
+    s.logo = least(p.logo, left);
+    left -= s.logo;
+    grow(0);
+    if (s.letters == 1) grow(0);
+    // One line of the largest letters, or two.
+    for (const int step : {50, 74}) {
+      if (!p.name || s.letters < 2 || left < step) break;
+      s.big = true;
+      s.name += step;
+      left -= step;
+    }
+  }
+  if (p.code && left > 0) s.code = least(s.code + left, p.square ? 340 : 160);
+  return s;
+}
+
+// What is around a badge.
+enum Look : uint8_t { Plain, Double, Stripes, Dots, Checks, Zigzag, Diamonds, Black, kLooks };
+struct LookName {
+  const char* id;
+  const char* title;
+};
+constexpr LookName kLookNames[] = {{"plain", "Plain"},   {"double", "Double line"}, {"stripes", "Stripes"},   {"dots", "Dots"},
+                                   {"checks", "Checks"}, {"zigzag", "Zigzag"},      {"diamonds", "Diamonds"}, {"black", "Black"}};
+// Anything else is the name of a picture: kLooks.
+inline Look look(const char* s) {
+  if (s[0] == '\0') return Plain;
+  for (int i = 0; i < kLooks; ++i) {
+    if (sameLoosely(s, kLookNames[i].id)) return static_cast<Look>(i);
+  }
+  return isPicture(s) ? kLooks : Plain;
+}
+// Whether a pattern is black at a place; it repeats every 16 pixels.
+constexpr bool inked(const Look l, const int x, const int y) {
+  const int dx = x % 16 < 8 ? 8 - x % 16 : x % 16 - 8;
+  const int dy = y % 16 < 8 ? 8 - y % 16 : y % 16 - 8;
+  return l == Stripes    ? (x + y) % 16 < 8
+         : l == Dots     ? dx * dx + dy * dy < 26
+         : l == Checks   ? (x % 16 < 8) != (y % 16 < 8)
+         : l == Zigzag   ? (y + dx) % 16 < 7
+         : l == Diamonds ? dx + dy < 7
+                         : l == Black;
+}
+// How far the space for the badge itself is from the edges of the screen.
+constexpr int inset(const Look l) { return l == Plain ? 12 : l == kLooks ? 40 : 28; }
 
 }  // namespace cards

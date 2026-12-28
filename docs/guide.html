@@ -162,14 +162,22 @@ the reader cannot use, such as a JPEG renamed to <code>.bmp</code>, is passed ov
 <h4>Files</h4>
 <p>It reads <code>/.crosspoint/reading_sessions.jsonl</code> and writes nothing.</p>
 <h3 id="bookfinder"><a href="apps/bookfinder.html">Book Finder</a></h3>
-<p>Finds free books at <a href="https://www.gutenberg.org/">Project Gutenberg</a>, which has more than 75,000 whose copyright has ended, and saves them to your library over Wi-Fi.</p>
+<p class="note">Needs CrossDeck 0.2.0 or later.</p>
+<p>Finds free books, whose copyright has ended, and saves them to your library over Wi-Fi.</p>
 <h4>How to use it</h4>
-<p><b>Search</b> takes a title, an author or both. <b>Most read</b> and <b>Newest</b> list books in the language you choose at the bottom of the first screen. <b>Subjects</b> has fifty shelves, from adventure to physics, in every language. <b>Surprise me</b> picks 25 books from anywhere in the list, and <b>Shuffle</b> does the same inside a subject.</p>
-<p>Open a book for its cover, what it is about and its subjects. The summaries are Project Gutenberg's own, and it says itself that most are written by a machine. <b>By author</b> lists the writer's other books.</p>
+<p><b>Search</b> takes a title, an author or both, and then asks where to look. Go back to look for the same words on another site:</p>
+<ul>
+<li><a href="https://www.gutenberg.org/">Project Gutenberg</a>: more than 75,000 books, read and corrected by people. Start here.</li>
+<li><a href="https://wikisource.org/">Wikisource</a>: books, stories and papers typed in by volunteers, in the language you chose. A book is put together when you ask for it, which can take a minute.</li>
+<li><a href="https://archive.org/">Internet Archive</a>: scans of American and Canadian libraries' books up to 1930, many of them nowhere else. A machine read their text, so expect mistakes.</li>
+</ul>
+<p>The other lists are Project Gutenberg's. <b>Most read</b> and <b>Newest</b> list books in the language you choose at the bottom of the first screen. <b>Subjects</b> has fifty shelves, from adventure to physics, in every language. <b>Surprise me</b> picks 25 books from anywhere in the list, and <b>Shuffle</b> does the same inside a subject.</p>
+<p>Open a book for its cover, what it is about and its subjects. The summaries are Project Gutenberg's own, and it says itself that most are written by a machine. For its books, <b>By author</b> lists the writer's other books.</p>
 <p><b>Download</b> gets the book with its pictures. <b>Words only</b> is offered when that makes it much smaller, which also opens faster. Once a book is on the card, <b>Read</b> opens it.</p>
 <h4>Good to know</h4>
+<p>When a book does not come, the message says what was wrong: the site is down or busy, it does not have the file, the SD card is full, or the connection broke.</p>
 <p>The books are free of copyright in the United States. Elsewhere, check your own country's rules first. The site is asked only when you ask for something, one page at a time. The reader must already know your Wi-Fi network.</p>
-<p>Standard Ebooks is not included: its files are meant to be downloaded in a browser, or by its patrons through the reader's own OPDS browser.</p>
+<p>Standard Ebooks is not included, as it lets only its patrons' programs download: they can use the reader's own OPDS browser.</p>
 <h4>Files</h4>
 <p>Books go in a folder named <code>Books</code>, <code>eBooks</code> or <code>Library</code> at the top of the card, whichever you have, or else at the top of the card. An app cannot make a folder, so make one on a computer if you want it. In this app's folder, <code>books.txt</code> remembers what you downloaded and <code>settings.dat</code> the language.</p>
 <h3 id="calendar"><a href="apps/calendar.html">Calendar</a></h3>
@@ -201,7 +209,8 @@ webcal://p01-caldav.icloud.com/published/2/... Family</pre>
 <p>Keeps your loyalty cards, memberships, IDs, tickets and badges, and shows their barcodes large and still for a scanner. The screen needs no light and no unlocking, and nothing ever leaves the SD card.</p>
 <h4>How to use it</h4>
 <p>The first page has your categories: <b>IDs and badges</b>, <b>Loyalty and rewards</b>, <b>Memberships</b>, <b>Tickets and passes</b>, and any of your own. With more loyalty cards than fit a page, choose a letter, then the shop. IDs are listed by group, such as work, personal and driving. Other lists open at once, and long ones have an <b>A-Z</b> button.</p>
-<p><b>Add</b> asks for a name and a number, whether there is a barcode, and where the card belongs. A card without a barcode shows its number as large as it goes. If a barcode looks different from the one on your card, change its kind under <b>Options</b>, <b>Details</b>, <b>Code</b>; <b>Move</b> there changes the category. When a card has pictures, turn the page to see them; one with nothing to scan, such as a driving licence, opens on its picture.</p>
+<p><b>Add</b> asks for a name and a number, whether there is a barcode, and where the card belongs. A card without a barcode shows its number as large as it goes. If a barcode looks different from the one on your card, change its kind under <b>Options</b>, <b>Details</b>, <b>Code</b>; <b>Move</b> there changes the category. When a card has pictures, turn the page to see them (on a badge too, for its code alone and large); one with nothing to scan, such as a driving licence, opens on its picture.</p>
+<p>A badge or a picture fills the screen. Tap it, or press Select, for its options; the back arrow there returns to the list, and <b>Back to the card</b> to the card. With buttons, Back on the card goes straight to the list. On readers with Select and Back buttons, everything works without touch.</p>
 <h4>A card as the sleep screen</h4>
 <p>Under <b>Options</b> (on a full-screen card, tap it or press Select), <b>Show it while asleep</b> makes the card the reader's sleep screen: it stays there without using power until you change it. Set the reader's <b>Settings</b>, <b>Display</b>, <b>Sleep Screen</b> to <b>Custom</b> for it. <b>Return wallpapers</b> on the first page undoes it.</p>
 <p>Your wallpapers in <code>.sleep</code> or <code>sleep</code> are not moved or changed, and neither is a <code>sleep.bmp</code> in there. The app writes <code>sleep.bmp</code> at the top of the SD card, outside every folder, which the reader shows before any of them. If you had a <code>sleep.bmp</code> of your own at the top of the card, it is kept beside it as <code>sleep.before-cards.bmp</code> and put back. <a href="https://hakarune.github.io/CrossDeck-apps/guide.html#wallpapers">How wallpapers are chosen</a>. Anyone who picks up the sleeping reader can see the card.</p>
@@ -218,6 +227,7 @@ webcal://p01-caldav.icloud.com/published/2/... Family</pre>
   memberships/
   tickets/
   photos/            pictures that badges.csv uses, not listed
+  backgrounds/       pictures to go around badges, not listed
   badges.csv</pre>
 <p>A folder with any other name makes a category of that name. Pictures directly in <code>cards</code> are listed with the IDs.</p>
 <h4>Badges</h4>
@@ -226,6 +236,9 @@ webcal://p01-caldav.icloud.com/published/2/... Family</pre>
 Ada Lovelace,Analyst,Engines Ltd,No. 0042,EMP-0042,CODE_128,photos/ada.jpg,photos/logo.png,IDs,Work
 Ada Lovelace,Reader,City Library,LIB 2288 0417,,,,,Memberships,</pre>
 <p><code>code</code> is what the barcode holds and <code>type</code> its kind; without a type there is no barcode, and the number is shown larger. Without a category a badge is with the IDs.</p>
+<p>From top to bottom a badge has the logo, company, photo, name, role, number and code. The logo is as wide as the badge and up to 280 pixels high; an empty margin inside the picture is left out, so it need not be cut to size. Use PNG or JPEG: a BMP is shown at its own size. What a badge does not have makes room for the rest: without a company the logo can be taller, without a number the code is larger, without a logo the company stands in its place in large letters, and without a photo the logo, the letters and the code grow.</p>
+<p>Under <b>Options</b>, <b>Background</b> puts something around a badge: a double line, stripes, dots, checks, a zigzag, diamonds or black, or a picture from <code>cards/backgrounds</code>, best at 480 by 800 pixels. The badge itself stays on white so that it can be scanned. A <code>background</code> column in <code>badges.csv</code> does the same, with <code>plain</code>, <code>double</code>, <code>stripes</code>, <code>dots</code>, <code>checks</code>, <code>zigzag</code>, <code>diamonds</code>, <code>black</code> or a picture such as <code>backgrounds/sea.png</code>; what is chosen on the reader counts more.</p>
+<p>See-through parts of a PNG are white from CrossDeck 1.2 on; older versions make them black, so use a picture with a white background there.</p>
 <h4>Barcodes</h4>
 <p>Code 128, Code 39, Code 93, Codabar, EAN-13, EAN-8, UPC-A, UPC-E, ITF, QR code, Aztec, Data Matrix and PDF417. For MaxiCode and GS1 DataBar only the number is shown. Laser scanners read some paper-like screens poorly; if one refuses, the number can be typed in. Chips and magnetic stripes cannot be copied.</p>
 <h4>Files</h4>

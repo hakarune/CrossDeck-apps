@@ -43,6 +43,24 @@ int main(int argc, char** argv) {
   if (argc > 1) {
     std::ifstream in(argv[1], std::ios::binary);
     const std::string s((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
+    if (argc > 2) {  // a site's JSON: a list from Wikisource or the Archive, or what the Archive has on a book
+      static JsonLister json;
+      static ArchiveReader archive;
+      const std::string kind = argv[2];
+      if (kind == "item") {
+        archive.open(&one);
+        archive.feed(s.data(), static_cast<int>(s.size()));
+        archive.done();
+        std::printf("title %s\nauthor %s\nsummary %s\nepub %s %u\ncover %s\n", one.title, one.author, one.summary, one.pictures.url,
+                    static_cast<unsigned>(one.pictures.size), one.cover);
+        return 0;
+      }
+      json.open(found, kind == "archive" ? Archive : Wikisource, 1);
+      json.feed(s.data(), static_cast<int>(s.size()));
+      std::printf("%d books, answer %d, more %d\n", json.count, json.isAnswer, json.more);
+      for (int i = 0; i < json.count; ++i) std::printf("%u | %s | %s | %s\n", static_cast<unsigned>(found[i].number), found[i].id, found[i].title, found[i].author);
+      return 0;
+    }
     list.open(found);
     list.feed(s.data(), static_cast<int>(s.size()));
     std::printf("%d books, more %d\n", list.count, list.more);
@@ -97,6 +115,85 @@ int main(int argc, char** argv) {
   IS(one.words.url, "https://g/1.epub.noimages");
   IS(one.pictures.url, "https://g/1.epub3.images");
   CHECK(one.words.size == 11 && one.pictures.size == 22 && one.authorNumber == 68);
+
+  const auto direct = [](const char* s) {
+    char url[kUrl];
+    copy(url, sizeof url, s);
+    straight(url);
+    return std::string(url);
+  };
+  IS(direct("https://www.gutenberg.org/ebooks/84.epub3.images"), "https://www.gutenberg.org/cache/epub/84/pg84-images-3.epub");
+  IS(direct("https://www.gutenberg.org/ebooks/84.epub.images"), "https://www.gutenberg.org/cache/epub/84/pg84-images.epub");
+  IS(direct("https://www.gutenberg.org/ebooks/84.epub.noimages"), "https://www.gutenberg.org/cache/epub/84/pg84.epub");
+  IS(direct("https://www.gutenberg.org/ebooks/84.new"), "https://www.gutenberg.org/ebooks/84.new");
+  const auto tidy = [](const char* s) {
+    char name[kAuthor];
+    copy(name, sizeof name, s);
+    tidyName(name);
+    return std::string(name);
+  };
+  IS(tidy("Austen, Jane, 1775-1817"), "Jane Austen");
+  IS(tidy("Homer"), "Homer");
+  IS(tidy("Plato, 427-347 B.C."), "Plato");
+  IS(tidy("A,B"), "B A");
+
+  static JsonLister json;
+  static ArchiveReader archive;
+  const auto feedAll = [](auto& to, const std::string& s, const size_t size) {
+    for (size_t i = 0; i < s.size(); i += size) to.feed(s.data() + i, static_cast<int>(std::min(s.size() - i, size)));
+  };
+  const std::string wiki =
+      "{\"batchcomplete\":true,\"continue\":{\"gsroffset\":25,\"continue\":\"gsroffset||\"},\"query\":{\"pages\":["
+      "{\"pageid\":7,\"ns\":0,\"title\":\"Emma\",\"index\":3,\"description\":\"a \\\"novel\\\" \\u00e9\"},"
+      "{\"pageid\":8,\"ns\":0,\"title\":\"Emma/Chapter 1\",\"index\":2},"
+      "{\"pageid\":9,\"ns\":0,\"title\":\"Austen\",\"index\":4,\"pageprops\":{\"disambiguation\":\"\"}},"
+      "{\"pageid\":10,\"ns\":0,\"title\":\"Persuasion \\ud83d\\ude00\",\"index\":1}]}}";
+  const std::string scans =
+      "{\"responseHeader\":{\"status\":0,\"params\":{\"fields\":\"title\",\"rows\":25}},\"response\":{\"numFound\":30,\"start\":0,\"docs\":["
+      "{\"creator\":[\"Austen, Jane, 1775-1817\",\"Thomson, Hugh\"],\"identifier\":\"pride00\",\"title\":\"Pride\",\"year\":1894},"
+      "{\"identifier\":\"x\",\"title\":\"Anon\"}]}}";
+  const std::string item =
+      "{\"created\":1,\"d1\":\"a.org\",\"d2\":\"ia6.us.archive.org\",\"dir\":\"/7/items/pride00\",\"files\":[{\"name\":\"pride00.pdf\",\"size\":\"9\"},"
+      "{\"name\":\"Pride & co.epub\",\"source\":\"derivative\",\"size\":\"2252529\"}],\"metadata\":{\"title\":\"Pride\","
+      "\"creator\":[\"Austen, Jane\",\"B\"],\"description\":\"<p>The <b>clash<\\/b> &amp; more<\\/p>\"},"
+      "\"reviews\":[{\"title\":\"Bad\",\"name\":\"y.epub\"}],\"server\":\"ia6.us.archive.org\"}";
+  for (const size_t size : {1u, 5u, 9000u}) {
+    json.open(found, Wikisource, 1);
+    feedAll(json, wiki, size);
+    CHECK(json.isAnswer && json.more && json.count == 2);
+    IS(found[0].title, "Persuasion \xF0\x9F\x98\x80");
+    IS(found[1].title, "Emma");
+    IS(found[1].author, "a \"novel\" \xC3\xA9");
+    CHECK(found[1].number == 200000007u);
+    json.open(found, Archive, 1);
+    feedAll(json, scans, size);
+    CHECK(json.isAnswer && json.more && json.count == 2);
+    IS(found[0].author, "Jane Austen, 1894");
+    IS(found[0].id, "pride00");
+    CHECK(found[0].number >= 600000000u && found[0].number < 900000000u && found[1].author[0] == '\0');
+    json.open(found, Archive, 26);
+    feedAll(json, scans, size);
+    CHECK(!json.more);
+    json.open(found, Wikisource, 1);
+    feedAll(json, "{\"batchcomplete\":true}", size);
+    CHECK(json.isAnswer && json.count == 0 && !json.more);
+    json.open(found, Wikisource, 1);
+    feedAll(json, "<html>busy</html>", size);
+    CHECK(!json.isAnswer);
+    archive.open(&one);
+    feedAll(archive, item, size);
+    archive.done();
+    IS(one.title, "Pride");
+    IS(one.author, "Austen, Jane");
+    IS(one.summary, "The clash & more");
+    IS(one.pictures.url, "https://ia6.us.archive.org/7/items/pride00/Pride%20%26%20co.epub");
+    IS(one.cover, "https://ia6.us.archive.org/7/items/pride00/__ia_thumb.jpg");
+    CHECK(one.pictures.size == 2252529);
+    CHECK(useSpare(one));
+    IS(one.pictures.url, "https://a.org/7/items/pride00/Pride%20%26%20co.epub");
+    IS(one.cover, "https://a.org/7/items/pride00/__ia_thumb.jpg");
+    IS(one.spare, "ia6.us.archive.org");
+  }
 
   IS(named("Emma", "Jane Austen"), "Emma - Jane Austen.epub");
   IS(named("What? \"Why\": a tale", "A/B"), "What Why - a tale - A - B.epub");

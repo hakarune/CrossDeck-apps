@@ -6,7 +6,7 @@ bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
-text_box 32,128 416x26 "By title or author" font=small align=left lines=1 flags=0
+text_box 32,128 416x26 "By title or author, on three sites" font=small align=left lines=1 flags=0
 fill 24,163 432x1 black
 text_box 32,170 416x42 "Most read" font=body align=left lines=1 flags=1
 text_box 32,212 416x26 "The books people download most" font=small align=left lines=1 flags=0
@@ -26,7 +26,7 @@ fill 24,583 432x1 black
 text_box 374,588 74x54 "English" font=small align=right lines=1 flags=0
 text_box 32,588 330x54 "Books in" font=body align=left lines=2 flags=0
 fill 24,647 432x1 black
-text_box 24,654 432x28 "Free books from Project Gutenberg" font=small align=centre lines=1 flags=0
+text_box 24,654 432x28 "The other lists are from Project Gutenberg" font=small align=centre lines=1 flags=0
 button_hints "Back\nSelect\nPrev\nNext"
 refresh
 clear
@@ -37,7 +37,7 @@ bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
-text_box 32,128 416x26 "By title or author" font=small align=left lines=1 flags=0
+text_box 32,128 416x26 "By title or author, on three sites" font=small align=left lines=1 flags=0
 fill 24,163 432x1 black
 text_box 32,170 416x42 "Most read" font=body align=left lines=1 flags=1
 text_box 32,212 416x26 "The books people download most" font=small align=left lines=1 flags=0
@@ -57,7 +57,7 @@ fill 24,583 432x1 black
 text_box 374,588 74x54 "English" font=small align=right lines=1 flags=0
 text_box 32,588 330x54 "Books in" font=body align=left lines=2 flags=0
 fill 24,647 432x1 black
-text_box 24,654 432x28 "Free books from Project Gutenberg" font=small align=centre lines=1 flags=0
+text_box 24,654 432x28 "The other lists are from Project Gutenberg" font=small align=centre lines=1 flags=0
 button_hints "Back\nSelect\nPrev\nNext"
 refresh
 clear
@@ -352,7 +352,7 @@ bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
-text_box 32,128 416x26 "By title or author" font=small align=left lines=1 flags=0
+text_box 32,128 416x26 "By title or author, on three sites" font=small align=left lines=1 flags=0
 fill 24,163 432x1 black
 text_box 32,170 416x42 "Most read" font=body align=left lines=1 flags=1
 text_box 32,212 416x26 "The books people download most" font=small align=left lines=1 flags=0
@@ -372,7 +372,7 @@ fill 24,583 432x1 black
 text_box 374,588 74x54 "English" font=small align=right lines=1 flags=0
 text_box 32,588 330x54 "Books in" font=body align=left lines=2 flags=0
 fill 24,647 432x1 black
-text_box 24,654 432x28 "Free books from Project Gutenberg" font=small align=centre lines=1 flags=0
+text_box 24,654 432x28 "The other lists are from Project Gutenberg" font=small align=centre lines=1 flags=0
 button_hints "Back\nSelect\nPrev\nNext"
 refresh
 exit 0

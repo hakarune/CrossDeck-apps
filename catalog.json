@@ -1179,8 +1179,8 @@
     {
       "id": "io.github.hakarune.crossdeck.bookfinder",
       "title": "Book Finder",
-      "description": "Search, browse or be surprised by Project Gutenberg's 75,000 free books, and put them in your library.",
-      "version": "1.1.0",
+      "description": "Free books from Project Gutenberg, Wikisource and the Internet Archive, into your library.",
+      "version": "1.2.0",
       "tags": [
         "reading",
         "wifi"
@@ -1188,13 +1188,13 @@
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 17951,
-      "sha256": "90d177aca4f03d09a72b480752759a76d342ac1643c4f3547f5d96678100fa23",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/bookfinder-1.1.0/bookfinder.zip",
+      "min_runtime": "1.1",
+      "size": 24397,
+      "sha256": "eb400a612988fe1b1e9ee4f73a91028c8fefea3488465039bff2b821acccfb41",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/bookfinder-1.2.0/bookfinder.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/bookfinder",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/bookfinder-1.1.0.zip"
+      "changes": "Downloads work again. Search Wikisource and the Internet Archive too. When something fails, it says why.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/bookfinder-1.2.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.calendar",
@@ -1219,7 +1219,7 @@
       "id": "io.github.hakarune.crossdeck.cards",
       "title": "Cards",
       "description": "Loyalty cards, memberships, IDs and badges with their barcodes, by category and letter, from Catima or typed in. Any card can be the sleep screen.",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "tags": [
         "tool"
       ],
@@ -1227,12 +1227,12 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 67887,
-      "sha256": "c9b8a2ec34ebded068bcabee51e796310bf57f297f1f0b87a3f3b75ccd03a85f",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/cards-1.3.0/cards.zip",
+      "size": 70104,
+      "sha256": "1f9c095ab9374dbd7ac6d0c83f7f6513c189d67370cb83cfd1d93325c90af02e",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/cards-1.4.0/cards.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/cards",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/cards-1.3.0.zip"
+      "changes": "Badges: the logo almost from edge to edge, larger parts where one is missing, and eight backgrounds or a picture of yours. The back arrow leaves a card for the list.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/cards-1.4.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.study",

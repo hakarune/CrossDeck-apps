@@ -14,7 +14,8 @@
 <p>Keeps your loyalty cards, memberships, IDs, tickets and badges, and shows their barcodes large and still for a scanner. The screen needs no light and no unlocking, and nothing ever leaves the SD card.</p>
 <h2>How to use it</h2>
 <p>The first page has your categories: <b>IDs and badges</b>, <b>Loyalty and rewards</b>, <b>Memberships</b>, <b>Tickets and passes</b>, and any of your own. With more loyalty cards than fit a page, choose a letter, then the shop. IDs are listed by group, such as work, personal and driving. Other lists open at once, and long ones have an <b>A-Z</b> button.</p>
-<p><b>Add</b> asks for a name and a number, whether there is a barcode, and where the card belongs. A card without a barcode shows its number as large as it goes. If a barcode looks different from the one on your card, change its kind under <b>Options</b>, <b>Details</b>, <b>Code</b>; <b>Move</b> there changes the category. When a card has pictures, turn the page to see them; one with nothing to scan, such as a driving licence, opens on its picture.</p>
+<p><b>Add</b> asks for a name and a number, whether there is a barcode, and where the card belongs. A card without a barcode shows its number as large as it goes. If a barcode looks different from the one on your card, change its kind under <b>Options</b>, <b>Details</b>, <b>Code</b>; <b>Move</b> there changes the category. When a card has pictures, turn the page to see them (on a badge too, for its code alone and large); one with nothing to scan, such as a driving licence, opens on its picture.</p>
+<p>A badge or a picture fills the screen. Tap it, or press Select, for its options; the back arrow there returns to the list, and <b>Back to the card</b> to the card. With buttons, Back on the card goes straight to the list. On readers with Select and Back buttons, everything works without touch.</p>
 <h2>A card as the sleep screen</h2>
 <p>Under <b>Options</b> (on a full-screen card, tap it or press Select), <b>Show it while asleep</b> makes the card the reader's sleep screen: it stays there without using power until you change it. Set the reader's <b>Settings</b>, <b>Display</b>, <b>Sleep Screen</b> to <b>Custom</b> for it. <b>Return wallpapers</b> on the first page undoes it.</p>
 <p>Your wallpapers in <code>.sleep</code> or <code>sleep</code> are not moved or changed, and neither is a <code>sleep.bmp</code> in there. The app writes <code>sleep.bmp</code> at the top of the SD card, outside every folder, which the reader shows before any of them. If you had a <code>sleep.bmp</code> of your own at the top of the card, it is kept beside it as <code>sleep.before-cards.bmp</code> and put back. <a href="https://hakarune.github.io/CrossDeck-apps/guide.html#wallpapers">How wallpapers are chosen</a>. Anyone who picks up the sleeping reader can see the card.</p>
@@ -31,6 +32,7 @@
   memberships/
   tickets/
   photos/            pictures that badges.csv uses, not listed
+  backgrounds/       pictures to go around badges, not listed
   badges.csv</pre>
 <p>A folder with any other name makes a category of that name. Pictures directly in <code>cards</code> are listed with the IDs.</p>
 <h2>Badges</h2>
@@ -39,6 +41,9 @@
 Ada Lovelace,Analyst,Engines Ltd,No. 0042,EMP-0042,CODE_128,photos/ada.jpg,photos/logo.png,IDs,Work
 Ada Lovelace,Reader,City Library,LIB 2288 0417,,,,,Memberships,</pre>
 <p><code>code</code> is what the barcode holds and <code>type</code> its kind; without a type there is no barcode, and the number is shown larger. Without a category a badge is with the IDs.</p>
+<p>From top to bottom a badge has the logo, company, photo, name, role, number and code. The logo is as wide as the badge and up to 280 pixels high; an empty margin inside the picture is left out, so it need not be cut to size. Use PNG or JPEG: a BMP is shown at its own size. What a badge does not have makes room for the rest: without a company the logo can be taller, without a number the code is larger, without a logo the company stands in its place in large letters, and without a photo the logo, the letters and the code grow.</p>
+<p>Under <b>Options</b>, <b>Background</b> puts something around a badge: a double line, stripes, dots, checks, a zigzag, diamonds or black, or a picture from <code>cards/backgrounds</code>, best at 480 by 800 pixels. The badge itself stays on white so that it can be scanned. A <code>background</code> column in <code>badges.csv</code> does the same, with <code>plain</code>, <code>double</code>, <code>stripes</code>, <code>dots</code>, <code>checks</code>, <code>zigzag</code>, <code>diamonds</code>, <code>black</code> or a picture such as <code>backgrounds/sea.png</code>; what is chosen on the reader counts more.</p>
+<p>See-through parts of a PNG are white from CrossDeck 1.2 on; older versions make them black, so use a picture with a white background there.</p>
 <h2>Barcodes</h2>
 <p>Code 128, Code 39, Code 93, Codabar, EAN-13, EAN-8, UPC-A, UPC-E, ITF, QR code, Aztec, Data Matrix and PDF417. For MaxiCode and GS1 DataBar only the number is shown. Laser scanners read some paper-like screens poorly; if one refuses, the number can be typed in. Chips and magnetic stripes cannot be copied.</p>
 <h2>Files</h2>
@@ -47,7 +52,7 @@ Ada Lovelace,Reader,City Library,LIB 2288 0417,,,,,Memberships,</pre>
 
 <h2>Where it lives</h2>
 <p>The store installs it in <code>/plugins/io.github.hakarune.crossdeck.cards/</code> on the SD card: <code>app.bin</code> and <code>manifest.json</code>, and any files listed above, which the app writes there itself. Updating the app keeps them; removing it deletes the folder.</p>
-<p class="note">Version 1.3.0, needs CrossDeck 0.2.0 or later. <a href="https://github.com/hakarune/CrossDeck-apps/tree/main/apps/cards">Source</a>.</p>
+<p class="note">Version 1.4.0, needs CrossDeck 0.2.0 or later. <a href="https://github.com/hakarune/CrossDeck-apps/tree/main/apps/cards">Source</a>.</p>
 <footer>CrossDeck Apps, GPL-3.0-or-later. Mostly ported from CrossRetro.
 <a href="https://github.com/hakarune/CrossDeck-apps">Source on GitHub</a>.</footer>
 </main>

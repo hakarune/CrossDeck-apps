@@ -241,6 +241,42 @@ int main(int argc, char**) {
     }
   }
 
+  // Badges: logo, company, photo, words and code, one under the other.
+  Parts b;
+  b.logo = 264, b.photo = 320;  // 800 x 490 across the badge
+  b.company = b.name = b.role = b.number = b.code = b.square = true;
+  Shape s = shape(b, 758);
+  CHECK(s.logo >= 250 && s.photo >= 150 && s.code == 170 && s.letters == 0 && !s.headline);
+  // The room of a missing company is the logo's, that of a missing number the code's.
+  b.logo = 320;
+  const int logo = shape(b, 758).logo;
+  b.company = false;
+  CHECK(shape(b, 758).logo >= logo + 40);
+  b.company = true, b.number = false;
+  CHECK(shape(b, 758).code >= 200);
+  b.number = true, b.logo = 264;
+  // Without the photo the logo is as wide as the badge, and the letters grow.
+  b.photo = 0;
+  s = shape(b, 758);
+  CHECK(s.logo == 264 && s.letters > 0 && s.code >= 170);
+  // Without the logo the company takes its place, and the photo grows.
+  b.logo = 0, b.photo = 320;
+  s = shape(b, 758);
+  CHECK(s.headline && s.company == 96 && s.photo > 230 && s.code == 200);
+  // Nothing is taller than the badge, whatever it has.
+  for (int bits = 0; bits < 256; ++bits) {
+    for (const int room : {678, 704, 728, 760, 768}) {
+      const auto on = [bits](const int k) { return (bits >> k & 1) != 0; };
+      b.logo = on(0) ? 300 : 0;
+      b.photo = on(1) ? 320 : 0;
+      b.company = on(2), b.name = on(3), b.role = on(4), b.number = on(5), b.code = on(6), b.square = on(7);
+      s = shape(b, room);
+      CHECK(s.logo + s.photo + s.company + s.name + s.role + s.number + s.code + 6 * kBadgeGap <= room);
+      CHECK((s.logo > 0) == (b.logo > 0) && (s.photo >= 130) == (b.photo > 0) && (s.code > 0) == b.code);
+    }
+  }
+  CHECK(look("") == Plain && look("Dots") == Dots && look("backgrounds/sea.png") == kLooks && look("nonsense") == Plain);
+
   std::printf("cards: %d checks, %d failures\n", checks_, failures);
   return failures != 0;
 }

@@ -13,7 +13,7 @@ namespace cd = cards;
 namespace {
 
 enum : int {
-  kAdd = 1, kImport, kHelp, kDetails, kKind, kNumber, kDelete, kMove, kOptions, kSleep, kWake, kLetters, kAll, kGroups,
+  kAdd = 1, kImport, kHelp, kDetails, kKind, kNumber, kDelete, kMove, kOptions, kSleep, kWake, kCard, kLook, kLetters, kAll, kGroups,
   kItem = 100, kChoice = 300, kLetter = 400
 };
 
@@ -135,7 +135,8 @@ void scan(const char* sub, const int listed) {
       continue;
     }
     if (end > p && end[-1] == '/') {
-      const bool pictures = cd::sameLoosely(p, "photos/") || cd::sameLoosely(p, "logos/") || cd::sameLoosely(p, "pictures/");
+      const bool pictures = cd::sameLoosely(p, "photos/") || cd::sameLoosely(p, "logos/") || cd::sameLoosely(p, "pictures/") ||
+                            cd::sameLoosely(p, "backgrounds/");
       if (top && cd::sameLoosely(p, "catima/")) {
         catimaFolder = true;
       } else if (!catima && !pictures && (top || group[0] == '\0') && folderCount < kMaxFolders) {
@@ -173,6 +174,62 @@ void scan(const char* sub, const int listed) {
   }
 }
 
+// The backgrounds picked here, as lines of a badge's name, a bar and the look.
+constexpr char kLooksFile[] = "looks.txt";
+constexpr int kLooksMost = 4000;
+int readLooks(char* to) {
+  char path[200];
+  const int n = store::path(path, sizeof path, kLooksFile) ? readAt(path, 0, to, kLooksMost) : 0;
+  to[n > 0 ? n : 0] = '\0';
+  return n > 0 ? n : 0;
+}
+// Calls each(name, look, end of the line) for every line.
+template <class Each>
+void eachLook(char* p, Each each) {
+  while (*p != '\0') {
+    char* name = p;
+    char* look = nullptr;
+    while (*p != '\0' && *p != '\n') {
+      if (*p == '|' && look == nullptr) {
+        *p = '\0';
+        look = p + 1;
+      }
+      ++p;
+    }
+    if (*p == '\n') *p++ = '\0';
+    if (look != nullptr) each(name, look);
+  }
+}
+void takeLooks() {
+  char* all = reinterpret_cast<char*>(loose);
+  readLooks(all);
+  eachLook(all, [](const char* name, const char* look) {
+    for (int i = 0; i < count; ++i) {
+      if (!items[i].badge || !cd::same(items[i].f[cd::Store], name)) continue;
+      const char* s = keep(look);
+      if (s != nullptr) items[i].f[cd::Background] = s;
+    }
+  });
+}
+bool saveLook(const char* badge, const char* look) {
+  char* all = reinterpret_cast<char*>(loose);
+  char* out = all + kLooksMost + 1;
+  int n = 0;
+  const auto add = [&](const char* name, const char* value) {
+    n = deck_append(out, n, kLooksMost, name);
+    n = deck_append(out, n, kLooksMost, "|");
+    n = deck_append(out, n, kLooksMost, value);
+    n = deck_append(out, n, kLooksMost, "\n");
+  };
+  out[0] = '\0';
+  add(badge, look);  // first: when there are too many, the oldest go
+  readLooks(all);
+  eachLook(all, [&](const char* name, const char* value) {
+    if (!cd::same(name, badge) && n + static_cast<int>(ui::len(name) + ui::len(value)) + 4 < kLooksMost) add(name, value);
+  });
+  return store::save(kLooksFile, out, static_cast<unsigned>(n));
+}
+
 void load() {
   used = count = folderCount = 0;
   codeOf = -1;
@@ -184,6 +241,7 @@ void load() {
   scan("", listed);
   if (catimaFolder) scan("catima/", listed);
   for (int i = 0; i < folderCount; ++i) scan(folders[i], listed);
+  takeLooks();
   cd::sort(items, count);
 }
 
@@ -325,8 +383,10 @@ struct Shown {
   bmp::Head head;
   bool turned;
   bool ok;
+  ui::Rect ink;  // where it is not white, once measured
+  int ask;       // the height it was made with
 };
-Shown pictures[2];
+Shown pictures[3];
 bool told = false;  // that pictures take a while; once is enough for a page of them
 bool readyPath(char* to, const unsigned cap, const uint32_t id) {
   ui::Str<20> file;
@@ -339,23 +399,53 @@ bool readyPath(char* to, const unsigned cap, const uint32_t id) {
   return store::path(to, cap, file.c_str());
 }
 
-// Makes ready the picture `name` for a box: the reader turns it into black
-// and white once, and the result is kept.
-void prepare(Shown& s, const char* name, const int w, const int h, const bool mayTurn) {
-  s.ok = false;
-  if (name[0] == '\0') return;
+bool sizeOfPicture(const char* name, int& w, int& h) {
+  if (name[0] == '\0') return false;
   const Path p(name);
-  int pw = 0;
-  int ph = 0;
-  const auto at = [&p](const uint32_t from, uint8_t* to, const uint32_t size) { return readAt(p.s, from, to, size); };
-  if (!cd::pictureSize(at, pw, ph)) return;
-  s.turned = mayTurn && pw > ph && h > w;
-  const int ask = cd::heightToAsk(pw, ph, s.turned ? h : w, s.turned ? w : h);
+  return cd::pictureSize([&p](const uint32_t from, uint8_t* to, const uint32_t size) { return readAt(p.s, from, to, size); }, w, h);
+}
+// Readers before CrossDeck 1.2 make what is see-through in a picture black.
+// Pictures they made are not used again once the reader can do better: a
+// see-through picture of two by two pixels tells.
+bool seesThrough() {
+  static int8_t known = -1;
+  if (known >= 0) return known == 1;
+  static const uint8_t kProbe[] = {
+      0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A, 0x00, 0x00, 0x00, 0x0D, 0x49, 0x48, 0x44, 0x52,
+      0x00, 0x00, 0x00, 0x02, 0x00, 0x00, 0x00, 0x02, 0x08, 0x04, 0x00, 0x00, 0x00, 0xD8, 0xBF, 0xC5,
+      0xAF, 0x00, 0x00, 0x00, 0x0B, 0x49, 0x44, 0x41, 0x54, 0x78, 0xDA, 0x63, 0x60, 0x80, 0x01, 0x00,
+      0x00, 0x0A, 0x00, 0x01, 0xEC, 0x24, 0x03, 0xB9, 0x00, 0x00, 0x00, 0x00, 0x49, 0x45, 0x4E, 0x44,
+      0xAE, 0x42, 0x60, 0x82};
+  known = 0;
+  char from[200];
+  char to[200];
+  uint8_t made[80];
+  if (store::path(from, sizeof from, "probe.png") && store::path(to, sizeof to, "probe.bmp") && store::save("probe.png", kProbe, sizeof kProbe) &&
+      dsn_image_convert(from, ui::len(from), to, ui::len(to), 2) > 0) {
+    const int n = readAt(to, 0, made, sizeof made);
+    bmp::Head head;
+    if (bmp::head(made, n, head) && head.p.from < n) {
+      bmp::turn(made + head.p.from, 1, head);
+      known = made[head.p.from] >> 7 & 1 ? 0 : 1;
+    }
+  }
+  store::remove("probe.png");
+  store::remove("probe.bmp");
+  return known == 1;
+}
+
+// The reader turns a picture into black and white once, and the result is kept.
+void make(Shown& s, const char* name, const int ask) {
+  s.ok = false;
+  s.ask = ask;
+  const Path p(name);
   // Known again by its name and its first bytes.
   uint32_t id = 2166136261u ^ static_cast<uint32_t>(ask);
   for (const char* q = name; *q != '\0'; ++q) id = (id ^ static_cast<uint8_t>(*q)) * 16777619u;
   const int n = readAt(p.s, 0, loose, 2048);
   for (int i = 0; i < n; ++i) id = (id ^ loose[i]) * 16777619u;
+  const bool png = n > 25 && loose[0] == 0x89;
+  if (png && (loose[25] == 3 || loose[25] == 4 || loose[25] == 6) && seesThrough()) id ^= 0x5EE7u;
   s.id = id;
   char made[200];
   if (!readyPath(made, sizeof made, id)) return;
@@ -368,6 +458,80 @@ void prepare(Shown& s, const char* name, const int w, const int h, const bool ma
     got = readAt(made, 0, head, sizeof head);
   }
   s.ok = bmp::head(head, got, s.head);
+  s.ink = ui::Rect{0, 0, s.head.p.width, s.head.p.height};
+}
+// Makes ready the picture `name` for a box.
+void prepare(Shown& s, const char* name, const int w, const int h, const bool mayTurn) {
+  int pw = 0;
+  int ph = 0;
+  s.ok = false;
+  if (!sizeOfPicture(name, pw, ph)) return;
+  s.turned = mayTurn && pw > ph && h > w;
+  make(s, name, cd::heightToAsk(pw, ph, s.turned ? h : w, s.turned ? w : h));
+}
+// Makes ready the middle of a picture that covers all of a box.
+void prepareCover(Shown& s, const char* name, const int w, const int h) {
+  s.ok = s.turned = false;
+  int pw = 0;
+  int ph = 0;
+  if (!sizeOfPicture(name, pw, ph)) return;
+  make(s, name, h * 6 >= w * 10 ? h : (w * 10 + 5) / 6);
+  if (!s.ok) return;
+  const bmp::Picture& p = s.head.p;
+  if (p.width > w) s.ink.x = (p.width - w) / 2 / 8 * 8, s.ink.w = w;
+  if (p.height > h) s.ink.y = (p.height - h) / 2, s.ink.h = h;
+}
+// Finds the part of it that is not white.
+void measure(Shown& s) {
+  char made[200];
+  if (!s.ok || !readyPath(made, sizeof made, s.id)) return;
+  const bmp::Picture& p = s.head.p;
+  int x0 = p.width;
+  int x1 = -1;
+  int y0 = p.height;
+  int y1 = -1;
+  const int band = kLoose / p.stride;
+  for (int from = 0; from < p.height; from += band) {
+    const int rows = p.height - from < band ? p.height - from : band;
+    const int first = s.head.topDown ? from : p.height - from - rows;
+    const int size = rows * p.stride;
+    if (readAt(made, static_cast<uint32_t>(p.from + first * p.stride), loose, static_cast<uint32_t>(size)) != size) return;
+    bmp::turn(loose, rows, s.head);
+    for (int r = 0; r < rows; ++r) {
+      const uint8_t* row = loose + r * p.stride;
+      // From both ends, no further than what is known to have ink.
+      int a = 0;
+      while (a < p.stride && row[a] == 0) ++a;
+      if (a == p.stride) continue;
+      int b = p.stride - 1;
+      while (row[b] == 0) --b;
+      if (from + r < y0) y0 = from + r;
+      y1 = from + r;
+      int bit = 0;
+      while ((row[a] << bit & 0x80) == 0) ++bit;
+      if (a * 8 + bit < x0) x0 = a * 8 + bit;
+      bit = 7;
+      while ((row[b] << bit & 0x80) == 0) --bit;
+      if (b * 8 + bit > x1) x1 = b * 8 + bit;
+    }
+  }
+  if (x1 >= x0) s.ink = ui::Rect{x0, y0, x1 - x0 + 1, y1 - y0 + 1};
+}
+// Makes a logo ready so that it fills the box itself, without the white that
+// is often around it.
+void prepareLogo(Shown& s, const char* name, const int w, const int h) {
+  prepare(s, name, w, h, false);
+  measure(s);
+  if (!s.ok || cd::ends(name, ".bmp")) return;  // those keep their size
+  const bmp::Picture& p = s.head.p;
+  const int byWidth = s.ask * w / s.ink.w;
+  int ask = s.ask * h / s.ink.h;
+  if (byWidth < ask) ask = byWidth;
+  const int widest = s.ask * 2000 / (p.width > p.height ? p.width : p.height);
+  if (ask > widest) ask = widest;
+  if (ask * 20 <= s.ask * 21) return;
+  make(s, name, ask);
+  measure(s);
 }
 
 // Draws it in the middle of a box, a band of rows at a time from the card.
@@ -378,29 +542,35 @@ void drawPicture(const Shown& s, const ui::Rect& box) {
   const bmp::Picture& p = s.head.p;
   const int w = s.turned ? p.height : p.width;
   const int h = s.turned ? p.width : p.height;
-  const int x = box.x + (box.w - w) / 2;
-  const int y = box.y + (box.h - h) / 2;
+  const int ahead = s.ink.x / 8;  // bytes of white before a logo
+  const int stride = (s.ink.x + s.ink.w + 7) / 8 - ahead;
+  const int x = s.turned ? box.x + (box.w - w) / 2 : box.x + (box.w - s.ink.w) / 2 - s.ink.x;
+  const int y = s.turned ? box.y + (box.h - h) / 2 : box.y + (box.h - s.ink.h) / 2 - s.ink.y;
   uint8_t* bits = canvas != nullptr ? loose + kRowsAt : loose;
   int band = (canvas != nullptr ? kLoose - kRowsAt : kLoose) / p.stride;
   if (band > 64) band = 64;
-  for (int from = 0; from < p.height; from += band) {
-    const int rows = p.height - from < band ? p.height - from : band;
+  const int last = s.ink.y + s.ink.h;
+  for (int from = s.ink.y; from < last; from += band) {
+    const int rows = last - from < band ? last - from : band;
     if (canvas != nullptr && !s.turned && !canvas->meets(y + from, rows)) continue;
     const int first = s.head.topDown ? from : p.height - from - rows;
     const int size = rows * p.stride;
     if (readAt(made, static_cast<uint32_t>(p.from + first * p.stride), bits, static_cast<uint32_t>(size)) != size) return;
     bmp::turn(bits, rows, s.head);
+    if (stride < p.stride) {
+      for (int r = 0; r < rows; ++r) deck_memmove(bits + r * stride, bits + r * p.stride + ahead, static_cast<size_t>(stride));
+    }
     // The bitmap is given with its padding, which has no ink.
-    const int wide = p.stride * 8;
+    const int wide = stride * 8;
     if (canvas != nullptr) {
-      canvas->picture(s.turned ? x + p.height - from - rows : x, s.turned ? y : y + from, bits, p.stride, wide, rows, 1, 1, s.turned);
+      canvas->picture(s.turned ? x + p.height - from - rows : x + ahead * 8, s.turned ? y : y + from, bits, stride, wide, rows, 1, 1, s.turned);
     } else if (s.turned) {
       dsn_bitmap(static_cast<int16_t>(x + p.height - from - rows), static_cast<int16_t>(y), static_cast<int16_t>(rows),
-                 static_cast<int16_t>(wide), bits, static_cast<uint32_t>(size), static_cast<uint16_t>(wide), static_cast<uint16_t>(rows),
-                 1, 0, DSN_COLOR_BLACK, 1);
+                 static_cast<int16_t>(wide), bits, static_cast<uint32_t>(rows * stride), static_cast<uint16_t>(wide),
+                 static_cast<uint16_t>(rows), 1, 0, DSN_COLOR_BLACK, 1);
     } else {
-      dsn_bitmap(static_cast<int16_t>(x), static_cast<int16_t>(y + from), static_cast<int16_t>(wide), static_cast<int16_t>(rows), bits,
-                 static_cast<uint32_t>(size), static_cast<uint16_t>(wide), static_cast<uint16_t>(rows), 1, 0, DSN_COLOR_BLACK, 0);
+      dsn_bitmap(static_cast<int16_t>(x + ahead * 8), static_cast<int16_t>(y + from), static_cast<int16_t>(wide), static_cast<int16_t>(rows),
+                 bits, static_cast<uint32_t>(rows * stride), static_cast<uint16_t>(wide), static_cast<uint16_t>(rows), 1, 0, DSN_COLOR_BLACK, 0);
     }
   }
 }
@@ -479,58 +649,151 @@ void drawPictureView() {
   }
 }
 
-// The badge above row `end`.
-void drawBadge(const int end) {
+cd::Shape shape;
+// The rows and columns a badge `h` high has inside what is around it.
+struct Inside {
+  int x, y, w, h;
+};
+Inside inside(const int h) {
+  const cd::Look look = cd::look(items[chosen].f[cd::Background]);
+  const int in = cd::inset(look) + 8;
+  const int side = in + (look == cd::Plain ? 4 : 0);
+  return Inside{side, in, ui::width() - 2 * side, h - 2 * in};
+}
+// Shares out the room on the chosen badge and makes its pictures ready.
+void prepareBadge() {
   const cd::Item& it = items[chosen];
-  const int w = ui::width();
-  const int left = 32;
-  const int in = w - 2 * left;
-  const bool hasCode = codeOk;
-  const codes::Type type = cd::kind(it.f[cd::Kind]);
-  const int codeH = !hasCode ? 0 : codes::isSquare(type) ? 170 : 110;
-  // What there is, one under the other, with the room left shared out.
-  const int logoH = pictures[1].ok ? 96 : 0;
-  const int companyH = it.f[cd::Company][0] != '\0' ? 46 : 0;
-  const int photoH = pictures[0].ok ? 280 : 0;
-  const int roleH = it.f[cd::Note][0] != '\0' ? 44 : 0;
-  // Without a barcode the number is what gets read.
-  const int numberH = it.f[cd::Number][0] == '\0' ? 0 : hasCode ? 28 : 60;
-  const int nameH = it.f[cd::Store][0] != '\0' ? 60 : 0;
-  int parts = nameH + roleH + numberH > 0;
-  int sum = nameH + roleH + numberH;
-  for (const int h : {logoH, companyH, photoH, codeH}) {
-    parts += h > 0;
-    sum += h;
+  const Inside room = inside(kit::bottom());
+  pictures[2].ok = false;
+  if (cd::look(it.f[cd::Background]) == cd::kLooks) prepareCover(pictures[2], it.f[cd::Background], ui::width(), ui::height());
+  cd::Parts p;
+  prepareLogo(pictures[1], it.f[cd::Logo], room.w, cd::kTallLogo);
+  if (pictures[1].ok) p.logo = pictures[1].ink.h;
+  int w = 0;
+  int h = 0;
+  if (sizeOfPicture(it.f[cd::Photo], w, h)) p.photo = h * room.w / w < cd::kPhoto ? h * room.w / w : cd::kPhoto;
+  p.company = it.f[cd::Company][0] != '\0';
+  p.name = it.f[cd::Store][0] != '\0';
+  p.role = it.f[cd::Note][0] != '\0';
+  p.number = it.f[cd::Number][0] != '\0';
+  p.code = codeOk;
+  p.square = codeOk && codes::isSquare(cd::kind(it.f[cd::Kind]));
+  shape = cd::shape(p, room.h);
+  if (pictures[1].ok && shape.logo < p.logo) prepareLogo(pictures[1], it.f[cd::Logo], room.w, shape.logo);
+  prepare(pictures[0], it.f[cd::Photo], room.w, shape.photo, false);
+  // A BMP keeps the size it has: of one too tall, the middle.
+  const int rows[] = {shape.photo, shape.logo};
+  for (int i = 0; i < 2; ++i) {
+    ui::Rect& ink = pictures[i].ink;
+    if (!pictures[i].ok || ink.h <= rows[i]) continue;
+    ink.y += (ink.h - rows[i]) / 2;
+    ink.h = rows[i];
   }
-  int gap = (end - 30 - sum) / (parts + 1);
+}
+
+// One line of a badge, or two; the reader's fonts have nothing as large as Big.
+void line(const ui::Rect& r, const char* s, const letters::Face face, const bool bold = false) {
+  bool plain = true;  // the largest letters are only those of English
+  for (const char* q = s; *q != '\0'; ++q) plain = plain && static_cast<uint8_t>(*q) < 128;
+  if (face == letters::Big && plain && (canvas != nullptr || openLetters())) {
+    write(r, s, face);
+    return;
+  }
+  say(r, s, face >= letters::Title ? DSN_FONT_TITLE : face == letters::Body ? DSN_FONT_BODY : DSN_FONT_SMALL, bold);
+}
+
+void paint(const ui::Rect& r, const bool black) {
+  if (canvas != nullptr) {
+    canvas->fill(r.x, r.y, r.w, r.h, black);
+  } else {
+    ui::fill(r, black ? DSN_COLOR_BLACK : DSN_COLOR_WHITE);
+  }
+}
+void hollow(const int in, const int h, const int thick) {
+  paint(ui::Rect{in, in, ui::width() - 2 * in, h - 2 * in}, true);
+  paint(ui::Rect{in + thick, in + thick, ui::width() - 2 * (in + thick), h - 2 * (in + thick)}, false);
+}
+// What is around the badge: a line, a pattern or a picture, and white where
+// the badge itself goes, so that it can be read and scanned.
+void drawAround(const int h) {
+  const cd::Look look = cd::look(items[chosen].f[cd::Background]);
+  const int in = cd::inset(look);
+  if (look == cd::Plain || (look == cd::kLooks && !pictures[2].ok)) {
+    if (canvas == nullptr) ui::frame(ui::Rect{10, 10, ui::width() - 20, h - 20}, DSN_COLOR_BLACK, 3, 24);
+    return;
+  }
+  if (look == cd::Double) {
+    hollow(8, h, 6);
+    hollow(20, h, 3);
+    return;
+  }
+  if (look == cd::kLooks) {
+    drawPicture(pictures[2], ui::Rect{0, 0, ui::width(), h});
+  } else {
+    const int stride = (ui::width() + 7) / 8;
+    constexpr int kRows = 64;  // whole repeats of the pattern
+    static_assert(kRowsAt + kRows * 100 <= kLoose, "room for a band of it");
+    uint8_t* bits = loose + kRowsAt;
+    for (int y = 0; y < kRows; ++y) {
+      for (int k = 0; k < stride; ++k) {
+        uint8_t b = 0;
+        for (int c = 0; c < 8 && k < 2 && y < 16; ++c) b = static_cast<uint8_t>(b << 1 | cd::inked(look, k * 8 + c, y));
+        bits[y * stride + k] = y >= 16 ? bits[(y - 16) * stride + k] : k >= 2 ? bits[y * stride + k - 2] : b;
+      }
+    }
+    for (int y = 0; y < h; y += kRows) {
+      const int rows = h - y < kRows ? h - y : kRows;
+      if (canvas != nullptr) {
+        canvas->picture(0, y, bits, stride, ui::width(), rows, 1, 1);
+      } else {
+        dsn_bitmap(0, static_cast<int16_t>(y), static_cast<int16_t>(ui::width()), static_cast<int16_t>(rows), bits,
+                   static_cast<uint32_t>(rows * stride), static_cast<uint16_t>(ui::width()), static_cast<uint16_t>(rows), 1, 0,
+                   DSN_COLOR_BLACK, 0);
+      }
+    }
+  }
+  hollow(in - 4, h, 3);
+}
+
+// The badge on a screen `h` high: its parts one under the other, with the
+// room that is left shared out.
+void drawBadge(const int h) {
+  const cd::Item& it = items[chosen];
+  const cd::Shape& s = shape;
+  const Inside room = inside(h);
+  drawAround(h);
+  const int words = s.name + s.role + s.number;
+  int parts = 0;
+  int sum = 0;
+  for (const int tall : {s.logo, s.company, s.photo, words, s.code}) {
+    parts += tall > 0;
+    sum += tall;
+  }
+  int gap = (room.h - sum) / (parts + 1);
   if (gap > 60) gap = 60;
   if (gap < 0) gap = 0;
-  int y = 20 + (end - 30 - sum - gap * (parts - 1)) / 2;
-  if (logoH > 0) {
-    drawPicture(pictures[1], ui::Rect{left, y, in, logoH});
-    y += logoH + gap;
-  }
-  if (companyH > 0) {
-    say(ui::Rect{left, y, in, companyH}, it.f[cd::Company], DSN_FONT_BODY);
-    y += companyH + gap;
-  }
-  if (photoH > 0) {
-    drawPicture(pictures[0], ui::Rect{left, y, in, photoH});
-    y += photoH + gap;
-  }
-  if (nameH > 0) say(ui::Rect{left, y, in, nameH}, it.f[cd::Store], DSN_FONT_TITLE, true);
-  y += nameH;
-  if (roleH > 0) say(ui::Rect{left, y, in, roleH}, it.f[cd::Note], DSN_FONT_BODY);
-  y += roleH;
-  if (numberH > 0) say(ui::Rect{left, y, in, numberH}, it.f[cd::Number], hasCode ? DSN_FONT_SMALL : DSN_FONT_TITLE);
-  y += numberH + gap;
-  if (codeH > 0) drawCode(ui::Rect{left, y, in, codeH}, type);
+  int y = room.y + (room.h - sum - gap * (parts - 1)) / 2;
+  const auto next = [&y, &room](const int tall, const int after) {
+    const ui::Rect r{room.x, y, room.w, tall};
+    if (tall > 0) y += tall + after;
+    return r;
+  };
+  constexpr letters::Face kBodies[] = {letters::Body, letters::Body, letters::Title};
+  constexpr letters::Face kNames[] = {letters::Body, letters::Title, letters::Title};
+  constexpr letters::Face kSmalls[] = {letters::Small, letters::Body, letters::Title};
+  constexpr letters::Face kNumbers[] = {letters::Small, letters::Small, letters::Body};
+  if (s.logo > 0) drawPicture(pictures[1], next(s.logo, gap));
+  if (s.company > 0) line(next(s.company, gap), it.f[cd::Company], s.headline ? letters::Big : kBodies[s.letters]);
+  if (s.photo > 0) drawPicture(pictures[0], next(s.photo, gap));
+  if (s.name > 0) line(next(s.name, 0), it.f[cd::Store], s.big ? letters::Big : kNames[s.letters], true);
+  if (s.role > 0) line(next(s.role, 0), it.f[cd::Note], kSmalls[s.letters]);
+  if (s.number > 0) line(next(s.number, 0), it.f[cd::Number], codeOk ? kNumbers[s.letters] : letters::Title);
+  if (words > 0) y += gap;
+  if (s.code > 0) drawCode(next(s.code, 0), cd::kind(it.f[cd::Kind]));
 }
 void drawBadgeView() {
   blank();
-  const int end = kit::bottom() - 12;
-  ui::frame(ui::Rect{10, 10, ui::width() - 20, end - 10}, DSN_COLOR_BLACK, 3, 24);
-  drawBadge(end);
+  drawBadge(kit::bottom());
 }
 
 // ---- A card as the sleep screen ---------------------------------------------------------
@@ -591,7 +854,7 @@ void drawAsleep(const View v) {
   const int w = ui::width();
   const int h = ui::height();
   if (v == View::Badge) {
-    drawBadge(h - 12);
+    drawBadge(h);
     return;
   }
   if (v != View::Code) {
@@ -662,6 +925,8 @@ void sleepWith(const View v) {
                                : "The picture could not be saved. The SD card may be full. Nothing was changed.");
 }
 
+// Whether the card shows on a touch screen without a bar at the top.
+bool fills() { return ui::hasTouch() && views[view] != View::Code; }
 void drawOptions() {
   const cd::Item& it = items[chosen];
   kit::begin(cd::title(it));
@@ -673,6 +938,63 @@ void drawOptions() {
   option("SHOW IT WHILE ASLEEP", kSleep);
   if (asleep) option("RETURN WALLPAPERS", kWake);
   if (!it.badge) option("DETAILS", kDetails);
+  if (views[view] == View::Badge) option("BACKGROUND", kLook);
+  // A card that fills the screen has no arrow, so the one here leaves it.
+  if (fills()) option("BACK TO THE CARD", kCard);
+}
+
+// ---- Backgrounds -------------------------------------------------------------------------
+
+// The looks, then the pictures in backgrounds/.
+constexpr int kMaxGrounds = 20;
+// At the end of the space for loose things, which nothing else uses here.
+char (&grounds)[kMaxGrounds][64] = *reinterpret_cast<char (*)[kMaxGrounds][64]>(loose + kLoose - kMaxGrounds * 64);
+int groundCount = 0;
+void takeGrounds() {
+  const Path where("backgrounds/");
+  char* names = reinterpret_cast<char*>(loose);
+  const int n = dsn_fs_list(where.s, ui::len(where.s), names, kLoose - kMaxGrounds * 64 - 1);
+  names[n > 0 ? n : 0] = '\0';
+  groundCount = 0;
+  for (char* p = names; *p != '\0' && groundCount < kMaxGrounds;) {
+    char* end = p;
+    while (*end != '\0' && *end != '\n') ++end;
+    char* next = *end != '\0' ? end + 1 : end;
+    *end = '\0';
+    if (p[0] != '.' && end - p < 48 && cd::isPicture(p)) {
+      ui::Str<64> s;
+      s.add("backgrounds/").add(p);
+      deck_copy(grounds[groundCount++], sizeof grounds[0], s.c_str());
+    }
+    p = next;
+  }
+}
+const char* groundName(const int i) { return i < cd::kLooks ? cd::kLookNames[i].id : grounds[i - cd::kLooks]; }
+void drawGrounds() {
+  kit::begin("BACKGROUND");
+  kindList.count = cd::kLooks + groundCount;
+  kindList.draw(kit::kBarH + 8, kit::bottom() - 4,
+                [](const int i) { return i < cd::kLooks ? cd::kLookNames[i].title : grounds[i - cd::kLooks] + 12; },
+                [](const int i) {
+                  const char* now = items[chosen].f[cd::Background];
+                  const bool is = i < cd::kLooks ? cd::look(now) == i : cd::sameLoosely(now, groundName(i));
+                  return is ? "CHOSEN" : "";
+                },
+                kChoice, 72);
+}
+void chooseGround() {
+  takeGrounds();
+  kindList.top = 0;
+  kit::focus = 0;
+  for (;;) {
+    const int a = kit::ask(drawGrounds);
+    if (a == kit::kBack) return;
+    if (kindList.turn(a) || a < kChoice) continue;
+    const char* s = keep(groundName(a - kChoice));
+    if (s != nullptr) items[chosen].f[cd::Background] = s;
+    if (s == nullptr || !saveLook(items[chosen].f[cd::Store], s)) kit::tell("BACKGROUND", "It could not be saved. The SD card may be full.");
+    return;
+  }
 }
 
 void drawDetails() {
@@ -901,8 +1223,7 @@ void show(const int i) {
       prepare(pictures[0], it.f[v == View::Front ? cd::Front : cd::Back], ui::width(), kit::bottom(), true);
     }
     if (v == View::Badge) {
-      prepare(pictures[1], it.f[cd::Logo], ui::width() - 64, 96, false);
-      prepare(pictures[0], it.f[cd::Photo], ui::width() - 100, 280, false);
+      prepareBadge();
     }
     kit::focus = 0;
     kit::finish = true;  // clean edges for the scanner
@@ -912,8 +1233,10 @@ void show(const int i) {
     if (a == kOptions) {
       kit::focus = 0;
       a = kit::ask(drawOptions);
+      if (a == kit::kBack && fills()) return;
       if (a == kSleep) sleepWith(v);
       if (a == kWake) wakeAndTell();
+      if (a == kLook) chooseGround();
       if (a == kDetails && !details()) return;
       continue;
     }

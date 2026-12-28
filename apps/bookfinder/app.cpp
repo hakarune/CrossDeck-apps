@@ -1,5 +1,6 @@
-// Book Finder for CrossDeck: Project Gutenberg's free books, found by name,
-// by subject or by chance, and saved to the library. GPL-3.0-or-later.
+// Book Finder for CrossDeck: free books from Project Gutenberg, Wikisource and
+// the Internet Archive, found by name, by subject or by chance, and saved to
+// the library. GPL-3.0-or-later.
 #include "bmp.h"
 #include "kit.h"
 #include "logic.h"
@@ -11,7 +12,7 @@ namespace {
 enum : int {
   kSearch = 1, kPopular, kSubjects, kSurprise, kNewest, kMine, kLanguage,
   kMore, kEarlier, kShuffle, kGet, kGetWords, kRead, kAuthor,
-  kBook = 100, kSubject = 200, kTongue = 300, kOwned = 1000
+  kBook = 100, kPlace = 150, kSubject = 200, kTongue = 300, kOwned = 1000
 };
 
 constexpr char kSite[] = "https://www.gutenberg.org";
@@ -32,10 +33,26 @@ Settings settings;
 bk::Book found[bk::kPerPage];
 int count = 0;
 bool more = false;
-bk::ListReader lister;
+union Lister {
+  bk::ListReader xml;
+  bk::JsonLister json;
+  Lister() {}
+} lister;
+
+struct Place {
+  const char* name;
+  const char* what;
+};
+constexpr Place kPlaces[bk::kSites] = {
+    {"Project Gutenberg", "75,000 books, read and corrected by people"},
+    {"Wikisource", "Books and stories typed in by volunteers"},
+    {"The Internet Archive", "Scans of old library books. Their text was read by a machine, with mistakes"},
+};
+bk::Site site = bk::Gutenberg;
+char words[100];  // what is looked for on the other two
 
 // The list being shown: an address on the site without its place in it.
-char path[260];
+char path[400];
 char listTitle[bk::kAuthor + 8];
 int start = 1;
 bool canShuffle = false;
@@ -47,7 +64,11 @@ kit::List tongueList;
 kit::List ownedList;
 
 int chosen = 0;
-bk::DetailReader detailer;
+union Detailer {
+  bk::DetailReader xml;
+  bk::ArchiveReader json;
+  Detailer() {}
+} detailer;
 bk::Details details;
 char about[2600];
 int aboutSize = 0;
@@ -134,37 +155,109 @@ void addToLog(const uint32_t number, const char* where) {
 
 // Reads the list from book `from`. Answers how many books came, or an error.
 int load(const int from) {
-  ui::Str<360> url;
-  url.add(kSite).add(path);
-  if (from > 1) {
+  ui::Str<620> url;
+  if (site == bk::Wikisource) {
+    url.add("https://").add(bk::kLanguages[settings.language].code).add(".wikisource.org").add(path);
+    if (from > 1) url.add("&gsroffset=").add(from - 1);
+  } else if (site == bk::Archive) {
+    url.add("https://archive.org").add(path).add("&page=").add((from - 1) / bk::kPerPage + 1);
+  } else {
+    url.add(kSite).add(path);
+  }
+  if (site == bk::Gutenberg && from > 1) {
     bool query = false;
     for (const char* s = path; *s != '\0'; ++s) query = query || *s == '?';
     url.add(query ? "&" : "?").add("start_index=").add(from);
   }
   const int got = fetchTo(url.c_str(), "list.xml");
   if (got <= 0) return got == 0 ? DSN_ERR_IO : got;
-  lister.open(found);
-  readFile("list.xml", lister);
+  bool isList;
+  if (site == bk::Gutenberg) {
+    lister.xml.open(found);
+    readFile("list.xml", lister.xml);
+    isList = lister.xml.isFeed;
+    count = lister.xml.count;
+    more = lister.xml.more;
+  } else {
+    lister.json.open(found, site, from);
+    readFile("list.xml", lister.json);
+    isList = lister.json.isAnswer;
+    count = lister.json.count;
+    more = lister.json.more;
+    // Each language of Wikisource counts its pages for itself.
+    for (int i = 0; site == bk::Wikisource && i < count; ++i) found[i].number += static_cast<uint32_t>(settings.language) * 20000000u;
+  }
   store::remove("list.xml");
-  if (!lister.isFeed) {
+  if (!isList) {
     count = 0;
     return DSN_ERR_FORMAT;
   }
-  count = lister.count;
-  more = lister.more;
   start = from;
   return count;
 }
 
-void sayFailed(const int error) {
+// Whether the card takes a file as large as `size`, a megabyte at the most.
+bool cardTakes(const uint32_t size) {
+  char p[200];
+  if (!store::path(p, sizeof p, "room.tmp")) return false;
+  const uint32_t most = size < 65536 ? 65536 : size > 1024 * 1024 ? 1024 * 1024 : size;
+  bool good = true;
+  for (uint32_t at = 0; good && at < most; at += kPiece) good = dsn_fs_write_at(p, ui::len(p), at, piece, kPiece) == kPiece;
+  store::remove("room.tmp");
+  return good;
+}
+
+// Says why something did not come. The reader's download call only says that
+// it did not, so the site is asked once more, for the first letters.
+void sayFailed(const int error, const char* url = nullptr, const uint32_t size = 0) {
   if (error == DSN_ERR_CANCELLED) return;
-  kit::tell(kTitleBar, "Project Gutenberg did not answer. It may be busy: try again in a minute.");
+  const char* name = kPlaces[site].name;
+  ui::Str<260> s;
+  if (error == DSN_ERR_FORMAT) {
+    s.add(name).add(" sent something else than was asked for. It may be busy: try again in a minute.");
+    kit::tell(kTitleBar, s.c_str());
+    return;
+  }
+  int status = 0;
+  int got = DSN_ERR_IO;
+  if (url != nullptr) {
+    kit::busy(kTitleBar, "That did not work. Finding out why...");
+    static char head[700];
+    int n = deck_append(head, 0, sizeof head, "GET ");
+    n = deck_append(head, n, sizeof head, url);
+    n = deck_append(head, n, sizeof head, "\nRange: bytes=0-255");
+    got = dsn_net_request(head, static_cast<uint32_t>(n), nullptr, 0, piece, kPiece);
+    if (got == DSN_ERR_CANCELLED) return;
+    // An answer too long for the room given is the file itself.
+    if (got >= 4) status = static_cast<uint8_t>(piece[0]) | static_cast<uint8_t>(piece[1]) << 8;
+    if (got == DSN_ERR_TOO_BIG) status = 200;
+  }
+  if (status == 0) {
+    s.add(name).add(" could not be reached. The Wi-Fi may be weak, or the site down.");
+  } else if (status == 404 || status == 410) {
+    s.add(name).add(" does not have this file (").add(status).add(").");
+  } else if (status == 401 || status == 403) {
+    s.add(name).add(" does not let the reader have this (").add(status).add(").");
+  } else if (status == 429 || status == 503) {
+    s.add(name).add(" is busy (").add(status).add("). Try again in a few minutes.");
+  } else if (status >= 500) {
+    s.add(name).add(" has a problem of its own (").add(status).add("). Try again later.");
+  } else if (status >= 300) {
+    s.add(name).add(" gave an answer this app does not know (").add(status).add(").");
+  } else if (!cardTakes(size)) {
+    s.add("The SD card is full or cannot be written to.");
+  } else {
+    s.add("The connection broke before all of it had come. Try again, nearer to the Wi-Fi if you can.");
+  }
+  kit::tell(kTitleBar, s.c_str());
 }
 
 // Fills the list; at random when asked. False when there is nothing to show.
 bool open(const int from, const bool random) {
   if (!kit::online(kTitleBar)) return false;
-  kit::busy(listTitle, random ? "Picking some books..." : "Asking Project Gutenberg...");
+  ui::Str<64> asking;
+  asking.add("Asking ").add(kPlaces[site].name).add("...");
+  kit::busy(listTitle, random ? "Picking some books..." : asking.c_str());
   int got;
   if (random) {
     int page = static_cast<int>(dsn_random() % static_cast<uint32_t>(bk::kLastPage));
@@ -173,12 +266,17 @@ bool open(const int from, const bool random) {
       page = bk::nearer(page);
     } while (got == 0 && page >= 0);
   } else {
-    got = load(from);
+    int at = from;
+    got = load(at);
+    // A page of nothing but chapters is passed over.
+    for (int k = 0; k < 3 && got == 0 && more; ++k) got = load(at += bk::kPerPage);
   }
   list.top = 0;
   kit::focus = 0;
   if (got < 0) {
-    sayFailed(got);
+    sayFailed(got, site == bk::Gutenberg ? "https://www.gutenberg.org/ebooks/11.opds"
+                   : site == bk::Archive ? "https://archive.org/metadata/prideprejudice00aust/created"
+                                         : "https://en.wikisource.org/w/api.php");
     return false;
   }
   if (got == 0) {
@@ -197,7 +295,9 @@ void readCover() {
   char web[200];
   char made[200];
   if (details.cover[0] == '\0' || !store::path(web, sizeof web, "cover.jpg") || !store::path(made, sizeof made, "cover.bmp")) return;
-  if (kit::fetch(details.cover, web) > 0 && dsn_image_convert(web, ui::len(web), made, ui::len(made), kCoverH) > 0) {
+  int got = kit::fetch(details.cover, web);
+  if (got <= 0 && got != DSN_ERR_CANCELLED && bk::useSpare(details)) got = kit::fetch(details.cover, web);
+  if (got > 0 && dsn_image_convert(web, ui::len(web), made, ui::len(made), kCoverH) > 0) {
     const int n = dsn_fs_read(made, ui::len(made), cover, sizeof cover);
     if (!bmp::open(cover, n, picture) || picture.width > 200 || picture.height > kCoverH) picture = bmp::Picture{};
   }
@@ -220,22 +320,58 @@ void part(const char* name, const char* s) {
   aboutSize = deck_append(about, aboutSize, sizeof about, s);
 }
 
-bool loadBook(const uint32_t number) {
-  if (!kit::online(kTitleBar)) return false;
-  kit::busy(kTitleBar, "Reading about the book...");
-  ui::Str<80> url;
-  url.add(kSite).add("/ebooks/").add(static_cast<int>(number)).add(".opds");
-  const int got = fetchTo(url.c_str(), "book.xml");
-  if (got <= 0) {
-    sayFailed(got);
-    return false;
+// Wikisource makes a book when it is asked for one, from its pages; its lists
+// have all there is to say.
+void aboutWikisource(const bk::Book& b) {
+  details = bk::Details{};
+  bk::copy(details.title, sizeof details.title, b.title);
+  char* url = details.pictures.url;
+  int n = 0;
+  for (const char* s : {"https://ws-export.wmcloud.org/?format=epub-3&lang=", bk::kLanguages[settings.language].code, "&page="}) {
+    n = deck_append(url, n, bk::kUrl, s);
   }
-  detailer.open(&details);
-  readFile("book.xml", detailer);
-  store::remove("book.xml");
-  if (details.title[0] == '\0') {
-    sayFailed(DSN_ERR_IO);
-    return false;
+  // What does not fit would be another book.
+  int need = n;
+  for (const char* s = b.title; *s != '\0'; ++s) need += 3;
+  if (need + 4 < bk::kUrl) {
+    kit::addEscaped(url, n, bk::kUrl, b.title);
+  } else {
+    url[0] = '\0';
+  }
+}
+
+bool loadBook(const bk::Book& b) {
+  if (site == bk::Wikisource) {
+    aboutWikisource(b);
+  } else {
+    if (!kit::online(kTitleBar)) return false;
+    kit::busy(kTitleBar, "Reading about the book...");
+    ui::Str<180> url;
+    if (site == bk::Archive) {
+      url.add("https://archive.org/metadata/").add(b.id);
+    } else {
+      url.add(kSite).add("/ebooks/").add(static_cast<int>(b.number)).add(".opds");
+    }
+    const int got = fetchTo(url.c_str(), "book.xml");
+    if (got <= 0) {
+      sayFailed(got, url.c_str());
+      return false;
+    }
+    if (site == bk::Archive) {
+      detailer.json.open(&details);
+      readFile("book.xml", detailer.json);
+      detailer.json.done();
+    } else {
+      detailer.xml.open(&details);
+      readFile("book.xml", detailer.xml);
+      bk::straight(details.pictures.url);
+      bk::straight(details.words.url);
+    }
+    store::remove("book.xml");
+    if (details.title[0] == '\0') {
+      sayFailed(DSN_ERR_FORMAT);
+      return false;
+    }
   }
   readCover();
   aboutSize = 0;
@@ -245,9 +381,11 @@ bool loadBook(const uint32_t number) {
   part("Written by ", details.author);
   part("Language: ", details.language);
   part("", details.level);
+  if (site == bk::Archive) part("", "A scan of a library's copy. A machine read its text, so there are mistakes in it and few chapter marks.");
+  if (site == bk::Wikisource) part("", "Volunteers typed this in from a printed copy. Wikisource puts the book together when you ask for it, which can take a minute.");
   if (aboutSize == 0) part("", "The site says nothing about this book.");
   pages.open();
-  findOnCard(number);
+  findOnCard(b.number);
   return true;
 }
 
@@ -270,12 +408,18 @@ void drawBook() {
     x += picture.width + 22;
   }
   const int w = ui::width() - x - kit::kMargin;
-  const int head = picture.width > 0 ? picture.height + 4 : 180;
+  const int head = picture.width > 0 && picture.height > 150 ? picture.height + 4 : 180;
   ui::text(ui::Rect{x, top, w, head - 80}, b.title, DSN_FONT_BODY, DSN_ALIGN_LEFT, 5, DSN_TEXT_BOLD);
   ui::text(ui::Rect{x, top + head - 78, w, 50}, b.author, DSN_FONT_SMALL, DSN_ALIGN_LEFT, 2);
   ui::Str<120> s;
   if (bookPath[0] != '\0') {
     s.add("On the card");
+  } else if (site != bk::Gutenberg && hasPictures()) {
+    if (details.pictures.size > 0) {
+      addSize(s, details.pictures.size);
+    } else {
+      s.add(kPlaces[site].name);
+    }
   } else if (hasPictures() || details.words.url[0] != '\0') {
     addSize(s, hasPictures() ? details.pictures.size : details.words.size);
     if (hasPictures() && offerWords()) {
@@ -309,7 +453,12 @@ void drawBook() {
 void download(const bk::Edition& e) {
   const bk::Book& b = found[chosen];
   char name[170];
-  bk::fileName(b.title, b.author, name, sizeof name);
+  // The Archive's lists have the year after the writer, Wikisource's a line
+  // about the book in his place.
+  char writer[120];
+  bk::copy(writer, sizeof writer, site == bk::Gutenberg ? b.author : site == bk::Archive ? details.author : "");
+  if (site == bk::Archive) bk::tidyName(writer);
+  bk::fileName(b.title, writer, name, sizeof name);
   // The list of the card's top level is only looked through for a folder, so
   // what does not fit does not matter much.
   static char listing[8192];
@@ -330,16 +479,24 @@ void download(const bk::Edition& e) {
   ui::Str<400> s;
   s.add("Downloading ").add(b.title);
   ui::Str<120> size;
-  addSize(size, e.size);
-  s.add(", ").add(size.c_str()).add("...");
+  if (e.size > 0) {
+    addSize(size, e.size);
+    s.add(", ").add(size.c_str());
+  }
+  s.add("...");
   kit::busy(kTitleBar, s.c_str());
-  const int got = kit::fetch(e.url, to);
+  int got = kit::fetch(e.url, to);
+  if (got <= 0 && got != DSN_ERR_CANCELLED && bk::useSpare(details)) got = kit::fetch(e.url, to);
   if (got == DSN_ERR_CANCELLED) return;
   uint8_t head[2] = {0, 0};
   if (got > 0) dsn_fs_read_at(to, ui::len(to), 0, head, 2);
-  if (got <= 0 || head[0] != 'P' || head[1] != 'K') {
-    if (got > 0) dsn_fs_delete(to, ui::len(to));
-    kit::tell(kTitleBar, "The book did not arrive. The site may be busy, or the card full. Try again in a minute.");
+  if (got <= 0) {
+    sayFailed(got, e.url, e.size);
+    return;
+  }
+  if (head[0] != 'P' || head[1] != 'K') {
+    dsn_fs_delete(to, ui::len(to));
+    sayFailed(DSN_ERR_FORMAT);
     return;
   }
   addToLog(b.number, to);
@@ -350,7 +507,7 @@ void download(const bk::Edition& e) {
 
 // False when the author's books took the list's place.
 bool showBook() {
-  if (!loadBook(found[chosen].number)) return true;
+  if (!loadBook(found[chosen])) return true;
   kit::focus = 0;
   kit::finish = true;
   for (;;) {
@@ -434,6 +591,7 @@ void showList(const bool random) {
 }
 
 void showSearchOrder(const char* title, const char* order, const bool random) {
+  site = bk::Gutenberg;
   ui::Str<sizeof path> p;
   p.add("/ebooks/search.opds/?query=l.").add(bk::kLanguages[settings.language].code).add("&sort_order=").add(order);
   deck_copy(path, sizeof path, p.c_str());
@@ -442,14 +600,72 @@ void showSearchOrder(const char* title, const char* order, const bool random) {
   showList(random);
 }
 
+// Makes the address of the list of `words` on the site.
+void lookFor() {
+  const char* code = bk::kLanguages[settings.language].code;
+  int n = 0;
+  if (site == bk::Gutenberg) {
+    n = deck_append(path, 0, sizeof path, "/ebooks/search.opds/?query=");
+    kit::addEscaped(path, n, sizeof path, words);
+  } else if (site == bk::Wikisource) {
+    n = deck_append(path, 0, sizeof path,
+                    "/w/api.php?action=query&format=json&formatversion=2&generator=search&gsrnamespace=0&gsrlimit=25"
+                    "&prop=description%7Cpageprops&ppprop=disambiguation&gsrsearch=");
+    n = kit::addEscaped(path, n, sizeof path - 90, words);
+    // Chapters, and pages that only list editions; other languages have
+    // other names for them, and are sorted by what they are called.
+    if (code[0] == 'e' && code[1] == 'n') deck_append(path, n, sizeof path, "%20-incategory%3ASubpages%20-incategory%3A%22Versions%20pages%22");
+  } else {
+    // Old books of American and Canadian libraries, which may be shared.
+    n = deck_append(path, 0, sizeof path, "/advancedsearch.php?output=json&rows=25&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year&sort[]=downloads+desc&q=(");
+    // Its search has a language of its own: only letters, digits and apostrophes.
+    char plain[sizeof words];
+    deck_copy(plain, sizeof plain, words);
+    for (char* s = plain; *s != '\0'; ++s) {
+      const char c = bk::lower(*s);
+      if (!((c >= 'a' && c <= 'z') || (c >= '0' && c <= '9') || c == '\'' || static_cast<uint8_t>(c) > 127)) *s = ' ';
+      else *s = c;  // AND, OR and NOT are words there only in capitals
+    }
+    n = kit::addEscaped(path, n, sizeof path - 190, plain);
+    n = deck_append(path, n, sizeof path, ")+AND+mediatype:texts+AND+format:EPUB+AND+date:[1000-01-01+TO+1930-12-31]+AND+collection:(americana+OR+toronto)+AND+language:(");
+    n = deck_append(path, n, sizeof path, bk::kLanguages[settings.language].name);
+    n = deck_append(path, n, sizeof path, "+OR+");
+    n = deck_append(path, n, sizeof path, bk::kLanguages[settings.language].three);
+    deck_append(path, n, sizeof path, ")");
+  }
+  deck_copy(listTitle, sizeof listTitle, words);
+}
+
+void drawPlaces() {
+  kit::begin("WHERE TO LOOK");
+  ui::Str<120> s;
+  s.add("For \"").add(words).add("\"");
+  int y = kit::kBarH + 12;
+  ui::text(ui::Rect{kit::kMargin, y, kit::inner(), 36}, s.c_str(), DSN_FONT_BODY);
+  y += 52;
+  const int h = 124;
+  for (int i = 0; i < bk::kSites; ++i) {
+    ui::text(ui::Rect{kit::kMargin + 8, y + 10, kit::inner() - 16, 40}, kPlaces[i].name, DSN_FONT_BODY, DSN_ALIGN_LEFT, 1, DSN_TEXT_BOLD);
+    ui::text(ui::Rect{kit::kMargin + 8, y + 54, kit::inner() - 16, 56}, kPlaces[i].what, DSN_FONT_SMALL, DSN_ALIGN_LEFT, 2);
+    ui::fill(ui::Rect{kit::kMargin, y + h - 1, kit::inner(), 1}, DSN_COLOR_BLACK);
+    kit::pick(ui::Rect{kit::kMargin, y, kit::inner(), h}, kPlace + i);
+    y += h;
+  }
+}
+// The same words can be looked for on one site after the other.
 void search() {
-  char typed[100];
-  if (!kit::type("A title, an author, or both", typed, sizeof typed)) return;
-  int n = deck_append(path, 0, sizeof path, "/ebooks/search.opds/?query=");
-  kit::addEscaped(path, n, sizeof path, typed);
-  deck_copy(listTitle, sizeof listTitle, typed);
-  canShuffle = false;
-  showList(false);
+  if (!kit::type("A title, an author, or both", words, sizeof words)) return;
+  kit::focus = 0;
+  for (;;) {
+    const int a = kit::ask(drawPlaces);
+    if (a == kit::kBack) return;
+    if (a < kPlace || a >= kPlace + bk::kSites) continue;
+    site = static_cast<bk::Site>(a - kPlace);
+    lookFor();
+    canShuffle = false;
+    showList(false);
+    kit::focusId = a;
+  }
 }
 
 // ---- Menus ---------------------------------------------------------------------------------
@@ -460,6 +676,7 @@ void drawSubjects() {
   subjectList.draw(kit::kBarH + 8, kit::bottom() - 4, [](const int i) { return bk::kSubjects[i].name; }, nullptr, kSubject);
 }
 void subjects() {
+  site = bk::Gutenberg;
   kit::focus = 0;
   for (;;) {
     const int a = kit::ask(drawSubjects);
@@ -553,7 +770,7 @@ void drawMenu() {
     int id;
   };
   static const Item kItems[] = {
-      {"Search", "By title or author", kSearch},
+      {"Search", "By title or author, on three sites", kSearch},
       {"Most read", "The books people download most", kPopular},
       {"Subjects", "Fifty shelves, from adventure to physics", kSubjects},
       {"Surprise me", "Twenty-five books by chance", kSurprise},
@@ -570,7 +787,7 @@ void drawMenu() {
     y += h;
   }
   kit::row(ui::Rect{kit::kMargin, y, kit::inner(), kit::kRowH}, "Books in", bk::kLanguages[settings.language].name, kLanguage);
-  ui::text(ui::Rect{kit::kMargin, y + kit::kRowH + 6, kit::inner(), 28}, "Free books from Project Gutenberg", DSN_FONT_SMALL);
+  ui::text(ui::Rect{kit::kMargin, y + kit::kRowH + 6, kit::inner(), 28}, "The other lists are from Project Gutenberg", DSN_FONT_SMALL);
 }
 
 }  // namespace
