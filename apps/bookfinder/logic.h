@@ -732,6 +732,35 @@ struct Finder {
       if (length(word[i]) > length(probe)) probe = word[i];
     }
   }
+  // The other way to use one: the books with the highest numbers, which Faded
+  // Page makes from the day a book came. others[] has the numbers meanwhile.
+  void openNewest() {
+    inTitle = elsewhere = 0;
+    at = 0;
+  }
+  int feedNewest(const char* s, const int size) {
+    int begin = 0;
+    for (int i = 0; i < size; ++i) {
+      // Four letters at a time while none of them ends a line.
+      for (uint32_t four; i + 4 <= size && reinterpret_cast<uintptr_t>(s + i) % 4 == 0; i += 4) {
+        __builtin_memcpy(&four, __builtin_assume_aligned(s + i, 4), 4);
+        four ^= 0x0A0A0A0Au;
+        if (((four - 0x01010101u) & ~four & 0x80808080u) != 0) break;
+      }
+      if (i >= size) break;
+      if (s[i] != '\n') continue;
+      const uint32_t v = i > begin ? number(s + begin + 1) : 0;
+      if (v != 0 && (inTitle < kMost || v > others[kMost - 1])) {
+        int k = inTitle < kMost ? inTitle++ : kMost - 1;
+        for (; k > 0 && others[k - 1] < v; --k) others[k] = others[k - 1], titled[k] = titled[k - 1];
+        others[k] = v;
+        titled[k] = at + static_cast<uint32_t>(begin);
+      }
+      begin = i + 1;
+    }
+    at += static_cast<uint32_t>(begin);
+    return begin;
+  }
   int count() const { return inTitle + elsewhere; }
   uint32_t where(const int i) const { return i < inTitle ? titled[i] : others[i - inTitle]; }
   // Words are found by how they begin: aust finds Austen, and emma no Gemma.
@@ -922,6 +951,30 @@ constexpr Subject kSubjects[] = {
     {697, "Reference"},
 };
 constexpr int kSubjectCount = static_cast<int>(sizeof kSubjects / sizeof kSubjects[0]);
+
+// Standard Ebooks' own subjects, without the two that nearly every book has.
+struct Shelf {
+  const char* key;
+  const char* name;
+};
+constexpr Shelf kStandardShelves[] = {
+    {"adventure", "Adventure"}, {"autobiography", "Autobiography"}, {"biography", "Biography"},
+    {"childrens", "Children's"}, {"comedy", "Comedy"}, {"drama", "Drama"}, {"fantasy", "Fantasy"},
+    {"horror", "Horror"}, {"memoir", "Memoir"}, {"mystery", "Mystery"}, {"nonfiction", "Nonfiction"},
+    {"philosophy", "Philosophy"}, {"poetry", "Poetry"}, {"satire", "Satire"},
+    {"science-fiction", "Science fiction"}, {"shorts", "Short stories"},
+    {"spirituality", "Spirituality"}, {"travel", "Travel"},
+};
+constexpr int kStandardShelfCount = static_cast<int>(sizeof kStandardShelves / sizeof kStandardShelves[0]);
+constexpr int kStandardPages = 60;  // it had 65 pages of 24 books in December 2026
+
+// Categories of the English Wikisource, as an address has them.
+constexpr Shelf kWikiShelves[] = {
+    {"Novels", "Novels"}, {"Short%20stories", "Short stories"}, {"Autobiographies", "Autobiographies"},
+    {"Essays", "Essays"}, {"Fantasy", "Fantasy"}, {"Ghost%20stories", "Ghost stories"}, {"Plays", "Plays"},
+    {"Poems", "Poems"}, {"Poetry", "Poetry"}, {"Science%20fiction", "Science fiction"},
+};
+constexpr int kWikiShelfCount = static_cast<int>(sizeof kWikiShelves / sizeof kWikiShelves[0]);
 
 // Where to look next for a page of books at random when `page` was past the
 // end of its list; -1 when even the first was empty.

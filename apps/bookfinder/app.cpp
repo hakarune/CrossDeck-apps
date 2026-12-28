@@ -10,7 +10,7 @@ namespace bk = books;
 namespace {
 
 enum : int {
-  kSearch = 1, kPopular, kSubjects, kSurprise, kNewest, kMine, kLanguage,
+  kSearch = 1, kPopular, kSubjects, kSurprise, kNewest, kEasy, kShort, kMine, kLanguage,
   kMore, kEarlier, kShuffle, kGet, kGetWords, kRead, kAuthor,
   kBook = 100, kPlace = 150, kSubject = 200, kTongue = 300, kOwned = 1000
 };
@@ -55,6 +55,7 @@ bk::Site site = bk::Gutenberg;
 char words[100];  // what is looked for
 bk::Finder finder;
 bool haveFound = false;  // it holds what is in the list for these words
+bool newest = false;     // it is for the latest books, not for words
 
 // The list being shown: an address on the site without its place in it.
 char path[400];
@@ -179,17 +180,46 @@ void addToLog(const uint32_t number, const char* where) {
 
 // ---- Lists from the site --------------------------------------------------------
 
-// The same from the list that came with the app.
+// The lists that came with the app.
+bool ownList(char* p, const int cap) { return store::path(p, cap, site == bk::Faded ? "faded.lst" : "glashan.lst"); }
+
+// Books from anywhere in one.
+int loadOwnByChance() {
+  char p[200];
+  if (!ownList(p, sizeof p)) return DSN_ERR_IO;
+  // Its size, by looking for the end.
+  uint32_t size = 0;
+  for (uint32_t step = 1u << 21; step > 0; step >>= 1) {
+    if (dsn_fs_read_at(p, ui::len(p), size + step - 1, piece, 1) == 1) size += step;
+  }
+  if (size < 4 * kPiece) return DSN_ERR_IO;
+  count = 0;
+  more = false;
+  start = 1;
+  for (int tries = 0; count < bk::kPerPage && tries < 4 * bk::kPerPage; ++tries) {
+    const int n = dsn_fs_read_at(p, ui::len(p), dsn_random() % (size - kPiece), piece, kPiece - 1);
+    if (n <= 0) return DSN_ERR_IO;
+    piece[n] = '\0';
+    const char* s = piece;
+    while (*s != '\0' && *s != '\n') ++s;
+    if (*s == '\0' || !bk::readRow(s + 1, found[count])) continue;
+    bool twice = false;
+    for (int i = 0; i < count; ++i) twice = twice || found[i].number == found[count].number;
+    if (!twice) ++count;
+  }
+  return count;
+}
+
+// The same as load(), from one.
 int loadOwn(const int from) {
   char p[200];
-  const char* name = site == bk::Faded ? "faded.lst" : "glashan.lst";
-  if (!store::path(p, sizeof p, name)) return DSN_ERR_IO;
+  if (!ownList(p, sizeof p)) return DSN_ERR_IO;
   if (!haveFound) {
-    finder.open(words);
+    newest ? finder.openNewest() : finder.open(words);
     for (;;) {
       const int n = dsn_fs_read_at(p, ui::len(p), finder.at, big, sizeof big);
       if (n < 0 || (n == 0 && finder.at == 0)) return DSN_ERR_IO;
-      if (n == 0 || finder.feed(big, n) == 0) break;
+      if (n == 0 || (newest ? finder.feedNewest(big, n) : finder.feed(big, n)) == 0) break;
     }
     haveFound = true;
   }
@@ -207,13 +237,15 @@ int loadOwn(const int from) {
 
 bool isOwn() { return site == bk::Faded || site == bk::Glashan; }
 
-// Reads the list from book `from`. Answers how many books came, or an error.
-int load(const int from) {
+// Reads the list from book `from`, or a page Wikisource makes up by chance.
+// Answers how many books came, or an error.
+int load(const int from, const bool chance = false) {
   if (isOwn()) return loadOwn(from);
   ui::Str<620> url;
   if (site == bk::Wikisource) {
     url.add("https://").add(bk::kLanguages[settings.language].code).add(".wikisource.org").add(path);
     if (from > 1) url.add("&gsroffset=").add(from - 1);
+    if (chance) url.add("&gsrsort=random");
   } else if (site == bk::Standard) {
     url.add(bk::kStandard).add(path).add("&page=").add((from - 1) / bk::kPerPage + 1);
   } else {
@@ -319,8 +351,12 @@ bool open(const int from, const bool random) {
   asking.add(isOwn() ? "Looking through " : "Asking ").add(kPlaces[site].name).add("...");
   kit::busy(listTitle, random ? "Picking some books..." : asking.c_str());
   int got;
-  if (random) {
-    int page = static_cast<int>(dsn_random() % static_cast<uint32_t>(bk::kLastPage));
+  if (random && isOwn()) {
+    got = loadOwnByChance();
+  } else if (random && site == bk::Wikisource) {
+    got = load(1, true);
+  } else if (random) {
+    int page = static_cast<int>(dsn_random() % static_cast<uint32_t>(site == bk::Standard ? bk::kStandardPages : bk::kLastPage));
     do {
       got = load(1 + page * bk::kPerPage);
       page = bk::nearer(page);
@@ -660,32 +696,59 @@ void showList(const bool random) {
   }
 }
 
-void showSearchOrder(const char* title, const char* order, const bool random) {
-  site = bk::Gutenberg;
+// Wikisource's question for a list, but for what to look for, which comes last.
+constexpr char kWikiAsk[] =
+    "/w/api.php?action=query&format=json&formatversion=2&generator=search&gsrnamespace=0&gsrlimit=25"
+    "&prop=description%7Cpageprops&ppprop=disambiguation&gsrsearch=";
+// Without chapters, and pages that only list editions.
+constexpr char kWikiWhole[] = "%20-incategory%3ASubpages%20-incategory%3A%22Versions%20pages%22";
+
+void showWiki(const char* title, const char* category, const bool random) {
   ui::Str<sizeof path> p;
-  p.add("/ebooks/search.opds/?query=l.").add(bk::kLanguages[settings.language].code).add("&sort_order=").add(order);
+  p.add(kWikiAsk).add("incategory%3A%22").add(category).add("%22").add(kWikiWhole);
   deck_copy(path, sizeof path, p.c_str());
   deck_copy(listTitle, sizeof listTitle, title);
+  canShuffle = true;
+  showList(random);
+}
+
+// One of the site's lists of everything it has.
+void showOrder(const int which) {
+  const bool random = which == kSurprise;
+  haveFound = false;
+  newest = which == kNewest;
+  ui::Str<sizeof path> p;
+  if (site == bk::Wikisource) {
+    showWiki("SURPRISE ME", bk::kWikiShelves[0].key, true);
+    return;
+  }
+  if (site == bk::Gutenberg) {
+    p.add("/ebooks/search.opds/?query=l.").add(bk::kLanguages[settings.language].code).add("&sort_order=");
+    p.add(newest ? "release_date" : "downloads");
+  } else if (site == bk::Standard) {
+    p.add("/ebooks?per-page=24&sort=");
+    p.add(which == kPopular ? "popularity" : which == kEasy ? "reading-ease" : which == kShort ? "length" : "default");
+  }
+  deck_copy(path, sizeof path, p.c_str());
+  deck_copy(listTitle, sizeof listTitle,
+            random ? "SURPRISE ME" : newest ? "NEWEST" : which == kEasy ? "EASIEST FIRST" : which == kShort ? "SHORTEST FIRST" : "MOST READ");
   canShuffle = random;
   showList(random);
 }
 
 // Makes the address of the list of `words` on the site.
 void lookFor() {
-  haveFound = false;
+  haveFound = newest = false;
   const char* code = bk::kLanguages[settings.language].code;
   int n = 0;
   if (site == bk::Gutenberg) {
     n = deck_append(path, 0, sizeof path, "/ebooks/search.opds/?query=");
     kit::addEscaped(path, n, sizeof path, words);
   } else if (site == bk::Wikisource) {
-    n = deck_append(path, 0, sizeof path,
-                    "/w/api.php?action=query&format=json&formatversion=2&generator=search&gsrnamespace=0&gsrlimit=25"
-                    "&prop=description%7Cpageprops&ppprop=disambiguation&gsrsearch=");
+    n = deck_append(path, 0, sizeof path, kWikiAsk);
     n = kit::addEscaped(path, n, sizeof path - 90, words);
-    // Chapters, and pages that only list editions; other languages have
-    // other names for them, and are sorted by what they are called.
-    if (code[0] == 'e' && code[1] == 'n') deck_append(path, n, sizeof path, "%20-incategory%3ASubpages%20-incategory%3A%22Versions%20pages%22");
+    // Other languages have other names for those, and are sorted by what they are called.
+    if (code[0] == 'e' && code[1] == 'n') deck_append(path, n, sizeof path, kWikiWhole);
   } else if (site == bk::Standard) {
     n = deck_append(path, 0, sizeof path, "/ebooks?per-page=24&query=");
     kit::addEscaped(path, n, sizeof path, words);
@@ -709,6 +772,11 @@ void drawPlaces() {
     y += h;
   }
 }
+void searchHere() {
+  lookFor();
+  canShuffle = false;
+  showList(false);
+}
 // The same words can be looked for on one site after the other.
 void search() {
   if (!kit::type("A title, an author, or both", words, sizeof words)) return;
@@ -718,34 +786,43 @@ void search() {
     if (a == kit::kBack) return;
     if (a < kPlace || a >= kPlace + bk::kSites) continue;
     site = static_cast<bk::Site>(a - kPlace);
-    lookFor();
-    canShuffle = false;
-    showList(false);
+    searchHere();
     kit::focusId = a;
   }
 }
 
 // ---- Menus ---------------------------------------------------------------------------------
 
+const char* subjectName(const int i) {
+  return site == bk::Gutenberg ? bk::kSubjects[i].name : site == bk::Standard ? bk::kStandardShelves[i].name : bk::kWikiShelves[i].name;
+}
 void drawSubjects() {
   kit::begin("SUBJECTS");
-  subjectList.count = bk::kSubjectCount;
-  subjectList.draw(kit::kBarH + 8, kit::bottom() - 4, [](const int i) { return bk::kSubjects[i].name; }, nullptr, kSubject);
+  subjectList.count = site == bk::Gutenberg ? bk::kSubjectCount : site == bk::Standard ? bk::kStandardShelfCount : bk::kWikiShelfCount;
+  subjectList.draw(kit::kBarH + 8, kit::bottom() - 4, subjectName, nullptr, kSubject);
 }
 void subjects() {
-  site = bk::Gutenberg;
+  subjectList.top = 0;
   kit::focus = 0;
   for (;;) {
     const int a = kit::ask(drawSubjects);
     if (a == kit::kBack) return;
     if (subjectList.turn(a) || a < kSubject) continue;
-    const bk::Subject& s = bk::kSubjects[a - kSubject];
-    ui::Str<sizeof path> p;
-    p.add("/ebooks/bookshelf/").add(s.shelf).add(".opds");
-    deck_copy(path, sizeof path, p.c_str());
-    deck_copy(listTitle, sizeof listTitle, s.name);
-    canShuffle = true;
-    showList(false);
+    const int i = a - kSubject;
+    if (site == bk::Wikisource) {
+      showWiki(bk::kWikiShelves[i].name, bk::kWikiShelves[i].key, false);
+    } else {
+      ui::Str<sizeof path> p;
+      if (site == bk::Gutenberg) {
+        p.add("/ebooks/bookshelf/").add(bk::kSubjects[i].shelf).add(".opds");
+      } else {
+        p.add("/subjects/").add(bk::kStandardShelves[i].key).add("?per-page=24&sort=popularity");
+      }
+      deck_copy(path, sizeof path, p.c_str());
+      deck_copy(listTitle, sizeof listTitle, subjectName(i));
+      canShuffle = site == bk::Gutenberg;
+      showList(false);
+    }
     kit::focusId = a;
   }
 }
@@ -819,32 +896,61 @@ void showOwned() {
   loadLog();
 }
 
+void entry(int& y, const char* name, const char* what, const int id) {
+  const int h = 84;
+  ui::text(ui::Rect{kit::kMargin + 8, y + 6, kit::inner() - 16, 42}, name, DSN_FONT_BODY, DSN_ALIGN_LEFT, 1, DSN_TEXT_BOLD);
+  ui::text(ui::Rect{kit::kMargin + 8, y + 48, kit::inner() - 16, 26}, what, DSN_FONT_SMALL, DSN_ALIGN_LEFT);
+  ui::fill(ui::Rect{kit::kMargin, y + h - 1, kit::inner(), 1}, DSN_COLOR_BLACK);
+  kit::pick(ui::Rect{kit::kMargin, y, kit::inner(), h}, id);
+  y += h;
+}
+
+// Wikisource sorts its books in every language by names of its own; the app
+// knows the English ones. In another it is for searching only.
+bool hasLists(const int which) { return which != bk::Wikisource || settings.language == 0; }
+
+void drawSite() {
+  kit::begin(kPlaces[site].name);
+  int y = kit::kBarH + 8;
+  if (site == bk::Gutenberg || site == bk::Standard) entry(y, "Most read", "The books people download most", kPopular);
+  if (site != bk::Glashan && site != bk::Wikisource) entry(y, "Newest", "The latest arrivals", kNewest);
+  if (site == bk::Gutenberg) entry(y, "Subjects", "Fifty shelves, from adventure to physics", kSubjects);
+  if (site == bk::Standard) entry(y, "Subjects", "From adventure to travel, most read first", kSubjects);
+  if (site == bk::Wikisource) entry(y, "Subjects", "Novels, plays, ghost stories and more", kSubjects);
+  if (site == bk::Standard) {
+    entry(y, "Easiest first", "By how hard they are to read", kEasy);
+    entry(y, "Shortest first", "For an evening, or less", kShort);
+  }
+  entry(y, "Surprise me", site == bk::Wikisource ? "Twenty-five novels by chance" : "Twenty-five books by chance", kSurprise);
+  entry(y, "Search here", "By title or author, on this site only", kSearch);
+}
+void showSite() {
+  const bk::Site here = site;
+  kit::focus = 0;
+  for (;;) {
+    site = here;
+    const int a = kit::ask(drawSite);
+    if (a == kit::kBack) return;
+    if (a == kSearch) {
+      if (kit::type("A title, an author, or both", words, sizeof words)) searchHere();
+    } else if (a == kSubjects) {
+      subjects();
+    } else {
+      showOrder(a);
+    }
+    kit::focusId = a;
+  }
+}
+
 void drawMenu() {
   kit::begin(kTitleBar);
-  struct Item {
-    const char* name;
-    const char* what;
-    int id;
-  };
-  static const Item kItems[] = {
-      {"Search", "By title or author, on five sites", kSearch},
-      {"Most read", "The books people download most", kPopular},
-      {"Subjects", "Fifty shelves, from adventure to physics", kSubjects},
-      {"Surprise me", "Twenty-five books by chance", kSurprise},
-      {"Newest", "The latest arrivals", kNewest},
-      {"Downloaded", "The books you got here", kMine},
-  };
-  const int h = 84;
   int y = kit::kBarH + 8;
-  for (const Item& i : kItems) {
-    ui::text(ui::Rect{kit::kMargin + 8, y + 6, kit::inner() - 16, 42}, i.name, DSN_FONT_BODY, DSN_ALIGN_LEFT, 1, DSN_TEXT_BOLD);
-    ui::text(ui::Rect{kit::kMargin + 8, y + 48, kit::inner() - 16, 26}, i.what, DSN_FONT_SMALL, DSN_ALIGN_LEFT);
-    ui::fill(ui::Rect{kit::kMargin, y + h - 1, kit::inner(), 1}, DSN_COLOR_BLACK);
-    kit::pick(ui::Rect{kit::kMargin, y, kit::inner(), h}, i.id);
-    y += h;
+  entry(y, "Search", "By title or author, on five sites", kSearch);
+  for (int i = 0; i < bk::kSites; ++i) {
+    if (hasLists(i)) entry(y, kPlaces[i].name, kPlaces[i].what, kPlace + i);
   }
+  entry(y, "Downloaded", "The books you got here", kMine);
   kit::row(ui::Rect{kit::kMargin, y, kit::inner(), kit::kRowH}, "Books in", bk::kLanguages[settings.language].name, kLanguage);
-  ui::text(ui::Rect{kit::kMargin, y + kit::kRowH + 6, kit::inner(), 28}, "The other lists are from Project Gutenberg", DSN_FONT_SMALL);
 }
 
 }  // namespace
@@ -866,10 +972,10 @@ int main() {
     const int a = kit::ask(drawMenu);
     if (a == kit::kBack) return 0;
     if (a == kSearch) search();
-    if (a == kPopular) showSearchOrder("MOST READ", "downloads", false);
-    if (a == kSubjects) subjects();
-    if (a == kSurprise) showSearchOrder("SURPRISE ME", "downloads", true);
-    if (a == kNewest) showSearchOrder("NEWEST", "release_date", false);
+    if (a >= kPlace && a < kPlace + bk::kSites) {
+      site = static_cast<bk::Site>(a - kPlace);
+      showSite();
+    }
     if (a == kMine) showOwned();
     if (a == kLanguage) chooseLanguage();
     kit::focusId = a;

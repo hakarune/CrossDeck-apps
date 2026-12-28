@@ -8,56 +8,51 @@ fill 0,69 480x3 black
 text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
 text_box 32,128 416x26 "By title or author, on five sites" font=small align=left lines=1 flags=0
 fill 24,163 432x1 black
-text_box 32,170 416x42 "Most read" font=body align=left lines=1 flags=1
-text_box 32,212 416x26 "The books people download most" font=small align=left lines=1 flags=0
+text_box 32,170 416x42 "Project Gutenberg" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "75,000 books, corrected by people" font=small align=left lines=1 flags=0
 fill 24,247 432x1 black
-text_box 32,254 416x42 "Subjects" font=body align=left lines=1 flags=1
-text_box 32,296 416x26 "Fifty shelves, from adventure to physics" font=small align=left lines=1 flags=0
+text_box 32,254 416x42 "Standard Ebooks" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "The classics, carefully made" font=small align=left lines=1 flags=0
 fill 24,331 432x1 black
-text_box 32,338 416x42 "Surprise me" font=body align=left lines=1 flags=1
-text_box 32,380 416x26 "Twenty-five books by chance" font=small align=left lines=1 flags=0
+text_box 32,338 416x42 "Faded Page" font=body align=left lines=1 flags=1
+text_box 32,380 416x26 "Later books too, free in Canada" font=small align=left lines=1 flags=0
 fill 24,415 432x1 black
-text_box 32,422 416x42 "Newest" font=body align=left lines=1 flags=1
-text_box 32,464 416x26 "The latest arrivals" font=small align=left lines=1 flags=0
+text_box 32,422 416x42 "Roy Glashan's Library" font=body align=left lines=1 flags=1
+text_box 32,464 416x26 "Adventure, mystery, old science fiction" font=small align=left lines=1 flags=0
 fill 24,499 432x1 black
-text_box 32,506 416x42 "Downloaded" font=body align=left lines=1 flags=1
-text_box 32,548 416x26 "The books you got here" font=small align=left lines=1 flags=0
+text_box 32,506 416x42 "Wikisource" font=body align=left lines=1 flags=1
+text_box 32,548 416x26 "Books and stories typed in by volunteers" font=small align=left lines=1 flags=0
 fill 24,583 432x1 black
-text_box 374,588 74x54 "English" font=small align=right lines=1 flags=0
-text_box 32,588 330x54 "Books in" font=body align=left lines=2 flags=0
-fill 24,647 432x1 black
-text_box 24,654 432x28 "The other lists are from Project Gutenberg" font=small align=centre lines=1 flags=0
+text_box 32,590 416x42 "Downloaded" font=body align=left lines=1 flags=1
+text_box 32,632 416x26 "The books you got here" font=small align=left lines=1 flags=0
+fill 24,667 432x1 black
+text_box 374,672 74x54 "English" font=small align=right lines=1 flags=0
+text_box 32,672 330x54 "Books in" font=body align=left lines=2 flags=0
+fill 24,731 432x1 black
 button_hints "Back\nSelect\nPrev\nNext"
 refresh
 clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
-text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+text_box 64,8 384x58 "WHERE TO LOOK" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
-text_box 32,128 416x26 "By title or author, on five sites" font=small align=left lines=1 flags=0
-fill 24,163 432x1 black
-text_box 32,170 416x42 "Most read" font=body align=left lines=1 flags=1
-text_box 32,212 416x26 "The books people download most" font=small align=left lines=1 flags=0
-fill 24,247 432x1 black
-text_box 32,254 416x42 "Subjects" font=body align=left lines=1 flags=1
-text_box 32,296 416x26 "Fifty shelves, from adventure to physics" font=small align=left lines=1 flags=0
-fill 24,331 432x1 black
-text_box 32,338 416x42 "Surprise me" font=body align=left lines=1 flags=1
-text_box 32,380 416x26 "Twenty-five books by chance" font=small align=left lines=1 flags=0
-fill 24,415 432x1 black
-text_box 32,422 416x42 "Newest" font=body align=left lines=1 flags=1
-text_box 32,464 416x26 "The latest arrivals" font=small align=left lines=1 flags=0
-fill 24,499 432x1 black
-text_box 32,506 416x42 "Downloaded" font=body align=left lines=1 flags=1
-text_box 32,548 416x26 "The books you got here" font=small align=left lines=1 flags=0
-fill 24,583 432x1 black
-text_box 374,588 74x54 "English" font=small align=right lines=1 flags=0
-text_box 32,588 330x54 "Books in" font=body align=left lines=2 flags=0
-fill 24,647 432x1 black
-text_box 24,654 432x28 "The other lists are from Project Gutenberg" font=small align=centre lines=1 flags=0
+text_box 24,82 432x40 "For \"emma\"" font=body align=centre lines=1 flags=0
+text_box 32,146 416x40 "Project Gutenberg" font=body align=left lines=1 flags=1
+text_box 32,190 416x30 "75,000 books, corrected by people" font=small align=left lines=1 flags=0
+fill 24,239 432x1 black
+text_box 32,250 416x40 "Standard Ebooks" font=body align=left lines=1 flags=1
+text_box 32,294 416x30 "The classics, carefully made" font=small align=left lines=1 flags=0
+fill 24,343 432x1 black
+text_box 32,354 416x40 "Faded Page" font=body align=left lines=1 flags=1
+text_box 32,398 416x30 "Later books too, free in Canada" font=small align=left lines=1 flags=0
+fill 24,447 432x1 black
+text_box 32,458 416x40 "Roy Glashan's Library" font=body align=left lines=1 flags=1
+text_box 32,502 416x30 "Adventure, mystery, old science fiction" font=small align=left lines=1 flags=0
+fill 24,551 432x1 black
+text_box 32,562 416x40 "Wikisource" font=body align=left lines=1 flags=1
+text_box 32,606 416x30 "Books and stories typed in by volunteers" font=small align=left lines=1 flags=0
+fill 24,655 432x1 black
 button_hints "Back\nSelect\nPrev\nNext"
 refresh
 clear
@@ -74,7 +69,7 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "MOST READ" font=title align=left lines=1 flags=0
+text_box 64,8 384x58 "emma" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 24,92 432x688 "Asking Project Gutenberg..." font=body align=centre lines=8 flags=0
 button_hints "Back\n\n\n"
@@ -83,7 +78,7 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-text_box 64,8 384x58 "MOST READ" font=title align=left lines=1 flags=0
+text_box 64,8 384x58 "emma" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 28,80 424x58 "Pride and Prejudice" font=body align=left lines=2 flags=0
 text_box 28,134 424x26 "Jane Austen" font=small align=left lines=1 flags=0
@@ -242,82 +237,7 @@ clear
 line 36,23 -> 23,36 width=4 black
 line 23,36 -> 36,49 width=4 black
 back_button 0,0 64x72
-bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
-text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
-fill 0,69 480x3 black
-bitmap 26,88 160x240 160x240 format=1 mode=0 color=black rotation=0
-stroke 24,86 148x244 black width=2 radius=0 corners=0
-text_box 190,86 266x164 "Pride and Prejudice" font=body align=left lines=5 flags=1
-text_box 190,252 266x50 "Jane Austen" font=small align=left lines=2 flags=0
-text_box 190,304 266x26 "On the card" font=small align=left lines=1 flags=0
-text_box 24,344 444x25 "summary.)" font=small align=left lines=1 flags=0
-text_box 24,381 444x25 "Subjects: England -- Fiction; Young women --" font=small align=left lines=1 flags=0
-text_box 24,406 444x25 "Fiction; Love stories; Sisters -- Fiction;" font=small align=left lines=1 flags=0
-text_box 24,431 444x25 "Domestic fiction; Courtship -- Fiction; Social" font=small align=left lines=1 flags=0
-text_box 24,456 444x25 "classes -- Fiction" font=small align=left lines=1 flags=0
-text_box 24,493 444x25 "Written by Austen, Jane, 1775-1817" font=small align=left lines=1 flags=0
-text_box 24,530 444x25 "Language: English" font=small align=left lines=1 flags=0
-text_box 24,567 444x25 "Reading ease score: 64.4 (8th & 9th grade)." font=small align=left lines=1 flags=0
-text_box 24,592 444x25 "Neither easy nor difficult to read." font=small align=left lines=1 flags=0
-text_box 24,690 432x26 "Page 2, the last" font=small align=centre lines=1 flags=0
-fill_round 24,722 210x68 black radius=12 corners=15
-text_box 34,730 190x52 "READ" font=body align=centre lines=2 flags=2
-stroke 246,722 210x68 black width=2 radius=12 corners=15
-text_box 256,730 190x52 "BY AUTHOR" font=body align=centre lines=2 flags=0
-button_hints "Back\nSelect\nPrev\nNext"
-refresh
-clear
-line 36,23 -> 23,36 width=4 black
-line 23,36 -> 36,49 width=4 black
-back_button 0,0 64x72
-bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
-text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
-fill 0,69 480x3 black
-bitmap 26,88 160x240 160x240 format=1 mode=0 color=black rotation=0
-stroke 24,86 148x244 black width=2 radius=0 corners=0
-text_box 190,86 266x164 "Pride and Prejudice" font=body align=left lines=5 flags=1
-text_box 190,252 266x50 "Jane Austen" font=small align=left lines=2 flags=0
-text_box 190,304 266x26 "On the card" font=small align=left lines=1 flags=0
-text_box 24,344 444x25 "summary.)" font=small align=left lines=1 flags=0
-text_box 24,381 444x25 "Subjects: England -- Fiction; Young women --" font=small align=left lines=1 flags=0
-text_box 24,406 444x25 "Fiction; Love stories; Sisters -- Fiction;" font=small align=left lines=1 flags=0
-text_box 24,431 444x25 "Domestic fiction; Courtship -- Fiction; Social" font=small align=left lines=1 flags=0
-text_box 24,456 444x25 "classes -- Fiction" font=small align=left lines=1 flags=0
-text_box 24,493 444x25 "Written by Austen, Jane, 1775-1817" font=small align=left lines=1 flags=0
-text_box 24,530 444x25 "Language: English" font=small align=left lines=1 flags=0
-text_box 24,567 444x25 "Reading ease score: 64.4 (8th & 9th grade)." font=small align=left lines=1 flags=0
-text_box 24,592 444x25 "Neither easy nor difficult to read." font=small align=left lines=1 flags=0
-text_box 24,690 432x26 "Page 2, the last" font=small align=centre lines=1 flags=0
-fill_round 24,722 210x68 black radius=12 corners=15
-text_box 34,730 190x52 "READ" font=body align=centre lines=2 flags=2
-stroke 246,722 210x68 black width=2 radius=12 corners=15
-text_box 256,730 190x52 "BY AUTHOR" font=body align=centre lines=2 flags=0
-button_hints "Back\nSelect\nPrev\nNext"
-refresh
-clear
-line 36,23 -> 23,36 width=4 black
-line 23,36 -> 36,49 width=4 black
-back_button 0,0 64x72
-bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
-text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
-fill 0,69 480x3 black
-text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
-button_hints "Back\n\n\n"
-refresh
-clear
-line 36,23 -> 23,36 width=4 black
-line 23,36 -> 36,49 width=4 black
-back_button 0,0 64x72
-text_box 64,8 384x58 "Jane Austen" font=title align=left lines=1 flags=0
-fill 0,69 480x3 black
-text_box 24,92 432x688 "Asking Project Gutenberg..." font=body align=centre lines=8 flags=0
-button_hints "Back\n\n\n"
-refresh
-clear
-line 36,23 -> 23,36 width=4 black
-line 23,36 -> 36,49 width=4 black
-back_button 0,0 64x72
-text_box 64,8 384x58 "Jane Austen" font=title align=left lines=1 flags=0
+text_box 64,8 384x58 "emma" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 28,80 424x58 "Pride and Prejudice" font=body align=left lines=2 flags=0
 text_box 28,134 424x26 "Jane Austen" font=small align=left lines=1 flags=0
@@ -337,11 +257,33 @@ fill 24,527 432x1 black
 text_box 28,530 424x58 "Mansfield Park" font=body align=left lines=2 flags=0
 text_box 28,584 424x26 "Jane Austen" font=small align=left lines=1 flags=0
 fill 24,617 432x1 black
-text_box 28,620 424x58 "Pride and Prejudice" font=body align=left lines=2 flags=0
-text_box 28,674 424x26 "Jane Austen" font=small align=left lines=1 flags=0
-fill 24,707 432x1 black
+text_box 24,686 432x26 "Books 1 to 6" font=small align=centre lines=1 flags=0
 fill_round 24,722 432x68 black radius=12 corners=15
 text_box 34,730 412x52 "NEXT 25" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "WHERE TO LOOK" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,82 432x40 "For \"emma\"" font=body align=centre lines=1 flags=0
+text_box 32,146 416x40 "Project Gutenberg" font=body align=left lines=1 flags=1
+text_box 32,190 416x30 "75,000 books, corrected by people" font=small align=left lines=1 flags=0
+fill 24,239 432x1 black
+text_box 32,250 416x40 "Standard Ebooks" font=body align=left lines=1 flags=1
+text_box 32,294 416x30 "The classics, carefully made" font=small align=left lines=1 flags=0
+fill 24,343 432x1 black
+text_box 32,354 416x40 "Faded Page" font=body align=left lines=1 flags=1
+text_box 32,398 416x30 "Later books too, free in Canada" font=small align=left lines=1 flags=0
+fill 24,447 432x1 black
+text_box 32,458 416x40 "Roy Glashan's Library" font=body align=left lines=1 flags=1
+text_box 32,502 416x30 "Adventure, mystery, old science fiction" font=small align=left lines=1 flags=0
+fill 24,551 432x1 black
+text_box 32,562 416x40 "Wikisource" font=body align=left lines=1 flags=1
+text_box 32,606 416x30 "Books and stories typed in by volunteers" font=small align=left lines=1 flags=0
+fill 24,655 432x1 black
 button_hints "Back\nSelect\nPrev\nNext"
 refresh
 clear
@@ -354,8 +296,73 @@ fill 0,69 480x3 black
 text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
 text_box 32,128 416x26 "By title or author, on five sites" font=small align=left lines=1 flags=0
 fill 24,163 432x1 black
-text_box 32,170 416x42 "Most read" font=body align=left lines=1 flags=1
-text_box 32,212 416x26 "The books people download most" font=small align=left lines=1 flags=0
+text_box 32,170 416x42 "Project Gutenberg" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "75,000 books, corrected by people" font=small align=left lines=1 flags=0
+fill 24,247 432x1 black
+text_box 32,254 416x42 "Standard Ebooks" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "The classics, carefully made" font=small align=left lines=1 flags=0
+fill 24,331 432x1 black
+text_box 32,338 416x42 "Faded Page" font=body align=left lines=1 flags=1
+text_box 32,380 416x26 "Later books too, free in Canada" font=small align=left lines=1 flags=0
+fill 24,415 432x1 black
+text_box 32,422 416x42 "Roy Glashan's Library" font=body align=left lines=1 flags=1
+text_box 32,464 416x26 "Adventure, mystery, old science fiction" font=small align=left lines=1 flags=0
+fill 24,499 432x1 black
+text_box 32,506 416x42 "Wikisource" font=body align=left lines=1 flags=1
+text_box 32,548 416x26 "Books and stories typed in by volunteers" font=small align=left lines=1 flags=0
+fill 24,583 432x1 black
+text_box 32,590 416x42 "Downloaded" font=body align=left lines=1 flags=1
+text_box 32,632 416x26 "The books you got here" font=small align=left lines=1 flags=0
+fill 24,667 432x1 black
+text_box 374,672 74x54 "English" font=small align=right lines=1 flags=0
+text_box 32,672 330x54 "Books in" font=body align=left lines=2 flags=0
+fill 24,731 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
+text_box 32,128 416x26 "By title or author, on five sites" font=small align=left lines=1 flags=0
+fill 24,163 432x1 black
+text_box 32,170 416x42 "Project Gutenberg" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "75,000 books, corrected by people" font=small align=left lines=1 flags=0
+fill 24,247 432x1 black
+text_box 32,254 416x42 "Standard Ebooks" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "The classics, carefully made" font=small align=left lines=1 flags=0
+fill 24,331 432x1 black
+text_box 32,338 416x42 "Faded Page" font=body align=left lines=1 flags=1
+text_box 32,380 416x26 "Later books too, free in Canada" font=small align=left lines=1 flags=0
+fill 24,415 432x1 black
+text_box 32,422 416x42 "Roy Glashan's Library" font=body align=left lines=1 flags=1
+text_box 32,464 416x26 "Adventure, mystery, old science fiction" font=small align=left lines=1 flags=0
+fill 24,499 432x1 black
+text_box 32,506 416x42 "Wikisource" font=body align=left lines=1 flags=1
+text_box 32,548 416x26 "Books and stories typed in by volunteers" font=small align=left lines=1 flags=0
+fill 24,583 432x1 black
+text_box 32,590 416x42 "Downloaded" font=body align=left lines=1 flags=1
+text_box 32,632 416x26 "The books you got here" font=small align=left lines=1 flags=0
+fill 24,667 432x1 black
+text_box 374,672 74x54 "English" font=small align=right lines=1 flags=0
+text_box 32,672 330x54 "Books in" font=body align=left lines=2 flags=0
+fill 24,731 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Project Gutenberg" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,86 416x42 "Most read" font=body align=left lines=1 flags=1
+text_box 32,128 416x26 "The books people download most" font=small align=left lines=1 flags=0
+fill 24,163 432x1 black
+text_box 32,170 416x42 "Newest" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "The latest arrivals" font=small align=left lines=1 flags=0
 fill 24,247 432x1 black
 text_box 32,254 416x42 "Subjects" font=body align=left lines=1 flags=1
 text_box 32,296 416x26 "Fifty shelves, from adventure to physics" font=small align=left lines=1 flags=0
@@ -363,16 +370,462 @@ fill 24,331 432x1 black
 text_box 32,338 416x42 "Surprise me" font=body align=left lines=1 flags=1
 text_box 32,380 416x26 "Twenty-five books by chance" font=small align=left lines=1 flags=0
 fill 24,415 432x1 black
-text_box 32,422 416x42 "Newest" font=body align=left lines=1 flags=1
-text_box 32,464 416x26 "The latest arrivals" font=small align=left lines=1 flags=0
+text_box 32,422 416x42 "Search here" font=body align=left lines=1 flags=1
+text_box 32,464 416x26 "By title or author, on this site only" font=small align=left lines=1 flags=0
 fill 24,499 432x1 black
-text_box 32,506 416x42 "Downloaded" font=body align=left lines=1 flags=1
-text_box 32,548 416x26 "The books you got here" font=small align=left lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Project Gutenberg" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,86 416x42 "Most read" font=body align=left lines=1 flags=1
+text_box 32,128 416x26 "The books people download most" font=small align=left lines=1 flags=0
+fill 24,163 432x1 black
+text_box 32,170 416x42 "Newest" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "The latest arrivals" font=small align=left lines=1 flags=0
+fill 24,247 432x1 black
+text_box 32,254 416x42 "Subjects" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "Fifty shelves, from adventure to physics" font=small align=left lines=1 flags=0
+fill 24,331 432x1 black
+text_box 32,338 416x42 "Surprise me" font=body align=left lines=1 flags=1
+text_box 32,380 416x26 "Twenty-five books by chance" font=small align=left lines=1 flags=0
+fill 24,415 432x1 black
+text_box 32,422 416x42 "Search here" font=body align=left lines=1 flags=1
+text_box 32,464 416x26 "By title or author, on this site only" font=small align=left lines=1 flags=0
+fill 24,499 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Project Gutenberg" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,86 416x42 "Most read" font=body align=left lines=1 flags=1
+text_box 32,128 416x26 "The books people download most" font=small align=left lines=1 flags=0
+fill 24,163 432x1 black
+text_box 32,170 416x42 "Newest" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "The latest arrivals" font=small align=left lines=1 flags=0
+fill 24,247 432x1 black
+text_box 32,254 416x42 "Subjects" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "Fifty shelves, from adventure to physics" font=small align=left lines=1 flags=0
+fill 24,331 432x1 black
+text_box 32,338 416x42 "Surprise me" font=body align=left lines=1 flags=1
+text_box 32,380 416x26 "Twenty-five books by chance" font=small align=left lines=1 flags=0
+fill 24,415 432x1 black
+text_box 32,422 416x42 "Search here" font=body align=left lines=1 flags=1
+text_box 32,464 416x26 "By title or author, on this site only" font=small align=left lines=1 flags=0
+fill 24,499 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SUBJECTS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,84 416x54 "Adventure" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 32,148 416x54 "American literature" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 32,212 416x54 "British literature" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 32,276 416x54 "French literature" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 32,340 416x54 "German literature" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 32,404 416x54 "Russian literature" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 32,468 416x54 "Classics" font=body align=left lines=2 flags=0
+fill 24,527 432x1 black
+text_box 32,532 416x54 "Biographies" font=body align=left lines=2 flags=0
+fill 24,591 432x1 black
+text_box 32,596 416x54 "Novels" font=body align=left lines=2 flags=0
+fill 24,655 432x1 black
+text_box 32,660 416x54 "Short stories" font=body align=left lines=2 flags=0
+fill 24,719 432x1 black
+text_box 24,768 432x26 "1 / 5" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Adventure" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Asking Project Gutenberg..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Adventure" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 28,80 424x58 "The Time Machine" font=body align=left lines=2 flags=0
+text_box 28,134 424x26 "H. G. Wells" font=small align=left lines=1 flags=0
+fill 24,167 432x1 black
+text_box 28,170 424x58 "The war of the worlds" font=body align=left lines=2 flags=0
+text_box 28,224 424x26 "H. G. Wells" font=small align=left lines=1 flags=0
+fill 24,257 432x1 black
+text_box 28,260 424x58 "Twenty Thousand Leagues under the Sea" font=small align=left lines=2 flags=0
+text_box 28,314 424x26 "Jules Verne" font=small align=left lines=1 flags=0
+fill 24,347 432x1 black
+text_box 28,350 424x58 "A Journey to the Centre of the Earth" font=small align=left lines=2 flags=0
+text_box 28,404 424x26 "Jules Verne" font=small align=left lines=1 flags=0
+fill 24,437 432x1 black
+text_box 28,440 424x58 "The island of Doctor Moreau" font=body align=left lines=2 flags=0
+text_box 28,494 424x26 "H. G. Wells" font=small align=left lines=1 flags=0
+fill 24,527 432x1 black
+text_box 28,530 424x58 "The Lost World" font=body align=left lines=2 flags=0
+text_box 28,584 424x26 "Arthur Conan Doyle" font=small align=left lines=1 flags=0
+fill 24,617 432x1 black
+text_box 24,686 432x26 "Books 1 to 6" font=small align=centre lines=1 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "NEXT 25" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "SHUFFLE" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SUBJECTS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,84 416x54 "Adventure" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 32,148 416x54 "American literature" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 32,212 416x54 "British literature" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 32,276 416x54 "French literature" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 32,340 416x54 "German literature" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 32,404 416x54 "Russian literature" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 32,468 416x54 "Classics" font=body align=left lines=2 flags=0
+fill 24,527 432x1 black
+text_box 32,532 416x54 "Biographies" font=body align=left lines=2 flags=0
+fill 24,591 432x1 black
+text_box 32,596 416x54 "Novels" font=body align=left lines=2 flags=0
+fill 24,655 432x1 black
+text_box 32,660 416x54 "Short stories" font=body align=left lines=2 flags=0
+fill 24,719 432x1 black
+text_box 24,768 432x26 "1 / 5" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Project Gutenberg" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,86 416x42 "Most read" font=body align=left lines=1 flags=1
+text_box 32,128 416x26 "The books people download most" font=small align=left lines=1 flags=0
+fill 24,163 432x1 black
+text_box 32,170 416x42 "Newest" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "The latest arrivals" font=small align=left lines=1 flags=0
+fill 24,247 432x1 black
+text_box 32,254 416x42 "Subjects" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "Fifty shelves, from adventure to physics" font=small align=left lines=1 flags=0
+fill 24,331 432x1 black
+text_box 32,338 416x42 "Surprise me" font=body align=left lines=1 flags=1
+text_box 32,380 416x26 "Twenty-five books by chance" font=small align=left lines=1 flags=0
+fill 24,415 432x1 black
+text_box 32,422 416x42 "Search here" font=body align=left lines=1 flags=1
+text_box 32,464 416x26 "By title or author, on this site only" font=small align=left lines=1 flags=0
+fill 24,499 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
+text_box 32,128 416x26 "By title or author, on five sites" font=small align=left lines=1 flags=0
+fill 24,163 432x1 black
+text_box 32,170 416x42 "Project Gutenberg" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "75,000 books, corrected by people" font=small align=left lines=1 flags=0
+fill 24,247 432x1 black
+text_box 32,254 416x42 "Standard Ebooks" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "The classics, carefully made" font=small align=left lines=1 flags=0
+fill 24,331 432x1 black
+text_box 32,338 416x42 "Faded Page" font=body align=left lines=1 flags=1
+text_box 32,380 416x26 "Later books too, free in Canada" font=small align=left lines=1 flags=0
+fill 24,415 432x1 black
+text_box 32,422 416x42 "Roy Glashan's Library" font=body align=left lines=1 flags=1
+text_box 32,464 416x26 "Adventure, mystery, old science fiction" font=small align=left lines=1 flags=0
+fill 24,499 432x1 black
+text_box 32,506 416x42 "Wikisource" font=body align=left lines=1 flags=1
+text_box 32,548 416x26 "Books and stories typed in by volunteers" font=small align=left lines=1 flags=0
 fill 24,583 432x1 black
-text_box 374,588 74x54 "English" font=small align=right lines=1 flags=0
-text_box 32,588 330x54 "Books in" font=body align=left lines=2 flags=0
-fill 24,647 432x1 black
-text_box 24,654 432x28 "The other lists are from Project Gutenberg" font=small align=centre lines=1 flags=0
+text_box 32,590 416x42 "Downloaded" font=body align=left lines=1 flags=1
+text_box 32,632 416x26 "The books you got here" font=small align=left lines=1 flags=0
+fill 24,667 432x1 black
+text_box 374,672 74x54 "English" font=small align=right lines=1 flags=0
+text_box 32,672 330x54 "Books in" font=body align=left lines=2 flags=0
+fill 24,731 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
+text_box 32,128 416x26 "By title or author, on five sites" font=small align=left lines=1 flags=0
+fill 24,163 432x1 black
+text_box 32,170 416x42 "Project Gutenberg" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "75,000 books, corrected by people" font=small align=left lines=1 flags=0
+fill 24,247 432x1 black
+text_box 32,254 416x42 "Standard Ebooks" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "The classics, carefully made" font=small align=left lines=1 flags=0
+fill 24,331 432x1 black
+text_box 32,338 416x42 "Faded Page" font=body align=left lines=1 flags=1
+text_box 32,380 416x26 "Later books too, free in Canada" font=small align=left lines=1 flags=0
+fill 24,415 432x1 black
+text_box 32,422 416x42 "Roy Glashan's Library" font=body align=left lines=1 flags=1
+text_box 32,464 416x26 "Adventure, mystery, old science fiction" font=small align=left lines=1 flags=0
+fill 24,499 432x1 black
+text_box 32,506 416x42 "Wikisource" font=body align=left lines=1 flags=1
+text_box 32,548 416x26 "Books and stories typed in by volunteers" font=small align=left lines=1 flags=0
+fill 24,583 432x1 black
+text_box 32,590 416x42 "Downloaded" font=body align=left lines=1 flags=1
+text_box 32,632 416x26 "The books you got here" font=small align=left lines=1 flags=0
+fill 24,667 432x1 black
+text_box 374,672 74x54 "English" font=small align=right lines=1 flags=0
+text_box 32,672 330x54 "Books in" font=body align=left lines=2 flags=0
+fill 24,731 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
+text_box 32,128 416x26 "By title or author, on five sites" font=small align=left lines=1 flags=0
+fill 24,163 432x1 black
+text_box 32,170 416x42 "Project Gutenberg" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "75,000 books, corrected by people" font=small align=left lines=1 flags=0
+fill 24,247 432x1 black
+text_box 32,254 416x42 "Standard Ebooks" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "The classics, carefully made" font=small align=left lines=1 flags=0
+fill 24,331 432x1 black
+text_box 32,338 416x42 "Faded Page" font=body align=left lines=1 flags=1
+text_box 32,380 416x26 "Later books too, free in Canada" font=small align=left lines=1 flags=0
+fill 24,415 432x1 black
+text_box 32,422 416x42 "Roy Glashan's Library" font=body align=left lines=1 flags=1
+text_box 32,464 416x26 "Adventure, mystery, old science fiction" font=small align=left lines=1 flags=0
+fill 24,499 432x1 black
+text_box 32,506 416x42 "Wikisource" font=body align=left lines=1 flags=1
+text_box 32,548 416x26 "Books and stories typed in by volunteers" font=small align=left lines=1 flags=0
+fill 24,583 432x1 black
+text_box 32,590 416x42 "Downloaded" font=body align=left lines=1 flags=1
+text_box 32,632 416x26 "The books you got here" font=small align=left lines=1 flags=0
+fill 24,667 432x1 black
+text_box 374,672 74x54 "English" font=small align=right lines=1 flags=0
+text_box 32,672 330x54 "Books in" font=body align=left lines=2 flags=0
+fill 24,731 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Faded Page" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,86 416x42 "Newest" font=body align=left lines=1 flags=1
+text_box 32,128 416x26 "The latest arrivals" font=small align=left lines=1 flags=0
+fill 24,163 432x1 black
+text_box 32,170 416x42 "Surprise me" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "Twenty-five books by chance" font=small align=left lines=1 flags=0
+fill 24,247 432x1 black
+text_box 32,254 416x42 "Search here" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "By title or author, on this site only" font=small align=left lines=1 flags=0
+fill 24,331 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "NEWEST" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Looking through Faded Page..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "NEWEST" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 28,80 424x58 "The Constant Nymph" font=body align=left lines=2 flags=0
+text_box 28,134 424x26 "Margaret Kennedy, 1924" font=small align=left lines=1 flags=0
+fill 24,167 432x1 black
+text_box 28,170 424x58 "Spawn of the Comet" font=body align=left lines=2 flags=0
+text_box 28,224 424x26 "Otis Adelbert Kline, 1930" font=small align=left lines=1 flags=0
+fill 24,257 432x1 black
+text_box 28,260 424x58 "Mary of Scotland" font=body align=left lines=2 flags=0
+text_box 28,314 424x26 "Maxwell Anderson, 1933" font=small align=left lines=1 flags=0
+fill 24,347 432x1 black
+text_box 28,350 424x58 "Lonely O'Malley" font=body align=left lines=2 flags=0
+text_box 28,404 424x26 "Arthur Stringer, 1905" font=small align=left lines=1 flags=0
+fill 24,437 432x1 black
+text_box 28,440 424x58 "The Case of the Perjured Parrot [Perry Mason #14]" font=small align=left lines=2 flags=0
+text_box 28,494 424x26 "Erle Stanley Gardner, 1939" font=small align=left lines=1 flags=0
+fill 24,527 432x1 black
+text_box 28,530 424x58 "Tomorrow Island" font=body align=left lines=2 flags=0
+text_box 28,584 424x26 "Kathrene Pinkerton, 1960" font=small align=left lines=1 flags=0
+fill 24,617 432x1 black
+text_box 24,686 432x26 "Books 1 to 6" font=small align=centre lines=1 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "NEXT 25" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Faded Page" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,86 416x42 "Newest" font=body align=left lines=1 flags=1
+text_box 32,128 416x26 "The latest arrivals" font=small align=left lines=1 flags=0
+fill 24,163 432x1 black
+text_box 32,170 416x42 "Surprise me" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "Twenty-five books by chance" font=small align=left lines=1 flags=0
+fill 24,247 432x1 black
+text_box 32,254 416x42 "Search here" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "By title or author, on this site only" font=small align=left lines=1 flags=0
+fill 24,331 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Faded Page" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,86 416x42 "Newest" font=body align=left lines=1 flags=1
+text_box 32,128 416x26 "The latest arrivals" font=small align=left lines=1 flags=0
+fill 24,163 432x1 black
+text_box 32,170 416x42 "Surprise me" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "Twenty-five books by chance" font=small align=left lines=1 flags=0
+fill 24,247 432x1 black
+text_box 32,254 416x42 "Search here" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "By title or author, on this site only" font=small align=left lines=1 flags=0
+fill 24,331 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SURPRISE ME" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Picking some books..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SURPRISE ME" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 28,80 424x58 "Tom Slade with the Colors (Tom Slade series #4)" font=small align=left lines=2 flags=0
+text_box 28,134 424x26 "Percy Keese Fitzhugh, 1918" font=small align=left lines=1 flags=0
+fill 24,167 432x1 black
+text_box 28,170 424x58 "The People's Natural History: Vol. 2 Mammalsâ€“Birds" font=small align=left lines=2 flags=0
+text_box 28,224 424x26 "Charles J. Cornish, 1905" font=small align=left lines=1 flags=0
+fill 24,257 432x1 black
+text_box 28,260 424x58 "The Old Man and the Sea" font=body align=left lines=2 flags=0
+text_box 28,314 424x26 "Ernest Hemingway, 1952" font=small align=left lines=1 flags=0
+fill 24,347 432x1 black
+text_box 28,350 424x58 "Roy Blakeley's Happy-go-lucky Hike (Roy Blakeley series #15)" font=small align=left lines=2 flags=0
+text_box 28,404 424x26 "Percy Keese Fitzhugh, 1928" font=small align=left lines=1 flags=0
+fill 24,437 432x1 black
+text_box 28,440 424x58 "Doom World (Tony Quade #2)" font=body align=left lines=2 flags=0
+text_box 28,494 424x26 "Henry Kuttner, 1938" font=small align=left lines=1 flags=0
+fill 24,527 432x1 black
+text_box 28,530 424x58 "The Astonishing Adventure of Jane Smith" font=small align=left lines=2 flags=0
+text_box 28,584 424x26 "Dora Amy Elles, 1923" font=small align=left lines=1 flags=0
+fill 24,617 432x1 black
+text_box 24,686 432x26 "Books 1 to 6" font=small align=centre lines=1 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "SHUFFLE" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Faded Page" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,86 416x42 "Newest" font=body align=left lines=1 flags=1
+text_box 32,128 416x26 "The latest arrivals" font=small align=left lines=1 flags=0
+fill 24,163 432x1 black
+text_box 32,170 416x42 "Surprise me" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "Twenty-five books by chance" font=small align=left lines=1 flags=0
+fill 24,247 432x1 black
+text_box 32,254 416x42 "Search here" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "By title or author, on this site only" font=small align=left lines=1 flags=0
+fill 24,331 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
+text_box 32,128 416x26 "By title or author, on five sites" font=small align=left lines=1 flags=0
+fill 24,163 432x1 black
+text_box 32,170 416x42 "Project Gutenberg" font=body align=left lines=1 flags=1
+text_box 32,212 416x26 "75,000 books, corrected by people" font=small align=left lines=1 flags=0
+fill 24,247 432x1 black
+text_box 32,254 416x42 "Standard Ebooks" font=body align=left lines=1 flags=1
+text_box 32,296 416x26 "The classics, carefully made" font=small align=left lines=1 flags=0
+fill 24,331 432x1 black
+text_box 32,338 416x42 "Faded Page" font=body align=left lines=1 flags=1
+text_box 32,380 416x26 "Later books too, free in Canada" font=small align=left lines=1 flags=0
+fill 24,415 432x1 black
+text_box 32,422 416x42 "Roy Glashan's Library" font=body align=left lines=1 flags=1
+text_box 32,464 416x26 "Adventure, mystery, old science fiction" font=small align=left lines=1 flags=0
+fill 24,499 432x1 black
+text_box 32,506 416x42 "Wikisource" font=body align=left lines=1 flags=1
+text_box 32,548 416x26 "Books and stories typed in by volunteers" font=small align=left lines=1 flags=0
+fill 24,583 432x1 black
+text_box 32,590 416x42 "Downloaded" font=body align=left lines=1 flags=1
+text_box 32,632 416x26 "The books you got here" font=small align=left lines=1 flags=0
+fill 24,667 432x1 black
+text_box 374,672 74x54 "English" font=small align=right lines=1 flags=0
+text_box 32,672 330x54 "Books in" font=body align=left lines=2 flags=0
+fill 24,731 432x1 black
 button_hints "Back\nSelect\nPrev\nNext"
 refresh
 exit 0

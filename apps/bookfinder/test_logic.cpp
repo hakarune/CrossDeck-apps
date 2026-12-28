@@ -240,6 +240,24 @@ int main(int argc, char** argv) {
   IS(bare("1950"), "");
   IS(bare("Louis 14"), "Louis 14");
 
+  {  // the latest books first, wherever the pieces of the file are cut
+    std::string s;
+    for (int i = 0; i < 1000; ++i) s += "F" + std::to_string(20100000 + (i * 387) % 1000) + "\tBook\tSomeone\t1900\n";
+    for (const int step : {4096, 97}) {
+      static Finder f;
+      f.openNewest();
+      for (;;) {
+        const int left = static_cast<int>(s.size()) - static_cast<int>(f.at);
+        if (left <= 0 || f.feedNewest(s.data() + f.at, std::min(step, left)) == 0) break;
+      }
+      CHECK(f.count() == Finder::kMost);
+      for (int i = 0; i < f.count(); ++i) {
+        Book b;
+        CHECK(readRow(s.c_str() + f.where(i), b) && b.number == static_cast<uint32_t>(20100999 - i));
+      }
+    }
+  }
+
   IS(named("Emma", "Jane Austen"), "Emma - Jane Austen.epub");
   IS(named("What? \"Why\": a tale", "A/B"), "What Why - a tale - A - B.epub");
   IS(named("...", ""), "Book.epub");
