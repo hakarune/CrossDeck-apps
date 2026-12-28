@@ -1,9 +1,9 @@
 {
   "title": "Book Finder",
-  "description": "Free books from Project Gutenberg, Wikisource and the Internet Archive, into your library.",
+  "description": "Free books from Project Gutenberg, Standard Ebooks, Faded Page and more, into your library.",
   "id": "io.github.hakarune.crossdeck.bookfinder",
-  "version": "1.2.0",
-  "changes": "Downloads work again. Search Wikisource and the Internet Archive too. When something fails, it says why.",
+  "version": "1.3.0",
+  "changes": "Search Standard Ebooks, Faded Page and Roy Glashan's Library, in place of the Internet Archive.",
   "requires": ["buttons"],
   "tags": ["reading", "wifi"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/bookfinder",

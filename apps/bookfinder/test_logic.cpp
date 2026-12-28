@@ -43,22 +43,35 @@ int main(int argc, char** argv) {
   if (argc > 1) {
     std::ifstream in(argv[1], std::ios::binary);
     const std::string s((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
-    if (argc > 2) {  // a site's JSON: a list from Wikisource or the Archive, or what the Archive has on a book
-      static JsonLister json;
-      static ArchiveReader archive;
+    if (argc > 2) {  // another site's answer
       const std::string kind = argv[2];
-      if (kind == "item") {
-        archive.open(&one);
-        archive.feed(s.data(), static_cast<int>(s.size()));
-        archive.done();
-        std::printf("title %s\nauthor %s\nsummary %s\nepub %s %u\ncover %s\n", one.title, one.author, one.summary, one.pictures.url,
-                    static_cast<unsigned>(one.pictures.size), one.cover);
+      static PageReader page;
+      static StandardLister standard;
+      static JsonLister json;
+      static Finder finder;
+      int n = 0;
+      if (kind == "standard" || kind == "faded") {
+        page.open(&one, kind == "faded" ? Faded : Standard);
+        page.feed(s.data(), static_cast<int>(s.size()));
+        std::printf("title %s\nsummary %s\nsubjects %s\nepub %s\ncover %s\n", one.title, one.summary, one.subjects, one.pictures.url, one.cover);
         return 0;
       }
-      json.open(found, kind == "archive" ? Archive : Wikisource, 1);
-      json.feed(s.data(), static_cast<int>(s.size()));
-      std::printf("%d books, answer %d, more %d\n", json.count, json.isAnswer, json.more);
-      for (int i = 0; i < json.count; ++i) std::printf("%u | %s | %s | %s\n", static_cast<unsigned>(found[i].number), found[i].id, found[i].title, found[i].author);
+      if (kind == "standardlist") {
+        standard.open(found);
+        standard.feed(s.data(), static_cast<int>(s.size()));
+        n = standard.count;
+        std::printf("answer %d, more %d\n", standard.isAnswer, standard.more);
+      } else if (kind == "wikisource") {
+        json.open(found);
+        json.feed(s.data(), static_cast<int>(s.size()));
+        n = json.count;
+      } else {  // own, and the words
+        finder.open(argv[3]);
+        finder.feed(s.data(), static_cast<int>(s.size()));
+        std::printf("%d in the title, %d elsewhere\n", finder.inTitle, finder.elsewhere);
+        for (; n < finder.count() && n < kPerPage; ++n) readRow(s.c_str() + finder.where(n), found[n]);
+      }
+      for (int i = 0; i < n; ++i) std::printf("%u | %s | %s | %s\n", static_cast<unsigned>(found[i].number), found[i].id, found[i].title, found[i].author);
       return 0;
     }
     list.open(found);
@@ -126,19 +139,7 @@ int main(int argc, char** argv) {
   IS(direct("https://www.gutenberg.org/ebooks/84.epub.images"), "https://www.gutenberg.org/cache/epub/84/pg84-images.epub");
   IS(direct("https://www.gutenberg.org/ebooks/84.epub.noimages"), "https://www.gutenberg.org/cache/epub/84/pg84.epub");
   IS(direct("https://www.gutenberg.org/ebooks/84.new"), "https://www.gutenberg.org/ebooks/84.new");
-  const auto tidy = [](const char* s) {
-    char name[kAuthor];
-    copy(name, sizeof name, s);
-    tidyName(name);
-    return std::string(name);
-  };
-  IS(tidy("Austen, Jane, 1775-1817"), "Jane Austen");
-  IS(tidy("Homer"), "Homer");
-  IS(tidy("Plato, 427-347 B.C."), "Plato");
-  IS(tidy("A,B"), "B A");
-
   static JsonLister json;
-  static ArchiveReader archive;
   const auto feedAll = [](auto& to, const std::string& s, const size_t size) {
     for (size_t i = 0; i < s.size(); i += size) to.feed(s.data() + i, static_cast<int>(std::min(s.size() - i, size)));
   };
@@ -148,52 +149,96 @@ int main(int argc, char** argv) {
       "{\"pageid\":8,\"ns\":0,\"title\":\"Emma/Chapter 1\",\"index\":2},"
       "{\"pageid\":9,\"ns\":0,\"title\":\"Austen\",\"index\":4,\"pageprops\":{\"disambiguation\":\"\"}},"
       "{\"pageid\":10,\"ns\":0,\"title\":\"Persuasion \\ud83d\\ude00\",\"index\":1}]}}";
-  const std::string scans =
-      "{\"responseHeader\":{\"status\":0,\"params\":{\"fields\":\"title\",\"rows\":25}},\"response\":{\"numFound\":30,\"start\":0,\"docs\":["
-      "{\"creator\":[\"Austen, Jane, 1775-1817\",\"Thomson, Hugh\"],\"identifier\":\"pride00\",\"title\":\"Pride\",\"year\":1894},"
-      "{\"identifier\":\"x\",\"title\":\"Anon\"}]}}";
-  const std::string item =
-      "{\"created\":1,\"d1\":\"a.org\",\"d2\":\"ia6.us.archive.org\",\"dir\":\"/7/items/pride00\",\"files\":[{\"name\":\"pride00.pdf\",\"size\":\"9\"},"
-      "{\"name\":\"Pride & co.epub\",\"source\":\"derivative\",\"size\":\"2252529\"}],\"metadata\":{\"title\":\"Pride\","
-      "\"creator\":[\"Austen, Jane\",\"B\"],\"description\":\"<p>The <b>clash<\\/b> &amp; more<\\/p>\"},"
-      "\"reviews\":[{\"title\":\"Bad\",\"name\":\"y.epub\"}],\"server\":\"ia6.us.archive.org\"}";
+  const std::string standardList =
+      "<form action=\"/ebooks\" method=\"get\"></form><ol class=\"ebooks-list\"><li about=\"/ebooks/x/y\" class=\"ribbon wanted\"><div class=\"placeholder-cover\"></div><span property=\"schema:name\">Not yet</span></li><li typeof=\"schema:Book\" about=\"/ebooks/jane-austen/emma\">"
+      "<a href=\"/ebooks/jane-austen/emma\"></a><p><a><span property=\"schema:name\">Emma &amp; co</span></a></p>"
+      "<p class=\"author\"><a><span property=\"schema:name\">Jane Austen</span></a></p><p><span property=\"schema:name\">Other</span></p></li></ol>"
+      "<nav><ol><li><a href=\"/ebooks?page=2\" rel=\"next\">Next</a></li></ol></nav>";
+  const std::string standardBook =
+      "<h1 property=\"schema:name\">Emma</h1><section id=\"description\"><aside><p>Donate</p></aside><div property=\"schema:description\">"
+      "<p><i>Emma</i> is one.</p><p>Two.</p></div></section><meta property=\"schema:thumbnailUrl\" content=\"https://s/c.jpg\"/>"
+      "<a href=\"/ebooks/a/b/downloads/a_b.epub\" class=\"epub\">x</a><a href=\"/ebooks/a/b/downloads/a_b_advanced.epub\" class=\"epub\">y</a>";
+  const std::string fadedBook =
+      "<h1 class='title'>Perelandra</h1><table><tr><td>Author:</td><td><table><tr><td><a href=\"/c\">Lewis</a></td></tr></table></td></tr>"
+      "<tr><td valign='top'>Tags:</td><td><a href='/t'>fiction</a>, <a>space</a></td></tr><tr><td>Description:</td><td class='w'><p>Lewis&#039;s novel. "
+      "<span class='suggest'>[Suggest]</span></td><td>More</td></tr></table><a href='link.php?file=2014.html'>h</a><a href='link.php?file=2014.epub'>e</a>";
+  const std::string ownList =
+      "F20140326\tOut of the Silent Planet\tC. S. Lewis\t1938\nF2015A\tGemma\tÉmile Zola\t\tEmile\nF20150001\tThe Planet Emma\tX\t1900\n"
+      "GERB/Mars & co.epub\tA Princess of Mars\tEdgar Rice Burroughs\t1912\nGa.epub\tAlice’s Emma\t\t1950\tAlices\n";
+  static StandardLister standard;
+  static PageReader web;
+  static Finder finder;
   for (const size_t size : {1u, 5u, 9000u}) {
-    json.open(found, Wikisource, 1);
+    json.open(found);
     feedAll(json, wiki, size);
     CHECK(json.isAnswer && json.more && json.count == 2);
     IS(found[0].title, "Persuasion \xF0\x9F\x98\x80");
     IS(found[1].title, "Emma");
     IS(found[1].author, "a \"novel\" \xC3\xA9");
     CHECK(found[1].number == 200000007u);
-    json.open(found, Archive, 1);
-    feedAll(json, scans, size);
-    CHECK(json.isAnswer && json.more && json.count == 2);
-    IS(found[0].author, "Jane Austen, 1894");
-    IS(found[0].id, "pride00");
-    CHECK(found[0].number >= 600000000u && found[0].number < 900000000u && found[1].author[0] == '\0');
-    json.open(found, Archive, 26);
-    feedAll(json, scans, size);
-    CHECK(!json.more);
-    json.open(found, Wikisource, 1);
+    json.open(found);
     feedAll(json, "{\"batchcomplete\":true}", size);
     CHECK(json.isAnswer && json.count == 0 && !json.more);
-    json.open(found, Wikisource, 1);
+    json.open(found);
     feedAll(json, "<html>busy</html>", size);
     CHECK(!json.isAnswer);
-    archive.open(&one);
-    feedAll(archive, item, size);
-    archive.done();
-    IS(one.title, "Pride");
-    IS(one.author, "Austen, Jane");
-    IS(one.summary, "The clash & more");
-    IS(one.pictures.url, "https://ia6.us.archive.org/7/items/pride00/Pride%20%26%20co.epub");
-    IS(one.cover, "https://ia6.us.archive.org/7/items/pride00/__ia_thumb.jpg");
-    CHECK(one.pictures.size == 2252529);
-    CHECK(useSpare(one));
-    IS(one.pictures.url, "https://a.org/7/items/pride00/Pride%20%26%20co.epub");
-    IS(one.cover, "https://a.org/7/items/pride00/__ia_thumb.jpg");
-    IS(one.spare, "ia6.us.archive.org");
+    standard.open(found);
+    feedAll(standard, standardList, size);
+    CHECK(standard.isAnswer && standard.more && standard.count == 1);
+    IS(found[0].id, "/ebooks/jane-austen/emma");
+    IS(found[0].title, "Emma & co");
+    IS(found[0].author, "Jane Austen");
+    web.open(&one, Standard);
+    feedAll(web, standardBook, size);
+    IS(one.title, "Emma");
+    IS(one.summary, "Emma is one. Two.");
+    IS(one.cover, "https://s/c.jpg");
+    IS(one.pictures.url, "https://standardebooks.org/ebooks/a/b/downloads/a_b.epub?source=download");
+    web.open(&one, Faded);
+    feedAll(web, fadedBook, size);
+    IS(one.title, "Perelandra");
+    IS(one.summary, "Lewis's novel.");
+    IS(one.subjects, "fiction, space");
+    IS(one.pictures.url, "https://www.fadedpage.com/link.php?file=2014.epub");
+    const auto look = [&](const char* query) {
+      finder.open(query);
+      for (size_t i = 0; i < ownList.size();) {  // each piece from the start of a line
+        const int took = finder.feed(ownList.data() + i, static_cast<int>(std::min(ownList.size() - i, size + 90)));
+        CHECK(took > 0);
+        if (took <= 0) break;
+        i += static_cast<size_t>(took);
+      }
+      std::string all;
+      for (int i = 0; i < finder.count(); ++i) {
+        Book b;
+        CHECK(readRow(ownList.c_str() + finder.where(i), b));
+        all += std::string(b.title) + " by " + b.author + ";";
+      }
+      return all;
+    };
+    IS(look("planet"), "Out of the Silent Planet by C. S. Lewis, 1938;The Planet Emma by X, 1900;");
+    IS(look("lewis PLAN"), "Out of the Silent Planet by C. S. Lewis, 1938;");
+    IS(look("emma"), "The Planet Emma by X, 1900;Alice\xE2\x80\x99s Emma by 1950;");
+    IS(look("emile"), "Gemma by \xC3\x89mile Zola;");
+    IS(look("alices"), "Alice\xE2\x80\x99s Emma by 1950;");
+    IS(look("mars burroughs"), "A Princess of Mars by Edgar Rice Burroughs, 1912;");
+    IS(look(" - "), "");
   }
+  Book row;
+  CHECK(readRow(ownList.c_str(), row) && row.number == 20140326u);
+  CHECK(!readRow("", row));
+  char url[kUrl];
+  glashan("ERB/Mars & co.epub", url);
+  IS(url, "https://freeread.de/@RGLibrary/ERB/Mars%20%26%20co.epub");
+  const auto bare = [](const char* s) {
+    char name[kAuthor];
+    copy(name, sizeof name, s);
+    withoutYear(name);
+    return std::string(name);
+  };
+  IS(bare("Edgar Rice Burroughs, 1912"), "Edgar Rice Burroughs");
+  IS(bare("1950"), "");
+  IS(bare("Louis 14"), "Louis 14");
 
   IS(named("Emma", "Jane Austen"), "Emma - Jane Austen.epub");
   IS(named("What? \"Why\": a tale", "A/B"), "What Why - a tale - A - B.epub");

@@ -1179,8 +1179,8 @@
     {
       "id": "io.github.hakarune.crossdeck.bookfinder",
       "title": "Book Finder",
-      "description": "Free books from Project Gutenberg, Wikisource and the Internet Archive, into your library.",
-      "version": "1.2.0",
+      "description": "Free books from Project Gutenberg, Standard Ebooks, Faded Page and more, into your library.",
+      "version": "1.3.0",
       "tags": [
         "reading",
         "wifi"
@@ -1189,12 +1189,12 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 24397,
-      "sha256": "eb400a612988fe1b1e9ee4f73a91028c8fefea3488465039bff2b821acccfb41",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/bookfinder-1.2.0/bookfinder.zip",
+      "size": 399706,
+      "sha256": "01fcf11594bff62b0b52f223570f8ceaf325405d4e04879a4e613195da04c5f7",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/bookfinder-1.3.0/bookfinder.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/bookfinder",
-      "changes": "Downloads work again. Search Wikisource and the Internet Archive too. When something fails, it says why.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/bookfinder-1.2.0.zip"
+      "changes": "Search Standard Ebooks, Faded Page and Roy Glashan's Library, in place of the Internet Archive.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/bookfinder-1.3.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.calendar",

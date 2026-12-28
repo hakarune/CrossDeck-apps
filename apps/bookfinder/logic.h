@@ -19,12 +19,12 @@ constexpr int kUrl = 280;
 constexpr int kId = 104;
 constexpr int kLastPage = 190;  // the site answers no list much past 5,000 books
 
-enum Site : uint8_t { Gutenberg, Wikisource, Archive, kSites };
+enum Site : uint8_t { Gutenberg, Standard, Faded, Glashan, Wikisource, kSites };
 // A book is known by a number: Gutenberg's own, or one made from what the
 // other sites call it, which is out of its way.
 struct Book {
   uint32_t number;
-  char id[kId];  // the Archive's name for it
+  char id[kId];  // where the site has it
   char title[kTitle];
   char author[kAuthor];
 };
@@ -212,7 +212,6 @@ struct Details {
   char language[40];
   char level[100];
   char cover[kUrl];
-  char spare[60];  // another server that has the same files
   uint32_t authorNumber;
   Edition pictures;
   Edition words;
@@ -449,40 +448,7 @@ struct Json {
   }
 };
 
-// "Austen, Jane, 1775-1817" as "Jane Austen", where it lies.
-inline void tidyName(char* s) {
-  int first = -1;
-  int second = -1;
-  int n = 0;
-  for (; s[n] != '\0'; ++n) {
-    if (s[n] != ',') continue;
-    if (first < 0) {
-      first = n;
-    } else if (second < 0) {
-      second = n;
-    }
-  }
-  if (first < 0) return;
-  int from = first + 1;
-  while (s[from] == ' ') ++from;
-  int end = second < 0 ? n : second;
-  if (s[from] >= '0' && s[from] <= '9') {  // only the years
-    s[first] = '\0';
-    return;
-  }
-  char last[kAuthor];
-  int k = 0;
-  while (k < first && k + 1 < kAuthor) last[k] = s[k], ++k;
-  last[k] = '\0';
-  int at = 0;
-  while (from < end) s[at++] = s[from++];
-  // No longer than it was: the comma makes room for the space.
-  s[at++] = ' ';
-  for (int i = 0; last[i] != '\0'; ++i) s[at++] = last[i];
-  s[at] = '\0';
-}
-
-// The Archive's list, or Wikisource's: objects with the names below.
+// Wikisource's list: objects with the names below.
 struct JsonLister : Json<JsonLister> {
   Book* books;
   int order[kPerPage];  // Wikisource answers in no order, but says it
@@ -490,46 +456,38 @@ struct JsonLister : Json<JsonLister> {
   bool more;
   bool isAnswer;
   bool inAnswer;
-  Site site;
-  int from;
   int inBook;   // the depth of the one being read; 0 for none
   bool skip;
   int index;
   Book now;
   char word[12];
-  char year[8];
   Line line;
-  void open(Book* to, const Site which, const int start_) {
+  void open(Book* to) {
     start();
     wantKey = false;
     books = to;
-    site = which;
-    from = start_;
     count = inBook = 0;
     more = isAnswer = inAnswer = false;
     line.out = nullptr;
   }
   void open(const int at) {
     if (inBook != 0) return;
-    if (at == 2 && same(key, site == Archive ? "response" : "query")) inAnswer = isAnswer = true;
+    if (at == 2 && same(key, "query")) inAnswer = isAnswer = true;
     if (!inAnswer || at != 4) return;
     inBook = at;
     skip = false;
     index = 0;
     now.number = 0;
-    now.id[0] = now.title[0] = now.author[0] = year[0] = '\0';
+    now.id[0] = now.title[0] = now.author[0] = '\0';
   }
   void begin(const char* k, int) {
     if (inBook == 0) {
       if (same(k, "gsroffset")) more = true;
       if (same(k, "batchcomplete")) isAnswer = true;  // also when nothing was found
-      if (same(k, "numFound")) line.open(word, sizeof word);
       return;
     }
     if (same(k, "title") && now.title[0] == '\0') line.open(now.title, kTitle);
-    if (same(k, "identifier")) line.open(now.id, kId);
-    if ((same(k, "creator") || same(k, "description")) && now.author[0] == '\0') line.open(now.author, kAuthor);
-    if (same(k, "year") && year[0] == '\0') line.open(year, sizeof year);
+    if (same(k, "description") && now.author[0] == '\0') line.open(now.author, kAuthor);
     if (same(k, "pageid") || same(k, "index")) line.open(word, sizeof word);
     if (same(k, "disambiguation")) skip = true;
   }
@@ -539,7 +497,6 @@ struct JsonLister : Json<JsonLister> {
   void end() {
     if (!line.isOpen()) return;
     line.close();
-    if (same(key, "numFound")) more = static_cast<int>(number(word)) > from + kPerPage - 1;
     if (same(key, "pageid")) now.number = 200000000u + number(word) % 20000000u;
     if (same(key, "index")) index = static_cast<int>(number(word));
   }
@@ -547,22 +504,8 @@ struct JsonLister : Json<JsonLister> {
     if (at == 2) inAnswer = false;
     if (at != inBook || inBook == 0) return;
     inBook = 0;
-    if (site == Archive) {
-      uint32_t h = 2166136261u;
-      for (const char* s = now.id; *s != '\0'; ++s) h = (h ^ static_cast<uint8_t>(*s)) * 16777619u;
-      now.number = now.id[0] == '\0' ? 0 : 600000000u + h % 300000000u;
-      tidyName(now.author);
-      if (year[0] != '\0') {
-        int n = length(now.author);
-        if (n + 8 < kAuthor) {
-          if (n > 0) n += copy(now.author + n, kAuthor - n, ", ");
-          copy(now.author + n, kAuthor - n, year);
-        }
-      }
-    } else {
-      // Pages below another are chapters.
-      for (const char* s = now.title; *s != '\0'; ++s) skip = skip || *s == '/';
-    }
+    // Pages below another are chapters.
+    for (const char* c = now.title; *c != '\0'; ++c) skip = skip || *c == '/';
     if (skip || now.number == 0 || now.title[0] == '\0' || count == kPerPage) return;
     int i = count++;
     for (; i > 0 && order[i - 1] > index; --i) {
@@ -574,118 +517,337 @@ struct JsonLister : Json<JsonLister> {
   }
 };
 
-// What the Archive knows of one book: where its EPUB lies, and about it.
-struct ArchiveReader : Json<ArchiveReader> {
-  Details* d;
-  char server[60];
-  char one[60];  // the two that have it: either may be down
-  char two[60];
-  char dir[kId + 30];
-  char name[140];
-  char size[12];
-  char file[140];
-  bool about;  // in "metadata"
-  bool inTag;
+// ---- Standard Ebooks and Faded Page, whose answers are web pages ---------------------------
+
+// A number for a book the site calls by a name.
+inline uint32_t numberOf(const char* id) {
+  uint32_t h = 2166136261u;
+  for (const char* s = id; *s != '\0'; ++s) h = (h ^ static_cast<uint8_t>(*s)) * 16777619u;
+  return 600000000u + h % 300000000u;
+}
+inline bool endsWith(const char* s, const char* with) {
+  const int n = length(s);
+  const int k = length(with);
+  return n >= k && same(s + n - k, with);
+}
+
+struct StandardLister : Xml<StandardLister> {
+  Book* books;
+  int count;
+  bool more;
+  bool isAnswer;
+  bool inBook;
+  Book now;
   Line line;
-  void open(Details* to) {
-    start();
-    wantKey = false;
-    d = to;
-    *d = Details{};
-    server[0] = one[0] = two[0] = dir[0] = name[0] = size[0] = file[0] = '\0';
-    about = inTag = false;
+  void open(Book* to) {
+    books = to;
+    count = n = 0;
+    more = isAnswer = inBook = inTag = false;
     line.out = nullptr;
   }
-  void open(const int at) {
-    if (at == 2) about = same(key, "metadata");
-    if (at == 3) name[0] = size[0] = '\0';
+  void text(const char c) {
+    if (line.isOpen()) line.put(c);
   }
-  void begin(const char* k, const int at) {
-    inTag = false;
-    if (at == 1) {
-      if (same(k, "server")) line.open(server, sizeof server);
-      if (same(k, "d1")) line.open(one, sizeof one);
-      if (same(k, "d2")) line.open(two, sizeof two);
-      if (same(k, "dir")) line.open(dir, sizeof dir);
-    } else if (about) {
-      if (same(k, "title") && d->title[0] == '\0') line.open(d->title, kTitle);
-      if (same(k, "creator") && d->author[0] == '\0') line.open(d->author, sizeof d->author);
-      if (same(k, "description") && d->summary[0] == '\0') line.open(d->summary, sizeof d->summary);
-      if (same(k, "language") && d->language[0] == '\0') line.open(d->language, sizeof d->language);
-      if (same(k, "subject") && d->subjects[0] == '\0') line.open(d->subjects, sizeof d->subjects);
-    } else {
-      if (same(k, "name")) line.open(name, sizeof name);
-      if (same(k, "size")) line.open(size, sizeof size);
-    }
-  }
-  void letter(const char c) {
-    if (!line.isOpen()) return;
-    // Descriptions may have HTML in them.
-    if (c == '<') inTag = true;
-    if (!inTag) line.put(c);
-    if (c == '>' && inTag) {
-      inTag = false;
-      line.put(' ');
-    }
-  }
-  void end() { line.close(); }
-  static bool isEpub(const char* s) {
-    const int n = length(s);
-    return n > 5 && same(s + n - 5, ".epub");
-  }
-  void close(const int at) {
-    if (at == 2) about = false;
-    if (at != 3 || about || !isEpub(name) || file[0] != '\0') return;
-    copy(file, sizeof file, name);
-    d->pictures.size = number(size);
-  }
-  // Puts the addresses together once all is read.
-  void done() {
-    if (server[0] == '\0' || dir[0] == '\0') return;
-    const auto put = [this](char* out, const char* last) {
-      int n = 0;
-      for (const char* s : {"https://", static_cast<const char*>(server), static_cast<const char*>(dir), "/"}) n += copy(out + n, kUrl - n, s);
-      for (; *last != '\0' && n + 4 < kUrl; ++last) {
-        const uint8_t c = static_cast<uint8_t>(*last);
-        const bool plain = (c >= '0' && c <= '9') || (lower(*last) >= 'a' && lower(*last) <= 'z') || c == '-' || c == '.' || c == '_';
-        if (plain) {
-          out[n++] = *last;
-          continue;
-        }
-        out[n++] = '%';
-        out[n++] = "0123456789ABCDEF"[c >> 4];
-        out[n++] = "0123456789ABCDEF"[c & 15];
+  void element(const char* t) {
+    line.close();
+    char s[kId + 40];
+    if (is(t, "form")) {
+      value(t, "action", s, sizeof s);
+      if (same(s, "/ebooks")) isAnswer = true;
+    } else if (is(t, "a")) {
+      value(t, "rel", s, sizeof s);
+      if (same(s, "next")) more = true;
+    } else if (is(t, "li")) {
+      value(t, "about", s, sizeof s);
+      if (!starts(s, "/ebooks/")) return;
+      inBook = length(s) < kId;
+      copy(now.id, kId, s);
+      now.number = numberOf(s);
+      now.title[0] = now.author[0] = '\0';
+    } else if (is(t, "/li")) {
+      if (inBook && now.title[0] != '\0' && count < kPerPage) books[count++] = now;
+      inBook = false;
+    } else if (inBook && is(t, "div")) {
+      // Books still to be made, or not free yet, are listed without a cover.
+      value(t, "class", s, sizeof s);
+      if (same(s, "placeholder-cover")) inBook = false;
+    } else if (inBook && is(t, "span")) {
+      value(t, "property", s, sizeof s);
+      if (!same(s, "schema:name")) return;
+      if (now.title[0] == '\0') {
+        line.open(now.title, kTitle);
+      } else if (now.author[0] == '\0') {
+        line.open(now.author, kAuthor);
       }
-      out[n] = '\0';
-      if (*last != '\0') out[0] = '\0';
-    };
-    if (file[0] != '\0') put(d->pictures.url, file);
-    put(d->cover, "__ia_thumb.jpg");
-    copy(d->spare, sizeof d->spare, same(server, one) ? two : one);
+    }
   }
 };
 
-// Makes `url` point at `server`.
-inline void swapServer(char* url, const char* server) {
-  constexpr int kFrom = 8;  // after https://
-  int end = kFrom;
-  while (url[end] != '\0' && url[end] != '/') ++end;
-  char rest[kUrl];
-  copy(rest, sizeof rest, url + end);
-  const int n = kFrom + copy(url + kFrom, kUrl - kFrom, server);
-  copy(url + n, kUrl - n, rest);
-}
-// Turns to the other server; the one in use becomes the spare.
-inline bool useSpare(Details& d) {
-  if (d.spare[0] == '\0' || d.pictures.url[0] == '\0') return false;
-  char was[60];
+constexpr char kStandard[] = "https://standardebooks.org";
+constexpr char kFaded[] = "https://www.fadedpage.com/";
+constexpr char kGlashan[] = "https://freeread.de/@RGLibrary/";
+
+struct PageReader : Xml<PageReader> {
+  Details* d;
+  Site site;
+  char label[24];
+  char next;  // what the next cell of the table is about
+  bool about;  // in Standard Ebooks' description
+  Line line;
+  void open(Details* to, const Site which) {
+    d = to;
+    *d = Details{};
+    site = which;
+    n = 0;
+    label[0] = next = '\0';
+    inTag = about = false;
+    line.out = nullptr;
+  }
+  void text(const char c) {
+    if (line.isOpen()) line.put(c);
+  }
+  void join(char* out, const char* a, const char* b, const char* c) {
+    int k = 0;
+    for (const char* s : {a, b, c}) k += copy(out + k, kUrl - k, s);
+    if (k >= kUrl - 1) out[0] = '\0';
+  }
+  void element(const char* t) {
+    if (is(t, "h1") && d->title[0] == '\0') line.open(d->title, kTitle);
+    if (is(t, "/h1")) line.close();
+    if (site == Standard) {
+      standard(t);
+    } else {
+      faded(t);
+    }
+  }
+  void standard(const char* t) {
+    char s[kUrl];
+    if (is(t, "div")) {
+      value(t, "property", s, sizeof s);
+      if (same(s, "schema:description") && d->summary[0] == '\0') line.open(d->summary, sizeof d->summary);
+    } else if (is(t, "/div")) {
+      line.close();
+    } else if (is(t, "p") && line.isOpen()) {
+      line.put(' ');
+    } else if (is(t, "meta")) {
+      value(t, "property", s, sizeof s);
+      if (same(s, "schema:thumbnailUrl")) value(t, "content", d->cover, sizeof d->cover);
+    } else if (is(t, "a") && d->pictures.url[0] == '\0') {
+      value(t, "class", s, sizeof s);
+      if (!same(s, "epub")) return;
+      value(t, "href", s, sizeof s);
+      // The address alone is a page that thanks for the download and then
+      // sends the browser on to this one.
+      if (starts(s, "/ebooks/") && endsWith(s, ".epub")) join(d->pictures.url, kStandard, s, "?source=download");
+    }
+  }
+  void faded(const char* t) {
+    if (is(t, "td")) {
+      if (next == 'D') {
+        line.open(d->summary, sizeof d->summary);
+      } else if (next == 'T') {
+        line.open(d->subjects, sizeof d->subjects);
+      } else {
+        line.open(label, sizeof label);
+      }
+      next = '\0';
+    } else if (is(t, "/td")) {
+      if (line.out == label) {
+        line.close();
+        next = same(label, "Description:") ? 'D' : same(label, "Tags:") ? 'T' : '\0';
+      }
+      line.close();
+    } else if (is(t, "span")) {
+      line.close();  // a link to suggest another description
+    } else if (is(t, "a") && d->pictures.url[0] == '\0') {
+      char s[80];
+      value(t, "href", s, sizeof s);
+      if (starts(s, "link.php?file=") && endsWith(s, ".epub")) join(d->pictures.url, kFaded, s, "");
+    }
+  }
+};
+
+// ---- The books this app has a list of -----------------------------------------------------
+
+// Letters without their accents and capitals; spaces for what is none. The
+// apostrophe goes, so that alices finds Alice's.
+inline int fold(const char* s, char* out, const int cap) {
+  static const char kPlain[] = "aaaaaaaceeeeiiiidnooooo ouuuuypsaaaaaaaceeeeiiiidnooooo ouuuuypy";
   int n = 0;
-  for (const char* s = d.pictures.url + 8; *s != '\0' && *s != '/' && n + 1 < static_cast<int>(sizeof was); ++s) was[n++] = *s;
-  was[n] = '\0';
-  swapServer(d.pictures.url, d.spare);
-  swapServer(d.cover, d.spare);
-  copy(d.spare, sizeof d.spare, was);
-  return true;
+  while (*s != '\0' && n + 1 < cap) {
+    const uint8_t c = static_cast<uint8_t>(*s);
+    const uint8_t two = static_cast<uint8_t>(s[1]);
+    if (c == 0xC3 && two >= 0x80 && two < 0xC0) {
+      out[n++] = kPlain[two - 0x80];
+      s += 2;
+    } else if (c == 0xE2 && two == 0x80 && s[2] != '\0') {
+      const uint8_t three = static_cast<uint8_t>(s[2]);
+      if (three != 0x98 && three != 0x99) out[n++] = ' ';
+      s += 3;
+    } else {
+      const char l = lower(*s++);
+      if (l == '\'') continue;
+      out[n++] = (l >= 'a' && l <= 'z') || (l >= '0' && l <= '9') || c >= 0x80 ? l : ' ';
+    }
+  }
+  out[n] = '\0';
+  return n;
+}
+
+// Keeps where the lines of a list are that have every word, those with all of
+// them in the title first. The lists are long and the reader is slow, so only
+// the longest word is looked for; the lines that have it are looked at closely.
+// A line with accents or apostrophes has its words again without them at its end.
+struct Finder {
+  static constexpr int kMost = 400;
+  static constexpr int kWords = 8;
+  static constexpr int kRow = 800;
+  char asked[110];
+  const char* word[kWords];
+  int words;
+  const char* probe;
+  uint32_t titled[kMost];
+  uint32_t others[kMost];
+  int inTitle;
+  int elsewhere;
+  char row[kRow];
+  char plain[kRow];
+  uint32_t at;
+  void open(const char* query) {
+    words = inTitle = elsewhere = 0;
+    at = 0;
+    probe = "";
+    fold(query, asked, sizeof asked);
+    for (char* s = asked; *s != '\0';) {
+      if (*s == ' ') {
+        *s++ = '\0';
+        continue;
+      }
+      const char* const begin = s;
+      while (*s != '\0' && *s != ' ') ++s;
+      if (words == kWords) continue;
+      word[words++] = begin;
+    }
+    for (int i = 0; i < words; ++i) {
+      if (length(word[i]) > length(probe)) probe = word[i];
+    }
+  }
+  int count() const { return inTitle + elsewhere; }
+  uint32_t where(const int i) const { return i < inTitle ? titled[i] : others[i - inTitle]; }
+  // Words are found by how they begin: aust finds Austen, and emma no Gemma.
+  static bool hasWord(const char* text, const char* w) {
+    for (const char* s = text; *s != '\0'; ++s) {
+      if ((s == text || s[-1] == ' ') && starts(s, w)) return true;
+    }
+    return false;
+  }
+  bool all(const char* text) const {
+    for (int i = 0; i < words; ++i) {
+      if (!hasWord(text, word[i])) return false;
+    }
+    return words > 0;
+  }
+  void look(const char* s, const int size, const uint32_t rowAt) {
+    int n = 0;
+    while (n < size && n + 1 < kRow) row[n] = s[n], ++n;
+    row[n] = '\0';
+    char* title = row;
+    while (*title != '\0' && *title != '\t') ++title;
+    fold(title, plain, sizeof plain);
+    if (!all(plain)) return;
+    char* end = title + (*title != '\0');
+    while (*end != '\0' && *end != '\t') ++end;
+    *end = '\0';
+    fold(title, plain, sizeof plain);
+    if (all(plain)) {
+      if (inTitle < kMost) titled[inTitle++] = rowAt;
+    } else if (elsewhere < kMost) {
+      others[elsewhere++] = rowAt;
+    }
+  }
+  // Takes the whole lines `s` begins with and answers how much that was; what
+  // is left has to come again with more after it.
+  int feed(const char* s, const int size) {
+    int whole = size;
+    while (whole > 0 && s[whole - 1] != '\n') --whole;
+    const char* const end = s + whole;
+    const char first = probe[0];
+    for (const char* p = s; p < end && first != '\0'; ++p) {
+      // A capital and its small letter are 32 apart.
+      if ((*p | 32) != first) continue;
+      const char* a = p + 1;
+      const char* b = probe + 1;
+      while (*b != '\0' && a < end && ((*a | 32) == *b || *a == *b)) ++a, ++b;
+      if (*b != '\0') continue;
+      if (p > s) {
+        const char l = lower(p[-1]);
+        if ((l >= 'a' && l <= 'z') || (l >= '0' && l <= '9')) continue;
+      }
+      const char* from = p;
+      while (from > s && from[-1] != '\n') --from;
+      while (*p != '\n') ++p;
+      look(from, static_cast<int>(p - from), at + static_cast<uint32_t>(from - s));
+    }
+    at += static_cast<uint32_t>(whole);
+    return whole;
+  }
+};
+
+// Makes a book of a line of the list; what follows the line is left alone.
+inline bool readRow(const char* s, Book& b) {
+  const char site = *s;
+  if (site == '\0' || site == '\n') return false;
+  ++s;
+  b = Book{};
+  char year[8] = {};
+  const auto part = [&s](char* out, const int cap) {
+    char all[kTitle + 260];
+    int n = 0;
+    for (; *s != '\0' && *s != '\n' && *s != '\t'; ++s) {
+      if (n + 1 < static_cast<int>(sizeof all)) all[n++] = *s;
+    }
+    all[n] = '\0';
+    if (*s == '\t') ++s;
+    copy(out, cap, all);
+    return n < cap;
+  };
+  if (!part(b.id, kId)) return false;
+  part(b.title, kTitle);
+  part(b.author, kAuthor - 6);
+  part(year, sizeof year);
+  if (year[0] != '\0') {
+    int n = length(b.author);
+    if (n > 0) n += copy(b.author + n, kAuthor - n, ", ");
+    copy(b.author + n, kAuthor - n, year);
+  }
+  b.number = site == 'F' && b.id[0] >= '1' && b.id[0] <= '9' ? number(b.id) : numberOf(b.id);
+  return b.title[0] != '\0';
+}
+// "Edgar Rice Burroughs, 1912" without the year.
+inline void withoutYear(char* s) {
+  const int n = length(s);
+  int i = n;
+  while (i > 0 && s[i - 1] >= '0' && s[i - 1] <= '9') --i;
+  if (n - i != 4) return;
+  if (i == 0) s[0] = '\0';
+  if (i > 2 && s[i - 1] == ' ' && s[i - 2] == ',') s[i - 2] = '\0';
+}
+
+// Where a file of Roy Glashan's Library is.
+inline void glashan(const char* path, char* out) {
+  int n = copy(out, kUrl, kGlashan);
+  for (; *path != '\0' && n + 4 < kUrl; ++path) {
+    const uint8_t c = static_cast<uint8_t>(*path);
+    const char l = lower(*path);
+    if ((l >= 'a' && l <= 'z') || (c >= '0' && c <= '9') || c == '/' || c == '@' || c == '-' || c == '_' || c == '.') {
+      out[n++] = *path;
+      continue;
+    }
+    out[n++] = '%';
+    out[n++] = "0123456789ABCDEF"[c >> 4];
+    out[n++] = "0123456789ABCDEF"[c & 15];
+  }
+  out[*path != '\0' ? 0 : n] = '\0';
 }
 
 // ---- The lists -----------------------------------------------------------------------------
@@ -693,13 +855,12 @@ inline bool useSpare(Details& d) {
 struct Language {
   const char* code;
   const char* name;
-  const char* three;  // as libraries write it
 };
 constexpr Language kLanguages[] = {
-    {"en", "English", "eng"}, {"fr", "French", "fre"},     {"de", "German", "ger"},  {"es", "Spanish", "spa"}, {"it", "Italian", "ita"},
-    {"pt", "Portuguese", "por"}, {"nl", "Dutch", "dut"},   {"fi", "Finnish", "fin"}, {"sv", "Swedish", "swe"}, {"da", "Danish", "dan"},
-    {"hu", "Hungarian", "hun"}, {"pl", "Polish", "pol"},   {"el", "Greek", "gre"},   {"la", "Latin", "lat"},   {"eo", "Esperanto", "epo"},
-    {"zh", "Chinese", "chi"},
+    {"en", "English"}, {"fr", "French"}, {"de", "German"}, {"es", "Spanish"},
+    {"it", "Italian"}, {"pt", "Portuguese"}, {"nl", "Dutch"}, {"fi", "Finnish"},
+    {"sv", "Swedish"}, {"da", "Danish"}, {"hu", "Hungarian"}, {"pl", "Polish"},
+    {"el", "Greek"}, {"la", "Latin"}, {"eo", "Esperanto"}, {"zh", "Chinese"},
 };
 constexpr int kLanguageCount = static_cast<int>(sizeof kLanguages / sizeof kLanguages[0]);
 

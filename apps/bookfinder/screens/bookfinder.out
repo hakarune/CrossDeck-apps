@@ -6,7 +6,7 @@ bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
-text_box 32,128 416x26 "By title or author, on three sites" font=small align=left lines=1 flags=0
+text_box 32,128 416x26 "By title or author, on five sites" font=small align=left lines=1 flags=0
 fill 24,163 432x1 black
 text_box 32,170 416x42 "Most read" font=body align=left lines=1 flags=1
 text_box 32,212 416x26 "The books people download most" font=small align=left lines=1 flags=0
@@ -37,7 +37,7 @@ bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
-text_box 32,128 416x26 "By title or author, on three sites" font=small align=left lines=1 flags=0
+text_box 32,128 416x26 "By title or author, on five sites" font=small align=left lines=1 flags=0
 fill 24,163 432x1 black
 text_box 32,170 416x42 "Most read" font=body align=left lines=1 flags=1
 text_box 32,212 416x26 "The books people download most" font=small align=left lines=1 flags=0
@@ -352,7 +352,7 @@ bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 124,8 324x58 "BOOK FINDER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
 text_box 32,86 416x42 "Search" font=body align=left lines=1 flags=1
-text_box 32,128 416x26 "By title or author, on three sites" font=small align=left lines=1 flags=0
+text_box 32,128 416x26 "By title or author, on five sites" font=small align=left lines=1 flags=0
 fill 24,163 432x1 black
 text_box 32,170 416x42 "Most read" font=body align=left lines=1 flags=1
 text_box 32,212 416x26 "The books people download most" font=small align=left lines=1 flags=0

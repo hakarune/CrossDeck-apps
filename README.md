@@ -98,10 +98,12 @@ Each has a host logic test and a desktop-runner screen trace.
 
 ### Made here
 
-- **Book Finder** (`apps/bookfinder`): search Project Gutenberg, Wikisource
-  and the Internet Archive for free books, or browse Project Gutenberg's by
-  subject, popularity or chance, read what each is about, and download it to
-  the library.
+- **Book Finder** (`apps/bookfinder`): search Project Gutenberg, Standard
+  Ebooks, Faded Page, Roy Glashan's Library and Wikisource for free books, or
+  browse Project Gutenberg's by subject, popularity or chance, read what each
+  is about, and download it to the library. `tools/bookfinder/make_lists.py`
+  makes the lists of Faded Page's and Roy Glashan's books; run it now and then
+  for their new ones.
 - **Cards** (`apps/cards`): loyalty cards, memberships, IDs and badges, typed
   in, imported from a Catima export, or made from pictures and a CSV file, by
   category, group and letter. Logos and pictures come along from Catima, and
