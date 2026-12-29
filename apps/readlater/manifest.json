@@ -1,0 +1,11 @@
+{
+  "title": "Read Later",
+  "description": "The articles you saved with wallabag, Readeck or Readwise Reader, on the card as books to read without Wi-Fi.",
+  "id": "io.github.hakarune.crossdeck.readlater",
+  "version": "1.0.0",
+  "changes": "First version.",
+  "requires": ["buttons"],
+  "tags": ["reading", "wifi"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readlater",
+  "deck": {"min_runtime": "1.2"}
+}

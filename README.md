@@ -238,6 +238,9 @@ Each has a host logic test and a desktop-runner screen trace.
   in step with your own CalDAV server if you want (`sync.h`; its test has a server in memory).
 - **Flashcards** (`apps/flashcards`): decks from text files on the FSRS-5
   schedule. Anki packages are not read.
+- **Read Later** (`apps/readlater`): the articles saved with wallabag, Readeck or Readwise
+  Reader, as books on the card (`logic.h` makes an EPUB from HTML; `screens/server.py`
+  stands in for all three servers).
 - **RSS** (`apps/rss`): the sites you follow, as words without pictures.
 - **Wallpaper Finder** (`apps/wallfind`): sleep screens from four sites, in
   black and white.

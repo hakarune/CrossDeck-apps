@@ -1,0 +1,8 @@
+service = wallabag
+address = articles.example/
+user = ann
+password = sesame
+client = 1_abc
+secret = se"cret
+token = token-1
+newest = 25
