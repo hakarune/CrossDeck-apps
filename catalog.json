@@ -5,8 +5,8 @@
   "homepage": "https://github.com/hakarune/CrossDeck-apps",
   "icons": {
     "url": "https://raw.githubusercontent.com/hakarune/CrossDeck-apps/main/icons.bin",
-    "size": 77460,
-    "sha256": "f8696e7e1d43be00863dfa4952d9e949c1f11c9e2f78ec25fb2b08b563a897a1"
+    "size": 78616,
+    "sha256": "0a5517a5bf1ead4b56bbaa846de3de6457246a7fcc32fab2f0a08318a0abe86e"
   },
   "apps": [
     {
@@ -1018,6 +1018,25 @@
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/notes",
       "changes": "Its picture on the opening screen.",
       "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/notes-1.1.0.zip"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.tasks",
+      "title": "Tasks",
+      "description": "What there is to do, by day and by list, kept as a todo.txt file you can also edit on a computer or phone.",
+      "version": "1.0.0",
+      "tags": [
+        "tool"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 16517,
+      "sha256": "a2c3414354c5d1090e6e4ea39d0575b35b887586e193e9f9e527d15a242434f8",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/tasks-1.0.0/tasks.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/tasks",
+      "changes": "First version.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/tasks-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.flashcards",

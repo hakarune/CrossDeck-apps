@@ -31,6 +31,7 @@ also use folders at the top of the card. An app cannot make a folder, so make th
 <tr><td><code>Games/fiveletters</code></td><td>Five Letters</td><td>word lists, if you want more words</td></tr>
 <tr><td><code>Games/hangman</code></td><td>Hangman</td><td>your own word lists</td></tr>
 <tr><td><code>notes</code></td><td>Notes</td><td>your notes, as Markdown files</td></tr>
+<tr><td><code>tasks</code></td><td>Tasks</td><td>your tasks, in <code>todo.txt</code></td></tr>
 <tr><td><code>sketches</code></td><td>Drawing</td><td>your drawings</td></tr>
 <tr><td><code>sleep</code></td><td>Wallpaper Finder</td><td>the pictures it saves</td></tr>
 <tr><td><code>study</code></td><td>Study</td><td>converted Anki decks, a folder each</td></tr>
@@ -49,7 +50,7 @@ This needs CrossDeck 0.4.1 or later; before that it was one picture among the ot
 <p>Pictures must be uncompressed BMP files, best at 480 by 800 with 24-bit color, and no larger than 2,048 by 3,072. One that
 the reader cannot use, such as a JPEG renamed to <code>.bmp</code>, is passed over without a message.</p>
 <h2>The apps</h2>
-<p><b>Apps and tools</b>: <a href="#calculator">Calculator</a>, <a href="#sign">Sign</a>, <a href="#notes">Notes</a>, <a href="#flashcards">Flashcards</a>, <a href="#bible">Bible</a>, <a href="#encyclopedia">Encyclopedia</a>, <a href="#timer">Timer</a>, <a href="#weather">Weather</a>, <a href="#rss">RSS</a>, <a href="#wallfind">Wallpaper Finder</a>, <a href="#readingstats">Reading Stats</a>, <a href="#bookfinder">Book Finder</a>, <a href="#calendar">Calendar</a>, <a href="#cards">Cards</a>, <a href="#study">Study</a>, <a href="#drawing">Drawing</a>.</p>
+<p><b>Apps and tools</b>: <a href="#calculator">Calculator</a>, <a href="#sign">Sign</a>, <a href="#notes">Notes</a>, <a href="#tasks">Tasks</a>, <a href="#flashcards">Flashcards</a>, <a href="#bible">Bible</a>, <a href="#encyclopedia">Encyclopedia</a>, <a href="#timer">Timer</a>, <a href="#weather">Weather</a>, <a href="#rss">RSS</a>, <a href="#wallfind">Wallpaper Finder</a>, <a href="#readingstats">Reading Stats</a>, <a href="#bookfinder">Book Finder</a>, <a href="#calendar">Calendar</a>, <a href="#cards">Cards</a>, <a href="#study">Study</a>, <a href="#drawing">Drawing</a>.</p>
 <p><b>Kids and family</b>: <a href="#tictactoe">Tic Tac Toe</a>, <a href="#nim">Nim</a>, <a href="#dotsandboxes">Dots and Boxes</a>, <a href="#doublingtiles">Doubling Tiles</a>, <a href="#matchingpairs">Matching Pairs</a>, <a href="#mazes">Mazes</a>, <a href="#colouring">Colouring</a>, <a href="#dottodot">Dot to Dot</a>, <a href="#lights">Night Lights</a>, <a href="#jigsaw">Jigsaw</a>, <a href="#gofish">Go Fish</a>, <a href="#oldmaid">Old Maid</a>, <a href="#war">War</a>, <a href="#snakes">Snakes and Ladders</a>.</p>
 <p><b>Board games</b>: <a href="#checkers">Checkers</a>, <a href="#fourinarow">Four in a Row</a>, <a href="#mancala">Mancala</a>, <a href="#flipdiscs">Flip Discs</a>, <a href="#knucklebones">Knucklebones</a>, <a href="#hex">Hex</a>, <a href="#fleethunt">Fleet Hunt</a>, <a href="#chess">Chess</a>, <a href="#go">Go</a>, <a href="#shogi">Shogi</a>.</p>
 <p><b>Card and dice games</b>: <a href="#solitaire">Solitaire</a>, <a href="#freecell">FreeCell</a>, <a href="#fivedice">Five Dice</a>, <a href="#hearts">Hearts</a>, <a href="#camelmarket">Camel Market</a>, <a href="#mahjong">Mahjong</a>, <a href="#seashore">Seashore</a>.</p>
@@ -80,6 +81,17 @@ the reader cannot use, such as a JPEG renamed to <code>.bmp</code>, is passed ov
 <h4>Files</h4>
 <p>Each note is a Markdown file, <code>- [ ] milk</code> to a line of a list. Make a folder named <code>notes</code> on the card and they are kept there, easy to reach from a computer. Without it they are in this app's own folder.</p>
 <p>It opens notes of up to 24 KB, and shows up to 80 of them.</p>
+<h3 id="tasks"><a href="apps/tasks.html">Tasks</a></h3>
+<p>What there is to do today, this week and on each of your lists, with days to do it by, repeats and priorities. It needs no account and no Wi-Fi.</p>
+<h4>How to use it</h4>
+<p>Pick <b>Today</b>, <b>Next 7 Days</b>, <b>All</b> or one of your lists. Tap a box to tick a task, and tap its words to open it. With the buttons, Select ticks and holding Select opens. A ticked task stays in its place until you leave the page, so a slip is easily undone.</p>
+<p><b>+ Task</b> adds one: from Today it is due today, and from a list it goes on that list. Opening a task lets you set the day, how often it repeats, its list and its priority. When you tick a task that repeats, its next time is added for you.</p>
+<p>Days need the reader's clock, which is set when it joins Wi-Fi. Until then Today and Next 7 Days are left out.</p>
+<h4>Files</h4>
+<p>Everything is in one <code>todo.txt</code>, a plain format that many programs for computers and phones can open: one task to a line. Make a folder named <code>tasks</code> on the card and it is kept there, easy to reach from a computer. Without it, it is in this app's own folder.</p>
+<p><code>(A) Call the dentist +Health due:2026-12-30 t:14:00 rec:1w</code></p>
+<p><code>+</code> gives the list, with <code>_</code> for spaces, <code>due:</code> the day, <code>t:</code> the time, and <code>rec:</code> the repeat in days, weekdays, weeks, months or years (<code>3d</code>, <code>1b</code>, <code>2w</code>, <code>1m</code>, <code>1y</code>). Words it does not know are left as they are. Times are shown, but the reader does not ring.</p>
+<p>It shows up to 400 tasks in 80 lists, from a file of up to 24 KB.</p>
 <h3 id="flashcards"><a href="apps/flashcards.html">Flashcards</a></h3>
 <p>Shows a question, then its answer, and asks how well you knew it. Cards you know come back after days or months; the others come back in minutes.</p>
 <h4>Put decks on the card</h4>

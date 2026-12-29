@@ -1,0 +1,8 @@
+(A) 2026-12-20 Call the dentist about the appointment in January @phone +Health due:2026-12-28 t:14:00
+Water the plants +Home due:2026-12-29 rec:3d
+(B) Pay the rent +Home due:2026-12-31 rec:1m
+Milk +Shopping
+Eggs +Shopping
+x 2026-12-28 Bread +Shopping
+Finish the last two chapters before the book has to go back to the library, and look for the next one in the series while there due:2027-01-04
+Learn the names of the stars

@@ -1,0 +1,11 @@
+{
+  "title": "Tasks",
+  "description": "What there is to do, by day and by list, kept as a todo.txt file you can also edit on a computer or phone.",
+  "id": "io.github.hakarune.crossdeck.tasks",
+  "version": "1.0.0",
+  "changes": "First version.",
+  "requires": ["buttons"],
+  "tags": ["tool"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/tasks",
+  "deck": {"min_runtime": "1.0"}
+}

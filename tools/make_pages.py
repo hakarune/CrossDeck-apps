@@ -99,6 +99,7 @@ also use folders at the top of the card. An app cannot make a folder, so make th
 <tr><td><code>Games/fiveletters</code></td><td>Five Letters</td><td>word lists, if you want more words</td></tr>
 <tr><td><code>Games/hangman</code></td><td>Hangman</td><td>your own word lists</td></tr>
 <tr><td><code>notes</code></td><td>Notes</td><td>your notes, as Markdown files</td></tr>
+<tr><td><code>tasks</code></td><td>Tasks</td><td>your tasks, in <code>todo.txt</code></td></tr>
 <tr><td><code>sketches</code></td><td>Drawing</td><td>your drawings</td></tr>
 <tr><td><code>sleep</code></td><td>Wallpaper Finder</td><td>the pictures it saves</td></tr>
 <tr><td><code>study</code></td><td>Study</td><td>converted Anki decks, a folder each</td></tr>

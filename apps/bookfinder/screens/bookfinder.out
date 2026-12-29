@@ -758,7 +758,7 @@ fill 0,69 480x3 black
 text_box 28,80 424x58 "Tom Slade with the Colors (Tom Slade series #4)" font=small align=left lines=2 flags=0
 text_box 28,134 424x26 "Percy Keese Fitzhugh, 1918" font=small align=left lines=1 flags=0
 fill 24,167 432x1 black
-text_box 28,170 424x58 "The People's Natural History: Vol. 2 Mammalsâ€“Birds" font=small align=left lines=2 flags=0
+text_box 28,170 424x58 "The People's Natural History: Vol. 2 Mammals–Birds" font=small align=left lines=2 flags=0
 text_box 28,224 424x26 "Charles J. Cornish, 1905" font=small align=left lines=1 flags=0
 fill 24,257 432x1 black
 text_box 28,260 424x58 "The Old Man and the Sea" font=body align=left lines=2 flags=0

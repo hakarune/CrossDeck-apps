@@ -77,7 +77,7 @@ def main():
                 env["DECK_FS_ROOT"] = card
                 prepare(screens, card, env)
                 result = subprocess.run([str(runner), str(binary)], input=in_path.read_text(encoding="utf-8"),
-                                        capture_output=True, text=True, env=env)
+                                        capture_output=True, encoding="utf-8", env=env)
             actual = result.stdout.replace("\r\n", "\n")
             expected = out_path.read_text(encoding="utf-8").replace("\r\n", "\n")
             ran += 1

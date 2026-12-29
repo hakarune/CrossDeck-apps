@@ -1,0 +1,602 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "TASKS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 367,84 81x54 "1 late, 2" font=small align=right lines=1 flags=0
+text_box 32,84 323x54 "Today" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 432,148 16x54 "4" font=small align=right lines=1 flags=0
+text_box 32,148 388x54 "Next 7 Days" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 432,212 16x54 "7" font=small align=right lines=1 flags=0
+text_box 32,212 388x54 "All" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 432,276 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,276 388x54 "Inbox" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 432,340 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,340 388x54 "Health" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 432,404 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,404 388x54 "Home" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 432,468 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,468 388x54 "Shopping" font=body align=left lines=2 flags=0
+fill 24,527 432x1 black
+text_box 432,532 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,532 388x54 "Done" font=body align=left lines=2 flags=0
+fill 24,591 432x1 black
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Today" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,87 34x34 black width=3 radius=6 corners=15
+text_box 74,84 386x40 "Call the dentist about the " font=body align=left lines=1 flags=0
+text_box 74,124 386x40 "appointment in January " font=body align=left lines=1 flags=0
+text_box 74,164 386x40 "@phone" font=body align=left lines=1 flags=0
+text_box 74,204 378x25 "Yesterday 14:00, late, Health (A)" font=small align=left lines=1 flags=0
+fill 24,238 432x1 black
+stroke 24,252 34x34 black width=3 radius=6 corners=15
+text_box 74,249 386x40 "Water the plants" font=body align=left lines=1 flags=0
+text_box 74,289 378x25 "Today, every 3 days, Home" font=small align=left lines=1 flags=0
+fill 24,323 432x1 black
+text_box 24,691 432x27 "" font=small align=centre lines=1 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nTick\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Today" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,87 34x34 black width=3 radius=6 corners=15
+text_box 74,84 386x40 "Call the dentist about the " font=body align=left lines=1 flags=0
+text_box 74,124 386x40 "appointment in January " font=body align=left lines=1 flags=0
+text_box 74,164 386x40 "@phone" font=body align=left lines=1 flags=0
+text_box 74,204 378x25 "Yesterday 14:00, late, Health (A)" font=small align=left lines=1 flags=0
+fill 24,238 432x1 black
+stroke 24,252 34x34 black width=3 radius=6 corners=15
+text_box 74,249 386x40 "Water the plants" font=body align=left lines=1 flags=0
+text_box 74,289 378x25 "Today, every 3 days, Home" font=small align=left lines=1 flags=0
+fill 24,323 432x1 black
+text_box 24,691 432x27 "" font=small align=centre lines=1 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nTick\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Today" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,87 34x34 black width=3 radius=6 corners=15
+text_box 74,84 386x40 "Call the dentist about the " font=body align=left lines=1 flags=0
+text_box 74,124 386x40 "appointment in January " font=body align=left lines=1 flags=0
+text_box 74,164 386x40 "@phone" font=body align=left lines=1 flags=0
+text_box 74,204 378x25 "Yesterday 14:00, late, Health (A)" font=small align=left lines=1 flags=0
+fill 24,238 432x1 black
+stroke 24,252 34x34 black width=3 radius=6 corners=15
+line 32,270 -> 39,277 width=4 black
+line 39,277 -> 51,261 width=4 black
+text_box 74,249 386x40 "Water the plants" font=body align=left lines=1 flags=0
+fill 74,269 227x2 black
+text_box 74,289 378x25 "Today, Home" font=small align=left lines=1 flags=0
+fill 24,323 432x1 black
+text_box 24,691 432x27 "" font=small align=centre lines=1 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nTick\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Today" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,87 34x34 black width=3 radius=6 corners=15
+text_box 74,84 386x40 "Call the dentist about the " font=body align=left lines=1 flags=0
+text_box 74,124 386x40 "appointment in January " font=body align=left lines=1 flags=0
+text_box 74,164 386x40 "@phone" font=body align=left lines=1 flags=0
+text_box 74,204 378x25 "Yesterday 14:00, late, Health (A)" font=small align=left lines=1 flags=0
+fill 24,238 432x1 black
+stroke 24,252 34x34 black width=3 radius=6 corners=15
+text_box 74,249 386x40 "Water the plants" font=body align=left lines=1 flags=0
+text_box 74,289 378x25 "Today, every 3 days, Home" font=small align=left lines=1 flags=0
+fill 24,323 432x1 black
+text_box 24,691 432x27 "" font=small align=centre lines=1 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nTick\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Today" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,87 34x34 black width=3 radius=6 corners=15
+text_box 74,84 386x40 "Call the dentist about the " font=body align=left lines=1 flags=0
+text_box 74,124 386x40 "appointment in January " font=body align=left lines=1 flags=0
+text_box 74,164 386x40 "@phone" font=body align=left lines=1 flags=0
+text_box 74,204 378x25 "Yesterday 14:00, late, Health (A)" font=small align=left lines=1 flags=0
+fill 24,238 432x1 black
+stroke 24,252 34x34 black width=3 radius=6 corners=15
+text_box 74,249 386x40 "Water the plants" font=body align=left lines=1 flags=0
+text_box 74,289 378x25 "Today, every 3 days, Home" font=small align=left lines=1 flags=0
+fill 24,323 432x1 black
+text_box 24,691 432x27 "" font=small align=centre lines=1 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nTick\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Today" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,87 34x34 black width=3 radius=6 corners=15
+text_box 74,84 386x40 "Call the dentist about the " font=body align=left lines=1 flags=0
+text_box 74,124 386x40 "appointment in January " font=body align=left lines=1 flags=0
+text_box 74,164 386x40 "@phone" font=body align=left lines=1 flags=0
+text_box 74,204 378x25 "Yesterday 14:00, late, Health (A)" font=small align=left lines=1 flags=0
+fill 24,238 432x1 black
+stroke 24,252 34x34 black width=3 radius=6 corners=15
+text_box 74,249 386x40 "Water the plants" font=body align=left lines=1 flags=0
+text_box 74,289 378x25 "Today, every 3 days, Home" font=small align=left lines=1 flags=0
+fill 24,323 432x1 black
+stroke 24,337 34x34 black width=3 radius=6 corners=15
+text_box 74,334 386x40 "Buy stamps" font=body align=left lines=1 flags=0
+text_box 74,374 378x25 "Today" font=small align=left lines=1 flags=0
+fill 24,408 432x1 black
+text_box 24,691 432x27 "" font=small align=centre lines=1 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nTick\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "TASKS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 367,84 81x54 "1 late, 3" font=small align=right lines=1 flags=0
+text_box 32,84 323x54 "Today" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 432,148 16x54 "5" font=small align=right lines=1 flags=0
+text_box 32,148 388x54 "Next 7 Days" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 432,212 16x54 "8" font=small align=right lines=1 flags=0
+text_box 32,212 388x54 "All" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 432,276 16x54 "3" font=small align=right lines=1 flags=0
+text_box 32,276 388x54 "Inbox" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 432,340 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,340 388x54 "Health" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 432,404 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,404 388x54 "Home" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 432,468 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,468 388x54 "Shopping" font=body align=left lines=2 flags=0
+fill 24,527 432x1 black
+text_box 432,532 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,532 388x54 "Done" font=body align=left lines=2 flags=0
+fill 24,591 432x1 black
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "TASKS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 367,84 81x54 "1 late, 3" font=small align=right lines=1 flags=0
+text_box 32,84 323x54 "Today" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 432,148 16x54 "5" font=small align=right lines=1 flags=0
+text_box 32,148 388x54 "Next 7 Days" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 432,212 16x54 "8" font=small align=right lines=1 flags=0
+text_box 32,212 388x54 "All" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 432,276 16x54 "3" font=small align=right lines=1 flags=0
+text_box 32,276 388x54 "Inbox" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 432,340 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,340 388x54 "Health" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 432,404 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,404 388x54 "Home" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 432,468 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,468 388x54 "Shopping" font=body align=left lines=2 flags=0
+fill 24,527 432x1 black
+text_box 432,532 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,532 388x54 "Done" font=body align=left lines=2 flags=0
+fill 24,591 432x1 black
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "TASKS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 367,84 81x54 "1 late, 3" font=small align=right lines=1 flags=0
+text_box 32,84 323x54 "Today" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 432,148 16x54 "5" font=small align=right lines=1 flags=0
+text_box 32,148 388x54 "Next 7 Days" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 432,212 16x54 "8" font=small align=right lines=1 flags=0
+text_box 32,212 388x54 "All" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 432,276 16x54 "3" font=small align=right lines=1 flags=0
+text_box 32,276 388x54 "Inbox" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 432,340 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,340 388x54 "Health" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 432,404 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,404 388x54 "Home" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 432,468 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,468 388x54 "Shopping" font=body align=left lines=2 flags=0
+fill 24,527 432x1 black
+text_box 432,532 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,532 388x54 "Done" font=body align=left lines=2 flags=0
+fill 24,591 432x1 black
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "TASKS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 367,84 81x54 "1 late, 3" font=small align=right lines=1 flags=0
+text_box 32,84 323x54 "Today" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 432,148 16x54 "5" font=small align=right lines=1 flags=0
+text_box 32,148 388x54 "Next 7 Days" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 432,212 16x54 "8" font=small align=right lines=1 flags=0
+text_box 32,212 388x54 "All" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 432,276 16x54 "3" font=small align=right lines=1 flags=0
+text_box 32,276 388x54 "Inbox" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 432,340 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,340 388x54 "Health" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 432,404 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,404 388x54 "Home" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 432,468 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,468 388x54 "Shopping" font=body align=left lines=2 flags=0
+fill 24,527 432x1 black
+text_box 432,532 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,532 388x54 "Done" font=body align=left lines=2 flags=0
+fill 24,591 432x1 black
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Inbox" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,87 34x34 black width=3 radius=6 corners=15
+text_box 74,84 386x40 "Buy stamps" font=body align=left lines=1 flags=0
+text_box 74,124 378x25 "Today" font=small align=left lines=1 flags=0
+fill 24,158 432x1 black
+stroke 24,172 34x34 black width=3 radius=6 corners=15
+text_box 74,169 386x40 "Finish the last two chapters " font=body align=left lines=1 flags=0
+text_box 74,209 386x40 "before the book has to go " font=body align=left lines=1 flags=0
+text_box 74,249 386x40 "back to the library, and..." font=body align=left lines=1 flags=0
+text_box 74,289 378x25 "Monday" font=small align=left lines=1 flags=0
+fill 24,323 432x1 black
+stroke 24,337 34x34 black width=3 radius=6 corners=15
+text_box 74,334 386x40 "Learn the names of the " font=body align=left lines=1 flags=0
+text_box 74,374 386x40 "stars" font=body align=left lines=1 flags=0
+fill 24,423 432x1 black
+text_box 24,691 432x27 "" font=small align=centre lines=1 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nTick\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Inbox" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,87 34x34 black width=3 radius=6 corners=15
+text_box 74,84 386x40 "Buy stamps" font=body align=left lines=1 flags=0
+text_box 74,124 378x25 "Today" font=small align=left lines=1 flags=0
+fill 24,158 432x1 black
+stroke 24,172 34x34 black width=3 radius=6 corners=15
+text_box 74,169 386x40 "Finish the last two chapters " font=body align=left lines=1 flags=0
+text_box 74,209 386x40 "before the book has to go " font=body align=left lines=1 flags=0
+text_box 74,249 386x40 "back to the library, and..." font=body align=left lines=1 flags=0
+text_box 74,289 378x25 "Monday" font=small align=left lines=1 flags=0
+fill 24,323 432x1 black
+stroke 24,337 34x34 black width=3 radius=6 corners=15
+text_box 74,334 386x40 "Learn the names of the " font=body align=left lines=1 flags=0
+text_box 74,374 386x40 "stars" font=body align=left lines=1 flags=0
+fill 24,423 432x1 black
+text_box 24,691 432x27 "" font=small align=centre lines=1 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nTick\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Inbox" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,87 34x34 black width=3 radius=6 corners=15
+text_box 74,84 386x40 "Buy stamps" font=body align=left lines=1 flags=0
+text_box 74,124 378x25 "Today" font=small align=left lines=1 flags=0
+fill 24,158 432x1 black
+stroke 24,172 34x34 black width=3 radius=6 corners=15
+line 32,190 -> 39,197 width=4 black
+line 39,197 -> 51,181 width=4 black
+text_box 74,169 386x40 "Finish the last two chapters " font=body align=left lines=1 flags=0
+fill 74,189 374x2 black
+text_box 74,209 386x40 "before the book has to go " font=body align=left lines=1 flags=0
+fill 74,229 354x2 black
+text_box 74,249 386x40 "back to the library, and..." font=body align=left lines=1 flags=0
+fill 74,269 339x2 black
+text_box 74,289 378x25 "Monday" font=small align=left lines=1 flags=0
+fill 24,323 432x1 black
+stroke 24,337 34x34 black width=3 radius=6 corners=15
+text_box 74,334 386x40 "Learn the names of the " font=body align=left lines=1 flags=0
+text_box 74,374 386x40 "stars" font=body align=left lines=1 flags=0
+fill 24,423 432x1 black
+text_box 24,691 432x27 "" font=small align=centre lines=1 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nTick\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "TASKS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 367,84 81x54 "1 late, 3" font=small align=right lines=1 flags=0
+text_box 32,84 323x54 "Today" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 432,148 16x54 "4" font=small align=right lines=1 flags=0
+text_box 32,148 388x54 "Next 7 Days" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 432,212 16x54 "7" font=small align=right lines=1 flags=0
+text_box 32,212 388x54 "All" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 432,276 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,276 388x54 "Inbox" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 432,340 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,340 388x54 "Health" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 432,404 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,404 388x54 "Home" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 432,468 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,468 388x54 "Shopping" font=body align=left lines=2 flags=0
+fill 24,527 432x1 black
+text_box 432,532 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,532 388x54 "Done" font=body align=left lines=2 flags=0
+fill 24,591 432x1 black
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "TASKS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 367,84 81x54 "1 late, 3" font=small align=right lines=1 flags=0
+text_box 32,84 323x54 "Today" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 432,148 16x54 "4" font=small align=right lines=1 flags=0
+text_box 32,148 388x54 "Next 7 Days" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 432,212 16x54 "7" font=small align=right lines=1 flags=0
+text_box 32,212 388x54 "All" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 432,276 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,276 388x54 "Inbox" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 432,340 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,340 388x54 "Health" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 432,404 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,404 388x54 "Home" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 432,468 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,468 388x54 "Shopping" font=body align=left lines=2 flags=0
+fill 24,527 432x1 black
+text_box 432,532 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,532 388x54 "Done" font=body align=left lines=2 flags=0
+fill 24,591 432x1 black
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "TASKS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 367,84 81x54 "1 late, 3" font=small align=right lines=1 flags=0
+text_box 32,84 323x54 "Today" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 432,148 16x54 "4" font=small align=right lines=1 flags=0
+text_box 32,148 388x54 "Next 7 Days" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 432,212 16x54 "7" font=small align=right lines=1 flags=0
+text_box 32,212 388x54 "All" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 432,276 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,276 388x54 "Inbox" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 432,340 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,340 388x54 "Health" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 432,404 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,404 388x54 "Home" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 432,468 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,468 388x54 "Shopping" font=body align=left lines=2 flags=0
+fill 24,527 432x1 black
+text_box 432,532 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,532 388x54 "Done" font=body align=left lines=2 flags=0
+fill 24,591 432x1 black
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "TASKS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 367,84 81x54 "1 late, 3" font=small align=right lines=1 flags=0
+text_box 32,84 323x54 "Today" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 432,148 16x54 "4" font=small align=right lines=1 flags=0
+text_box 32,148 388x54 "Next 7 Days" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 432,212 16x54 "7" font=small align=right lines=1 flags=0
+text_box 32,212 388x54 "All" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 432,276 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,276 388x54 "Inbox" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 432,340 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,340 388x54 "Health" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 432,404 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,404 388x54 "Home" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 432,468 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,468 388x54 "Shopping" font=body align=left lines=2 flags=0
+fill 24,527 432x1 black
+text_box 432,532 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,532 388x54 "Done" font=body align=left lines=2 flags=0
+fill 24,591 432x1 black
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "TASKS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 367,84 81x54 "1 late, 3" font=small align=right lines=1 flags=0
+text_box 32,84 323x54 "Today" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 432,148 16x54 "4" font=small align=right lines=1 flags=0
+text_box 32,148 388x54 "Next 7 Days" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 432,212 16x54 "7" font=small align=right lines=1 flags=0
+text_box 32,212 388x54 "All" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 432,276 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,276 388x54 "Inbox" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 432,340 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,340 388x54 "Health" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 432,404 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,404 388x54 "Home" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 432,468 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,468 388x54 "Shopping" font=body align=left lines=2 flags=0
+fill 24,527 432x1 black
+text_box 432,532 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,532 388x54 "Done" font=body align=left lines=2 flags=0
+fill 24,591 432x1 black
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Health" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,87 34x34 black width=3 radius=6 corners=15
+text_box 74,84 386x40 "Call the dentist about the " font=body align=left lines=1 flags=0
+text_box 74,124 386x40 "appointment in January " font=body align=left lines=1 flags=0
+text_box 74,164 386x40 "@phone" font=body align=left lines=1 flags=0
+text_box 74,204 378x25 "Yesterday 14:00, late (A)" font=small align=left lines=1 flags=0
+fill 24,238 432x1 black
+text_box 24,691 432x27 "" font=small align=centre lines=1 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nTick\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Health" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,87 34x34 black width=3 radius=6 corners=15
+line 32,105 -> 39,112 width=4 black
+line 39,112 -> 51,96 width=4 black
+text_box 74,84 386x40 "Call the dentist about the " font=body align=left lines=1 flags=0
+fill 74,104 345x2 black
+text_box 74,124 386x40 "appointment in January " font=body align=left lines=1 flags=0
+fill 74,144 322x2 black
+text_box 74,164 386x40 "@phone" font=body align=left lines=1 flags=0
+fill 74,184 114x2 black
+text_box 74,204 378x25 "Yesterday 14:00" font=small align=left lines=1 flags=0
+fill 24,238 432x1 black
+text_box 24,691 432x27 "" font=small align=centre lines=1 flags=0
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+button_hints "Back\nTick\nPrev\nNext"
+refresh
