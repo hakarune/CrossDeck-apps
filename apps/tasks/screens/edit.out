@@ -29,8 +29,10 @@ fill 24,527 432x1 black
 text_box 432,532 16x54 "1" font=small align=right lines=1 flags=0
 text_box 32,532 388x54 "Done" font=body align=left lines=2 flags=0
 fill 24,591 432x1 black
-fill_round 24,722 432x68 black radius=12 corners=15
-text_box 34,730 412x52 "+ TASK" font=body align=centre lines=2 flags=2
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "+ TASK" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "SYNC" font=body align=centre lines=2 flags=0
 button_hints "Back\nSelect\nPrev\nNext"
 refresh
 clear

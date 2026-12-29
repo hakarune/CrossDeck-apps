@@ -1,0 +1,3 @@
+address = dav.test
+user = ann
+password = sesame

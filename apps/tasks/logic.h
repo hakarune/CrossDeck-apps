@@ -5,7 +5,8 @@
 //   x 2026-12-29 Buy milk +Shopping
 //
 // A task's list is its last +word, t: is the time and rec: how it repeats. Any
-// other word stays in the task's text.
+// other word stays in the task's text. rec:own is a repeat only a server knows,
+// and sync: is the name of the task's twin there (see sync.h).
 #pragma once
 
 #include <stdint.h>
@@ -15,6 +16,7 @@ namespace tasks {
 constexpr int kTextMax = 1024;
 constexpr int kListMax = 48;
 constexpr int kRepeatMax = 8;
+constexpr int kLinkMax = 11;  // ten letters or digits
 constexpr int kLineMax = kTextMax + 256;
 constexpr int kItems = 400;
 constexpr int kLists = 80;
@@ -190,6 +192,7 @@ inline int32_t nextDay(const char* repeat, const int32_t due, const int32_t toda
 inline void repeatWords(const char* r, char* out, const int cap) {
   Out o(out, cap);
   const Step s = step(r);
+  if (same(r, "own")) o.add("in its own way");
   if (s.count == 0) return;
   const char* unit = s.unit == 'd' ? "day" : s.unit == 'w' ? "week" : s.unit == 'm' ? "month" : s.unit == 'y' ? "year" : "weekday";
   o.add("every ");
@@ -209,17 +212,18 @@ struct Task {
   int minute = -1;
   char list[kListMax] = {};  // as in the file, with _ for spaces; "" is the inbox
   char repeat[kRepeatMax] = {};
+  char link[kLinkMax] = {};
   char text[kTextMax] = {};
   void clear() {
     done = false;
     priority = 0;
     doneDay = made = due = kNoDay;
     minute = -1;
-    list[0] = repeat[0] = text[0] = '\0';
+    list[0] = repeat[0] = link[0] = text[0] = '\0';
   }
 };
 
-enum Key : int { kWord, kListWord, kDue, kTime, kRepeat, kPriority };
+enum Key : int { kWord, kListWord, kDue, kTime, kRepeat, kLink, kPriority };
 
 inline bool keyed(const char* s, const int n, const char* key) {
   int i = 0;
@@ -231,6 +235,13 @@ inline bool keyed(const char* s, const int n, const char* key) {
 }
 inline bool isNone(const char* s, const int n) { return n == 4 && s[0] == 'n' && s[1] == 'o' && s[2] == 'n' && s[3] == 'e'; }
 
+inline bool isLink(const char* s, const int n) {
+  for (int i = 0; i < n; ++i) {
+    if (!((s[i] >= 'a' && s[i] <= 'z') || (s[i] >= '2' && s[i] <= '7'))) return false;
+  }
+  return n == kLinkMax - 1;
+}
+
 // What a word of the line is.
 inline Key kindOf(const char* s, const int n) {
   if (n > 1 && s[0] == '+' && !isDigit(s[1])) return kListWord;
@@ -239,8 +250,9 @@ inline Key kindOf(const char* s, const int n) {
   if (keyed(s, n, "rec:")) {
     char r[kRepeatMax];
     if (n - 4 < kRepeatMax) copy(r, kRepeatMax, s + 4, n - 4);
-    if (isNone(s + 4, n - 4) || (n - 4 < kRepeatMax && step(r).count > 0)) return kRepeat;
+    if (isNone(s + 4, n - 4) || (n - 4 < kRepeatMax && (step(r).count > 0 || same(r, "own")))) return kRepeat;
   }
+  if (keyed(s, n, "sync:") && (isNone(s + 5, n - 5) || isLink(s + 5, n - 5))) return kLink;
   if (keyed(s, n, "pri:") && (isNone(s + 4, n - 4) || (n == 5 && s[4] >= 'A' && s[4] <= 'Z'))) return kPriority;
   return kWord;
 }
@@ -308,6 +320,8 @@ inline void parse(const char* s, const int size, Task& t) {
       t.minute = readTime(v + 2, w.n - 2);
     } else if (k == kRepeat) {
       if (!isNone(v + 4, w.n - 4)) copy(t.repeat, kRepeatMax, v + 4, w.n - 4);
+    } else if (k == kLink) {
+      if (!isNone(v + 5, w.n - 5)) copy(t.link, kLinkMax, v + 5, w.n - 5);
     } else if (w.n == 5) {
       t.priority = v[4];
     }
@@ -365,6 +379,11 @@ inline int write(const Task& t, char* out, const int cap) {
     o.add(" rec:").add(t.repeat);
   } else if (has[kRepeat]) {
     o.add(" rec:none");
+  }
+  if (t.link[0] != '\0') {
+    o.add(" sync:").add(t.link);
+  } else if (has[kLink]) {
+    o.add(" sync:none");
   }
   if (t.done && t.priority != 0) {
     o.add(" pri:").add(t.priority);
@@ -437,6 +456,7 @@ struct File {
   int count = 0;
   int listCount = 0;
   bool more = false;  // the file has more tasks or lists than fit
+  char line[kLineMax + 64];
   Item items[kItems];
   char lists[kLists][kListMax];
 
@@ -502,7 +522,6 @@ struct File {
   }
 
   bool put(const int i, const Task& t) {
-    static char line[kLineMax + 64];
     const int n = write(t, line, sizeof line);
     if (n >= kLineMax || !splice(items[i].at, items[i].size, line, n)) return false;
     items[i].size = static_cast<int16_t>(n);
@@ -512,7 +531,6 @@ struct File {
 
   // At the end. Answers its place, or -1 when there is no room.
   int append(const Task& t) {
-    static char line[kLineMax + 64];
     const int n = write(t, line, sizeof line);
     const bool newline = size > 0 && s[size - 1] != '\n';
     if (count >= kItems || n >= kLineMax || size + n + 2 > cap) return -1;
@@ -565,9 +583,10 @@ inline int toggle(File& f, const int i, const int32_t today, Task& t) {
   t.due = next;
   const int to = f.append(t);
   if (to >= 0) {
-    // The ticked one is history: it does not repeat again when unticked.
+    // The ticked one is history: it does not repeat again when unticked, and
+    // the next one is what the server has.
     f.read(i, t);
-    t.repeat[0] = '\0';
+    t.repeat[0] = t.link[0] = '\0';
     f.put(i, t);
   }
   return to;

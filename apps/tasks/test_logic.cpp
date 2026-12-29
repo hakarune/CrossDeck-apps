@@ -1,9 +1,14 @@
 // Host test of Tasks' rules. GPL-3.0-or-later.
 #include "logic.h"
+#include "sync.h"
 
 #include <cstdio>
+#include <algorithm>
 #include <cstring>
+#include <map>
+#include <random>
 #include <string>
+#include <vector>
 
 using namespace tasks;
 
@@ -39,7 +44,11 @@ static std::string words(const int32_t day, const int32_t today) {
   return out;
 }
 
+#include "test_sync.inc"
+
 int main() {
+  testSync();
+
   // One line, and back.
   const std::string full = "(A) 2026-12-28 Call the dentist @phone +Health due:2026-12-30 t:14:05 rec:2w";
   read(full);
@@ -54,7 +63,7 @@ int main() {
 
   // Words that look like something else stay words.
   const char* const hard[] = {"Learn +basics", "x ray", "(A) minor", "2026-01-01 party", "Say due:2026-01-01", "Meet t:10:00",
-                              "Write rec:1w", "x 2026-01-01 y", "pri:A list", "+a +b +c"};
+                              "Write rec:1w", "x 2026-01-01 y", "pri:A list", "+a +b +c", "sync:abcdefghij on", "rec:own"};
   for (const char* h : hard) {
     for (int done = 0; done < 2; ++done) {
       for (int with = 0; with < 2; ++with) {
@@ -128,11 +137,15 @@ int main() {
   CHECK(file.count == 4 && !std::strcmp(task.text, "Rent") && task.done);
   file.read(3, task);
   CHECK(!task.done && task.priority == 'B');
+  // The server's twin goes on with the next time.
+  load("Rent due:2026-12-29 rec:1m sync:abcdefghij");
+  CHECK(toggle(file, 0, today, task) == 1 && now() == "x 2026-12-29 Rent due:2026-12-29\nRent due:2027-01-29 rec:1m sync:abcdefghij\n");
+  load("Milk +Shopping\nCall\nx Rent\n(B) Rent due:2027-01-29 rec:1m\n");
   file.remove(3);
   file.remove(2);
   file.remove(1);
   file.remove(0);
-  CHECK(file.count == 0 && now() == "\n  \n");
+  CHECK(file.count == 0 && now().empty());
   other.clear();
   copy(other.text, kTextMax, "First");
   load("");

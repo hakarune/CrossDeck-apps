@@ -1,0 +1,429 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "TASKS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 367,84 81x54 "1 late, 2" font=small align=right lines=1 flags=0
+text_box 32,84 323x54 "Today" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 432,148 16x54 "4" font=small align=right lines=1 flags=0
+text_box 32,148 388x54 "Next 7 Days" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 432,212 16x54 "7" font=small align=right lines=1 flags=0
+text_box 32,212 388x54 "All" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 432,276 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,276 388x54 "Inbox" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 432,340 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,340 388x54 "Health" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 432,404 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,404 388x54 "Home" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 432,468 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,468 388x54 "Shopping" font=body align=left lines=2 flags=0
+fill 24,527 432x1 black
+text_box 432,532 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,532 388x54 "Done" font=body align=left lines=2 flags=0
+fill 24,591 432x1 black
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "+ TASK" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "SYNC" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "TASKS" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 367,84 81x54 "1 late, 2" font=small align=right lines=1 flags=0
+text_box 32,84 323x54 "Today" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 432,148 16x54 "4" font=small align=right lines=1 flags=0
+text_box 32,148 388x54 "Next 7 Days" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 432,212 16x54 "7" font=small align=right lines=1 flags=0
+text_box 32,212 388x54 "All" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 432,276 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,276 388x54 "Inbox" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 432,340 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,340 388x54 "Health" font=body align=left lines=2 flags=0
+fill 24,399 432x1 black
+text_box 432,404 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,404 388x54 "Home" font=body align=left lines=2 flags=0
+fill 24,463 432x1 black
+text_box 432,468 16x54 "2" font=small align=right lines=1 flags=0
+text_box 32,468 388x54 "Shopping" font=body align=left lines=2 flags=0
+fill 24,527 432x1 black
+text_box 432,532 16x54 "1" font=small align=right lines=1 flags=0
+text_box 32,532 388x54 "Done" font=body align=left lines=2 flags=0
+fill 24,591 432x1 black
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "+ TASK" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "SYNC" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 365,84 83x54 "dav.test" font=small align=right lines=1 flags=0
+text_box 32,84 321x54 "Server" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 408,148 40x54 "ann" font=small align=right lines=1 flags=0
+text_box 32,148 364x54 "User" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 411,212 37x54 "Set" font=small align=right lines=1 flags=0
+text_box 32,212 367x54 "Password" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "SYNC NOW" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "FORGET" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Asking the server for its lists..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,80 432x70 "Which list is for tasks without a list?" font=small align=left lines=2 flags=0
+text_box 32,160 416x54 "Home" font=body align=left lines=2 flags=0
+fill 24,219 432x1 black
+text_box 32,224 416x54 "Personal" font=body align=left lines=2 flags=0
+fill 24,283 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,80 432x70 "Which list is for tasks without a list?" font=small align=left lines=2 flags=0
+text_box 32,160 416x54 "Home" font=body align=left lines=2 flags=0
+fill 24,219 432x1 black
+text_box 32,224 416x54 "Personal" font=body align=left lines=2 flags=0
+fill 24,283 432x1 black
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Reading list 1 of 2..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Reading list 2 of 2..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Comparing tasks..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 365,84 83x54 "dav.test" font=small align=right lines=1 flags=0
+text_box 32,84 321x54 "Server" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 408,148 40x54 "ann" font=small align=right lines=1 flags=0
+text_box 32,148 364x54 "User" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 411,212 37x54 "Set" font=small align=right lines=1 flags=0
+text_box 32,212 367x54 "Password" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 314,276 134x54 "Choose again" font=small align=right lines=1 flags=0
+text_box 32,276 270x54 "Tasks without a list" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 24,348 432x362 "2 tasks came or changed. 7 changes were sent." font=body align=centre lines=9 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "SYNC NOW" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "FORGET" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 365,84 83x54 "dav.test" font=small align=right lines=1 flags=0
+text_box 32,84 321x54 "Server" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 408,148 40x54 "ann" font=small align=right lines=1 flags=0
+text_box 32,148 364x54 "User" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 411,212 37x54 "Set" font=small align=right lines=1 flags=0
+text_box 32,212 367x54 "Password" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 314,276 134x54 "Choose again" font=small align=right lines=1 flags=0
+text_box 32,276 270x54 "Tasks without a list" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 24,348 432x362 "2 tasks came or changed. 7 changes were sent." font=body align=centre lines=9 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "SYNC NOW" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "FORGET" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 365,84 83x54 "dav.test" font=small align=right lines=1 flags=0
+text_box 32,84 321x54 "Server" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 408,148 40x54 "ann" font=small align=right lines=1 flags=0
+text_box 32,148 364x54 "User" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 411,212 37x54 "Set" font=small align=right lines=1 flags=0
+text_box 32,212 367x54 "Password" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 314,276 134x54 "Choose again" font=small align=right lines=1 flags=0
+text_box 32,276 270x54 "Tasks without a list" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 24,348 432x362 "2 tasks came or changed. 7 changes were sent." font=body align=centre lines=9 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "SYNC NOW" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "FORGET" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 365,84 83x54 "dav.test" font=small align=right lines=1 flags=0
+text_box 32,84 321x54 "Server" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 408,148 40x54 "ann" font=small align=right lines=1 flags=0
+text_box 32,148 364x54 "User" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 411,212 37x54 "Set" font=small align=right lines=1 flags=0
+text_box 32,212 367x54 "Password" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 314,276 134x54 "Choose again" font=small align=right lines=1 flags=0
+text_box 32,276 270x54 "Tasks without a list" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 24,348 432x362 "2 tasks came or changed. 7 changes were sent." font=body align=centre lines=9 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "SYNC NOW" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "FORGET" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 365,84 83x54 "dav.test" font=small align=right lines=1 flags=0
+text_box 32,84 321x54 "Server" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 408,148 40x54 "ann" font=small align=right lines=1 flags=0
+text_box 32,148 364x54 "User" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 411,212 37x54 "Set" font=small align=right lines=1 flags=0
+text_box 32,212 367x54 "Password" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 314,276 134x54 "Choose again" font=small align=right lines=1 flags=0
+text_box 32,276 270x54 "Tasks without a list" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 24,348 432x362 "2 tasks came or changed. 7 changes were sent." font=body align=centre lines=9 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "SYNC NOW" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "FORGET" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 365,84 83x54 "dav.test" font=small align=right lines=1 flags=0
+text_box 32,84 321x54 "Server" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 408,148 40x54 "ann" font=small align=right lines=1 flags=0
+text_box 32,148 364x54 "User" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 411,212 37x54 "Set" font=small align=right lines=1 flags=0
+text_box 32,212 367x54 "Password" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 314,276 134x54 "Choose again" font=small align=right lines=1 flags=0
+text_box 32,276 270x54 "Tasks without a list" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 24,348 432x362 "2 tasks came or changed. 7 changes were sent." font=body align=centre lines=9 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "SYNC NOW" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "FORGET" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 365,84 83x54 "dav.test" font=small align=right lines=1 flags=0
+text_box 32,84 321x54 "Server" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 408,148 40x54 "ann" font=small align=right lines=1 flags=0
+text_box 32,148 364x54 "User" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 411,212 37x54 "Set" font=small align=right lines=1 flags=0
+text_box 32,212 367x54 "Password" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 314,276 134x54 "Choose again" font=small align=right lines=1 flags=0
+text_box 32,276 270x54 "Tasks without a list" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 24,348 432x362 "2 tasks came or changed. 7 changes were sent." font=body align=centre lines=9 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "SYNC NOW" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "FORGET" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Joining Wi-Fi..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Asking the server for its lists..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Reading list 1 of 4..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Reading list 2 of 4..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Reading list 3 of 4..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Reading list 4 of 4..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Comparing tasks..." font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "SYNC" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 365,84 83x54 "dav.test" font=small align=right lines=1 flags=0
+text_box 32,84 321x54 "Server" font=body align=left lines=2 flags=0
+fill 24,143 432x1 black
+text_box 408,148 40x54 "ann" font=small align=right lines=1 flags=0
+text_box 32,148 364x54 "User" font=body align=left lines=2 flags=0
+fill 24,207 432x1 black
+text_box 411,212 37x54 "Set" font=small align=right lines=1 flags=0
+text_box 32,212 367x54 "Password" font=body align=left lines=2 flags=0
+fill 24,271 432x1 black
+text_box 314,276 134x54 "Choose again" font=small align=right lines=1 flags=0
+text_box 32,276 270x54 "Tasks without a list" font=body align=left lines=2 flags=0
+fill 24,335 432x1 black
+text_box 24,348 432x362 "All is the same on both sides." font=body align=centre lines=9 flags=0
+fill_round 24,722 210x68 black radius=12 corners=15
+text_box 34,730 190x52 "SYNC NOW" font=body align=centre lines=2 flags=2
+stroke 246,722 210x68 black width=2 radius=12 corners=15
+text_box 256,730 190x52 "FORGET" font=body align=centre lines=2 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh

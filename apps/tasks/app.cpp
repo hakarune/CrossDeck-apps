@@ -2,6 +2,9 @@
 // todo.txt file that a computer or a phone can read. GPL-3.0-or-later.
 #include "kit.h"
 #include "logic.h"
+#include "sync.h"
+
+inline void* operator new(decltype(sizeof 0), void* place) noexcept { return place; }
 
 namespace {
 
@@ -9,7 +12,8 @@ using tasks::kNoDay;
 
 enum : int {
   kAdd = 1, kClear, kMenu, kDue, kRepeat, kList, kPriority, kWords, kDelete, kTick, kNoDue, kEarlier, kLater, kNewList,
-  kToday = 20, kWeek, kAll, kDone,  // the views
+  kSync, kSyncNow, kForget, kAddress, kUser, kPassword, kInbox,
+  kToday = 40, kWeek, kAll, kDone,  // the views
   kListRow = 100, kDayCell = 200, kChoice = 300, kRow = 1000, kOpen = 2000
 };
 
@@ -19,19 +23,45 @@ constexpr int kSealLength = 7;
 constexpr int kMaxRows = 24;  // on one page
 constexpr int kBox = 34;
 
-tasks::File file;
 tasks::Task task;   // the one being looked at
 tasks::Task spare;  // for everything passing
-char doc[kCap + 16];
+
+// The file and what is made of it, or while it syncs, the sync: an X4 has no
+// room for both. Afterwards the file is read again.
+struct Card {
+  using Engine = caldav::Sync<Card>;
+  int read(int which, int at, char* to, int n);
+  bool write(int which, int at, const char* s, int n);
+  int request(const char* head, int headSize, const char* body, int size, int to);
+  void progress(int at, int of);
+};
+struct Plan {
+  tasks::File file;
+  char doc[kCap + 16];
+  short shown[tasks::kItems];
+  short nextOf[tasks::kItems];  // by row: the next time of a repeating task ticked just now, or -1
+  short pageStart[tasks::kItems];
+};
+union Room {
+  Plan plan;
+  alignas(8) char sync[sizeof(Card::Engine)];
+  char names[4 * 1024];
+  constexpr Room() : names{} {}
+} room;
+static_assert(sizeof(Card::Engine) <= sizeof(Plan), "the sync has the room of the file");
+tasks::File& file = room.plan.file;
+char (&doc)[kCap + 16] = room.plan.doc;
+short (&shown)[tasks::kItems] = room.plan.shown;
+short (&nextOf)[tasks::kItems] = room.plan.nextOf;
+short (&pageStart)[tasks::kItems] = room.plan.pageStart;
+Card card;
+caldav::Account account;
 char folder[160];  // "/tasks/", or the app's own folder when the card has none
 int32_t today = kNoDay;
 
 int view = kToday;
 int viewList = 0;  // of the lists, when view is kList
-short shown[tasks::kItems];
 int shownCount = 0;
-short nextOf[tasks::kItems];  // by row: the next time of a repeating task ticked just now, or -1
-int pageStart[tasks::kItems];
 int pageAt = 0;
 int pageNext = 0;
 int openAt = -1;  // the task being looked at
@@ -108,6 +138,25 @@ void full() { kit::tell("TASKS", "There is no room for this. Clear some ticked t
 void readClock() {
   DsnClock c;
   today = dsn_clock(&c, static_cast<uint32_t>(sizeof c)) >= 0 && c.year >= 2020 ? tasks::days(c.year, c.month, c.day) : kNoDay;
+}
+
+// Remembers for the next sync that a task was taken out here.
+void bury(const char kind, const char* link) {
+  if (link[0] == '\0' || account.address[0] == '\0') return;
+  char s[16] = {kind, ' '};
+  tasks::copy(s + 2, 12, link);
+  s[12] = '\n';
+  int at = 0;
+  char was[13];
+  while (card.read(caldav::kGoneFile, at, was, sizeof was) == static_cast<int>(sizeof was)) at += static_cast<int>(sizeof was);
+  card.write(caldav::kGoneFile, at, s, 13);
+}
+
+// A repeat that only the server knows can be ticked only there.
+bool tickable(const tasks::Task& t) {
+  if (t.done || !tasks::same(t.repeat, "own")) return true;
+  kit::tell("TASKS", "This task repeats in a way that only your server knows. Tick it there, then sync.");
+  return false;
 }
 
 // ---- What a view shows -------------------------------------------------------------
@@ -197,8 +246,8 @@ void drawHome() {
   const int foot = kit::footerTop();
   home.count = homeCount;
   home.draw(kit::kBarH + 8, foot - 8, homeName, homeValue, kListRow);
-  const kit::Choice c[] = {{"+ TASK", kAdd, true}};
-  kit::footer(c, 1);
+  const kit::Choice c[] = {{"+ TASK", kAdd, true}, {"SYNC", kSync, false}};
+  kit::footer(c, 2);
 }
 
 // ---- A list of tasks ------------------------------------------------------------------------
@@ -517,11 +566,15 @@ void look(const int i) {
     } else if (a == kWords) {
       changed = typeWords("The task, written anew");
     } else if (a == kTick) {
+      if (!tickable(task)) continue;
       tasks::toggle(file, openAt, today, spare);
       keep();
       return;
     } else if (a == kDelete) {
-      if (kit::tell("Task", "Delete this task? It cannot be brought back.", "DELETE", "KEEP") == 0) {
+      const bool twin = task.link[0] != '\0' && account.address[0] != '\0' && !task.done;
+      if (kit::tell("Task", twin ? "Delete this task? The next sync deletes it on your server too." : "Delete this task? It cannot be brought back.",
+                    "DELETE", "KEEP") == 0) {
+        bury(task.done ? 'c' : 'd', task.link);
         file.remove(openAt);
         keep();
         return;
@@ -555,16 +608,21 @@ void addTask() {
 
 // Unticking a repeating task takes its next time away again.
 void tick(const int row) {
+  file.read(shown[row], spare);
+  if (!tickable(spare)) return;
   const int next = nextOf[row];
   nextOf[row] = -1;
   if (next >= 0) {
     char repeat[tasks::kRepeatMax];
+    char link[tasks::kLinkMax];
     file.read(next, spare);
+    tasks::copy(link, sizeof link, spare.link);
     tasks::copy(repeat, sizeof repeat, spare.repeat);
     file.remove(next);
     for (short& n : nextOf) n = static_cast<short>(n > next ? n - 1 : n);
     file.read(shown[row], spare);
     tasks::copy(spare.repeat, sizeof spare.repeat, repeat);
+    tasks::copy(spare.link, sizeof spare.link, link);
     file.put(shown[row], spare);
   }
   nextOf[row] = static_cast<short>(tasks::toggle(file, shown[row], today, spare));
@@ -574,7 +632,10 @@ void tick(const int row) {
 void clearDone() {
   if (kit::tell("Done", "Take the ticked tasks out of the file? They cannot be brought back.", "CLEAR", "KEEP") != 0) return;
   for (int i = file.count; i-- > 0;) {
-    if (file.items[i].done) file.remove(i);
+    if (!file.items[i].done) continue;
+    file.read(i, spare);
+    bury('c', spare.link);
+    file.remove(i);
   }
   keep();
 }
@@ -589,7 +650,7 @@ void showView() {
     if (a == kit::kBack) return;
     if (a == kit::kPageDown) {
       if (pageNext < shownCount) {
-        pageStart[++pageAt] = pageNext;
+        pageStart[++pageAt] = static_cast<short>(pageNext);
         kit::focus = 0;
       }
     } else if (a == kit::kPageUp) {
@@ -613,17 +674,280 @@ void showView() {
   }
 }
 
+// ---- Sync ------------------------------------------------------------------------------------------------
+
+void fileName(char* out, const unsigned cap, const int which) {
+  static constexpr const char* kNames[] = {"todo.txt", "todo.part", "sync-a.dat", "sync-b.dat", "deleted.txt", "answer.tmp"};
+  if (which < caldav::kAnswer) {
+    pathOf(out, cap, kNames[which]);
+    return;
+  }
+  ui::Str<24> s;
+  s.add("answer-").add(which - caldav::kAnswer).add(".tmp");
+  pathOf(out, cap, s.c_str());
+}
+
+}  // namespace
+
+int Card::read(const int which, const int at, char* to, const int n) {
+  char path[200];
+  fileName(path, sizeof path, which);
+  const int got = dsn_fs_read_at(path, ui::len(path), static_cast<uint32_t>(at), to, static_cast<uint32_t>(n));
+  return got < 0 && at == 0 ? 0 : got;  // a file that is not there is empty
+}
+
+bool Card::write(const int which, const int at, const char* s, const int n) {
+  char path[200];
+  fileName(path, sizeof path, which);
+  // The state's head is written last, over the blank one.
+  const bool over = at > 0 || ((which == caldav::kStateA || which == caldav::kStateB) && s[0] != '\0');
+  if (over) return dsn_fs_write_at(path, ui::len(path), static_cast<uint32_t>(at), s, static_cast<uint32_t>(n)) == n;
+  if (n == 0) {
+    dsn_fs_delete(path, ui::len(path));
+    return true;
+  }
+  return dsn_fs_write(path, ui::len(path), s, static_cast<uint32_t>(n)) == n;
+}
+
+int Card::request(const char* head, const int headSize, const char* body, const int size, const int to) {
+  char path[200];
+  fileName(path, sizeof path, to);
+  return dsn_request_to_sd(head, static_cast<uint32_t>(headSize), body, static_cast<uint32_t>(size), path, ui::len(path));
+}
+
+void Card::progress(const int at, const int of) {
+  if (at < 0) {
+    kit::busy("SYNC", "Comparing tasks...");
+    return;
+  }
+  ui::Str<48> s;
+  s.add("Reading list ").add(at + 1).add(" of ").add(of).add("...");
+  kit::busy("SYNC", s.c_str());
+}
+
+namespace {
+
+// caldav.txt: a word and its value on each line, so that it can be written on
+// a computer too.
+struct Setting {
+  const char* name;
+  char* value;
+  int cap;
+};
+const Setting kSettings[] = {{"address", account.address, sizeof account.address},
+                             {"user", account.user, sizeof account.user},
+                             {"password", account.password, sizeof account.password},
+                             {"home", account.home, sizeof account.home},
+                             {"inbox", account.inbox, sizeof account.inbox}};
+
+void wholeAddress() {
+  if (account.address[0] == '\0' || caldav::hostEnd(account.address) > 0) return;
+  tasks::copy(spare.text, sizeof spare.text, account.address);
+  tasks::Out o(account.address, sizeof account.address);
+  o.add("https://").add(spare.text);
+}
+
+void readAccount() {
+  char path[200];
+  pathOf(path, sizeof path, "caldav.txt");
+  const int size = dsn_fs_read(path, ui::len(path), spare.text, sizeof spare.text);
+  const char* s = spare.text;
+  for (int at = 0; at < size;) {
+    int end = at;
+    while (end < size && s[end] != '\n') ++end;
+    int stop = end;
+    while (stop > at && static_cast<uint8_t>(s[stop - 1]) <= ' ') --stop;
+    for (const Setting& f : kSettings) {
+      const int n = tasks::length(f.name);
+      if (stop - at <= n || !tasks::keyed(s + at, stop - at, f.name)) continue;
+      int v = at + n;
+      while (v < stop && (s[v] == ' ' || s[v] == '=' || s[v] == ':')) ++v;
+      if (v > at + n) tasks::copy(f.value, f.cap, s + v, stop - v);
+    }
+    at = end + 1;
+  }
+  wholeAddress();
+}
+
+void keepAccount() {
+  tasks::Out o(spare.text, sizeof spare.text);
+  for (const Setting& f : kSettings) {
+    if (f.value[0] != '\0') o.add(f.name).add(" = ").add(f.value).add('\n');
+  }
+  char path[200];
+  pathOf(path, sizeof path, "caldav.txt");
+  if (dsn_fs_write(path, ui::len(path), spare.text, static_cast<uint32_t>(o.n)) != o.n) {
+    kit::tell("SYNC", "The settings could not be written to the card.");
+  }
+}
+
+ui::Str<240> outcome;  // of the last sync
+
+void drawSync() {
+  kit::begin("SYNC");
+  int y = kit::kBarH + 8;
+  const auto row = [&y](const char* name, const char* value, const int id) {
+    kit::row(ui::Rect{kit::kMargin, y, kit::inner(), kit::kRowH}, name, value, id);
+    y += kit::kRowH;
+  };
+  const char* host = account.address + (caldav::starts(account.address, "https://") ? 8 : 0);
+  row("Server", account.address[0] != '\0' ? host : "None", kAddress);
+  row("User", account.user[0] != '\0' ? account.user : "None", kUser);
+  row("Password", account.password[0] != '\0' ? "Set" : "None", kPassword);
+  if (account.inbox[0] != '\0') row("Tasks without a list", "Choose again", kInbox);
+  const int foot = kit::footerTop();
+  const char* s = outcome.n > 0 ? outcome.c_str()
+                  : account.address[0] == '\0'
+                      ? "Keeps your tasks in step with a CalDAV server, such as Nextcloud, Radicale or Vikunja. Type its address, or write caldav.txt on a computer."
+                  : caldav::starts(account.address, "http://")
+                      ? "Without https, others on the same network could read the password."
+                      : "";
+  if (s[0] != '\0') ui::text(ui::Rect{kit::kMargin, y + 12, kit::inner(), foot - y - 24}, s, DSN_FONT_BODY, DSN_ALIGN_CENTER, 9);
+  const kit::Choice c[] = {{"SYNC NOW", kSyncNow, true}, {"FORGET", kForget, false}};
+  kit::footer(c, account.address[0] != '\0' ? 2 : 1);
+}
+
+Card::Engine* engine;  // while it syncs
+const char* inboxName(const int i) { return engine->lists[i].word; }
+const char* inboxValue(const int) { return ""; }
+void drawInbox() {
+  kit::begin("SYNC");
+  ui::text(ui::Rect{kit::kMargin, kit::kBarH + 8, kit::inner(), 70}, "Which list is for tasks without a list?", DSN_FONT_BODY, DSN_ALIGN_LEFT, 2);
+  picks.count = engine->listCount;
+  picks.draw(kit::kBarH + 84, kit::bottom() - 8, inboxName, inboxValue, kChoice);
+}
+
+const char* troubleWords(const caldav::Trouble t) {
+  switch (t) {
+    case caldav::kNoAnswer: return "The server did not answer. Nothing was changed.";
+    case caldav::kDenied: return "The server refused the user or the password. Some servers want an app password.";
+    case caldav::kNotCalDav: return "There is no CalDAV at this address. Try the one your server gives for calendar programs.";
+    case caldav::kNoLists: return "The server has no list for tasks. Make one there first.";
+    default: return "The card could not be read or written. It may be full.";
+  }
+}
+
+void tellOutcome(const Card::Engine& e) {
+  outcome.clear();
+  const auto say = [](const int n, const char* one, const char* many) {
+    if (n > 0) outcome.add(outcome.n > 0 ? " " : "").add(n).add(n == 1 ? one : many);
+  };
+  if (e.broken) outcome.add("The connection was lost on the way. Sync again for the rest.");
+  say(e.got, " task came or changed.", " tasks came or changed.");
+  say(e.sent, " change was sent.", " changes were sent.");
+  say(e.removed, " was deleted there.", " were deleted there.");
+  if (outcome.n == 0 && e.failed + e.unlisted + e.unmoved + e.left == 0) outcome.add("All is the same on both sides.");
+  say(e.failed, " could not be sent.", " could not be sent.");
+  say(e.unlisted, " waits: its list is not on the server.", " wait: their list is not on the server.");
+  say(e.unmoved, " could not change its list.", " could not change their list.");
+  say(e.left, " did not fit here.", " did not fit here.");
+}
+
+void syncNow() {
+  outcome.clear();
+  if (!kit::online("SYNC")) return;
+  const int size = file.size;
+  readClock();
+  DsnClock c;
+  int minute = 0;
+  int offset = 0;
+  const int now = dsn_time();
+  if (today != kNoDay && now > 0 && dsn_clock(&c, static_cast<uint32_t>(sizeof c)) >= 0) {
+    minute = c.hour * 60 + c.minute;
+    offset = static_cast<int>(today - now / 86400) * 1440 + minute - now % 86400 / 60;
+    // The two were read a moment apart; zones are whole quarters of an hour.
+    offset = (offset + (offset < 0 ? -7 : 7)) / 15 * 15;
+  }
+  engine = new (room.sync) Card::Engine(task, spare);
+  Card::Engine& e = *engine;
+  kit::busy("SYNC", "Asking the server for its lists...");
+  e.open(card, account, offset, today, minute);
+  caldav::Trouble t = e.connect();
+  bool stop = false;
+  if (t == caldav::kFine) {
+    if (e.inbox < 0) {
+      const int a = pickFrom(drawInbox);
+      if (a >= kChoice) {
+        e.inbox = a - kChoice;
+      } else {
+        stop = true;
+      }
+    }
+    if (!stop) {
+      tasks::copy(account.inbox, sizeof account.inbox, e.lists[e.inbox].href);
+      keepAccount();
+      t = e.work(size, tasks::kItems, kCap);
+    }
+  }
+  if (!stop && t == caldav::kFine && e.removed > 5 && e.removed * 2 > e.removed + e.linked) {
+    ui::Str<160> s;
+    s.add("The server no longer has ").add(e.removed).add(" of your tasks. Take them out here too?");
+    stop = kit::tell("SYNC", s.c_str(), "TAKE OUT", "KEEP") != 0;
+  }
+  if (!stop && t == caldav::kFine && !e.finish(kSeal)) t = caldav::kCard;
+  if (!stop) {
+    if (t == caldav::kFine) {
+      tellOutcome(e);
+    } else {
+      outcome.add(troubleWords(t));
+    }
+  }
+  char path[200];
+  for (int i = caldav::kScratch; i <= caldav::kAnswer + e.listCount; ++i) {
+    fileName(path, sizeof path, i);
+    dsn_fs_delete(path, ui::len(path));
+  }
+}
+
+// False when the tasks could not be read again.
+bool syncScreen() {
+  outcome.clear();
+  kit::focusId = account.address[0] != '\0' ? kSyncNow : kAddress;
+  for (;;) {
+    const int a = kit::ask(drawSync);
+    if (a == kit::kBack) return true;
+    const Setting* f = a == kAddress ? &kSettings[0] : a == kUser ? &kSettings[1] : a == kPassword ? &kSettings[2] : nullptr;
+    const char* prompt = a == kAddress ? "The server's address" : a == kUser ? "The user's name" : "The password";
+    if (f != nullptr) {
+      if (kit::type(prompt, f->value, static_cast<unsigned>(f->cap))) {
+        if (a != kPassword) account.home[0] = account.inbox[0] = '\0';
+        wholeAddress();
+        keepAccount();
+        outcome.clear();
+      }
+    } else if (a == kInbox) {
+      account.inbox[0] = '\0';
+      keepAccount();
+    } else if (a == kForget) {
+      if (kit::tell("SYNC", "Forget the server and the password? Your tasks stay here and there.", "FORGET", "KEEP") == 0) {
+        for (const Setting& s : kSettings) s.value[0] = '\0';
+        removeFile("caldav.txt");
+        removeFile("deleted.txt");
+        outcome.clear();
+      }
+    } else if (a == kSyncNow) {
+      if (account.address[0] == '\0') {
+        kit::tell("SYNC", "Type the server's address first.");
+      } else {
+        syncNow();
+        if (!load()) return false;
+      }
+    }
+    kit::focusId = a;
+  }
+}
+
 }  // namespace
 
 int main() {
-  static char names[4 * 1024];
-  const int n = dsn_fs_list("/tasks", 6, names, sizeof names);
+  const int n = dsn_fs_list("/tasks", 6, room.names, sizeof room.names);
   if (n >= 0 || n == DSN_ERR_TOO_BIG) {
     deck_copy(folder, sizeof folder, "/tasks/");
   } else if (!store::path(folder, sizeof folder, "")) {
     return 1;
   }
   readClock();
+  readAccount();
   if (!load()) return 0;
   for (;;) {
     readClock();
@@ -635,6 +959,9 @@ int main() {
       view = kAll;
       addTask();
       kit::focusId = kAdd;
+    } else if (a == kSync) {
+      if (!syncScreen()) return 0;
+      kit::focusId = kSync;
     } else if (a >= kListRow) {
       view = homeRows[a - kListRow].view;
       viewList = homeRows[a - kListRow].list;

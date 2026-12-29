@@ -1,11 +1,11 @@
 {
   "title": "Tasks",
-  "description": "What there is to do, by day and by list, kept as a todo.txt file you can also edit on a computer or phone.",
+  "description": "What there is to do, by day and by list, kept as a todo.txt file you can also edit on a computer, and in step with your own CalDAV server.",
   "id": "io.github.hakarune.crossdeck.tasks",
-  "version": "1.0.0",
-  "changes": "First version.",
+  "version": "1.1.0",
+  "changes": "Syncs with your own CalDAV server, such as Nextcloud, Radicale or Vikunja. Uses less memory.",
   "requires": ["buttons"],
-  "tags": ["tool"],
+  "tags": ["tool", "wifi"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/tasks",
-  "deck": {"min_runtime": "1.0"}
+  "deck": {"min_runtime": "1.2"}
 }

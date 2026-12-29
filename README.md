@@ -234,7 +234,8 @@ Each has a host logic test and a desktop-runner screen trace.
 - **Weather** (`apps/weather`): now and the week ahead from Open-Meteo.
 - **Sign** (`apps/sign`): a short message across the whole screen.
 - **Notes** (`apps/notes`): lists to tick and notes, as Markdown files.
-- **Tasks** (`apps/tasks`): what there is to do, by day and by list, as a todo.txt file.
+- **Tasks** (`apps/tasks`): what there is to do, by day and by list, as a todo.txt file,
+  in step with your own CalDAV server if you want (`sync.h`; its test has a server in memory).
 - **Flashcards** (`apps/flashcards`): decks from text files on the FSRS-5
   schedule. Anki packages are not read.
 - **RSS** (`apps/rss`): the sites you follow, as words without pictures.
