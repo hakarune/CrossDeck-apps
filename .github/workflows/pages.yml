@@ -4,7 +4,7 @@ name: Pages
 on:
   push:
     branches: [main]
-    paths: ["docs/**", "catalog.json", "tools/mirror_packages.py", "tools/fetch_font_tools.py", ".github/workflows/pages.yml"]
+    paths: ["docs/**", "catalog.json", "tools/mirror_packages.py", "tools/fetch_font_tools.py", "tools/fetch_dictionaries.py", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
@@ -28,6 +28,8 @@ jobs:
         run: python3 tools/mirror_packages.py
       - name: Fetch what the font page runs on
         run: python3 tools/fetch_font_tools.py
+      - name: Fetch the dictionaries the reader can download
+        run: python3 tools/fetch_dictionaries.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs

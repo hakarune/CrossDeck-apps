@@ -95,6 +95,16 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
   licence is inside `fonttools.whl`; and the font converter of **CrossDeck** and
   **CrossPoint Reader** (MIT, named above).
 
+## The dictionaries
+
+Put on the site when it is published, unchanged, by `tools/fetch_dictionaries.py`,
+for CrossDeck to download:
+
+- **Open English WordNet** 2026 (github.com/globalwordnet/english-wordnet),
+  Copyright (c) 2019-present, The Open English WordNet Team, CC BY 4.0. It is
+  derived from **Princeton WordNet**, under the WordNet License. Both licences are
+  next to the files and are saved to the card with them.
+
 ## Quillwild's creatures
 
 The creatures, moves and pictures in `apps/quillwild/files/pack` are from
