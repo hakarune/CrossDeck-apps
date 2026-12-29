@@ -153,7 +153,7 @@ inline const char* problem(const Conf& c) {
 // ---- A chapter's words -------------------------------------------------------------
 
 constexpr int kMaxVerses = 176;  // Psalm 119
-constexpr int kTextMax = 32 * 1024;
+constexpr int kTextMax = 24 * 1024;  // Psalm 119 in Cyrillic, two bytes to a letter, is 23 KB
 
 // Takes each verse's markup a letter at a time and keeps the words: a
 // paragraph to a verse, headings on lines of their own above it. Notes, cross

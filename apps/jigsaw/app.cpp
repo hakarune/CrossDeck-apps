@@ -24,18 +24,22 @@ constexpr int kMaxBoxH = 380;
 constexpr int kMaxBoardBytes = jigsaw::strideFor(kMaxBoxH) * kMaxBoxH;
 
 jigsaw::Game game;
-// The decoded picture, needed only while shrinking it into bits.
-uint8_t art[kidsart::kBigBytes];
 uint8_t bits[kMaxBoardBytes];
 uint8_t gray[kidsart::kBigSide];
-jigsaw::Shrinker shrinker;
 jigsaw::Cuts cuts;
 int16_t trayColumn[jigsaw::kMaxWidth];
 
 // Working out which piece owns a pixel is slow on the reader, so the board and
 // the tray pieces are kept as drawn. A placed piece redraws only its own part
 // of the board.
-uint8_t composed[kMaxBoardBytes];
+alignas(8) uint8_t composed[kMaxBoardBytes];
+// While a picture is shrunk into bits nothing is drawn yet: the same room then
+// holds the decoded picture and what the shrinker needs.
+struct Shrinking {
+  uint8_t art[kidsart::kBigBytes];
+  jigsaw::Shrinker shrinker;
+};
+static_assert(sizeof(Shrinking) <= sizeof composed, "room for shrinking");
 bool composedPlaced[jigsaw::kMaxPieces];
 bool composedValid = false;
 constexpr int kMaxSlots = 10;
@@ -161,15 +165,17 @@ void choose(const int index) {
   }
   picture = ((index % count) + count) % count;
   loaded = false;
-  if (!kidsart::decodeBig(picture, art)) return;
+  forgetDrawn();
+  auto& work = *reinterpret_cast<Shrinking*>(composed);
+  if (!kidsart::decodeBig(picture, work.art)) return;
   int boxW = 0;
   int boxH = 0;
   layoutFor(computedArea(), boxW, boxH);
   const jigsaw::Fit f = jigsaw::fit(kidsart::kBigSide, kidsart::kBigSide, boxW, boxH);
-  const bool ok = shrinker.run(
+  const bool ok = work.shrinker.run(
       f,
-      [](const int sy, uint8_t* out) {
-        for (int x = 0; x < kidsart::kBigSide; ++x) out[x] = kidsart::inkAt(art, x, sy) ? 0 : 255;
+      [&work](const int sy, uint8_t* out) {
+        for (int x = 0; x < kidsart::kBigSide; ++x) out[x] = kidsart::inkAt(work.art, x, sy) ? 0 : 255;
         return true;
       },
       gray, bits);

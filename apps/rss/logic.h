@@ -12,7 +12,7 @@ using namespace html;
 
 constexpr int kFeeds = 12;
 constexpr int kPerFeed = 15;
-constexpr int kTitle = 120;
+constexpr int kTitle = 88;
 constexpr int kUrl = 300;
 
 inline uint32_t hash(const char* s) {

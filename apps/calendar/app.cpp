@@ -11,6 +11,7 @@ enum : int {
 };
 
 constexpr uint32_t kMagic = 0x314C4143u;
+constexpr uint32_t kWindowMagic = 0x324C4143u;
 constexpr int kMaxCalendars = 8;
 constexpr int kMaxEvents = 420;
 constexpr int kTextMax = 12 * 1024;
@@ -43,6 +44,7 @@ struct Window {
   cal::Zone home;
   char hint[48];  // the zone the calendars say they are in
   bool full;
+  bool titles;  // which of the two files has them
   int count;
   cal::Event events[kMaxEvents];
 };
@@ -53,8 +55,14 @@ Settings settings = {kMagic, -1, false, false, {}};
 Window all;
 cal::Zone home;
 int32_t now = 0;  // minutes, on the owner's clock; 0 when it is not set
-cal::Reader reader;
-cal::Words words;
+// The one reads calendars, the other an event's words: never both.
+union Room {
+  cal::Reader reader;
+  cal::Words words;
+  Room() {}
+} room;
+cal::Reader& reader = room.reader;
+cal::Words& words = room.words;
 char text[kTextMax];
 int textSize = 0;
 char piece[kPiece];
@@ -125,6 +133,40 @@ void nameFile(char* out, const unsigned cap, const uint32_t id, const bool other
     n = deck_append(out, n, cap, digit);
   }
   deck_append(out, n, cap, other ? "-b.ics" : "-a.ics");
+}
+
+// The events' titles are on the card, in one of two files: the days kept for
+// the next start go on having theirs while others are looked at.
+constexpr int kTogether = 16;
+char titles[kTogether][cal::kTitle];
+uint32_t titlesAt = 0;  // the number of the first
+int titlesHeld = 0;
+const char* titleFile() { return all.titles ? "titles-b.dat" : "titles-a.dat"; }
+
+void writeTitles() {
+  char path[240];
+  if (titlesHeld > 0 && store::path(path, sizeof path, titleFile())) {
+    if (titlesAt == 0) store::remove(titleFile());
+    dsn_fs_write_at(path, ui::len(path), titlesAt * cal::kTitle, titles, static_cast<uint32_t>(titlesHeld * cal::kTitle));
+  }
+  titlesAt += static_cast<uint32_t>(titlesHeld);
+  titlesHeld = 0;
+}
+void keepTitle(uint16_t, const char* title) {
+  deck_copy(titles[titlesHeld++], cal::kTitle, title);
+  if (titlesHeld == kTogether) writeTitles();
+}
+// Good until the next one is asked for.
+const char* titleOf(const cal::Event& e) {
+  static char title[cal::kTitle];
+  char path[240];
+  title[0] = '\0';
+  if (!store::path(path, sizeof path, titleFile()) ||
+      dsn_fs_read_at(path, ui::len(path), static_cast<uint32_t>(e.title) * cal::kTitle, title, cal::kTitle) != cal::kTitle) {
+    return "(no title)";
+  }
+  title[cal::kTitle - 1] = '\0';
+  return title;
 }
 
 bool isHidden(const uint32_t id) {
@@ -263,7 +305,10 @@ bool sameZone(const cal::Zone& a, const cal::Zone& b) { return cal::same(a.name,
 
 // ---- Reading the calendars -------------------------------------------------------
 
+bool savedTitles = false;  // the file the saved days have theirs in
+
 void saveWindow() {
+  savedTitles = all.titles;
   store::save("agenda.dat", &all, static_cast<unsigned>(reinterpret_cast<char*>(all.events + all.count) - reinterpret_cast<char*>(&all)));
 }
 
@@ -272,13 +317,16 @@ void readAll(const int32_t day) {
   if (calendarCount > 0) kit::busy("CALENDAR", "Reading your calendars...");
   const cal::Date d = cal::date(day);
   bool learned = false;
+  all.titles = !savedTitles;
   for (int pass = 0; pass < 2; ++pass) {
-    all.magic = kMagic;
+    all.magic = kWindowMagic;
     all.calendars = allIds();
     all.from = cal::days(d.y, d.m, 1) - 7;
     all.to = all.from + kSpan;
     all.home = home;
-    cal::Store store(all.events, kMaxEvents);
+    titlesAt = 0;
+    titlesHeld = 0;
+    cal::Store store(all.events, kMaxEvents, keepTitle);
     for (int i = 0; i < calendarCount; ++i) {
       Calendar& c = calendars[i];
       reader.open(&store, &home, all.from, all.to, static_cast<uint8_t>(i));
@@ -295,6 +343,7 @@ void readAll(const int32_t day) {
       }
       if (all.hint[0] == '\0' && cal::find(reader.zoneName) >= 0) deck_copy(all.hint, sizeof all.hint, reader.zoneName);
     }
+    writeTitles();
     all.count = store.count;
     all.full = store.full;
     // The calendars may have told where the owner is.
@@ -435,7 +484,7 @@ void drawEvent() {
   const cal::Event& e = all.events[shown];
   kit::begin(nameOf(e.calendar));
   int y = kit::kBarH + 14;
-  ui::text(ui::Rect{kit::kMargin, y, kit::inner(), 108}, e.title, DSN_FONT_TITLE, DSN_ALIGN_LEFT, 3);
+  ui::text(ui::Rect{kit::kMargin, y, kit::inner(), 108}, titleOf(e), DSN_FONT_TITLE, DSN_ALIGN_LEFT, 3);
   y += 116;
   ui::Str<100> s;
   const int32_t first = cal::floorDiv(e.start, cal::kDay);
@@ -653,11 +702,12 @@ void drawDays() {
     const bool isNow = !e.allDay && e.start <= now && e.end > now;
     const uint8_t flags = isNow ? DSN_TEXT_BOLD : 0;
     // A long title takes the calendar's line too.
-    if (multi > 1 && ui::textWidth(e.title, ui::len(e.title), DSN_FONT_BODY, flags) <= w) {
-      ui::text(ui::Rect{x, r.y + 5, w, 34}, e.title, DSN_FONT_BODY, DSN_ALIGN_LEFT, 1, flags);
+    const char* title = titleOf(e);
+    if (multi > 1 && ui::textWidth(title, ui::len(title), DSN_FONT_BODY, flags) <= w) {
+      ui::text(ui::Rect{x, r.y + 5, w, 34}, title, DSN_FONT_BODY, DSN_ALIGN_LEFT, 1, flags);
       ui::text(ui::Rect{x, r.y + 39, w, 25}, nameOf(e.calendar), DSN_FONT_SMALL, DSN_ALIGN_LEFT);
     } else {
-      ui::text(ui::Rect{x, r.y + 3, w, kLineH - 8}, e.title, DSN_FONT_BODY, DSN_ALIGN_LEFT, 2, flags);
+      ui::text(ui::Rect{x, r.y + 3, w, kLineH - 8}, title, DSN_FONT_BODY, DSN_ALIGN_LEFT, 2, flags);
     }
     ui::fill(ui::Rect{r.x, r.y + r.h - 1, r.w, 1}, DSN_COLOR_BLACK);
     kit::pick(r, kEvent + p.event);
@@ -865,13 +915,15 @@ int main() {
   loadCalendars();
   const int n = store::load("agenda.dat", &all, sizeof all);
   const int head = static_cast<int>(reinterpret_cast<char*>(all.events) - reinterpret_cast<char*>(&all));
-  if (n < head || all.magic != kMagic || all.count < 0 || all.count > kMaxEvents || all.calendars != allIds() ||
+  if (n < head || all.magic != kWindowMagic || all.count < 0 || all.count > kMaxEvents || all.calendars != allIds() ||
       n != head + all.count * static_cast<int>(sizeof(cal::Event))) {
     all.count = 0;
     all.from = all.to = 0;
+    all.titles = false;
     all.updated = 0;
     all.hint[0] = '\0';
   }
+  savedTitles = all.titles;
   setClock();
   if (now > 0) {
     if (calendarCount > 0) need(today());

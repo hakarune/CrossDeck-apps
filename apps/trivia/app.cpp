@@ -10,11 +10,12 @@ namespace {
 enum : int { kSolo = 1, kHost, kLevel, kGet, kAbout, kReveal, kNextQ, kHide, kEnd, kAnswer = 100 };
 
 constexpr uint32_t kMagic = 0x31565254u;
-constexpr int kMaxFile = 46 * 1024;
+constexpr int kMaxOne = 4 * 1024;  // one question, escaped
 constexpr int kAsk = 8;  // requests in one GET: 400 questions
 
 tv::State state;
-char batch[kMaxFile];  // the batch in hand
+tv::Finder found;  // where the questions of the batch in hand are
+char one[kMaxOne + 20];  // one of them, dressed as a batch
 int loaded = -1;
 tv::Question question;
 int at = -1;      // the question's place in its batch
@@ -34,10 +35,33 @@ const char* batchName(const int b) {
 bool loadBatch(const int b) {
   if (loaded == b) return true;
   loaded = -1;
-  const int n = store::load(batchName(b), batch, sizeof batch - 1);
-  if (n <= 0) return false;
-  batch[n] = '\0';
+  char path[200];
+  if (!store::path(path, sizeof path, batchName(b))) return false;
+  found = tv::Finder{};
+  for (;;) {
+    const int n = dsn_fs_read_at(path, ui::len(path), found.at, one, 2048);
+    if (n < 0) return false;
+    if (n == 0) break;
+    found.feed(one, n);
+  }
+  if (found.count == 0) return false;
   loaded = b;
+  return true;
+}
+
+// Reads question i of the loaded batch into `one`.
+bool loadOne(const int i) {
+  static const char kHead[] = "{\"results\":[";
+  char path[200];
+  if (i >= found.count || !store::path(path, sizeof path, batchName(loaded))) return false;
+  const int size = static_cast<int>(found.start[i + 1] - found.start[i]);
+  const int head = deck_copy(one, sizeof one, kHead);
+  if (size <= 0 || size > kMaxOne ||
+      dsn_fs_read_at(path, ui::len(path), found.start[i], one + head, static_cast<uint32_t>(size)) != size) {
+    return false;
+  }
+  // The comma before the next question, if it came along, does no harm.
+  deck_copy(one + head + size, 3, "]}");
   return true;
 }
 
@@ -52,10 +76,11 @@ bool deal() {
     for (int j = 0; j < state.size[b]; ++j) {
       const int i = (first + j) % state.size[b];
       if (tv::bit(state.seen[b], i) || tv::bit(state.hidden[b], i)) continue;
-      const char* q = json::at(json::get(batch, "results"), i);
+      if (!loadOne(i)) continue;
+      const char* q = json::at(json::get(one, "results"), 0);
       if (state.level != 0 && static_cast<uint8_t>(tv::levelOf(q)) != state.level) continue;
       tv::mark(state.seen[b], i);
-      if (!tv::read(batch, i, dsn_random(), question)) continue;
+      if (!tv::read(one, 0, dsn_random(), question)) continue;
       at = i;
       chosen = -1;
       shown = false;
@@ -210,8 +235,8 @@ void get() {
   if (!kit::online("TRIVIA")) return;
   // A token keeps the batches from repeating a question.
   char token[100] = "";
-  if (kit::get("https://opentdb.com/api_token.php?command=request", batch, sizeof batch) > 0) {
-    json::text(json::get(batch, "token"), token, sizeof token);
+  if (kit::get("https://opentdb.com/api_token.php?command=request", one, sizeof one) > 0) {
+    json::text(json::get(one, "token"), token, sizeof token);
   }
   loaded = -1;
   int got = 0;
@@ -224,10 +249,13 @@ void get() {
     ui::Str<240> url;
     url.add("https://opentdb.com/api.php?amount=50&type=multiple&encode=url3986");
     if (token[0] != '\0') url.add("&token=").add(token);
-    const int n = kit::get(url.c_str(), batch, sizeof batch);
+    char path[200];
+    const int n = store::path(path, sizeof path, batchName(state.batches)) ? kit::fetch(url.c_str(), path) : 0;
     if (n == DSN_ERR_CANCELLED) break;
-    const int c = n > 0 ? tv::count(batch) : 0;
-    if (c == 0 || !store::save(batchName(state.batches), batch, static_cast<unsigned>(n))) {
+    loaded = -1;
+    const int c = n > 0 && loadBatch(state.batches) ? found.count : 0;
+    if (c == 0) {
+      store::remove(batchName(state.batches));
       if (++failed > 2) break;
       continue;
     }

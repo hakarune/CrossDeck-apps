@@ -321,8 +321,9 @@ inline uint32_t le(const uint8_t* p, const int n) {
   for (int i = n - 1; i >= 0; --i) v = v << 8 | p[i];
   return v;
 }
-inline bool readBmp(const uint8_t* file, const int size, Picture& p) {
-  if (size < 62 || file[0] != 'B' || file[1] != 'M' || le(file + 28, 2) != 1 || le(file + 30, 4) != 0) return false;
+// `file` has the first `have` bytes of a file of `size`.
+inline bool readBmp(const uint8_t* file, const int have, const int size, Picture& p) {
+  if (have < 62 || file[0] != 'B' || file[1] != 'M' || le(file + 28, 2) != 1 || le(file + 30, 4) != 0) return false;
   const uint32_t from = le(file + 10, 4);
   const int w = static_cast<int>(le(file + 18, 4));
   int h = static_cast<int>(le(file + 22, 4));
@@ -333,17 +334,16 @@ inline bool readBmp(const uint8_t* file, const int size, Picture& p) {
   if (from > static_cast<uint32_t>(size) || stride * h > size - static_cast<int>(from)) return false;
   // The palette says which bit is the lighter one.
   const uint32_t palette = 14 + le(file + 14, 4);
-  if (palette + 8 > static_cast<uint32_t>(size)) return false;
+  if (palette + 8 > static_cast<uint32_t>(have)) return false;
   p = Picture{static_cast<int>(from), w, h, stride, topDown, file[palette + 4] >= file[palette]};
   return true;
 }
 
-// Turns the rows where they lie to run from the top with a set bit for black,
-// and, done again, back to how the file had them.
-inline void turn(uint8_t* file, const Picture& p) {
-  uint8_t* rows = file + p.from;
+// Turns some of the picture's rows, as the file has them, to run from the top
+// with a set bit for black.
+inline void turn(uint8_t* rows, const int count, const Picture& p) {
   if (!p.topDown) {
-    for (int a = 0, b = p.height - 1; a < b; ++a, --b) {
+    for (int a = 0, b = count - 1; a < b; ++a, --b) {
       for (int x = 0; x < p.stride; ++x) {
         const uint8_t t = rows[a * p.stride + x];
         rows[a * p.stride + x] = rows[b * p.stride + x];
@@ -352,7 +352,7 @@ inline void turn(uint8_t* file, const Picture& p) {
     }
   }
   if (!p.invert) return;
-  for (int y = 0; y < p.height; ++y) {
+  for (int y = 0; y < count; ++y) {
     // Only the picture's own bits: what pads a row stays clear.
     for (int x = 0; x < p.width; x += 8) {
       const int left = p.width - x;

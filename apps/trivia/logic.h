@@ -60,6 +60,21 @@ inline bool field(const char* p, char* out, const int cap) {
   return n > 0;
 }
 
+// Finds where each question of a batch starts, in the file as it came: the
+// texts in it are escaped, so a brace is always one of the file's own.
+struct Finder {
+  uint32_t start[kBatch + 1];  // and where the last one ends
+  int count = 0;
+  int depth = 0;
+  uint32_t at = 0;
+  void feed(const char* s, const int n) {
+    for (int i = 0; i < n; ++i, ++at) {
+      if (s[i] == '{' && ++depth == 2 && count < kBatch) start[count++] = at;
+      if (s[i] == '}' && depth-- == 2 && count > 0) start[count] = at + 1;
+    }
+  }
+};
+
 inline int count(const char* batch) {
   int n = 0;
   for (const char* q = json::first(json::get(batch, "results")); q != nullptr; q = json::next(q)) ++n;

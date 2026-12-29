@@ -95,6 +95,8 @@ def play(runner, binary, screens, events, buttons, seed, table):
             return Counter({"HANG": 1}), 0
     found = Counter()
     for line in r.stderr.splitlines():
+        if line.startswith("stack:"):
+            continue
         work = re.match(r"work: (\d+)", line)
         if not work:
             found[line] += 1

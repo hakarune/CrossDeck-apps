@@ -34,7 +34,12 @@ button_hints "Back\n\n\n"
 refresh
 clear
 back_button clear
-bitmap 0,0 480x800 480x800 format=1 mode=0 color=black rotation=0
+bitmap 0,0 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,136 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,272 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,408 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,544 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,680 480x2 480x2 format=1 mode=0 color=black rotation=0
 fill 0,682 480x118 white
 fill 0,682 480x2 black
 text_box 24,688 432x28 "From einkwall.ink" font=small align=centre lines=1 flags=0
@@ -98,7 +103,12 @@ button_hints "Back\n\n\n"
 refresh
 clear
 back_button clear
-bitmap 0,0 480x800 480x800 format=1 mode=0 color=black rotation=0
+bitmap 0,0 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,136 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,272 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,408 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,544 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,680 480x2 480x2 format=1 mode=0 color=black rotation=0
 fill 0,682 480x118 white
 fill 0,682 480x2 black
 text_box 24,688 432x28 "From einkwall.ink" font=small align=centre lines=1 flags=0
@@ -112,7 +122,12 @@ button_hints "Back\nSelect\nPrev\nNext"
 refresh_full
 clear
 back_button clear
-bitmap 0,0 480x800 480x800 format=1 mode=0 color=black rotation=0
+bitmap 0,0 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,136 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,272 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,408 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,544 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,680 480x2 480x2 format=1 mode=0 color=black rotation=0
 fill 0,682 480x118 white
 fill 0,682 480x2 black
 text_box 24,688 432x28 "From einkwall.ink" font=small align=centre lines=1 flags=0
@@ -146,7 +161,12 @@ button_hints "Back\n\n\n"
 refresh
 clear
 back_button clear
-bitmap 0,0 480x800 480x800 format=1 mode=0 color=black rotation=0
+bitmap 0,0 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,136 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,272 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,408 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,544 480x136 480x136 format=1 mode=0 color=black rotation=0
+bitmap 0,680 480x2 480x2 format=1 mode=0 color=black rotation=0
 fill 0,682 480x118 white
 fill 0,682 480x2 black
 text_box 24,688 432x28 "From einkwall.ink" font=small align=centre lines=1 flags=0

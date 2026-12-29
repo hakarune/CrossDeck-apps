@@ -7,9 +7,8 @@ namespace {
 
 enum : int { kRefresh = 1, kFeeds, kSaved, kAdd, kRemove, kSave, kWhole, kDelete, kPost = 100, kFeed = 1000, kKept = 1100 };
 
-constexpr uint32_t kMagic = 0x31535352u;
+constexpr uint32_t kMagic = 0x32535352u;
 constexpr int kMaxPosts = rss::kFeeds * rss::kPerFeed;
-constexpr int kTextMax = 32 * 1024;
 constexpr int kMaxKept = 60;
 constexpr int kPiece = 2048;
 
@@ -30,22 +29,33 @@ struct Kept {
 
 FeedInfo feeds[rss::kFeeds];
 int feedCount = 0;
-Index all;
 int only = -1;  // the feed the list is narrowed to
 short view[kMaxPosts];
 int viewCount = 0;
 kit::List list;
 kit::List feedList;
 kit::List keptList;
-// Words on the screen, or lists of names while there are none.
-char text[kTextMax];
+// The posts' index, or words: a post being read, a list of names. Whoever
+// writes to `text` calls loadIndex() when done with it.
+struct Saved {
+  Kept kept[kMaxKept];
+  char names[sizeof(Index) - sizeof kept];
+};
+union Room {
+  Index all;
+  char text[sizeof(Index)];
+  Saved saved;
+} room;
+Index& all = room.all;
+char (&text)[sizeof(Index)] = room.text;
+constexpr int kTextMax = sizeof(Index);
+rss::Post opened;  // the post being read
 int textSize = 0;
 kit::Pages pages;
-int open_ = -1;        // the post being read
 uint32_t openKept = 0;  // or the saved one
 bool isKept = false;
 bool wholePage = false;
-Kept kept[kMaxKept];
+Kept (&kept)[kMaxKept] = room.saved.kept;
 int keptCount = 0;
 rss::Feed reader;
 rss::Post fresh[rss::kPerFeed];
@@ -70,6 +80,28 @@ void saveIndex() {
   store::save("posts.dat", &all, static_cast<unsigned>(reinterpret_cast<char*>(all.posts + all.count) - reinterpret_cast<char*>(&all)));
 }
 
+// feeds.txt may have been changed on a computer since the index was written.
+void loadIndex() {
+  const int n = store::load("posts.dat", &all, sizeof all);
+  const int head = static_cast<int>(reinterpret_cast<char*>(all.posts) - reinterpret_cast<char*>(&all));
+  if (n < head || all.magic != kMagic || all.count < 0 || all.count > kMaxPosts ||
+      n != head + all.count * static_cast<int>(sizeof(rss::Post))) {
+    all.count = 0;
+  }
+  all.magic = kMagic;
+  int k = 0;
+  for (int i = 0; i < all.count; ++i) {
+    for (int f = 0; f < feedCount; ++f) {
+      if (rss::hash(feeds[f].url) != all.posts[i].source) continue;
+      all.posts[k] = all.posts[i];
+      all.posts[k++].feed = static_cast<uint8_t>(f);
+      break;
+    }
+  }
+  all.count = k;
+}
+
+// The index is saved: this uses its room.
 void saveFeeds() {
   int n = 0;
   text[0] = '\0';
@@ -80,6 +112,7 @@ void saveFeeds() {
     n = deck_append(text, n, kTextMax, "\n");
   }
   store::save("feeds.txt", text, static_cast<unsigned>(n));
+  loadIndex();
 }
 
 // One address a line, with the feed's title after a tab once it is known; a
@@ -363,7 +396,7 @@ void readPage(const rss::Post& p) {
 }
 
 void drawReading() {
-  kit::begin(isKept ? "SAVED" : feeds[all.posts[open_].feed].title);
+  kit::begin(isKept ? "SAVED" : feeds[opened.feed].title);
   const int foot = kit::footerTop();
   pages.draw(text, textSize, ui::Rect{kit::kMargin, kit::kBarH + 12, kit::inner(), foot - kit::kBarH - 46}, DSN_FONT_BODY);
   ui::Str<48> s;
@@ -377,7 +410,7 @@ void drawReading() {
   }
   kit::Choice c[2];
   int n = 0;
-  if (!wholePage && all.posts[open_].linkSize > 0) c[n++] = kit::Choice{"FULL PAGE", kWhole, true};
+  if (!wholePage && opened.linkSize > 0) c[n++] = kit::Choice{"FULL PAGE", kWhole, true};
   c[n++] = kit::Choice{"SAVE", kSave, false};
   kit::footer(c, n);
 }
@@ -390,9 +423,9 @@ void read() {
     const int a = kit::ask(drawReading);
     if (a == kit::kBack) return;
     if (pages.turn(a, textSize)) continue;
-    if (a == kWhole) readPage(all.posts[open_]);
+    if (a == kWhole) readPage(opened);
     if (a == kSave) {
-      const bool ok = store::save(keptFile(all.posts[open_].id), text, static_cast<unsigned>(textSize));
+      const bool ok = store::save(keptFile(opened.id), text, static_cast<unsigned>(textSize));
       kit::tell("RSS", ok ? "Saved. It stays on the card, under SAVED, until you delete it." : "It could not be saved.");
     }
     if (a == kDelete && kit::tell("SAVED", "Delete this from the card?", "DELETE", "KEEP") == 0) {
@@ -403,14 +436,15 @@ void read() {
 }
 
 void openPost(const int i) {
-  open_ = i;
-  isKept = wholePage = false;
-  loadPost(all.posts[i]);
   if (!all.posts[i].read) {
     all.posts[i].read = true;
     saveIndex();
   }
+  opened = all.posts[i];
+  isKept = wholePage = false;
+  loadPost(opened);
   read();
+  loadIndex();
 }
 
 // ---- Saved posts -------------------------------------------------------------
@@ -419,9 +453,10 @@ void findKept() {
   keptCount = 0;
   char dir[160];
   if (dsn_fs_app_dir(dir, sizeof dir) <= 0) return;
-  const int n = dsn_fs_list(dir, ui::len(dir), text, kTextMax - 1);
-  text[n > 0 ? n : 0] = '\0';
-  for (const char* p = text; *p != '\0' && keptCount < kMaxKept;) {
+  char* names = room.saved.names;
+  const int n = dsn_fs_list(dir, ui::len(dir), names, sizeof room.saved.names - 1);
+  names[n > 0 ? n : 0] = '\0';
+  for (const char* p = names; *p != '\0' && keptCount < kMaxKept;) {
     if (rss::starts(p, "saved-")) {
       uint32_t id = 0;
       int k = 6;
@@ -469,7 +504,7 @@ void showKept() {
   for (;;) {
     findKept();
     const int a = kit::ask(drawKept);
-    if (a == kit::kBack) return;
+    if (a == kit::kBack) break;
     if (keptList.turn(a) || a < kKept) continue;
     openKept = kept[a - kKept].id;
     textSize = store::load(keptFile(openKept), text, kTextMax);
@@ -479,6 +514,7 @@ void showKept() {
     read();
     isKept = false;
   }
+  loadIndex();
 }
 
 // ---- Lists -------------------------------------------------------------------
@@ -592,24 +628,7 @@ void posts() {
 
 int main() {
   loadFeeds();
-  const int n = store::load("posts.dat", &all, sizeof all);
-  const int head = static_cast<int>(reinterpret_cast<char*>(all.posts) - reinterpret_cast<char*>(&all));
-  if (n < head || all.magic != kMagic || all.count < 0 || all.count > kMaxPosts ||
-      n != head + all.count * static_cast<int>(sizeof(rss::Post))) {
-    all.count = 0;
-  }
-  all.magic = kMagic;
-  // feeds.txt may have been changed on a computer since.
-  int k = 0;
-  for (int i = 0; i < all.count; ++i) {
-    for (int f = 0; f < feedCount; ++f) {
-      if (rss::hash(feeds[f].url) != all.posts[i].source) continue;
-      all.posts[k] = all.posts[i];
-      all.posts[k++].feed = static_cast<uint8_t>(f);
-      break;
-    }
-  }
-  all.count = k;
+  loadIndex();
   posts();
   return 0;
 }

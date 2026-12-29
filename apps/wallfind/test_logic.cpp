@@ -77,12 +77,12 @@ int main(int argc, char** argv) {
   bmp[62] = 0xFF, bmp[63] = 0xC0, bmp[66] = 0x7F, bmp[67] = 0xC0;
   const std::vector<uint8_t> before = bmp;
   Picture p;
-  CHECK(readBmp(bmp.data(), 70, p) && p.width == 10 && p.height == 2 && p.stride == 4 && p.from == 62);
-  turn(bmp.data(), p);
+  CHECK(readBmp(bmp.data(), 66, 70, p) && p.width == 10 && p.height == 2 && p.stride == 4 && p.from == 62);
+  turn(bmp.data() + p.from, 2, p);
   CHECK(bmp[62] == 0x80 && bmp[63] == 0 && bmp[66] == 0 && bmp[67] == 0 && bmp[68] == 0);
-  turn(bmp.data(), p);
+  turn(bmp.data() + p.from, 2, p);
   CHECK(bmp == before);
-  CHECK(!readBmp(bmp.data(), 69, p));
+  CHECK(!readBmp(bmp.data(), 66, 69, p));
 
   // The sites' own answers, when given: folder with wall.json and so on.
   if (argc > 1) {

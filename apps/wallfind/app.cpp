@@ -11,6 +11,7 @@ namespace {
 enum : int { kNext = 1, kSave, kSites, kFind, kSite = 100 };
 constexpr uint32_t kMagic = 0x31465757u;
 constexpr int kFileMax = 52 * 1024;  // a 1-bit picture of 480 x 800, and some
+constexpr int kRoom = 8 * 1024;
 
 struct Saved {
   uint32_t magic;
@@ -22,7 +23,7 @@ wf::Picks picks[wf::kSites];
 bool failed[wf::kSites];
 wf::Reader reader;
 wf::LinkFinder finder;
-uint8_t file[kFileMax];
+uint8_t file[kRoom];  // a piece of a file
 wf::Picture picture;
 int fileSize = 0;
 bool shown = false;  // there is a picture to see
@@ -62,7 +63,6 @@ int attempt() {
     const int got = kit::fetch(wf::kInfo[s].list, web);
     if (got == DSN_ERR_CANCELLED) return got;
     if (got > 0) {
-      shown = false;  // the picture's place is used to read the list
       reader.open(site, picks[s]);
       readWeb(reader);
     }
@@ -77,7 +77,6 @@ int attempt() {
     const int got = kit::fetch(link, web);
     if (got == DSN_ERR_CANCELLED) return got;
     finder = wf::LinkFinder{};
-    shown = false;
     if (got > 0) readWeb(finder);
     if (!finder.found) return 0;
     image = finder.url;
@@ -85,13 +84,12 @@ int attempt() {
   const int got = kit::fetch(image, web);
   if (got == DSN_ERR_CANCELLED) return got;
   if (got <= 0) return 0;
+  shown = false;
   const int made = dsn_image_convert(web, ui::len(web), bmp, ui::len(bmp), 800);
   if (made <= 0 || made > kFileMax) return 0;
-  const int size = dsn_fs_read(bmp, ui::len(bmp), file, sizeof file);
-  shown = false;
-  if (size <= 0 || !wf::readBmp(file, size, picture)) return 0;
-  wf::turn(file, picture);
-  fileSize = size;
+  const int size = dsn_fs_read_at(bmp, ui::len(bmp), 0, file, 256);
+  if (size < 62 || !wf::readBmp(file, size, made, picture)) return 0;
+  fileSize = made;
   shown = true;
   kept = false;
   from = site;
@@ -127,9 +125,23 @@ void drawPicture() {
   dsn_back_button(0, 0, 0, 0);
   const int h = ui::height();
   const int across = picture.stride * 8;
-  ui::picture(ui::Rect{(ui::width() - picture.width) / 2, (h - picture.height) / 2, across, picture.height},
-              file + picture.from, across, picture.height);
+  // Down to the buttons, which cover the rest.
   const int top = kit::footerTop() - 40;
+  const int above = (h - picture.height) / 2;
+  const int shownRows = picture.height < top - above ? picture.height : top - above;
+  const int band = kRoom / picture.stride;
+  for (int y = 0; y < shownRows; y += band) {
+    const int rows = shownRows - y < band ? shownRows - y : band;
+    // The file may have its lowest row first.
+    const int first = picture.topDown ? y : picture.height - y - rows;
+    const int size = rows * picture.stride;
+    if (dsn_fs_read_at(bmp, ui::len(bmp), static_cast<uint32_t>(picture.from + first * picture.stride), file,
+                       static_cast<uint32_t>(size)) != size) {
+      break;
+    }
+    wf::turn(file, rows, picture);
+    ui::picture(ui::Rect{(ui::width() - picture.width) / 2, above + y, across, rows}, file, across, rows);
+  }
   ui::fill(ui::Rect{0, top, ui::width(), h - top}, DSN_COLOR_WHITE);
   ui::fill(ui::Rect{0, top, ui::width(), 2}, DSN_COLOR_BLACK);
   ui::Str<64> s;
@@ -161,10 +173,15 @@ void drawSites() {
 }
 
 bool copyTo(const char* path) {
-  wf::turn(file, picture);
-  const bool ok = dsn_fs_write(path, ui::len(path), file, static_cast<uint32_t>(fileSize)) == fileSize;
-  wf::turn(file, picture);
-  return ok;
+  for (int at = 0; at < fileSize;) {
+    const int n = dsn_fs_read_at(bmp, ui::len(bmp), static_cast<uint32_t>(at), file, kRoom);
+    if (n <= 0) return false;
+    const int put = at == 0 ? dsn_fs_write(path, ui::len(path), file, static_cast<uint32_t>(n))
+                            : dsn_fs_write_at(path, ui::len(path), static_cast<uint32_t>(at), file, static_cast<uint32_t>(n));
+    if (put != n) return false;
+    at += n;
+  }
+  return true;
 }
 
 void keep() {

@@ -18,6 +18,10 @@ int main() {
       "[\"Salt\",\"Air%20%26%20ash\",\"Tin\"]},{\"type\":\"multiple\",\"difficulty\":\"hard\",\"category\":\"Art\","
       "\"question\":\"Second%3F\",\"correct_answer\":\"Yes\",\"incorrect_answers\":[\"No\",\"Maybe\"]}]}";
   CHECK(count(batch) == 2);
+  Finder found;
+  for (const char* p = batch; *p != '\0'; ++p) found.feed(p, 1);
+  CHECK(found.count == 2 && batch[found.start[0]] == '{' && batch[found.start[1]] == '{');
+  CHECK(found.start[1] > found.start[0] && batch[found.start[2] - 1] == '}');
   bool places[4] = {};
   for (uint32_t seed = 0; seed < 200; ++seed) {
     Question q;

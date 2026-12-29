@@ -13,6 +13,7 @@ enum : int { kSearch = 1, kContinue, kRandom, kLanguages, kContents, kLinks, kHo
 enum : uint32_t { kTitles = 3 };  // the pool's files after the decoder's three; one more for the second index
 
 constexpr uint32_t kMagic = 0x31434E45u;
+constexpr uint32_t kUnpackedMagic = 0x32434E45u;  // in pieces of 4 KB
 constexpr int kMaxPacks = 8;
 constexpr int kMaxRows = 48;
 constexpr int kMaxRecent = 8;
@@ -75,7 +76,7 @@ struct Card {
     return dsn_fs_write(p, ui::len(p), data, static_cast<uint32_t>(size)) == size;
   }
 };
-using Pages = zstd::Pool<Card, 9>;
+using Pages = zstd::Pool<Card, 6>;
 using Decoder = zstd::Decoder<Pages, Card>;
 
 Card card;
@@ -260,7 +261,7 @@ enum class Got : uint8_t { Good, Absent, Damaged };
 
 // Unpacks a block onto the card, unless it is the one there already.
 Got unpack(const uint32_t block) {
-  if (unpacked.magic == kMagic && unpacked.block == block && unpacked.built == packs[pack].built &&
+  if (unpacked.magic == kUnpackedMagic && unpacked.block == block && unpacked.built == packs[pack].built &&
       deck_compare(unpacked.folder, packs[pack].folder) == 0) {
     return Got::Good;
   }
@@ -287,7 +288,7 @@ Got unpack(const uint32_t block) {
     pool.failed = false;
     return Got::Damaged;
   }
-  unpacked.magic = kMagic;
+  unpacked.magic = kUnpackedMagic;
   deck_copy(unpacked.folder, sizeof unpacked.folder, packs[pack].folder);
   unpacked.built = packs[pack].built;
   unpacked.block = block;

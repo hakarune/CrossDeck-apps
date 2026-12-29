@@ -221,7 +221,7 @@ enum : uint32_t { kFrame = 0, kDictionary = 1, kOutput = 2 };
 // each kChunk bytes and for the last, shorter piece.
 template <class Pages, class Sink>
 struct Decoder {
-  static constexpr int kChunk = 8 * 1024;
+  static constexpr int kChunk = 4 * 1024;
 
   uint8_t out[kChunk];
   uint32_t chunkStart;  // where out begins in the output

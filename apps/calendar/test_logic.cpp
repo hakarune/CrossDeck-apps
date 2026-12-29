@@ -3,6 +3,7 @@
 #include <string.h>
 
 #include <string>
+#include <vector>
 
 #include "logic.h"
 
@@ -20,10 +21,15 @@ static cal::Event events[200];
 static cal::Reader reader;
 
 // Reads a calendar for `count` days from a date, `piece` bytes at a time.
+static std::vector<std::string> titles;
 static cal::Store read(const std::string& body, const char* place, const int32_t from, const int count, const int piece = 7, const int cap = 200) {
   static cal::Zone home;
   home = cal::known(cal::find(place));
-  cal::Store store(events, cap);
+  titles.clear();
+  cal::Store store(events, cap, [](const uint16_t number, const char* title) {
+    titles.resize(number + 1);
+    titles[number] = title;
+  });
   const std::string all = "BEGIN:VCALENDAR\r\n" + body + "END:VCALENDAR\r\n";
   reader.open(&store, &home, from, from + count, 3);
   for (size_t i = 0; i < all.size(); i += piece) reader.feed(all.data() + i, static_cast<int>(all.size() - i < static_cast<size_t>(piece) ? all.size() - i : piece));
@@ -65,13 +71,13 @@ int main() {
   for (int piece = 1; piece < 40; ++piece) {
     const cal::Store s = read(event("UID:a\r\nSUMMARY:Tea\\, cake\\nand a lo\r\n ng talk\r\nDTSTART:20261223T140000Z\r\nDTEND:20261223T153000Z\r\n"),
                               "Europe/Berlin", cal::days(2026, 12, 20), 7, piece);
-    if (s.count != 1 || strcmp(events[0].title, "Tea, cake and a long talk") != 0 || events[0].start != at(2026, 12, 23, 15) ||
+    if (s.count != 1 || strcmp(titles[events[0].title].c_str(), "Tea, cake and a long talk") != 0 || events[0].start != at(2026, 12, 23, 15) ||
         events[0].end != at(2026, 12, 23, 16, 30) || events[0].calendar != 3) {
       CHECK(false);
     }
   }
   cal::Store s = read(event("UID:a\r\nDTSTART;VALUE=DATE:20261219\r\nDTEND;VALUE=DATE:20261221\r\n"), "UTC", cal::days(2026, 12, 20), 7);
-  CHECK(s.count == 1 && events[0].allDay && strcmp(events[0].title, "(no title)") == 0);
+  CHECK(s.count == 1 && events[0].allDay && strcmp(titles[events[0].title].c_str(), "(no title)") == 0);
   s = read(event("UID:a\r\nDTSTART;VALUE=DATE:20261219\r\n"), "UTC", cal::days(2026, 12, 20), 7);
   CHECK(s.count == 0);
   s = read(event("UID:a\r\nSTATUS:CANCELLED\r\nDTSTART:20261223T140000Z\r\n"), "UTC", cal::days(2026, 12, 20), 7);
@@ -79,7 +85,7 @@ int main() {
   // An alarm inside an event has words of its own.
   s = read(event("UID:a\r\nSUMMARY:Mine\r\nDTSTART:20261223T140000\r\nBEGIN:VALARM\r\nSUMMARY:Alarm\r\nTRIGGER:-PT5M\r\nEND:VALARM\r\nDURATION:P1DT2H\r\n"),
            "Asia/Tokyo", cal::days(2026, 12, 20), 7);
-  CHECK(s.count == 1 && strcmp(events[0].title, "Mine") == 0 && events[0].start == at(2026, 12, 23, 14) && events[0].end == at(2026, 12, 24, 16));
+  CHECK(s.count == 1 && strcmp(titles[events[0].title].c_str(), "Mine") == 0 && events[0].start == at(2026, 12, 23, 14) && events[0].end == at(2026, 12, 24, 16));
 
   // Repeats, with one left out, one moved and one cancelled.
   const std::string weekly = event("UID:w\r\nSUMMARY:Class\r\nDTSTART;TZID=America/New_York:20260105T090000\r\nDTEND;TZID=America/New_York:20260105T100000\r\n"
@@ -90,7 +96,7 @@ int main() {
   CHECK(s.count == 4);
   CHECK(events[0].start == at(2026, 3, 2, 14));
   CHECK(events[1].start == at(2026, 3, 4, 14));
-  CHECK(events[2].start == at(2026, 3, 12, 15) && strcmp(events[2].title, "Class, later") == 0);
+  CHECK(events[2].start == at(2026, 3, 12, 15) && strcmp(titles[events[2].title].c_str(), "Class, later") == 0);
   // America has changed its clocks by now and Britain has not.
   CHECK(events[3].start == at(2026, 3, 18, 13));
 

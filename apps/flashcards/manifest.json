@@ -2,10 +2,10 @@
   "title": "Flashcards",
   "description": "Review decks you make in a spreadsheet or export from Anki as text, on Anki's own schedule.",
   "id": "io.github.hakarune.crossdeck.flashcards",
-  "version": "1.1.0",
-  "changes": "Its picture on the opening screen.",
+  "version": "1.1.1",
+  "changes": "Opens on the X4 again: its code now stays on the card.",
   "requires": ["buttons"],
   "tags": ["tool", "reading"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/flashcards",
-  "deck": {"min_runtime": "1.0"}
+  "deck": {"min_runtime": "1.1"}
 }

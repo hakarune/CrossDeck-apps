@@ -30,7 +30,9 @@ came with them is listed in `THIRD-PARTY-NOTICES.md`.
   activity and screen code; the rules beside it are the only part the host test
   builds. `app_mem` and `app_stack` files set an app's memory, and
   `app_flags` adds compiler flags; an `app_cache` file makes it a paged app,
-  whose code stays on the card.
+  whose code stays on the card but for that many bytes of it. The two together
+  may take 88 KB, or 56 KB in an app that uses Wi-Fi: an X4 has no more to give.
+  `make test-screens` checks that (`tools/check_memory.py`).
 - `common/retro/`: what those screens stand on: small versions of CrossRetro's
   renderer, input, storage and Toybox helpers over the runtime SDK, and the
   frame that moves between buttons on a reader without touch. See its README.
@@ -255,10 +257,9 @@ Each has a host logic test and a desktop-runner screen trace.
 ### Which readers
 
 Every app runs on the X4, the X3 and the X4 Pro, by touch or by buttons, except
-**Drawing**, which needs the X4 Pro's touch screen and memory. Study, Drawing,
-Pet, Reading Quest and Cards need the app runtime 1.1 (`min_runtime` in the
-manifest), so CrossDeck 0.2.0 or later: Study, Pet and Reading Quest are larger than
-the X4's memory and run from the card a piece at a time.
+**Drawing**, which needs the X4 Pro's touch screen and memory. The larger apps
+run from the card a piece at a time, because an X4 could not hold them: they need
+the app runtime 1.1 (`min_runtime` in the manifest), so CrossDeck 0.2.0 or later.
 
 ### Not ported
 

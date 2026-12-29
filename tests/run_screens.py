@@ -12,7 +12,7 @@ from pathlib import Path
 
 def prepare(screens, card, env):
     """An app's folder with the files it ships (files), its own test card (screens/card), web (screens/net)
-    clock (screens/time.txt, Unix time)
+    or a program that answers for the web (screens/server.py), clock (screens/time.txt, Unix time)
     and what is typed on the keyboard (screens/typed.txt).
 
     Apps with CrossRetro's own screens (a ui/ folder) are played with buttons only:
@@ -26,6 +26,8 @@ def prepare(screens, card, env):
         shutil.copytree(screens / "card", card, dirs_exist_ok=True)
     if (screens / "net").is_dir():
         env["DECK_NET_ROOT"] = str((screens / "net").resolve())
+    if (screens / "server.py").is_file():
+        env["DECK_NET_RUN"] = f'"{sys.executable}" {(screens / "server.py").resolve()}'
     if (screens / "time.txt").is_file():
         env["DECK_TIME"] = (screens / "time.txt").read_text(encoding="utf-8").strip()
     if (screens / "typed.txt").is_file():
@@ -69,9 +71,9 @@ def main():
             env = dict(os.environ)
             env["DECK_SCREEN"] = "480x800"
             env["DECK_RANDOM_SEED"] = "12648430"
-            # The memory of an X4, which every app has to run in unless it says it needs more.
+            # What an X4 has for an app, unless the app says it needs more (tools/check_memory.py).
             if "psram" not in (root / "apps" / app / "manifest.json").read_text(encoding="utf-8"):
-                env["DECK_MEM_CAP"] = "131072"
+                env["DECK_MEM_CAP"] = "90112"
             # A fresh card per trace: saved files never leak between runs or onto the real disk.
             with tempfile.TemporaryDirectory() as card:
                 env["DECK_FS_ROOT"] = card

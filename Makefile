@@ -17,7 +17,9 @@ CFLAGS = -march=rv32im -mabi=ilp32 -Os -ffreestanding -nostdlib -ffunction-secti
          -fno-builtin -Wall -Wextra -I$(SDK) -Icommon
 # C++ apps: no exceptions, no RTTI, and no global constructors (start.S runs none).
 CXXFLAGS = $(CFLAGS) -std=c++17 -fno-exceptions -fno-rtti -fno-threadsafe-statics -fno-use-cxa-atexit
-LDFLAGS = -T $(SDK)/app.ld -Wl,--gc-sections -Wl,--build-id=none -Wl,--no-warn-rwx-segments
+LDFLAGS = -Wl,--gc-sections -Wl,--build-id=none -Wl,--no-warn-rwx-segments
+# The memory layout, for an app in memory or a paged one (see app_cache below).
+PLAIN_LDFLAGS = $(if $(wildcard apps/$*/app_cache),-DDECK_PAGED -T $(SDK)/paged.ld -Xlinker --defsym=APP_CACHE=$(shell cat apps/$*/app_cache),-T $(SDK)/app.ld) $(LDFLAGS)
 # libgcc for the helpers the compiler calls itself, such as 64-bit shifts. The
 # toolchain has no plain rv32im build of it, and its default one uses compressed
 # instructions the runtime does not run, so take the uncompressed rv32i one.
@@ -51,14 +53,14 @@ RETRO_SOURCES = $(wildcard $(FREEINK)/ui/FreeInkUI/src/*.cpp) $(filter-out apps/
 
 all: $(foreach app,$(APPS),build/$(app)/app.bin)
 
-SDK_DEPS := $(SDK)/start.S $(SDK)/app.ld $(SDK)/deck.h $(SDK)/deck_calls.h $(SDK)/deck_types.h $(SDK)/deck_util.h
+SDK_DEPS := $(SDK)/start.S $(SDK)/app.ld $(SDK)/paged.ld $(SDK)/deck.h $(SDK)/deck_calls.h $(SDK)/deck_types.h $(SDK)/deck_util.h
 COMMON := $(wildcard common/*.h common/*.cpp common/*/*.h)
 RETRO_DEPS := $(RETRO)/runtime.cpp $(RETRO)/retro.ld $(RETRO)/paged.ld $(shell find $(RETRO) -name '*.h')
 
 # An app is app.c (C) or app.cpp (C++), with its rules in logic.h and their
 # host test in test_logic.c or test_logic.cpp. A C++ app's other .cpp files are
 # built into both the app and its host test.
-build/%/app.bin: $$(wildcard apps/%/*.c apps/%/*.cpp apps/%/*.h apps/%/ui/* apps/%/ui/*/*) $(SDK_DEPS) $(COMMON) $$(if $$(wildcard apps/%/ui),$(RETRO_DEPS))
+build/%/app.bin: $$(wildcard apps/%/*.c apps/%/*.cpp apps/%/*.h apps/%/app_* apps/%/ui/* apps/%/ui/*/*) $(SDK_DEPS) $(COMMON) $$(if $$(wildcard apps/%/ui),$(RETRO_DEPS))
 	@mkdir -p build/$*
 	@if [ -d apps/$*/ui ]; then \
 	  echo "$(RISCV_GXX) apps/$*/ui"; \
@@ -69,13 +71,14 @@ build/%/app.bin: $$(wildcard apps/%/*.c apps/%/*.cpp apps/%/*.h apps/%/ui/* apps
 	    $(SDK)/start.S $(RETRO)/runtime.cpp $(RETRO_SOURCES) $(RETRO_LIBS) -o build/$*/app.elf || exit 1; \
 	elif [ -f apps/$*/app.cpp ]; then \
 	  echo "$(RISCV_GXX) apps/$*/app.cpp"; \
-	  $(RISCV_GXX) $(CXXFLAGS) $(if $(wildcard apps/$*/app_flags),$(shell cat apps/$*/app_flags)) -Iapps/$* $(LDFLAGS) $(if $(wildcard apps/$*/app_mem),-Xlinker --defsym=APP_MEM=$(shell cat apps/$*/app_mem)) $(SDK)/start.S common/libc.cpp \
+	  $(RISCV_GXX) $(CXXFLAGS) $(if $(wildcard apps/$*/app_flags),$(shell cat apps/$*/app_flags)) -Iapps/$* $(PLAIN_LDFLAGS) $(if $(wildcard apps/$*/app_mem),-Xlinker --defsym=APP_MEM=$(shell cat apps/$*/app_mem)) $(SDK)/start.S common/libc.cpp \
 	    $(filter-out apps/$*/test_logic.cpp,$(wildcard apps/$*/*.cpp)) $(LDLIBS) -o build/$*/app.elf || exit 1; \
 	else \
 	  echo "$(RISCV_GCC) apps/$*/app.c"; \
-	  $(RISCV_GCC) $(CFLAGS) -Iapps/$* $(LDFLAGS) $(if $(wildcard apps/$*/app_mem),-Xlinker --defsym=APP_MEM=$(shell cat apps/$*/app_mem)) $(SDK)/start.S apps/$*/app.c $(LDLIBS) -o build/$*/app.elf || exit 1; \
+	  $(RISCV_GCC) $(CFLAGS) -Iapps/$* $(PLAIN_LDFLAGS) $(if $(wildcard apps/$*/app_mem),-Xlinker --defsym=APP_MEM=$(shell cat apps/$*/app_mem)) $(SDK)/start.S apps/$*/app.c $(LDLIBS) -o build/$*/app.elf || exit 1; \
 	fi
 	$(RISCV_OBJCOPY) -O binary build/$*/app.elf build/$*/app.bin
+	$(if $(wildcard apps/$*/app_cache),$(PYTHON) tools/pad_paged.py build/$*/app.bin)
 
 build/tests/%: $$(wildcard apps/%/test_logic.c apps/%/test_logic.cpp apps/%/*.h) $(COMMON)
 	@mkdir -p build/tests
@@ -99,6 +102,7 @@ test-suite-%:
 	  -isystem $(FREEINK)/ui/FreeInkUI/include -isystem $(FREEINK)/assets/Icons/include"
 
 test-screens: all
+	$(PYTHON) tools/check_memory.py --build build
 	$(PYTHON) tests/run_screens.py --runner "$(DECK_RUN)" --build build --apps $(APPS)
 
 test: test-logic test-screens

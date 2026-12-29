@@ -24,6 +24,7 @@ static Bytes slurp(const std::string& path) {
   return Bytes(std::istreambuf_iterator<char>(f), {});
 }
 
+constexpr size_t kOutPiece = 4096;
 struct Files {
   Bytes file[5];  // the frame, the dictionary, the output, two indexes
   int read(const uint32_t which, const uint32_t page, uint8_t* to) {
@@ -34,16 +35,17 @@ struct Files {
     return n;
   }
   bool write(const int chunk, const uint8_t* p, const int n) {
-    const size_t at = static_cast<size_t>(chunk) * 8192;
+    const size_t at = static_cast<size_t>(chunk) * kOutPiece;
     file[2].resize(at + static_cast<size_t>(n));
     for (int i = 0; i < n; ++i) file[2][at + static_cast<size_t>(i)] = p[i];
     return true;
   }
 };
-using Pages = zstd::Pool<Files, 8>;
+using Pages = zstd::Pool<Files, 6>;
 static Files files;
 static Pages pool;
 static zstd::Decoder<Pages, Files> decoder;
+static_assert(decltype(decoder)::kChunk == kOutPiece, "the size of a piece");
 static Titles<Pages> titles;
 static Article<Pages> article;
 

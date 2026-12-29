@@ -2,10 +2,10 @@
   "title": "RSS",
   "description": "New posts from up to twelve sites, read over Wi-Fi and kept on the card.",
   "id": "io.github.hakarune.crossdeck.rss",
-  "version": "1.1.0",
-  "changes": "Its picture on the opening screen.",
+  "version": "1.1.1",
+  "changes": "Opens on the X4 again, and reads feeds there with less memory. UPDATE once after installing: the list of posts is new.",
   "requires": ["buttons"],
   "tags": ["reading", "wifi"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/rss",
-  "deck": {"min_runtime": "1.0"}
+  "deck": {"min_runtime": "1.1"}
 }

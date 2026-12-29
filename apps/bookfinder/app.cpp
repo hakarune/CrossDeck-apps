@@ -21,7 +21,7 @@ constexpr uint32_t kMagic = 0x314B4642u;
 constexpr int kPiece = 2048;
 constexpr int kCoverH = 240;
 constexpr int kCoverMax = 10 * 1024;
-constexpr int kLogMax = 12 * 1024;
+constexpr int kLogMax = 10 * 1024;
 constexpr int kMaxOwned = 100;
 
 struct Settings {
@@ -33,10 +33,13 @@ Settings settings;
 bk::Book found[bk::kPerPage];
 int count = 0;
 bool more = false;
+// Reads what a site sent: a list of books, or the page of one.
 union Lister {
   bk::ListReader xml;
   bk::JsonLister json;
   bk::StandardLister standard;
+  bk::DetailReader book;
+  bk::PageReader page;
   Lister() {}
 } lister;
 
@@ -70,20 +73,24 @@ kit::List tongueList;
 kit::List ownedList;
 
 int chosen = 0;
-union Detailer {
-  bk::DetailReader xml;
-  bk::PageReader page;
-  Detailer() {}
-} detailer;
 bk::Details details;
 char about[2600];
 int aboutSize = 0;
 kit::Pages pages;
-uint8_t cover[kCoverMax];
+// Room for one thing at a time: the cover of the book being shown, the list of
+// books saved, or a piece of one of the app's own lists.
+union Room {
+  uint8_t cover[kCoverMax];
+  char log[kLogMax];
+  char big[8192];
+} room;
+uint8_t (&cover)[kCoverMax] = room.cover;
+char (&log_)[kLogMax] = room.log;
+char (&big)[8192] = room.big;
 bmp::Picture picture;  // no width for no cover
+bool hasCover = false;  // there is one in cover.bmp
 
 // The books this app has saved: "number<tab>path" to a line, oldest first.
-char log_[kLogMax];
 int logSize = 0;
 struct Owned {
   const char* path;  // into log_
@@ -93,7 +100,6 @@ Owned owned[kMaxOwned];
 int ownedCount = 0;
 char bookPath[260];  // where the book being looked at is; "" when it is not
 char piece[kPiece];
-char big[8192];
 
 // ---- Files -------------------------------------------------------------------
 
@@ -148,6 +154,7 @@ void loadLog() {
 
 // Sets bookPath to where book `number` was saved, if it is still there.
 void findOnCard(const uint32_t number) {
+  loadLog();
   bookPath[0] = '\0';
   for (const char* p = log_; *p != '\0';) {
     const char* tab = p;
@@ -165,6 +172,7 @@ void findOnCard(const uint32_t number) {
 }
 
 void addToLog(const uint32_t number, const char* where) {
+  loadLog();
   ui::Str<300> line;
   line.add(static_cast<int>(number)).add("\t").add(where).add("\n");
   while (logSize > 0 && logSize + line.n + 1 >= kLogMax) {
@@ -389,18 +397,23 @@ bool open(const int from, const bool random) {
 
 // ---- One book ------------------------------------------------------------------------
 
+// Takes the cover back from the card, after its room was used for the log.
+void loadCover() {
+  picture = bmp::Picture{};
+  char made[200];
+  if (!hasCover || !store::path(made, sizeof made, "cover.bmp")) return;
+  const int n = dsn_fs_read(made, ui::len(made), cover, sizeof cover);
+  if (!bmp::open(cover, n, picture) || picture.width > 200 || picture.height > kCoverH) picture = bmp::Picture{};
+}
+
 // The cover as the reader's picture maker leaves it.
 void readCover() {
-  picture = bmp::Picture{};
+  hasCover = false;
   char web[200];
   char made[200];
   if (details.cover[0] == '\0' || !store::path(web, sizeof web, "cover.jpg") || !store::path(made, sizeof made, "cover.bmp")) return;
-  if (fetch(details.cover, web) > 0 && dsn_image_convert(web, ui::len(web), made, ui::len(made), kCoverH) > 0) {
-    const int n = dsn_fs_read(made, ui::len(made), cover, sizeof cover);
-    if (!bmp::open(cover, n, picture) || picture.width > 200 || picture.height > kCoverH) picture = bmp::Picture{};
-  }
+  hasCover = fetch(details.cover, web) > 0 && dsn_image_convert(web, ui::len(web), made, ui::len(made), kCoverH) > 0;
   store::remove("cover.jpg");
-  store::remove("cover.bmp");
 }
 
 void addSize(ui::Str<120>& s, const uint32_t bytes) {
@@ -462,16 +475,16 @@ bool loadBook(const bk::Book& b) {
       return false;
     }
     if (site == bk::Standard || site == bk::Faded) {
-      detailer.page.open(&details, site);
-      readFile("book.xml", detailer.page);
+      lister.page.open(&details, site);
+      readFile("book.xml", lister.page);
       if (site == bk::Faded) {
         ui::Str<bk::kUrl> s;
         s.add(bk::kFaded).add("books/").add(b.id).add("/cover.jpg");
         deck_copy(details.cover, sizeof details.cover, s.c_str());
       }
     } else {
-      detailer.xml.open(&details);
-      readFile("book.xml", detailer.xml);
+      lister.book.open(&details);
+      readFile("book.xml", lister.book);
       bk::straight(details.pictures.url);
       bk::straight(details.words.url);
     }
@@ -495,6 +508,7 @@ bool loadBook(const bk::Book& b) {
   if (aboutSize == 0) part("", "The site says nothing about this book.");
   pages.open();
   findOnCard(b.number);
+  loadCover();
   return true;
 }
 
@@ -606,6 +620,7 @@ void download(const bk::Edition& e) {
     return;
   }
   addToLog(b.number, to);
+  loadCover();
   deck_copy(bookPath, sizeof bookPath, to);
   s.clear().add("It is in your library, as ").add(to + 1).add(".");
   if (kit::tell("SAVED", s.c_str(), "READ IT", "BACK") == 0) dsn_open_book(bookPath, ui::len(bookPath));
@@ -856,7 +871,7 @@ void drawOwned() {
   ownedList.draw(kit::kBarH + 8, kit::bottom() - 4, [](const int i) { return owned[i].name; }, nullptr, kOwned, 90);
 }
 void showOwned() {
-  // The lines are cut up where they lie; loadLog() puts them back.
+  loadLog();  // The lines are cut up where they lie.
   ownedCount = 0;
   const char* paths[kMaxOwned];
   int n = 0;
@@ -893,7 +908,6 @@ void showOwned() {
     const char* s = owned[a - kOwned].path;
     if (dsn_open_book(s, ui::len(s)) < 0) kit::tell(kTitleBar, "The book could not be opened from here. It is in your library.");
   }
-  loadLog();
 }
 
 void entry(int& y, const char* name, const char* what, const int id) {
@@ -967,10 +981,12 @@ int main() {
       }
     }
   }
-  loadLog();
   for (;;) {
     const int a = kit::ask(drawMenu);
-    if (a == kit::kBack) return 0;
+    if (a == kit::kBack) {
+      store::remove("cover.bmp");
+      return 0;
+    }
     if (a == kSearch) search();
     if (a >= kPlace && a < kPlace + bk::kSites) {
       site = static_cast<bk::Site>(a - kPlace);

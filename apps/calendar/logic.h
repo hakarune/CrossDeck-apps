@@ -529,8 +529,9 @@ struct Event {
   uint32_t at;    // where in its file it begins
   uint8_t calendar;
   bool allDay;
-  char title[kTitle];
+  uint16_t title;  // which of the titles kept, or kNoTitle
 };
+constexpr uint16_t kNoTitle = 0xFFFF;
 
 // Earlier events first, and on one day the whole-day ones.
 inline bool before(const Event& a, const Event& b) {
@@ -542,9 +543,12 @@ inline bool before(const Event& a, const Event& b) {
 struct Store {
   Event* events;
   int cap;
+  // Titles go elsewhere, one after the other, each kTitle bytes long.
+  void (*keep)(uint16_t number, const char* title);
+  uint16_t titles = 0;
   int count = 0;
   bool full = false;  // some were left out
-  Store(Event* to, const int size) : events(to), cap(size) {}
+  Store(Event* to, const int size, void (*const keeper)(uint16_t, const char*)) : events(to), cap(size), keep(keeper) {}
   void add(const Event& e) {
     if (count == cap) {
       full = true;
@@ -699,6 +703,7 @@ struct Reader {
   int extras;
   bool cancelled;
   Event now;
+  char title[kTitle];
 
   // The half of a time zone being read.
   bool summerHalf;
@@ -788,6 +793,8 @@ struct Reader {
       skips = extras = 0;
       cancelled = false;
       now = Event{};
+      now.title = kNoTitle;
+      title[0] = '\0';
       now.at = lineAt;
       now.calendar = calendar;
     } else if (same(what, "VTIMEZONE") && zones < kZones) {
@@ -872,7 +879,7 @@ struct Reader {
 
   void property(const char* parameters, const char* value) {
     if (same(text, "SUMMARY")) {
-      plain(now.title, kTitle, value, false);
+      plain(title, kTitle, value, false);
       return;
     }
     if (same(text, "UID")) {
@@ -936,6 +943,10 @@ struct Reader {
     if (now.start >= to * kDay) return;
     // Over before the first day? One that ends at midnight is.
     if (now.end <= from * kDay && now.start < from * kDay) return;
+    if (now.title == kNoTitle && store->titles < kNoTitle) {
+      now.title = store->titles++;
+      store->keep(now.title, title);
+    }
     store->add(now);
   }
   bool skipped(const When& w) const {
@@ -954,7 +965,7 @@ struct Reader {
       if (m >= (from - 400) * kDay && m < (to + 2) * kDay && changes < kChanges) change[changes++] = Moved{now.uid, m};
     }
     if (cancelled) return;
-    if (now.title[0] == '\0') copy(now.title, kTitle, "(no title)");
+    if (title[0] == '\0') copy(title, kTitle, "(no title)");
     if (end.set) lasts = start.allDay ? end.wall - start.wall : utc(end) - utc(start);
     if (lasts < 0) lasts = 0;
     if (replaces.set) {

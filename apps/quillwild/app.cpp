@@ -16,7 +16,7 @@ constexpr int kArtBytes = kArt / 8 * kArt;
 Pack pack;
 Game game;
 Battle battle;
-char texts[34000];
+char texts[28000];
 char scratch[2 * kArtBytes + 64];
 
 // ---- Files ----------------------------------------------------------------------
