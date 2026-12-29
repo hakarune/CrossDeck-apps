@@ -80,6 +80,21 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
   `apps/cards/files/LICENSE-OFL.txt`.
 - **Mahjong tile faces**, by FluffyStuff: public domain (CC0).
 
+## The font page
+
+- **FreeType** (`docs/fonts/ft.wasm`, compiled from the copy in CrossDeck's
+  FreeInk SDK): Portions of this software are copyright (c) 1996-2024 The
+  FreeType Project (www.freetype.org). All rights reserved. Used under the
+  FreeType License. Its gzip module is not built in; its HarfBuzz glue is under
+  the Old MIT licence. The C library in the file is **wasi-libc** with **musl**
+  (MIT), as shipped with **Zig**.
+- Put on the site when it is published, unchanged, by
+  `tools/fetch_font_tools.py`: **Pyodide** (Mozilla Public License 2.0, source at
+  github.com/pyodide/pyodide) with **CPython** (Python Software Foundation
+  License) in it; **fontTools** (MIT, Copyright (c) 2017 Just van Rossum), whose
+  licence is inside `fonttools.whl`; and the font converter of **CrossDeck** and
+  **CrossPoint Reader** (MIT, named above).
+
 ## Quillwild's creatures
 
 The creatures, moves and pictures in `apps/quillwild/files/pack` are from

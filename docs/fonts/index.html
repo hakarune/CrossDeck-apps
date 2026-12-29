@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Use your own font - CrossDeck</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+<style>
+#drop { border: 2px dashed var(--rule); border-radius: 8px; padding: 1.5rem 1rem; text-align: center; }
+#drop.over { border-color: var(--accent); }
+#fonts { list-style: none; padding: 0; }
+#fonts li { border-bottom: 1px solid var(--rule); padding: .6rem 0; display: flex; gap: .75rem; align-items: center; flex-wrap: wrap; margin: 0; }
+#fonts .name { flex: 1 1 12rem; overflow-wrap: anywhere; }
+#fonts button { padding: .25rem .7rem; font-size: 15px; }
+select { font: 16px/1.3 system-ui, sans-serif; padding: .4rem .5rem; border: 2px solid var(--rule); border-radius: 6px; background: var(--paper); color: var(--ink); }
+fieldset { border: 0; padding: 0; margin: 1rem 0; }
+.label { display: block; margin-top: 1rem; }
+legend, .label { font: 600 15px/1.4 system-ui, sans-serif; padding: 0; }
+.choices { display: flex; flex-wrap: wrap; gap: .4rem .9rem; margin-top: .35rem; }
+.choices label { font: 15px/1.6 system-ui, sans-serif; white-space: nowrap; }
+.row { display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; margin: .75rem 0; }
+#name { max-width: 20rem; }
+progress { width: 100%; }
+textarea { width: 100%; font: inherit; padding: .6rem .7rem; border: 2px solid var(--rule); border-radius: 6px; background: transparent; color: var(--ink); }
+#page { display: block; width: 480px; max-width: 100%; border: 1px solid var(--rule); border-radius: 6px; background: #fff; margin: .75rem 0; }
+summary { cursor: pointer; font: 600 15px/1.4 system-ui, sans-serif; }
+.problem { color: #b42318; }
+@media (prefers-color-scheme: dark) { .problem { color: #ff9c91; } }
+</style>
+</head>
+<body>
+<header class="top"><a href="../">CrossDeck Apps</a></header>
+<main>
+<h1>Use your own font</h1>
+<p>The X4 and X3 need a font made into <code>.cpfont</code> files before they can use it. This page makes them. Your font stays on this computer: nothing is uploaded.</p>
+<p class="note">On an <b>X4 Pro</b> you do not need this page. Copy the TTF or OTF files to the <code>fonts</code> folder on the card.</p>
+
+<h2>1. Choose the font</h2>
+<div id="drop">
+  <p><button type="button" class="secondary" id="pick">Choose files</button></p>
+  <p class="status">or drop them here: TTF or OTF. Take the regular, bold and italic files together if you have them.</p>
+  <input type="file" id="files" multiple hidden accept=".ttf,.otf">
+</div>
+<ul id="fonts"></ul>
+<label class="label" for="name">Name on the reader</label>
+<input type="text" id="name" autocomplete="off" maxlength="31" placeholder="MyFont">
+<p class="status">Letters, numbers and dashes, 31 at most.</p>
+
+<h2>2. Sizes and alphabets</h2>
+<fieldset>
+  <legend>Sizes, in points</legend>
+  <div class="choices" id="sizes"></div>
+  <p class="status">12 to 18 are the usual sizes for reading. Add 8, 10 and 12 to use the font for the menus too.</p>
+</fieldset>
+<fieldset>
+  <legend>Alphabets</legend>
+  <div class="choices" id="scripts"></div>
+  <p class="status" id="scriptNote">Choose only what you read: more alphabets make bigger files.</p>
+</fieldset>
+<details>
+  <summary>More options</summary>
+  <p><label><input type="checkbox" id="autohint"> Even out the stems. Try this if the letters look uneven at small sizes.</label></p>
+  <p><label class="label" for="ranges">Other characters</label>
+  <input type="text" id="ranges" autocomplete="off" placeholder="(0x2190-0x21FF)"></p>
+  <p class="status">Unicode ranges, with commas between them.</p>
+</details>
+
+<h2>3. Make the files</h2>
+<div class="row">
+  <button type="button" id="make" disabled>Make the files</button>
+  <button type="button" class="secondary" id="stop" hidden>Stop</button>
+</div>
+<progress id="progress" max="1" value="0" hidden></progress>
+<p class="status" id="status" role="status"></p>
+
+<section id="result" hidden>
+<h2>4. Put it on the reader</h2>
+<div class="row"><button type="button" id="save">Download the zip</button><span class="status" id="size"></span></div>
+<ol>
+<li>Unzip it onto the SD card. The files land in <code id="folder">fonts/MyFont</code>.</li>
+<li>On the reader open <b>Settings</b>, <b>Reader</b>, <b>Font Family</b> and choose it.</li>
+</ol>
+<p>Without taking the card out: on the reader open <b>File Transfer</b>, and send the unzipped folder from the <b>Fonts</b> tab of the page it shows.</p>
+
+<h2>How it looks</h2>
+<div class="row">
+  <label>Size <select id="showSize"></select></label>
+  <label>Style <select id="showStyle"></select></label>
+</div>
+<canvas id="page" width="480" height="640"></canvas>
+<p class="status" id="missing"></p>
+<label class="label" for="sample">Try your own words</label>
+<textarea id="sample" rows="4"></textarea>
+<p class="status">These are the very letters in the files, dot for dot as on the X4. Arabic, Hebrew and Indic text is joined and ordered by the reader, not here.</p>
+</section>
+
+<h2>Good to know</h2>
+<ul>
+<li>The first time, the page loads about 8 MB of tools. Your browser keeps them.</li>
+<li>Many fonts may be used but not passed on. Keep the files made from a font you bought to yourself.</li>
+<li>CrossPoint readers can use the files too.</li>
+<li>To make fonts with a script instead, see the <a href="https://github.com/hakarune/CrossDeck/blob/main/docs/sd-card-fonts.md">font guide</a>.</li>
+</ul>
+<footer>Made with <a href="https://freetype.org">FreeType</a>, <a href="https://github.com/fonttools/fonttools">fontTools</a> and <a href="https://pyodide.org">Pyodide</a>. <a href="https://github.com/hakarune/CrossDeck-apps/blob/main/THIRD-PARTY-NOTICES.md">Licences</a>.</footer>
+</main>
+<script type="module" src="fonts.js"></script>
+</body>
+</html>

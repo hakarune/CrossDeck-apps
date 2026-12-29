@@ -49,7 +49,10 @@ came with them is listed in `THIRD-PARTY-NOTICES.md`.
   on every push that changes it: a page per app and an index, written by `tools/make_pages.py` (`make pages`,
   also run by `make packages`), and `guide.html`, every app on one page. Style and icon from CrossRetro's pages.
   `docs/send/` is written by hand: the page that sends books to a reader over
-  Bluetooth (`docs/crossdeck/bluetooth-transfer.md` in CrossDeck).
+  Bluetooth (`docs/crossdeck/bluetooth-transfer.md` in CrossDeck). So is
+  `docs/fonts/`: the page that makes a font into `.cpfont` files for the X4 and
+  X3, in the browser. It runs CrossDeck's own converter with Pyodide, and
+  FreeType as `ft.wasm`.
 - `tests/send.mjs`: that page's transfer code against the reader's own, over a
   connection that loses packets (needs Node and CrossDeck's `receive-run`).
 - `tools/render_trace.py`: draws a screen of desktop-runner output as a PNG,
@@ -69,6 +72,12 @@ came with them is listed in `THIRD-PARTY-NOTICES.md`.
   from its release to the site, where the catalog's `mirror` links point. The
   store tries them when a release download fails, and a browser emulator needs
   them.
+- `tools/fetch_font_tools.py`: run by the Pages workflow; puts what the font
+  page runs on (Pyodide, fontTools and CrossDeck's converter, fixed versions
+  with checksums) into `docs/fonts/lib/`. Run it once to try the page here; the
+  test server has to send `.js` and `.mjs` as JavaScript.
+- `tools/fontpage/`: the source of `ft.wasm`, and `build.py` to compile it (needs
+  Zig and CrossDeck beside this repo).
 - `tests/run_screens.py`: runs every screen trace in the desktop runner, with
   the app's own test card (`screens/card/`), clock (`screens/time.txt`) and
   typed text (`screens/typed.txt`) when it has them.

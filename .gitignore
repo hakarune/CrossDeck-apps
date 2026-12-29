@@ -2,6 +2,7 @@
 build/
 dist/
 /docs/packages/
+/docs/fonts/lib/
 __pycache__/
 *.pyc
 
