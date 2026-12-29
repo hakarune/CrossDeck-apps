@@ -17,7 +17,7 @@ constexpr int kMenuRows = 5;
 constexpr int kHowToCount = 3;
 constexpr int kMaxStrips = 96;
 // About 24 KB of static storage: enough for several trees at the lower levels
-// and keeps the app inside the default 64 KB block with room for the stack.
+// and leaves 12 KB of app_mem for the stack: drawing the board needs 7.
 constexpr int kPoolNodes = static_cast<int>(hexapp::kPoolNodes);
 
 // Zero-initialised static storage, so start-up runs no constructor.

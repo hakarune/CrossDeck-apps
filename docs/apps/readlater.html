@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read Later · CrossDeck Apps</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../">CrossDeck Apps</a></header>
+<main>
+<h1>Read Later</h1>
+<p>Brings the articles you saved for later to the card, so you can read them anywhere. It works with <b>wallabag</b> and <b>Readeck</b>, which you can run on a server of your own, and with <b>Readwise Reader</b>.</p>
+<h2>How to use it</h2>
+<p><b>Sync</b> fetches the newest unread articles. Each becomes a book in the card's <b>Read Later</b> folder, with your own fonts, highlights and notes. After that no Wi-Fi is needed.</p>
+<p>Choose an article to read it. <b>Done with it</b> takes it off the card, and the next sync archives it on the server. What you archive elsewhere goes from the card at the next sync. Export your highlights before that if you want to keep them.</p>
+<p>wallabag and Readeck make the books themselves, pictures included. Articles from Readwise Reader are words only.</p>
+<h2>Your server</h2>
+<p>Type the settings under <b>Server</b>, or write them on a computer in <code>server.txt</code>, in this app's folder on the card:</p>
+<pre>service = wallabag
+address = https://wallabag.example.com
+user = ann
+password = ...
+client = ...
+secret = ...
+newest = 25</pre>
+<p>wallabag shows the client and its secret under API clients management. For Readeck write <code>service = Readeck</code>, the address, and <code>token = ...</code> with a token from your profile. For Readwise Reader write <code>service = Readwise</code> and the token from readwise.io/access_token.</p>
+<p><code>newest</code> is how many articles are kept, up to 100.</p>
+<h2>Good to know</h2>
+<p>The settings, the password too, are kept readable on the card, and the reader does not check a server's certificate. Use a password of its own. The reader must already know your Wi-Fi network.</p>
+
+<h2>Where it lives</h2>
+<p>The store installs it in <code>/plugins/io.github.hakarune.crossdeck.readlater/</code> on the SD card: <code>app.bin</code> and <code>manifest.json</code>, and any files listed above, which the app writes there itself. Updating the app keeps them; removing it deletes the folder.</p>
+<p class="note">Version 1.0.0, needs CrossDeck 0.2.0 or later. <a href="https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readlater">Source</a>.</p>
+<footer>CrossDeck Apps, GPL-3.0-or-later. Mostly ported from CrossRetro.
+<a href="https://github.com/hakarune/CrossDeck-apps">Source on GitHub</a>.</footer>
+</main>
+</body>
+</html>

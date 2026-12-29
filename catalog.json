@@ -5,8 +5,8 @@
   "homepage": "https://github.com/hakarune/CrossDeck-apps",
   "icons": {
     "url": "https://raw.githubusercontent.com/hakarune/CrossDeck-apps/main/icons.bin",
-    "size": 78616,
-    "sha256": "0a5517a5bf1ead4b56bbaa846de3de6457246a7fcc32fab2f0a08318a0abe86e"
+    "size": 79772,
+    "sha256": "60526b980e6a343ffcfeace56d498f7066f7181e6218c7a544c6ef5a32a853f9"
   },
   "apps": [
     {
@@ -292,7 +292,7 @@
       "id": "io.github.hakarune.crossdeck.jigsaw",
       "title": "Jigsaw",
       "description": "Pick a picture and put its jigsaw pieces back in place. Three levels cut the picture into 6, 12 or 24 pieces.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
         "kids"
@@ -300,13 +300,13 @@
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 27439,
-      "sha256": "29f4ec066720f2004b6ecc350b8bdfc0e6f8527e8a655591e539ba0a74865fbb",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/jigsaw-1.1.0/jigsaw.zip",
+      "min_runtime": "1.1",
+      "size": 27828,
+      "sha256": "3590942a77c02c771a0b57336cafa045e45375687e7b800b94d6433dcc8e6591",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/jigsaw-1.1.1/jigsaw.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/jigsaw",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/jigsaw-1.1.0.zip"
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/jigsaw-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.gofish",
@@ -512,7 +512,7 @@
       "id": "io.github.hakarune.crossdeck.hex",
       "title": "Hex",
       "description": "Join your two edges of an 11 by 11 hexagon board before the device does. Play at three strengths, or two players passing the reader between them.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
         "board"
@@ -521,12 +521,12 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 22333,
-      "sha256": "222de4a160232c3b51fda513e078777ad55a573bf40e250dd86e919c82b80e55",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/hex-1.1.0/hex.zip",
+      "size": 22343,
+      "sha256": "0b2f2a0a56b8ad502e2705361406cecdfd0853e88da4e37d176cf7389c87fb2a",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/hex-1.1.1/hex.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hex",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/hex-1.1.0.zip"
+      "changes": "The game no longer stops in the middle of a match.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/hex-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.forehead",
@@ -692,6 +692,46 @@
       "id": "io.github.hakarune.crossdeck.chess",
       "title": "Chess",
       "description": "Full chess against the device at three strengths, or two players passing the reader or facing each other across it.",
+      "version": "1.0.2",
+      "tags": [
+        "game",
+        "board"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.1",
+      "size": 51216,
+      "sha256": "f852605d32b9e5dc333142c8f8f28e679c94e77ccf57cbd2b85664d06c4b76e5",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/chess-1.0.2/chess.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/chess",
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/chess-1.0.2.zip"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.go",
+      "title": "Go",
+      "description": "Go on nine, thirteen or nineteen lines, against the device with handicap stones or between two players.",
+      "version": "1.1.1",
+      "tags": [
+        "game",
+        "board"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.1",
+      "size": 57435,
+      "sha256": "d2687e278c13e4044e5ac3bbd75d91524d08e2b8c364dfb31aefbdfecd1dbbf2",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/go-1.1.1/go.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/go",
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/go-1.1.1.zip"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.shogi",
+      "title": "Shogi",
+      "description": "Japanese chess on the full nine by nine board. Captured pieces change sides. The device at three levels, or two players.",
       "version": "1.0.1",
       "tags": [
         "game",
@@ -700,57 +740,19 @@
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 50186,
-      "sha256": "01fccf54415bd7f4d89445393452b821f930f92db81f6d858b998018ea791b00",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/chess-1.0.1/chess.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/chess",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/chess-1.0.1.zip"
-    },
-    {
-      "id": "io.github.hakarune.crossdeck.go",
-      "title": "Go",
-      "description": "Go on nine, thirteen or nineteen lines, against the device with handicap stones or between two players.",
-      "version": "1.1.0",
-      "tags": [
-        "game",
-        "board"
-      ],
-      "requires": [
-        "buttons"
-      ],
-      "min_runtime": "1.0",
-      "size": 56447,
-      "sha256": "d04625d10cb66f5cc6a3128bb418fae256e245c90ccb68d50e5c217d7e839a72",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/go-1.1.0/go.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/go",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/go-1.1.0.zip"
-    },
-    {
-      "id": "io.github.hakarune.crossdeck.shogi",
-      "title": "Shogi",
-      "description": "Japanese chess on the full nine by nine board. Captured pieces change sides. The device at three levels, or two players.",
-      "version": "1.0.0",
-      "tags": [
-        "game",
-        "board"
-      ],
-      "requires": [
-        "buttons"
-      ],
-      "min_runtime": "1.0",
-      "size": 48084,
-      "sha256": "544a81e86d858c7aea82fcc87fbc01c03636fbfd2504dbc7acf4b778978d8ce7",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/shogi-1.0.0/shogi.zip",
+      "min_runtime": "1.1",
+      "size": 49414,
+      "sha256": "f80c32edefdda360aefa47f156f0724b92b2e63d8b868eb0ec3b602883d4ebae",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/shogi-1.0.1/shogi.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/shogi",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/shogi-1.0.0.zip"
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/shogi-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.mahjong",
       "title": "Mahjong",
       "description": "Four-player mahjong with casual Hong Kong rules, against three device players.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
         "cards"
@@ -758,19 +760,19 @@
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 59205,
-      "sha256": "350b1402ea9f9b83a756ee9ae364f486a35cc77d35f7a9e77f91f94d06444669",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/mahjong-1.1.0/mahjong.zip",
+      "min_runtime": "1.1",
+      "size": 60222,
+      "sha256": "5e2a126451f4373e5a9b6c08d907fd0161038f433d0dab31cde273ad9b4bec6a",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/mahjong-1.1.1/mahjong.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mahjong",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/mahjong-1.1.0.zip"
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/mahjong-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.mahjongsolitaire",
       "title": "Mahjong Solitaire",
       "description": "Clear the board by matching free pairs of tiles. Three layouts, undo and hints, and every deal can be won.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tags": [
         "game",
         "puzzle"
@@ -778,18 +780,19 @@
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 50236,
-      "sha256": "584d898b51cb61bc23916faeeaa2ff89cb74fdfb5e8fd53e65975dd81abd345c",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/mahjongsolitaire-1.0.0/mahjongsolitaire.zip",
+      "min_runtime": "1.1",
+      "size": 51830,
+      "sha256": "0dcaa340cc209eaf5393e3fb07d02fa7c507859e1a08008dc567ce555a83ce12",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/mahjongsolitaire-1.0.1/mahjongsolitaire.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mahjongsolitaire",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/mahjongsolitaire-1.0.0.zip"
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/mahjongsolitaire-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.seashore",
       "title": "Seashore",
       "description": "A quick card game of pairs, collections and nerve against the device. First to forty points.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
         "cards"
@@ -797,19 +800,19 @@
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 59391,
-      "sha256": "e7061c7aef5589aa5f5edc58f83b9200cd835143e64b4ca0010bd74144826f57",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/seashore-1.1.0/seashore.zip",
+      "min_runtime": "1.1",
+      "size": 60190,
+      "sha256": "1aae3b604d5857e15cfbe80b2f233a9244be9cf6cd7174199703b6ffc861d45d",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/seashore-1.1.1/seashore.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/seashore",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/seashore-1.1.0.zip"
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/seashore-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.whodunit",
       "title": "Whodunit",
       "description": "A new murder to solve every time. Rule out suspects, weapons and places on the grid, then accuse.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
         "puzzle"
@@ -817,19 +820,19 @@
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 51570,
-      "sha256": "68163e49b6dd76d06948c88563794c7c6daee7ad74c583022bb88f10b0eba2cd",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/whodunit-1.1.0/whodunit.zip",
+      "min_runtime": "1.1",
+      "size": 52160,
+      "sha256": "458a75de1312ca9d033ed4c16db35e5b5bd921d2a1c717348a1b8aafc7501d2f",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/whodunit-1.1.1/whodunit.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/whodunit",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/whodunit-1.1.0.zip"
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/whodunit-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.dungeongrid",
       "title": "Dungeon Grid",
       "description": "Find the walls of 64 small dungeons from the numbers round the edge, the monsters and the treasure.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tags": [
         "game",
         "puzzle"
@@ -837,18 +840,19 @@
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 37594,
-      "sha256": "bf95ee0be370549ea09af256932988876e8a7008449e464a0f5fa98730fe35df",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/dungeongrid-1.0.0/dungeongrid.zip",
+      "min_runtime": "1.1",
+      "size": 38681,
+      "sha256": "d19da762c99c07c3ca19d82c9084ffc27de335dfacb590b85d8c23e9e78946f4",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/dungeongrid-1.0.1/dungeongrid.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/dungeongrid",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/dungeongrid-1.0.0.zip"
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/dungeongrid-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.traintracks",
       "title": "Train Tracks",
       "description": "Lay one unbroken track between two stations, using the count beside each row and column. Three levels.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tags": [
         "game",
         "puzzle"
@@ -856,18 +860,19 @@
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 45891,
-      "sha256": "3ef443bbcbfe0f89a62aaf74c0cd35a0a8b5a177499c392440e91fdb99b20551",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/traintracks-1.0.0/traintracks.zip",
+      "min_runtime": "1.1",
+      "size": 46615,
+      "sha256": "7159c8a5ba0e1cec14a6757389dcf526da839676c85f3325df1669ed300aec91",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/traintracks-1.0.1/traintracks.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/traintracks",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/traintracks-1.0.0.zip"
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/traintracks-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.theintercept",
       "title": "The Intercept",
       "description": "A short interactive story: Bletchley Park, a missing component, and an interview you may not walk out of.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
         "story"
@@ -875,51 +880,51 @@
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 37832,
-      "sha256": "d2db4df98b670d5c79c553733d2f4a40f3f3a41394d2ca96042c8ddba12df2ed",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/theintercept-1.1.0/theintercept.zip",
+      "min_runtime": "1.1",
+      "size": 38862,
+      "sha256": "83ed24ecfa3304beae5b1bd81d1a1526202a0ea1f9e87ac0c2baf28795ad1b21",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/theintercept-1.1.1/theintercept.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/theintercept",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/theintercept-1.1.0.zip"
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/theintercept-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.artillery",
       "title": "Artillery",
       "description": "Two castles, one hill and a gust of wind. Set the angle and the powder and fire, against the device or a friend.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game"
       ],
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 51671,
-      "sha256": "67d6e0b48da9983d3704d6c13ba2b2e09a0390c5bed32a41263d0dd81778c358",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/artillery-1.1.0/artillery.zip",
+      "min_runtime": "1.1",
+      "size": 52541,
+      "sha256": "b724d2cc395418e6fbcb618d1e90f4bd1844b68f0523ed49c878389ab8e34f09",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/artillery-1.1.1/artillery.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/artillery",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/artillery-1.1.0.zip"
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/artillery-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.ballerburg",
       "title": "Ballerburg",
       "description": "Castle against castle over a mountain. Hit the king or the powder store, or knock out both cannons.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game"
       ],
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 53724,
-      "sha256": "761fa1eafdd69bf6e48ecaa1797e8ec24b63d8dd492ecc80d86624cbf94bac5e",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/ballerburg-1.1.0/ballerburg.zip",
+      "min_runtime": "1.1",
+      "size": 54646,
+      "sha256": "fb394c0dba7e49dcd844823dae5c8bc14306704669451c160a4b3c62c8d0eeba",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/ballerburg-1.1.1/ballerburg.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/ballerburg",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/ballerburg-1.1.0.zip"
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/ballerburg-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.fourgroups",
@@ -945,7 +950,7 @@
       "id": "io.github.hakarune.crossdeck.trivia",
       "title": "Trivia",
       "description": "Questions from Open Trivia DB, kept on the card. Answer alone from four choices, or read them out to the room.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
         "word",
@@ -955,12 +960,12 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 10094,
-      "sha256": "a6ae3258ea17a8ee430df0b5ac9b064c3383bc902a17acb5ccb344616641fc2e",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/trivia-1.1.0/trivia.zip",
+      "size": 10522,
+      "sha256": "78008ed7ebfd16ee6ccc27f05259c9f0f791f9bb5d425612be65aad94d8ca6f2",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/trivia-1.1.1/trivia.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/trivia",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/trivia-1.1.0.zip"
+      "changes": "Uses far less memory, so that getting questions works on the X4.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/trivia-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.calculator",
@@ -1004,7 +1009,7 @@
       "id": "io.github.hakarune.crossdeck.notes",
       "title": "Notes",
       "description": "Lists to tick off and plain notes, kept as Markdown files you can also edit on a computer.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "tool"
       ],
@@ -1012,37 +1017,38 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 10993,
-      "sha256": "6d703db0f8182b8bf944ad73ab7caa71ffbc4330648ead6d7d911b6f8dea1951",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/notes-1.1.0/notes.zip",
+      "size": 11004,
+      "sha256": "7a83e64c35986fd15728d2b2e93947fe56603ae23b4c5a4139493750a3dd7648",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/notes-1.1.1/notes.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/notes",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/notes-1.1.0.zip"
+      "changes": "Uses less memory, so that the X4 has more to spare.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/notes-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.tasks",
       "title": "Tasks",
-      "description": "What there is to do, by day and by list, kept as a todo.txt file you can also edit on a computer or phone.",
-      "version": "1.0.0",
+      "description": "What there is to do, by day and by list, kept as a todo.txt file you can also edit on a computer, and in step with your own CalDAV server.",
+      "version": "1.1.0",
       "tags": [
-        "tool"
+        "tool",
+        "wifi"
       ],
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 16517,
-      "sha256": "a2c3414354c5d1090e6e4ea39d0575b35b887586e193e9f9e527d15a242434f8",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/tasks-1.0.0/tasks.zip",
+      "min_runtime": "1.2",
+      "size": 36316,
+      "sha256": "5fb3df2298f7f1937c8c73083ad2f3fc68d77686068b0297b724f2919e052e27",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/tasks-1.1.0/tasks.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/tasks",
-      "changes": "First version.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/tasks-1.0.0.zip"
+      "changes": "Syncs with your own CalDAV server, such as Nextcloud, Radicale or Vikunja. Uses less memory.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/tasks-1.1.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.flashcards",
       "title": "Flashcards",
       "description": "Review decks you make in a spreadsheet or export from Anki as text, on Anki's own schedule.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "tool",
         "reading"
@@ -1050,38 +1056,38 @@
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 24063,
-      "sha256": "11d7fea4bb5fba6c64e087df16e71fc5278dbb9ce32c5291b89b31a2400656f8",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/flashcards-1.1.0/flashcards.zip",
+      "min_runtime": "1.1",
+      "size": 24538,
+      "sha256": "5d1563799486f139b1bf103e9ff5cec6a20547c7c26bdf6cfe5ff1a6e500bc8d",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/flashcards-1.1.1/flashcards.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/flashcards",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/flashcards-1.1.0.zip"
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/flashcards-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.bible",
       "title": "Bible",
       "description": "Reads the SWORD Bibles you already have in AndBible, Xiphos and other apps, from the card.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "reading"
       ],
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 25051,
-      "sha256": "47eeaf25c4f96c57d6b01d5757b5fa038c661e505ad24a13ea447e345a65ac2a",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/bible-1.1.0/bible.zip",
+      "min_runtime": "1.1",
+      "size": 25368,
+      "sha256": "0b98c0bbaf44e94004f19f6f983b3bc90d1b14f4560f3aa221a64baa13ba87e0",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/bible-1.1.1/bible.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/bible",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/bible-1.1.0.zip"
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/bible-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.encyclopedia",
       "title": "Encyclopedia",
       "description": "Reads Wikipedia with no internet, from a pack you make once on a computer.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "reading",
         "tool"
@@ -1089,13 +1095,13 @@
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 27188,
-      "sha256": "6540f35b18c027eff61ffb0c6c31864aceab232c9666ad1e1848a6a758ba8a38",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/encyclopedia-1.1.0/encyclopedia.zip",
+      "min_runtime": "1.1",
+      "size": 27671,
+      "sha256": "2527dba8e2989df4137379e66e5f4301906bfc85ec234e5d13ce5a5b95fb4912",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/encyclopedia-1.1.1/encyclopedia.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/encyclopedia",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/encyclopedia-1.1.0.zip"
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/encyclopedia-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.timer",
@@ -1120,7 +1126,7 @@
       "id": "io.github.hakarune.crossdeck.weather",
       "title": "Weather",
       "description": "Now and the week ahead for one place, from Open-Meteo. The last forecast stays on the card.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "tool",
         "wifi"
@@ -1129,18 +1135,18 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 14007,
-      "sha256": "685816b6a98540a1006faa5bec2b9f706025ca4eead948fb7f0f5d54dacfbb41",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/weather-1.1.0/weather.zip",
+      "size": 14021,
+      "sha256": "aa1289a64f98efe3cdb3fbca7619c20c97c77d0dc0d253cf06c7375dcc812c15",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/weather-1.1.1/weather.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/weather",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/weather-1.1.0.zip"
+      "changes": "Uses less memory, so that Wi-Fi has more on the X4.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/weather-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.rss",
       "title": "RSS",
       "description": "New posts from up to twelve sites, read over Wi-Fi and kept on the card.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "reading",
         "wifi"
@@ -1148,19 +1154,19 @@
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 19481,
-      "sha256": "597fcd2ccf63f0d679f03e2544a766728ce4bb252ce3fcf81028226bc181786c",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/rss-1.1.0/rss.zip",
+      "min_runtime": "1.1",
+      "size": 20373,
+      "sha256": "c47499b668ac0f622aed18f90872c489d3fa28d334f98496fa6b94930805f208",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/rss-1.1.1/rss.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/rss",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/rss-1.1.0.zip"
+      "changes": "Opens on the X4 again, and reads feeds there with less memory. UPDATE once after installing: the list of posts is new.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/rss-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.wallfind",
       "title": "Wallpaper Finder",
       "description": "Finds pictures made for e-paper on four sites and saves the ones you like as sleep screens.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "tool",
         "wifi"
@@ -1169,12 +1175,12 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 9864,
-      "sha256": "cfa0923124f4d20e84a459aeb0de8a5901d0ecfe729334082e5b7cff4d27993e",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/wallfind-1.1.0/wallfind.zip",
+      "size": 10059,
+      "sha256": "06a9b2a67fbd8285c17c42f6d64a551b5574d7a6668da8f9ff9bbf14cc52c3dc",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/wallfind-1.1.1/wallfind.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/wallfind",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/wallfind-1.1.0.zip"
+      "changes": "Opens on the X4 again, and works there with less memory.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/wallfind-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.readingstats",
@@ -1199,7 +1205,7 @@
       "id": "io.github.hakarune.crossdeck.bookfinder",
       "title": "Book Finder",
       "description": "Free books from Project Gutenberg, Standard Ebooks, Faded Page and more, into your library.",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "tags": [
         "reading",
         "wifi"
@@ -1208,37 +1214,18 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 401187,
-      "sha256": "1065ada89c52ad6792ab993f26b22250bdc6d5c6a3af3e13b92dac13039ecd9d",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/bookfinder-1.4.0/bookfinder.zip",
+      "size": 402047,
+      "sha256": "c17aaec5500e5ead097f7cc5b77ced26c9f12c72895651bcd8a7a1bbe5f45d75",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/bookfinder-1.4.1/bookfinder.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/bookfinder",
-      "changes": "Every site has its own page with the lists it can give: newest, most read, subjects, or a surprise.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/bookfinder-1.4.0.zip"
+      "changes": "Opens on the X4 again, and works there with less memory.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/bookfinder-1.4.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.calendar",
       "title": "Calendar",
       "description": "What is coming up in your Google, Outlook, iCloud or other calendars, by day or by month.",
-      "version": "1.1.0",
-      "tags": [
-        "tool"
-      ],
-      "requires": [
-        "buttons"
-      ],
-      "min_runtime": "1.0",
-      "size": 25037,
-      "sha256": "c39616fa9c7b3d0310973e1587671957d116d61160e01b56480ebbccdef9ddf5",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/calendar-1.1.0/calendar.zip",
-      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/calendar",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/calendar-1.1.0.zip"
-    },
-    {
-      "id": "io.github.hakarune.crossdeck.cards",
-      "title": "Cards",
-      "description": "Loyalty cards, memberships, IDs and badges with their barcodes, by category and letter, from Catima or typed in. Any card can be the sleep screen.",
-      "version": "1.4.0",
+      "version": "1.1.1",
       "tags": [
         "tool"
       ],
@@ -1246,18 +1233,37 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 70104,
-      "sha256": "1f9c095ab9374dbd7ac6d0c83f7f6513c189d67370cb83cfd1d93325c90af02e",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/cards-1.4.0/cards.zip",
+      "size": 26146,
+      "sha256": "8b9a708be897999fae1ea3f3c19f71848bacdf8b734b255c6f21a62c1020afca",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/calendar-1.1.1/calendar.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/calendar",
+      "changes": "Opens on the X4 again, and reads calendars there with less memory.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/calendar-1.1.1.zip"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.cards",
+      "title": "Cards",
+      "description": "Loyalty cards, memberships, IDs and badges with their barcodes, by category and letter, from Catima or typed in. Any card can be the sleep screen.",
+      "version": "1.4.1",
+      "tags": [
+        "tool"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.1",
+      "size": 70408,
+      "sha256": "c27dfd57ac910ece92a8f8412de00d759b6662c1d42aaec1e3a12b436a1f69e3",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/cards-1.4.1/cards.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/cards",
-      "changes": "Badges: the logo almost from edge to edge, larger parts where one is missing, and eight backgrounds or a picture of yours. The back arrow leaves a card for the list.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/cards-1.4.0.zip"
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/cards-1.4.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.study",
       "title": "Study",
       "description": "Your Anki decks on the reader: the same FSRS schedule, and every review goes back to Anki.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tags": [
         "tool",
         "reading"
@@ -1266,11 +1272,12 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 66643,
-      "sha256": "16d9a185527bf21255ea2f83b2997e77d1bf36fa9a324ae22fefdcfb37ac8457",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/study-1.0.0/study.zip",
+      "size": 67256,
+      "sha256": "afb0ca23853cf35204c44e925d1f856594cb8202f8d696df6c5ac662789e2d55",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/study-1.0.1/study.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/study",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/study-1.0.0.zip"
+      "changes": "Opens on the X4 more surely: it asks for less memory at once.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/study-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.drawing",
@@ -1297,7 +1304,7 @@
       "id": "io.github.hakarune.crossdeck.pet",
       "title": "Pet",
       "description": "A companion that hatches and grows as you read. Feed it, play with it and furnish its room.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tags": [
         "game",
         "reading"
@@ -1306,17 +1313,18 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 2107482,
-      "sha256": "3fcedda35228f990f5f88cf02a63fe8c2e255fe51d82ec17f45b097e552ffbf6",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/pet-1.0.0/pet.zip",
+      "size": 2108018,
+      "sha256": "2cea85e2cab67ab4463240f25336c1c72dba536e480b5d98e18695bb310f52a1",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/pet-1.0.1/pet.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/pet",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/pet-1.0.0.zip"
+      "changes": "Opens on the X4 more surely: it asks for less memory at once.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/pet-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.readingquest",
       "title": "Reading Quest",
       "description": "A story of twelve books of monsters. The minutes you read are the blows you strike.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tags": [
         "game",
         "reading"
@@ -1325,17 +1333,18 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 6618806,
-      "sha256": "cb4ecbbcdd43051179eedea159e24b58abe92eae205e3fdad8203863db1536b6",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readingquest-1.0.0/readingquest.zip",
+      "size": 6619269,
+      "sha256": "e9ff68871dd942ab0682d7c27f41f1ee6f56f0e662ad64e53a3563110f4a0629",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readingquest-1.0.1/readingquest.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readingquest",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/readingquest-1.0.0.zip"
+      "changes": "Opens on the X4 more surely: it asks for less memory at once.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/readingquest-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.quillwild",
       "title": "Quillwild",
       "description": "Every minute you read is a step across an island of wild creatures. Meet 59 of them, ask them to join you, watch them grow and win over nine wardens.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
         "reading"
@@ -1343,13 +1352,33 @@
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 171613,
-      "sha256": "312556eb7455ef2255698ddf4dc2a605e4a0d5ba2aeba2556c909a0e6e28c6ea",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/quillwild-1.1.0/quillwild.zip",
+      "min_runtime": "1.1",
+      "size": 172042,
+      "sha256": "bda0a4cd7bd6420db5fec1cd3cdee49043f1c1f2c40ae9e82ce8aff933dfd2a5",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/quillwild-1.1.1/quillwild.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/quillwild",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/quillwild-1.1.0.zip"
+      "changes": "Opens on the X4 again: its code now stays on the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/quillwild-1.1.1.zip"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.readlater",
+      "title": "Read Later",
+      "description": "The articles you saved with wallabag, Readeck or Readwise Reader, on the card as books to read without Wi-Fi.",
+      "version": "1.0.0",
+      "tags": [
+        "reading",
+        "wifi"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.2",
+      "size": 22240,
+      "sha256": "15ca1372f539a6158b9a969c66b59987f90c5349f818f05b5d9d8c778f4b9f3b",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readlater-1.0.0/readlater.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readlater",
+      "changes": "First version.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/readlater-1.0.0.zip"
     }
   ]
 }

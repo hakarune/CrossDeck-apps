@@ -2,8 +2,8 @@
 """Plays every app on the desktop runner with its screen traces and with random
 input, as a touch reader and as one with buttons only, and reports what a
 reader's owner would see go wrong: a fault or a hang, text that is not drawn or
-is cut, two texts on top of each other, and drawing off the screen or under the
-button hints.
+is cut, two texts on top of each other, drawing off the screen or under the
+button hints, and a stack with too little room.
 
     python tools/check_layout.py --runner deck-run --build build [--apps a b]
 """
@@ -12,6 +12,7 @@ import argparse
 import os
 import random
 import re
+import struct
 import subprocess
 import sys
 import tempfile
@@ -24,6 +25,7 @@ sys.path.insert(0, str(ROOT / "tests"))
 from run_screens import prepare  # noqa: E402
 W, H, HINTS = 480, 800, 40
 SLOW = 40  # million instructions between two inputs: several seconds on a reader
+SPARE = 512  # bytes of stack that have to stay unused
 LINE = {"small": 25, "body": 40, "title": 51}
 RECT = re.compile(r"^(\w+) (-?\d+),(-?\d+) (\d+)x(\d+)")
 TEXT = re.compile(r'"(.*)" font=(\w+) align=(\w+) lines=(\d+) flags=(\d+)')
@@ -83,10 +85,26 @@ def look(screen, buttons, table):
                 texts.append((box, t.group(1)))
 
 
+def stack_room(elf):
+    """Bytes between an app's data, or its heap, and the top of its memory."""
+    data = elf.read_bytes()
+    at, size, count = struct.unpack_from("<I", data, 32)[0], *struct.unpack_from("<HH", data, 46)
+    sections = [struct.unpack_from("<10I", data, at + i * size) for i in range(count)]
+    values = {}
+    for s in (s for s in sections if s[1] == 2):  # the symbol table
+        names = sections[s[6]][4]
+        for sym in range(s[4], s[4] + s[5], 16):
+            name, value = struct.unpack_from("<II", data, sym)
+            end = data.index(0, names + name)
+            values[data[names + name:end].decode()] = value
+    return values["__stack_size"] if "__stack_size" in values else values["__mem_size"] - values["_end"]
+
+
 def play(runner, binary, screens, events, buttons, seed, table):
+    room = stack_room(binary.with_name("app.elf"))
     with tempfile.TemporaryDirectory() as card:
         env = dict(os.environ, DECK_FS_ROOT=card, DECK_SCREEN=f"{W}x{H}", DECK_RANDOM_SEED=str(seed),
-                   DECK_TOUCH="0" if buttons else "1", DECK_STATS="1")
+                   DECK_TOUCH="0" if buttons else "1", DECK_STATS="1", DECK_STACK=str(room))
         prepare(screens, card, env)
         try:
             r = subprocess.run([runner, str(binary)], input="\n".join(events) + "\n", capture_output=True, text=True,
@@ -96,6 +114,9 @@ def play(runner, binary, screens, events, buttons, seed, table):
     found = Counter()
     for line in r.stderr.splitlines():
         if line.startswith("stack:"):
+            used = int(re.search(r"\d+", line).group())
+            if used + SPARE > room:
+                found[f"stack: {(used + 255) // 256 * 256} of {room} bytes used"] += 1
             continue
         work = re.match(r"work: (\d+)", line)
         if not work:
