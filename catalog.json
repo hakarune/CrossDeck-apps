@@ -1364,7 +1364,7 @@
       "id": "io.github.hakarune.crossdeck.readlater",
       "title": "Read Later",
       "description": "The articles you saved with wallabag, Readeck or Readwise Reader, on the card as books to read without Wi-Fi.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tags": [
         "reading",
         "wifi"
@@ -1373,12 +1373,12 @@
         "buttons"
       ],
       "min_runtime": "1.2",
-      "size": 22240,
-      "sha256": "15ca1372f539a6158b9a969c66b59987f90c5349f818f05b5d9d8c778f4b9f3b",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readlater-1.0.0/readlater.zip",
+      "size": 23105,
+      "sha256": "5a7f7824de55b21e83edc5ff10c0bfe65958c5701edc3805b626fe4a17cd9d77",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readlater-1.0.1/readlater.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readlater",
-      "changes": "First version.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/readlater-1.0.0.zip"
+      "changes": "When a server's own book does not come, the article's words are fetched and the book is made here. Says what went wrong, and where.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/readlater-1.0.1.zip"
     }
   ]
 }
