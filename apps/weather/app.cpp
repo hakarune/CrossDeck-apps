@@ -243,7 +243,8 @@ int main() {
       save();
     } else if (a == kAbout) {
       kit::tell("ABOUT", "Forecasts and place names come from Open-Meteo, open-meteo.com, under CC BY 4.0. It is asked "
-                         "only when you choose UPDATE NOW or a new place, and is told the place and nothing else.");
+                         "when you choose UPDATE NOW or a new place, and by the Weather widget while Home shows it. "
+                         "It is told the place and nothing else.");
     }
   }
 }

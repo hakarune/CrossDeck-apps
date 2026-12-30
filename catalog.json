@@ -1126,7 +1126,7 @@
       "id": "io.github.hakarune.crossdeck.weather",
       "title": "Weather",
       "description": "Now and the week ahead for one place, from Open-Meteo. The last forecast stays on the card.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "tags": [
         "tool",
         "wifi"
@@ -1135,12 +1135,12 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 14021,
-      "sha256": "aa1289a64f98efe3cdb3fbca7619c20c97c77d0dc0d253cf06c7375dcc812c15",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/weather-1.1.1/weather.zip",
+      "size": 14048,
+      "sha256": "807767c6066ff1a52969582d953e29eefabd05fd8f2f3496fcc706b4c649ce7b",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/weather-1.1.2/weather.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/weather",
-      "changes": "Uses less memory, so that Wi-Fi has more on the X4.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/weather-1.1.1.zip"
+      "changes": "The About text says that the Weather widget reads forecasts too.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/weather-1.1.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.rss",
