@@ -258,15 +258,17 @@ int build(const char* method, const char* path, const bool json) {
   return o.n;
 }
 
+int lastStatus;
+
 // Answers the status, or less than 0.
 int send(const char* method, const char* path, const char* body = "") {
   const int n = build(method, path, body[0] != '\0');
   answer.open();
-  return dsn_request_to_sd(head, static_cast<uint32_t>(n), body, ui::len(body), answerPath, ui::len(answerPath));
+  return lastStatus = dsn_request_to_sd(head, static_cast<uint32_t>(n), body, ui::len(body), answerPath, ui::len(answerPath));
 }
 bool good(const int status) { return status >= 200 && status < 300; }
 
-enum Trouble : int { kFine, kNoAnswer, kRefused, kOdd, kStopped, kCard };
+enum Trouble : int { kFine, kNoAnswer, kRefused, kOdd, kStopped, kCard, kNoBooks };
 Trouble troubleOf(const int status) {
   return status == DSN_ERR_CANCELLED ? kStopped : status < 0 ? kNoAnswer : status == 400 || status == 401 || status == 403 ? kRefused : kOdd;
 }
@@ -351,18 +353,54 @@ struct BookFile {
 } bookFile;
 later::Book<BookFile> book(bookFile);  // made by the compiler: nothing runs before main()
 
-// Readwise gives the words only: the book is made here.
-Trouble makeBook(const later::Article& a) {
+bool makeOwn;  // the server's own books did not come: the rest are made here at once
+
+// Puts a book together from HTML. `letters(next)` gives it, and answers whether
+// it came to its end.
+template <class Letters>
+Trouble makeBook(const later::Article& a, Letters letters) {
+  static later::Clean clean;
+  clean = later::Clean{};
+  book.file = -1;
+  book.have = book.at = 0;
+  book.good = true;
+  book.open(a.title, a.site, a.id);
+  const auto put = [](const char c) { book.put(c); };
+  const bool whole = letters([&put](const char c) { clean.put(c, put); });
+  clean.finish(put);
+  if (whole && book.close()) return kFine;
+  dsn_fs_delete(bookFile.path, ui::len(bookFile.path));
+  return whole ? kCard : kNoAnswer;
+}
+
+// The article's words, from the server's answer.
+Trouble fetchWords(const later::Article& a) {
   char path[120];
   Out o(path, sizeof path);
-  o.add("/api/v3/list/?withHtmlContent=true&id=").add(a.id);
+  const char* name = "content";
+  int depth = 1;
+  if (account.service == later::kWallabag) {
+    o.add("/api/entries/").add(a.id).add(".json");
+  } else if (account.service == later::kReadeck) {
+    o.add("/api/bookmarks/").add(a.id).add("/article");
+  } else {
+    o.add("/api/v3/list/?withHtmlContent=true&id=").add(a.id);
+    name = "html_content";
+    depth = 3;
+  }
   const int s = ask(path);
   if (!good(s)) return troubleOf(s);
+  if (account.service == later::kReadeck) {  // the page itself
+    return makeBook(a, [](auto next) {
+      for (int c; (c = answer.get()) >= 0;) next(static_cast<char>(c));
+      return true;
+    });
+  }
   later::Json<Answer> json(answer);
   bool wanted = false;
   for (later::Token t; (t = json.next(true)) != later::kBad;) {
     if (t == later::kKey) {
-      wanted = same(json.text, "html_content") && json.depth == 3;
+      wanted = same(json.text, name) && json.depth == depth;
       continue;
     }
     if (t != later::kString) continue;
@@ -370,39 +408,31 @@ Trouble makeBook(const later::Article& a) {
       if (!json.string([](char) {})) break;
       continue;
     }
-    static later::Clean clean;
-    clean = later::Clean{};
-    book.file = -1;
-    book.have = book.at = 0;
-    book.good = true;
-    book.open(a.title, a.site, a.id);
-    const auto put = [](const char c) { book.put(c); };
-    const bool whole = json.string([&put](const char c) { clean.put(c, put); });
-    clean.finish(put);
-    if (whole && book.close()) return kFine;
-    dsn_fs_delete(bookFile.path, ui::len(bookFile.path));
-    return whole ? kCard : kNoAnswer;
+    return makeBook(a, [&json](auto next) { return json.string(next); });
   }
   return kOdd;
 }
 
+// The server's own book, which has the pictures too. It makes one for each
+// request, which can take long or fail for one article and not for the next.
 Trouble fetchBook(const later::Article& a) {
-  if (account.service == later::kReadwise) return makeBook(a);
-  char path[120];
-  Out o(path, sizeof path);
-  if (account.service == later::kWallabag) {
-    o.add("/api/entries/").add(a.id).add("/export.epub");
-  } else {
-    o.add("/api/bookmarks/").add(a.id).add("/article.epub");
+  if (account.service != later::kReadwise && !makeOwn) {
+    char path[120];
+    Out o(path, sizeof path);
+    if (account.service == later::kWallabag) {
+      o.add("/api/entries/").add(a.id).add("/export.epub");
+    } else {
+      o.add("/api/bookmarks/").add(a.id).add("/article.epub");
+    }
+    const int n = build("GET", path, false);
+    lastStatus = dsn_request_to_sd(head, static_cast<uint32_t>(n), "", 0, bookFile.path, ui::len(bookFile.path));
+    if (lastStatus == DSN_ERR_CANCELLED) return kStopped;
+    char start[2] = {};
+    if (good(lastStatus) && dsn_fs_read_at(bookFile.path, ui::len(bookFile.path), 0, start, 2) == 2 && start[0] == 'P' && start[1] == 'K') return kFine;
+    if (lastStatus > 0) dsn_fs_delete(bookFile.path, ui::len(bookFile.path));
+    if (lastStatus < 0) makeOwn = true;  // do not wait as long for each of the others
   }
-  const int n = build("GET", path, false);
-  const int size = dsn_fetch_to_sd(head, static_cast<uint32_t>(n), bookFile.path, ui::len(bookFile.path));
-  if (size == DSN_ERR_CANCELLED) return kStopped;
-  if (size < 0) return kOdd;
-  char start[2] = {};
-  if (dsn_fs_read_at(bookFile.path, ui::len(bookFile.path), 0, start, 2) == 2 && start[0] == 'P' && start[1] == 'K') return kFine;
-  dsn_fs_delete(bookFile.path, ui::len(bookFile.path));
-  return kOdd;
+  return fetchWords(a);
 }
 
 // A name no other article has.
@@ -426,6 +456,8 @@ int went;
 int told;
 int failed;
 int misses;  // articles in a row that did not come
+int failedWith;  // the server's answer for the last of them
+bool signedIn;
 int seen;  // unread articles in the server's list, up to as many as are wanted
 uint32_t oldest;
 
@@ -478,9 +510,10 @@ Trouble take(const later::Article& a) {
   record = Record{};
   nameFile(a.title);
   const Trouble t = fetchBook(a);
-  if (t == kOdd) {  // this one cannot be had; the others may
+  if (t == kOdd || t == kRefused || t == kNoAnswer) {  // this one cannot be had; the others may
     ++failed;
-    return ++misses >= 3 ? kNoAnswer : kFine;
+    failedWith = lastStatus;
+    return ++misses >= 3 ? kNoBooks : kFine;
   }
   if (t != kFine) return t;
   misses = 0;
@@ -579,10 +612,12 @@ Trouble takeList(const char* where, bool& all) {
 ui::Str<260> outcome;
 
 Trouble work() {
-  came = went = told = failed = misses = seen = 0;
+  came = went = told = failed = misses = seen = failedWith = 0;
   oldest = 0xFFFFFFFFu;
+  signedIn = makeOwn = false;
   Trouble t = signIn();
   if (t != kFine) return t;
+  signedIn = account.service == later::kWallabag;  // the others say so with the list
   if (owner != whose()) {
     // Another server: what is here from the old one stays, and is no longer its.
     for (int i = 0; i < count; ++i) {
@@ -651,9 +686,18 @@ void syncNow() {
     if (n > 0) outcome.add(outcome.n > 0 ? " " : "").add(n).add(n == 1 ? a : b);
   };
   switch (t) {
-    case kNoAnswer: outcome.add("The server did not answer, or not to the end. Try again."); break;
-    case kRefused: outcome.add("The server refused the sign-in. Look at the settings under Server."); break;
-    case kOdd: outcome.add("The server's answer was not what this app knows. Is the address right?"); break;
+    case kNoAnswer:
+      outcome.add(signedIn ? "Signed in, but then the server did not answer, or not to the end. Try again."
+                           : "The server did not answer, or not to the end. Try again.");
+      break;
+    case kRefused:
+      outcome.add(signedIn ? "Signed in, but the server refused the articles" : "The server refused the sign-in").add(" (").add(lastStatus).add(").");
+      if (!signedIn) outcome.add(" Look at the settings under Server.");
+      break;
+    case kOdd:
+      outcome.add(signedIn ? "Signed in, but the server's next answer" : "The server's answer").add(" (").add(lastStatus).add(") was not what this app knows. Is the address right?");
+      break;
+    case kNoBooks: outcome.add("The list came, but the articles did not. Try again later."); break;
     case kCard: outcome.add("The card could not be read or written. It may be full."); break;
     case kStopped: outcome.add("Stopped."); break;
     default: break;
@@ -661,7 +705,12 @@ void syncNow() {
   say(came, " new article.", " new articles.");
   say(told, " was archived there.", " were archived there.");
   say(went, " was read elsewhere and is gone from here.", " were read elsewhere and are gone from here.");
-  say(failed, " could not be had.", " could not be had.");
+  if (failed > 0) {
+    outcome.add(outcome.n > 0 ? " " : "").add(failed).add(" could not be had");
+    if (failedWith > 0) outcome.add(" (server's answer: ").add(failedWith).add(")");
+    if (failedWith < 0) outcome.add(" (no answer)");
+    outcome.add(".");
+  }
   if (outcome.n == 0) outcome.add("Nothing new.");
   dsn_fs_delete(answerPath, ui::len(answerPath));
   dsn_fs_delete(listPath, ui::len(listPath));

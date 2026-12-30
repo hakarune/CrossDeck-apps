@@ -139,26 +139,26 @@ back_button 0,0 64x72
 bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 124,8 324x58 "READ LATER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 24,78 432x29 "6 new articles. 1 could not be had." font=small align=left lines=1 flags=0
-fill 24,110 432x1 black
-text_box 30,121 420x40 "How the tide clock was found" font=body align=left lines=1 flags=0
-text_box 30,163 420x25 "paper.example" font=small align=left lines=1 flags=0
-fill 24,197 432x1 black
-text_box 30,206 420x40 "What? A letter: from/to the \"islands\"" font=body align=left lines=1 flags=0
-text_box 30,248 420x25 "paper.example, 3 min" font=small align=left lines=1 flags=0
-fill 24,282 432x1 black
-text_box 30,291 420x40 "Bread, slowly" font=body align=left lines=1 flags=0
-text_box 30,333 420x25 "paper.example, 6 min" font=small align=left lines=1 flags=0
-fill 24,367 432x1 black
-text_box 30,376 420x40 "A short history of the pencil & its rubber" font=body align=left lines=1 flags=0
-text_box 30,418 420x25 "paper.example, 9 min" font=small align=left lines=1 flags=0
-fill 24,452 432x1 black
-text_box 30,461 420x40 "The keeper of small maps" font=body align=left lines=1 flags=0
-text_box 30,503 420x25 "paper.example, 15 min" font=small align=left lines=1 flags=0
-fill 24,537 432x1 black
-text_box 30,546 420x40 "Twelve ways to fold a page" font=body align=left lines=1 flags=0
-text_box 30,588 420x25 "paper.example, 18 min" font=small align=left lines=1 flags=0
-fill 24,622 432x1 black
+text_box 24,78 432x54 "6 new articles. 1 could not be had (server's answer: 500)." font=small align=left lines=2 flags=0
+fill 24,135 432x1 black
+text_box 30,146 420x40 "How the tide clock was found" font=body align=left lines=1 flags=0
+text_box 30,188 420x25 "paper.example" font=small align=left lines=1 flags=0
+fill 24,222 432x1 black
+text_box 30,231 420x40 "What? A letter: from/to the \"islands\"" font=body align=left lines=1 flags=0
+text_box 30,273 420x25 "paper.example, 3 min" font=small align=left lines=1 flags=0
+fill 24,307 432x1 black
+text_box 30,316 420x40 "Bread, slowly" font=body align=left lines=1 flags=0
+text_box 30,358 420x25 "paper.example, 6 min" font=small align=left lines=1 flags=0
+fill 24,392 432x1 black
+text_box 30,401 420x40 "A short history of the pencil & its rubber" font=body align=left lines=1 flags=0
+text_box 30,443 420x25 "paper.example, 9 min" font=small align=left lines=1 flags=0
+fill 24,477 432x1 black
+text_box 30,486 420x40 "Night trains" font=body align=left lines=1 flags=0
+text_box 30,528 420x25 "paper.example, 12 min" font=small align=left lines=1 flags=0
+fill 24,562 432x1 black
+text_box 30,571 420x40 "Twelve ways to fold a page" font=body align=left lines=1 flags=0
+text_box 30,613 420x25 "paper.example, 18 min" font=small align=left lines=1 flags=0
+fill 24,647 432x1 black
 fill_round 24,722 210x68 black radius=12 corners=15
 text_box 34,730 190x52 "SYNC" font=body align=centre lines=2 flags=2
 stroke 246,722 210x68 black width=2 radius=12 corners=15
@@ -212,7 +212,7 @@ back_button 0,0 64x72
 bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 124,8 324x58 "READ LATER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 24,92 432x688 "Article 5 of the newest 25\n\nNight trains" font=body align=centre lines=8 flags=0
+text_box 24,92 432x688 "Article 6 of the newest 25\n\nThe keeper of small maps" font=body align=centre lines=8 flags=0
 button_hints "Back\n\n\n"
 refresh
 clear
@@ -232,7 +232,7 @@ back_button 0,0 64x72
 bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 124,8 324x58 "READ LATER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 24,78 432x29 "1 could not be had." font=small align=left lines=1 flags=0
+text_box 24,78 432x29 "1 could not be had (server's answer: 500)." font=small align=left lines=1 flags=0
 fill 24,110 432x1 black
 text_box 30,121 420x40 "How the tide clock was found" font=body align=left lines=1 flags=0
 text_box 30,163 420x25 "paper.example" font=small align=left lines=1 flags=0
@@ -246,8 +246,8 @@ fill 24,367 432x1 black
 text_box 30,376 420x40 "A short history of the pencil & its rubber" font=body align=left lines=1 flags=0
 text_box 30,418 420x25 "paper.example, 9 min" font=small align=left lines=1 flags=0
 fill 24,452 432x1 black
-text_box 30,461 420x40 "The keeper of small maps" font=body align=left lines=1 flags=0
-text_box 30,503 420x25 "paper.example, 15 min" font=small align=left lines=1 flags=0
+text_box 30,461 420x40 "Night trains" font=body align=left lines=1 flags=0
+text_box 30,503 420x25 "paper.example, 12 min" font=small align=left lines=1 flags=0
 fill 24,537 432x1 black
 text_box 30,546 420x40 "Twelve ways to fold a page" font=body align=left lines=1 flags=0
 text_box 30,588 420x25 "paper.example, 18 min" font=small align=left lines=1 flags=0
@@ -265,7 +265,7 @@ back_button 0,0 64x72
 bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 124,8 324x58 "READ LATER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 24,78 432x29 "1 could not be had." font=small align=left lines=1 flags=0
+text_box 24,78 432x29 "1 could not be had (server's answer: 500)." font=small align=left lines=1 flags=0
 fill 24,110 432x1 black
 text_box 30,121 420x40 "How the tide clock was found" font=body align=left lines=1 flags=0
 text_box 30,163 420x25 "paper.example" font=small align=left lines=1 flags=0
@@ -279,8 +279,8 @@ fill 24,367 432x1 black
 text_box 30,376 420x40 "A short history of the pencil & its rubber" font=body align=left lines=1 flags=0
 text_box 30,418 420x25 "paper.example, 9 min" font=small align=left lines=1 flags=0
 fill 24,452 432x1 black
-text_box 30,461 420x40 "The keeper of small maps" font=body align=left lines=1 flags=0
-text_box 30,503 420x25 "paper.example, 15 min" font=small align=left lines=1 flags=0
+text_box 30,461 420x40 "Night trains" font=body align=left lines=1 flags=0
+text_box 30,503 420x25 "paper.example, 12 min" font=small align=left lines=1 flags=0
 fill 24,537 432x1 black
 text_box 30,546 420x40 "Twelve ways to fold a page" font=body align=left lines=1 flags=0
 text_box 30,588 420x25 "paper.example, 18 min" font=small align=left lines=1 flags=0
@@ -346,8 +346,8 @@ fill 24,367 432x1 black
 text_box 30,376 420x40 "A short history of the pencil & its rubber" font=body align=left lines=1 flags=0
 text_box 30,418 420x25 "paper.example, 9 min" font=small align=left lines=1 flags=0
 fill 24,452 432x1 black
-text_box 30,461 420x40 "The keeper of small maps" font=body align=left lines=1 flags=0
-text_box 30,503 420x25 "paper.example, 15 min" font=small align=left lines=1 flags=0
+text_box 30,461 420x40 "Night trains" font=body align=left lines=1 flags=0
+text_box 30,503 420x25 "paper.example, 12 min" font=small align=left lines=1 flags=0
 fill 24,537 432x1 black
 fill_round 24,722 210x68 black radius=12 corners=15
 text_box 34,730 190x52 "SYNC" font=body align=centre lines=2 flags=2
@@ -376,8 +376,8 @@ fill 24,367 432x1 black
 text_box 30,376 420x40 "A short history of the pencil & its rubber" font=body align=left lines=1 flags=0
 text_box 30,418 420x25 "paper.example, 9 min" font=small align=left lines=1 flags=0
 fill 24,452 432x1 black
-text_box 30,461 420x40 "The keeper of small maps" font=body align=left lines=1 flags=0
-text_box 30,503 420x25 "paper.example, 15 min" font=small align=left lines=1 flags=0
+text_box 30,461 420x40 "Night trains" font=body align=left lines=1 flags=0
+text_box 30,503 420x25 "paper.example, 12 min" font=small align=left lines=1 flags=0
 fill 24,537 432x1 black
 fill_round 24,722 210x68 black radius=12 corners=15
 text_box 34,730 190x52 "SYNC" font=body align=centre lines=2 flags=2
@@ -432,7 +432,7 @@ back_button 0,0 64x72
 bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 124,8 324x58 "READ LATER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 24,92 432x688 "Article 5 of the newest 25\n\nNight trains" font=body align=centre lines=8 flags=0
+text_box 24,92 432x688 "Article 6 of the newest 25\n\nThe keeper of small maps" font=body align=centre lines=8 flags=0
 button_hints "Back\n\n\n"
 refresh
 clear
@@ -452,23 +452,23 @@ back_button 0,0 64x72
 bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
 text_box 124,8 324x58 "READ LATER" font=title align=left lines=1 flags=0
 fill 0,69 480x3 black
-text_box 24,78 432x29 "1 was archived there. 1 could not be had." font=small align=left lines=1 flags=0
-fill 24,110 432x1 black
-text_box 30,121 420x40 "How the tide clock was found" font=body align=left lines=1 flags=0
-text_box 30,163 420x25 "paper.example" font=small align=left lines=1 flags=0
-fill 24,197 432x1 black
-text_box 30,206 420x40 "What? A letter: from/to the \"islands\"" font=body align=left lines=1 flags=0
-text_box 30,248 420x25 "paper.example, 3 min" font=small align=left lines=1 flags=0
-fill 24,282 432x1 black
-text_box 30,291 420x40 "Bread, slowly" font=body align=left lines=1 flags=0
-text_box 30,333 420x25 "paper.example, 6 min" font=small align=left lines=1 flags=0
-fill 24,367 432x1 black
-text_box 30,376 420x40 "A short history of the pencil & its rubber" font=body align=left lines=1 flags=0
-text_box 30,418 420x25 "paper.example, 9 min" font=small align=left lines=1 flags=0
-fill 24,452 432x1 black
-text_box 30,461 420x40 "The keeper of small maps" font=body align=left lines=1 flags=0
-text_box 30,503 420x25 "paper.example, 15 min" font=small align=left lines=1 flags=0
-fill 24,537 432x1 black
+text_box 24,78 432x54 "1 was archived there. 1 could not be had (server's answer: 500)." font=small align=left lines=2 flags=0
+fill 24,135 432x1 black
+text_box 30,146 420x40 "How the tide clock was found" font=body align=left lines=1 flags=0
+text_box 30,188 420x25 "paper.example" font=small align=left lines=1 flags=0
+fill 24,222 432x1 black
+text_box 30,231 420x40 "What? A letter: from/to the \"islands\"" font=body align=left lines=1 flags=0
+text_box 30,273 420x25 "paper.example, 3 min" font=small align=left lines=1 flags=0
+fill 24,307 432x1 black
+text_box 30,316 420x40 "Bread, slowly" font=body align=left lines=1 flags=0
+text_box 30,358 420x25 "paper.example, 6 min" font=small align=left lines=1 flags=0
+fill 24,392 432x1 black
+text_box 30,401 420x40 "A short history of the pencil & its rubber" font=body align=left lines=1 flags=0
+text_box 30,443 420x25 "paper.example, 9 min" font=small align=left lines=1 flags=0
+fill 24,477 432x1 black
+text_box 30,486 420x40 "Night trains" font=body align=left lines=1 flags=0
+text_box 30,528 420x25 "paper.example, 12 min" font=small align=left lines=1 flags=0
+fill 24,562 432x1 black
 fill_round 24,722 210x68 black radius=12 corners=15
 text_box 34,730 190x52 "SYNC" font=body align=centre lines=2 flags=2
 stroke 246,722 210x68 black width=2 radius=12 corners=15

@@ -34,12 +34,16 @@ def answer(method, path, headers, body, gone):
     if path.startswith("/api/entries"):
         if who != "Bearer " + "T" * 86:
             return 401, {}
-        if m := re.fullmatch(r"/api/entries/(\d+)\.json", path):
+        if method == "PATCH" and (m := re.fullmatch(r"/api/entries/(\d+)\.json", path)):
             assert method == "PATCH" and json.loads(body) == {"archive": 1}
             gone.append(int(m[1]))
             return 200, {}
         if m := re.fullmatch(r"/api/entries/(\d+)/export\.epub", path):
-            return (500, {}) if m[1] == "4" else (200, epub())
+            return (500, {}) if m[1] in "45" else (200, epub())
+        if m := re.fullmatch(r"/api/entries/(\d+)\.json", path):
+            return (500, {}) if m[1] == "5" else (200, {
+                "id": int(m[1]), "title": TITLES[int(m[1])], "tags": [{"content": "not this"}], "is_archived": 0,
+                "content": "<p>The night train left at nine, and <em>nobody</em> saw it.</p>", "http_status": "200"})
         page = int(re.search(r"&page=(\d+)", path)[1])
         items = [{"id": i, "title": TITLES[i], "domain_name": "paper.example", "reading_time": i * 3, "tags": [{"id": 5, "title": "x"}],
                   "created_at": f"2026-12-{28 - i}T09:00:00+0100"} for i in left]
