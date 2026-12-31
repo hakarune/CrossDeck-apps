@@ -4,7 +4,7 @@ Games and apps for CrossDeck, the e-reader firmware in
 [CrossDeck](https://github.com/hakarune/CrossDeck). Each app is a small C or C++
 program built with the CrossDeck runtime SDK and run in its sandbox on the
 X4 and X4 Pro. Most are ported from CrossRetro's own apps; a few, listed below,
-were made here. There are 67.
+were made here. There are 69.
 
 What each app does, how to use it and the files it keeps is on the
 [apps site](https://hakarune.github.io/CrossDeck-apps/), and all together, with
