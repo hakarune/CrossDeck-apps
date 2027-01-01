@@ -51,7 +51,15 @@ struct PieceImage {
   uint8_t bits[kPieceBytes];
 };
 PieceImage pieceImages[kMaxSlots];
-int8_t owners[3][kMaxBoxW + 2];
+// The owners of the last few rows asked for.
+struct OwnerRows {
+  int8_t rows[4][kMaxBoxW + 16];
+  int kinds[4];
+  int from;
+  int to;
+  int given[2];  // the rows given last
+};
+OwnerRows owners;
 
 void forgetDrawn() {
   composedValid = false;
@@ -157,6 +165,32 @@ void fixCellCursor() {
   for (int i = 0; i < n && game.placed[cellCursor]; ++i) cellCursor = (cellCursor + 1) % n;
 }
 
+// What the shrinker gives for a black and white picture that grows: each pixel
+// again and again. It asks less of the reader.
+bool enlarge(const jigsaw::Fit& f, const uint8_t* art) {
+  if (f.w < 1 || f.h < 1 || f.w > kMaxBoxW || f.h > kMaxBoxH) return false;
+  const int stride = jigsaw::strideFor(f.w);
+  std::memset(bits, 0, static_cast<size_t>(stride * f.h));
+  int drawn = -1;
+  for (int y = 0; y < f.h; ++y) {
+    const int sy = f.cropY + y * f.cropH / f.h;
+    uint8_t* row = bits + y * stride;
+    if (sy == drawn) {
+      std::memcpy(row, row - stride, static_cast<size_t>(stride));
+      continue;
+    }
+    drawn = sy;
+    const uint8_t* from = art + sy * (kidsart::kBigSide / 8);
+    int part = 0;
+    int sx = f.cropX;
+    for (int x = 0; x < f.w; ++x) {
+      if ((from[sx >> 3] >> (7 - (sx & 7))) & 1) row[x >> 3] |= static_cast<uint8_t>(0x80 >> (x & 7));
+      for (part += f.cropW; part >= f.w; part -= f.w) ++sx;
+    }
+  }
+  return true;
+}
+
 void choose(const int index) {
   const int count = kidsart::bigCount();
   if (count < 1) {
@@ -172,7 +206,8 @@ void choose(const int index) {
   int boxH = 0;
   layoutFor(computedArea(), boxW, boxH);
   const jigsaw::Fit f = jigsaw::fit(kidsart::kBigSide, kidsart::kBigSide, boxW, boxH);
-  const bool ok = work.shrinker.run(
+  const bool grows = f.w >= f.cropW && f.h >= f.cropH;
+  const bool ok = grows ? enlarge(f, work.art) : work.shrinker.run(
       f,
       [&work](const int sy, uint8_t* out) {
         for (int x = 0; x < kidsart::kBigSide; ++x) out[x] = kidsart::inkAt(work.art, x, sy) ? 0 : 255;
@@ -259,42 +294,82 @@ void drawChooser() {
   drawButton(chooserPlay, loaded ? "PLAY WITH THIS ONE" : "CANNOT READ THIS ONE", DSN_FONT_BODY, false);
 }
 
-void ownersOf(const int y, const int x0, const int x1, int8_t* row) {
-  for (int x = x0 - 1; x <= x1; ++x) row[x + 1] = static_cast<int8_t>(jigsaw::ownerAt(game, cuts, x, y));
+bool same(const int8_t* row, const int piece, const int count) {
+  for (int i = 0; i < count; ++i) {
+    if (row[i] != piece) return false;
+  }
+  return true;
+}
+
+void startOwners(const int from, const int to) {
+  owners.from = from;
+  owners.to = to;
+  owners.given[0] = owners.given[1] = -1;
+  for (int& kind : owners.kinds) kind = -2;
+}
+
+// The last three rows given stay as they are.
+const int8_t* ownersOf(const int y) {
+  const int kind = jigsaw::rowKind(cuts, y);
+  int at = 0;
+  while (at < 4 && owners.kinds[at] != kind) ++at;
+  if (at == 4) {
+    at = 0;
+    while (at == owners.given[0] || at == owners.given[1]) ++at;
+    owners.kinds[at] = kind;
+    jigsaw::ownerRow(game, cuts, y, owners.from, owners.to, owners.rows[at]);
+  }
+  owners.given[0] = owners.given[1];
+  owners.given[1] = at;
+  return owners.rows[at];
 }
 
 // Draws part of the board into `composed`: ink where a piece is placed, and
 // the outline of its place, with a faint picture below Hard, where it is not.
-void composeBoard(const int x0, const int y0, const int x1, const int y1) {
+// It starts and ends on whole bytes.
+void composeBoard(int x0, const int y0, int x1, const int y1) {
   const int stride = jigsaw::strideFor(pictureW);
-  const bool ghost = st().level != kids::Level::Hard;
-  int8_t* above = owners[0];
-  int8_t* here = owners[1];
-  int8_t* below = owners[2];
-  ownersOf(y0 - 1, x0, x1, above);
-  ownersOf(y0, x0, x1, here);
+  const uint8_t faint = st().level != kids::Level::Hard ? 0xAA : 0;
+  x0 &= ~7;
+  x1 = (x1 + 7) & ~7;
+  if (x1 > pictureW) x1 = pictureW;
+  startOwners(x0 - 1, x1 + 1);  // one column more on either side
+  const int n = x1 - x0;
+  const int8_t* above = ownersOf(y0 - 1);
+  const int8_t* here = ownersOf(y0);
   for (int y = y0; y < y1; ++y) {
-    ownersOf(y + 1, x0, x1, below);
-    uint8_t* row = composed + y * stride;
-    for (int x = x0; x < x1; ++x) {
-      const int piece = here[x + 1];
-      const bool ink = jigsaw::inkAt(bits, stride, x, y);
-      bool black = ink;
-      if (piece >= 0 && !game.placed[piece]) {
-        const bool cut = here[x] != piece || here[x + 2] != piece || above[x + 1] != piece || below[x + 1] != piece;
-        black = cut || (ghost && ink && ((x ^ y) & 1) == 0 && (y & 1) == 0);
+    const int8_t* const below = ownersOf(y + 1);
+    const bool alike = above == here && below == here;
+    uint8_t* row = composed + y * stride + (x0 >> 3);
+    const uint8_t* ink = bits + y * stride + (x0 >> 3);
+    const uint8_t keep = (y & 1) == 0 ? faint : 0;
+    for (int x = 0; x < n; x += 8, ++row, ++ink) {
+      const int8_t* at = here + 1 + x;
+      const int count = n - x < 8 ? n - x : 8;
+      // Most bytes lie inside one piece, rows above and below included.
+      const int piece = at[0];
+      const bool inside = at[-1] == piece && same(at + 1, piece, count) &&
+                          (alike || (same(above + 1 + x, piece, count) && same(below + 1 + x, piece, count)));
+      if (inside) {
+        *row = piece < 0 || game.placed[piece] ? *ink : static_cast<uint8_t>(*ink & keep);
+        continue;
       }
-      const uint8_t bit = static_cast<uint8_t>(0x80 >> (x & 7));
-      if (black) {
-        row[x >> 3] |= bit;
-      } else {
-        row[x >> 3] &= static_cast<uint8_t>(~bit);
+      uint8_t out = 0;
+      for (int i = 0; i < count; ++i) {
+        const int p = at[i];
+        const uint8_t bit = static_cast<uint8_t>(0x80 >> i);
+        if (p < 0 || game.placed[p]) {
+          out |= static_cast<uint8_t>(*ink & bit);
+        } else if (at[i - 1] != p || at[i + 1] != p || above[1 + x + i] != p || below[1 + x + i] != p) {
+          out |= bit;
+        } else {
+          out |= static_cast<uint8_t>(*ink & keep & bit);
+        }
       }
+      *row = out;
     }
-    int8_t* const spare = above;
     above = here;
     here = below;
-    below = spare;
   }
 }
 
@@ -370,15 +445,24 @@ void drawPiece(const int piece, const ui::Rect& r) {
     image->h = static_cast<int16_t>(dh);
     std::memset(image->bits, 0, sizeof image->bits);
     const int cut = (bw + dw - 1) / dw;
+    if (bw + 2 * cut > static_cast<int>(sizeof owners.rows[0])) return;
     const int picStride = jigsaw::strideFor(pictureW);
-    for (int dx = 0; dx < dw; ++dx) trayColumn[dx] = static_cast<int16_t>(box.x0 + dx * bw / dw);
+    // Column 0 of the owners is `cut` to the left of the piece's box.
+    for (int dx = 0; dx < dw; ++dx) trayColumn[dx] = static_cast<int16_t>(cut + dx * bw / dw);
+    const int from = box.x0 - cut;
+    startOwners(from, box.x1 + cut);
     for (int dy = 0; dy < dh; ++dy) {
       const int py = box.y0 + dy * bh / dh;
       uint8_t* out = image->bits + dy * stride;
+      const int8_t* const above = ownersOf(py - cut);
+      const int8_t* const here = ownersOf(py);
+      const int8_t* const below = ownersOf(py + cut);
+      const uint8_t* const ink = bits + py * picStride;
       for (int dx = 0; dx < dw; ++dx) {
-        const int px = trayColumn[dx];
-        if (jigsaw::ownerAt(game, cuts, px, py) != piece) continue;
-        if (jigsaw::inkAt(bits, picStride, px, py) || jigsaw::onCutAt(game, cuts, piece, px, py, cut)) {
+        const int at = trayColumn[dx];
+        if (here[at] != piece) continue;
+        if (here[at - cut] != piece || here[at + cut] != piece || above[at] != piece || below[at] != piece ||
+            jigsaw::inkAt(ink, picStride, from + at, 0)) {
           out[dx >> 3] |= static_cast<uint8_t>(0x80 >> (dx & 7));
         }
       }

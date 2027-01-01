@@ -22,6 +22,7 @@
 // pixel is in.
 
 #include <cstdint>
+#include <cstring>
 
 #include "kids/KidsArt.h"
 #include "kids/KidsCommon.h"
@@ -284,6 +285,8 @@ struct Cuts {
   int16_t edgeY[kMaxSide + 1] = {};
   uint8_t colOf[kMaxWidth] = {};
   uint8_t rowOf[kMaxHeight] = {};
+  // Half the width of a tab, by rows from its middle.
+  uint8_t tabHalf[kMaxHeight / 6 + 1] = {};
 };
 
 inline bool cutsMatch(const Cuts& k, const Game& g) {
@@ -299,6 +302,11 @@ inline void makeCuts(Cuts& k, const Game& g) {
   if (g.cols == 0 || g.rows == 0 || g.w > kMaxWidth || g.h > kMaxHeight) return;
   k.radius = static_cast<int16_t>(knobRadius(g));
   k.off = static_cast<int16_t>(k.radius * 4 / 5);
+  int wide = k.radius;
+  for (int dy = 0; dy <= k.radius; ++dy) {
+    while (wide * wide + dy * dy > k.radius * k.radius) --wide;
+    k.tabHalf[dy] = static_cast<uint8_t>(wide);
+  }
   for (int c = 0; c <= g.cols; ++c) k.edgeX[c] = static_cast<int16_t>(edgeX(g, c));
   for (int r = 0; r <= g.rows; ++r) k.edgeY[r] = static_cast<int16_t>(edgeY(g, r));
   for (int x = 0; x < g.w; ++x) k.colOf[x] = static_cast<uint8_t>(detail::cellOf(x, g.cols, g.w));
@@ -329,6 +337,58 @@ inline int ownerAt(const Game& g, const Cuts& k, const int x, const int y) {
 inline bool onCutAt(const Game& g, const Cuts& k, const int piece, const int x, const int y, const int width = 1) {
   return ownerAt(g, k, x - width, y) != piece || ownerAt(g, k, x + width, y) != piece ||
          ownerAt(g, k, x, y - width) != piece || ownerAt(g, k, x, y + width) != piece;
+}
+
+// The owners of row y from column x0 to before x1, into row[0...]: the same
+// answers as ownerAt(), a stretch at a time. -1 off the picture.
+inline void ownerRow(const Game& g, const Cuts& k, const int y, const int x0, const int x1, int8_t* row) {
+  const auto set = [&](int from, int to, const int piece) {
+    if (from < x0) from = x0;
+    if (to > x1) to = x1;
+    if (to > from) std::memset(row + (from - x0), piece, static_cast<size_t>(to - from));
+  };
+  if (k.cols == 0 || y < 0 || y >= k.h) {
+    set(x0, x1, -1);
+    return;
+  }
+  set(x0, 0, -1);
+  set(k.w, x1, -1);
+  const int r = k.rowOf[y];
+  for (int c = 0; c < k.cols; ++c) set(k.edgeX[c], k.edgeX[c + 1], r * k.cols + c);
+  const auto half = [&](const int dy) { return static_cast<int>(k.tabHalf[dy < 0 ? -dy : dy]); };
+  const auto across = [&](const int dy) { return dy <= k.radius && dy >= -k.radius; };
+  const int side = y - (k.edgeY[r] + k.edgeY[r + 1]) / 2;
+  if (across(side)) {
+    const int wide = half(side);
+    for (int c = 1; c < k.cols; ++c) {
+      const bool right = g.across[r * kMaxSide + c - 1] > 0;
+      const int middle = k.edgeX[c] + (right ? k.off : -k.off);
+      set(middle - wide, middle + wide + 1, r * k.cols + (right ? c - 1 : c));
+    }
+  }
+  for (int edge = r; edge <= r + 1; ++edge) {
+    if (edge == 0 || edge == k.rows) continue;
+    const bool above = edge == r;  // the edge over this row's cells, whose tabs poke down into them
+    const int dy = y - (k.edgeY[edge] + (above ? k.off : -k.off));
+    if (!across(dy)) continue;
+    const int wide = half(dy);
+    for (int c = 0; c < k.cols; ++c) {
+      if ((g.down[(edge - 1) * kMaxSide + c] > 0) != above) continue;
+      const int middle = (k.edgeX[c] + k.edgeX[c + 1]) / 2;
+      set(middle - wide, middle + wide + 1, (above ? r - 1 : r + 1) * k.cols + c);
+    }
+  }
+}
+
+// Rows with the same number have the same owners: most have no tab in them, and
+// are like their neighbours.
+inline int rowKind(const Cuts& k, const int y) {
+  if (k.cols == 0 || y < 0 || y >= k.h) return -1;
+  const int r = k.rowOf[y];
+  const int side = y - (k.edgeY[r] + k.edgeY[r + 1]) / 2;
+  const int reach = k.off + k.radius;
+  const bool tab = (side <= k.radius && side >= -k.radius) || y <= k.edgeY[r] + reach || y >= k.edgeY[r + 1] - reach;
+  return tab ? kMaxSide + y : r;
 }
 
 // The rectangle that holds all of a piece, tabs included: [x0, x1) by [y0, y1).

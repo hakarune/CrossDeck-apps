@@ -138,11 +138,10 @@ inline int pipTotal(const uint8_t* die) {
 }
 
 inline bool isFiveKind(const uint8_t* die) {
-  const Counts counts = countFaces(die);
-  for (int face = 1; face <= kFaces; ++face) {
-    if (counts.of[face] == kDice) return true;
+  for (int i = 1; i < kDice; ++i) {
+    if (die[i] != die[0]) return false;
   }
-  return false;
+  return die[0] >= 1 && die[0] <= kFaces;
 }
 
 // The longest run of consecutive faces present.
@@ -159,6 +158,15 @@ inline int longestRun(const Counts& counts) {
 // What `die` would score in `category`, ignoring whether the box is free and
 // ignoring the Joker rules. `scoreFor` below is the one callers want.
 inline int rawScore(const uint8_t* die, const Category category) {
+  if (static_cast<int>(category) < kUpperEnd) {
+    const int face = static_cast<int>(category) + 1;
+    int score = 0;
+    for (int i = 0; i < kDice; ++i) {
+      if (die[i] == face) score += face;
+    }
+    return score;
+  }
+  if (category == Category::Chance) return pipTotal(die);
   const Counts counts = countFaces(die);
   switch (category) {
     case Category::Ones:
@@ -166,10 +174,9 @@ inline int rawScore(const uint8_t* die, const Category category) {
     case Category::Threes:
     case Category::Fours:
     case Category::Fives:
-    case Category::Sixes: {
-      const int face = static_cast<int>(category) + 1;
-      return counts.of[face] * face;
-    }
+    case Category::Sixes:
+    case Category::Chance:
+      return 0;  // above
     case Category::ThreeOfAKind:
       for (int face = 1; face <= kFaces; ++face) {
         if (counts.of[face] >= 3) return pipTotal(die);
@@ -202,8 +209,6 @@ inline int rawScore(const uint8_t* die, const Category category) {
       return longestRun(counts) >= 5 ? kLargeStraightScore : 0;
     case Category::FiveKind:
       return isFiveKind(die) ? kFiveKindScore : 0;
-    case Category::Chance:
-      return pipTotal(die);
     case Category::Count:
       return 0;
   }
@@ -282,7 +287,7 @@ inline bool fiveKindBonusDue(const Card& card, const uint8_t* die) {
 // Whether the Joker is live at all: a five of a kind, and the five of a kind box already
 // filled with anything. Rules (2) and (3) hang off this; rule (1) does not.
 inline bool jokerLive(const Card& card, const uint8_t* die) {
-  return isFiveKind(die) && scored(card, Category::FiveKind);
+  return scored(card, Category::FiveKind) && isFiveKind(die);
 }
 
 inline bool anyLowerBoxFree(const Card& card) {

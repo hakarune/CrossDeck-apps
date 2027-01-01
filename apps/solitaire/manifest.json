@@ -2,10 +2,10 @@
   "title": "Solitaire",
   "description": "Klondike, draw one or draw three. Undo, finish when every card is face up, and a record of your last games.",
   "id": "io.github.hakarune.crossdeck.solitaire",
-  "version": "1.1.0",
-  "changes": "Its picture on the opening screen.",
+  "version": "1.1.1",
+  "changes": "Also on the Kids shelf and Kids Home.",
   "requires": ["buttons"],
-  "tags": ["game", "cards"],
+  "tags": ["game", "cards", "kids"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/solitaire",
   "deck": {"min_runtime": "1.0"}
 }

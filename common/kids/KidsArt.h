@@ -110,7 +110,10 @@ inline bool decodeBig(const int index, uint8_t* out) {
     }
     if (at + run > kPixels) return false;
     if (ink) {
-      for (int p = at; p < at + run; ++p) out[p >> 3] |= static_cast<uint8_t>(0x80 >> (p & 7));
+      int p = at;
+      for (; p < at + run && (p & 7) != 0; ++p) out[p >> 3] |= static_cast<uint8_t>(0x80 >> (p & 7));
+      for (; p + 8 <= at + run; p += 8) out[p >> 3] = 0xFF;
+      for (; p < at + run; ++p) out[p >> 3] |= static_cast<uint8_t>(0x80 >> (p & 7));
     }
     at += run;
     ink = !ink;

@@ -2,10 +2,10 @@
   "title": "Minesweeper",
   "description": "Clear the field without hitting a mine.",
   "id": "io.github.hakarune.crossdeck.minesweeper",
-  "version": "1.1.0",
-  "changes": "Its picture on the opening screen.",
+  "version": "1.1.1",
+  "changes": "Also on the Kids shelf and Kids Home.",
   "requires": ["buttons"],
-  "tags": ["game"],
+  "tags": ["game", "kids"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/minesweeper",
   "deck": { "min_runtime": "1.0" }
 }

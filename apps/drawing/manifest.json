@@ -2,10 +2,10 @@
   "title": "Drawing",
   "description": "Draw with a finger: pen, eraser, undo, and up to 99 drawings kept as pictures on the card. Needs a touch screen.",
   "id": "io.github.hakarune.crossdeck.drawing",
-  "version": "1.1.1",
-  "changes": "Drawings could not be saved on a card without a folder named sketches. Fixed: they are kept in the app's own folder there.",
+  "version": "1.1.2",
+  "changes": "Also on the Kids shelf and Kids Home.",
   "requires": ["touch", "psram"],
-  "tags": ["tool", "drawing"],
+  "tags": ["tool", "drawing", "kids"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/drawing",
   "deck": {"min_runtime": "1.1"}
 }

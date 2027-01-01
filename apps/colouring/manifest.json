@@ -1,11 +1,11 @@
 {
   "title": "Colouring",
-  "description": "Pick a shade and tap a space in a picture to fill it. Three levels choose pictures with big or small spaces.",
+  "description": "Fill 20 outline pictures with 16 shades and patterns. Three levels choose pictures with big or small spaces.",
   "id": "io.github.hakarune.crossdeck.colouring",
-  "version": "1.1.0",
-  "changes": "Its picture on the opening screen.",
+  "version": "2.0.0",
+  "changes": "Twenty new pictures with thin lines and many more spaces, 16 shades and patterns, Undo, and no more waiting after a tap.",
   "requires": ["buttons"],
   "tags": ["game", "kids"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/colouring",
-  "deck": {"min_runtime": "1.0"}
+  "deck": {"min_runtime": "1.1"}
 }

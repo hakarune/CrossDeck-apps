@@ -38,6 +38,10 @@ struct Game {
   void (*statusLine)(ui::Str<96>& out);
   // The result screen's second line.
   void (*resultLine)(ui::Str<96>& out);
+  // One line above the board and nothing below it: all the room for the board.
+  bool roomy = false;
+  // Something to look at on the result screen, above its lines; may be null.
+  void (*drawResult)(const ui::Rect& area) = nullptr;
 };
 
 // Shared state, readable by the game's hooks.
@@ -45,6 +49,7 @@ struct State {
   kids::Mode mode;
   kids::Level level;
   kids::Rng rng;
+  uint32_t event;  // the whole event, for an onKey that tells the sideways keys apart
 };
 
 inline State& state() {
@@ -177,8 +182,9 @@ inline void drawPlay(const Game& g) {
   const int bodyH = ui::lineHeight(DSN_FONT_BODY);
   ui::Str<96> status;
   g.statusLine(status);
-  ui::text(ui::Rect{kMargin, top(), ui::width() - 2 * kMargin, bodyH * 3 + 4}, status.c_str(), DSN_FONT_BODY,
-           DSN_ALIGN_CENTER, 3, 0);
+  const int lines = g.roomy ? 1 : 3;
+  ui::text(ui::Rect{kMargin, top(), ui::width() - 2 * kMargin, bodyH * lines + 4}, status.c_str(), DSN_FONT_BODY,
+           DSN_ALIGN_CENTER, static_cast<uint8_t>(lines), 0);
   ui::Str<48> turn;
   if (s.mode == kids::Mode::Pass) {
     turn.add(seatName(g.toAct())).add("'S TURN");
@@ -193,8 +199,9 @@ inline void drawPlay(const Game& g) {
                    static_cast<int16_t>(pill.h), DSN_COLOR_BLACK, static_cast<uint8_t>(pillH / 2), 15);
     ui::text(pill, turn.c_str(), DSN_FONT_BODY, DSN_ALIGN_CENTER, 1, DSN_TEXT_INVERTED | DSN_TEXT_BOLD);
   }
-  x.playArea = ui::Rect{kMargin, top() + bodyH * 3 + 16, ui::width() - 2 * kMargin,
-                        pillY - 12 - (top() + bodyH * 3 + 16)};
+  const int boardY = top() + bodyH * lines + (g.roomy ? 8 : 16);
+  const int margin = g.roomy ? 16 : kMargin;
+  x.playArea = ui::Rect{margin, boardY, ui::width() - 2 * margin, (g.roomy ? bottom() : pillY - 12) - boardY};
   g.drawPlay(x.playArea);
   ui::hints(g.hints);
   dsn_refresh();
@@ -212,8 +219,12 @@ inline void drawResult(const Game& g) {
     const int w = g.winner();
     headline = w == 0 ? "PLAYER 1 WINS!" : w == 1 ? "PLAYER 2 WINS!" : "IT'S A TIE";
   }
-  const int mid = (top() + bottom()) / 2;
   const int titleH = ui::lineHeight(DSN_FONT_TITLE);
+  int mid = (top() + bottom()) / 2;
+  if (g.drawResult != nullptr) {
+    mid = bottom() - ui::lineHeight(DSN_FONT_BODY) * 3 - 8;
+    g.drawResult(ui::Rect{kMargin, top(), ui::width() - 2 * kMargin, mid - titleH * 2 - 8 - top()});
+  }
   ui::text(ui::Rect{kMargin, mid - titleH * 2, ui::width() - 2 * kMargin, titleH * 2}, headline, DSN_FONT_TITLE,
            DSN_ALIGN_CENTER, 2, 0);
   ui::Str<96> line;
@@ -347,6 +358,7 @@ inline int run(const Game& g) {
         if (type == DSN_EV_TAP) {
           changed = g.onTap(static_cast<int>(DSN_EV_X(ev)), static_cast<int>(DSN_EV_Y(ev)));
         } else if (type == DSN_EV_PREV || type == DSN_EV_NEXT || type == DSN_EV_CONFIRM) {
+          s.event = ev;
           changed = g.onKey(type);
         }
         if (changed) {

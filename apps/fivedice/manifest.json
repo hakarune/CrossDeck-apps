@@ -2,10 +2,10 @@
   "title": "Five Dice",
   "description": "Roll five dice, keep what you want and fill thirteen scoring boxes. The device keeps its own card and plays the exact one-step opponent.",
   "id": "io.github.hakarune.crossdeck.fivedice",
-  "version": "1.1.0",
-  "changes": "Its picture on the opening screen.",
+  "version": "1.1.1",
+  "changes": "The computer rolls and scores faster. Also on the Kids shelf and Kids Home.",
   "requires": ["buttons"],
-  "tags": ["game", "dice"],
+  "tags": ["game", "dice", "kids"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fivedice",
   "deck": {"min_runtime": "1.0"}
 }

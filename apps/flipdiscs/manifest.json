@@ -2,10 +2,10 @@
   "title": "Flip Discs",
   "description": "Othello, also called Reversi, on the eight by eight board against the device at three strengths, or two players passing it between them.",
   "id": "io.github.hakarune.crossdeck.flipdiscs",
-  "version": "1.1.0",
-  "changes": "Its picture on the opening screen.",
+  "version": "1.1.1",
+  "changes": "Also on the Kids shelf and Kids Home.",
   "requires": ["buttons"],
-  "tags": ["game", "board"],
+  "tags": ["game", "board", "kids"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/flipdiscs",
   "deck": {"min_runtime": "1.0"}
 }

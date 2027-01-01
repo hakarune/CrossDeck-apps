@@ -69,12 +69,12 @@ def needs(manifest):
 # first that fits wins, and the last takes the rest.
 CHAPTERS = [
     ("Apps and tools", ("tool", "app", "wifi")),
-    ("Kids and family", ("kids",)),
     ("Board games", ("board",)),
     ("Card and dice games", ("cards", "dice")),
     ("Puzzles and word games", ("puzzle", "word")),
     ("Party games", ("party",)),
     ("Games that grow as you read", ("reading",)),
+    ("Kids and family", ("kids",)),
     ("More games", ()),
 ]
 
@@ -89,7 +89,8 @@ version. An update keeps your saves and files; removing an app deletes its folde
 leaves a screen, and on the first screen it leaves the app. Holding Back for a second always leaves.</p>
 <h3>Folders on the SD card</h3>
 <p>Every app has a folder, <code>/plugins/</code> and its id, where it keeps its saves. The full path is on its page. Some
-also use folders at the top of the card. An app cannot make a folder, so make the ones you want on a computer:</p>
+also use folders at the top of the card. From CrossDeck 1.15.1 an app makes its folder when it saves something there.
+Make the folders you want to put files in on a computer:</p>
 <table>
 <tr><th>Folder</th><th>App</th><th>What goes in it</th></tr>
 <tr><td><code>Bible</code> or <code>sword</code></td><td>Bible</td><td>SWORD modules: <code>mods.d</code> and <code>modules</code></td></tr>

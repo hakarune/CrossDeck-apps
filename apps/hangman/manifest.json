@@ -2,10 +2,10 @@
   "title": "Hangman",
   "description": "Guess the hidden word one letter at a time. Each wrong letter adds a part to the figure. Twelve wrong guesses and the game is over.",
   "id": "io.github.hakarune.crossdeck.hangman",
-  "version": "1.1.0",
-  "changes": "Its picture on the opening screen.",
+  "version": "1.1.1",
+  "changes": "Also on the Kids shelf and Kids Home.",
   "requires": ["buttons"],
-  "tags": ["game", "word"],
+  "tags": ["game", "word", "kids"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hangman",
   "deck": {"min_runtime": "1.0"}
 }

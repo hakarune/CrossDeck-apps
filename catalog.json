@@ -13,7 +13,7 @@
       "id": "io.github.hakarune.crossdeck.tictactoe",
       "title": "Tic Tac Toe",
       "description": "Three in a row against the device or a friend.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
         "kids"
@@ -22,12 +22,12 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 4304,
-      "sha256": "93137d46adaceb0f8c9e2757b75a31f10c8c33c8f7c8f0298a1c14b0bb939fac",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/tictactoe-1.1.0/tictactoe.zip",
+      "size": 4419,
+      "sha256": "09581d65718c22e7ceaa45c1dec549fd271eb9410be0ff5d71159a69613c4140",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/tictactoe-1.1.1/tictactoe.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/tictactoe",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/tictactoe-1.1.0.zip"
+      "changes": "The computer answers at once; its first move used to take seconds.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/tictactoe-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.nim",
@@ -93,20 +93,21 @@
       "id": "io.github.hakarune.crossdeck.minesweeper",
       "title": "Minesweeper",
       "description": "Clear the field without hitting a mine.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
-        "game"
+        "game",
+        "kids"
       ],
       "requires": [
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 3109,
-      "sha256": "863d1df27aa946a475a5ebb2d7ab5b57cc2075f3215d7acbc27c2471f10a68a4",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/minesweeper-1.1.0/minesweeper.zip",
+      "size": 3119,
+      "sha256": "277718430f28b8bc02e9b73bb14eb1f856cff55a54b14eba2faf00e021a1e7bd",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/minesweeper-1.1.1/minesweeper.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/minesweeper",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/minesweeper-1.1.0.zip"
+      "changes": "Also on the Kids shelf and Kids Home.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/minesweeper-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.sudoku",
@@ -132,21 +133,22 @@
       "id": "io.github.hakarune.crossdeck.solitaire",
       "title": "Solitaire",
       "description": "Klondike, draw one or draw three. Undo, finish when every card is face up, and a record of your last games.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
-        "cards"
+        "cards",
+        "kids"
       ],
       "requires": [
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 11262,
-      "sha256": "71df412d1c6ef12bda142de448e434d08cfa2a7eac0871022c1513c2e2a11deb",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/solitaire-1.1.0/solitaire.zip",
+      "size": 11357,
+      "sha256": "b1e933af84439352749ae8e2b9c82a3c667524741fddf784b66612b081868be3",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/solitaire-1.1.1/solitaire.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/solitaire",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/solitaire-1.1.0.zip"
+      "changes": "Also on the Kids shelf and Kids Home.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/solitaire-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.freecell",
@@ -172,21 +174,22 @@
       "id": "io.github.hakarune.crossdeck.checkers",
       "title": "Checkers",
       "description": "Draughts on the eight by eight board against the device at three strengths, or two players passing it between them.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
-        "board"
+        "board",
+        "kids"
       ],
       "requires": [
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 7932,
-      "sha256": "df28f272c204b7e9571c399515d6dc3c5d3fa3d76e68d7b8b2a676233ea862b1",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/checkers-1.1.0/checkers.zip",
+      "size": 7940,
+      "sha256": "f45e71ed3ff190b1f2f59b8544a64ee3aa16a2bbe7d076fd120b2d640edbc91f",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/checkers-1.1.1/checkers.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/checkers",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/checkers-1.1.0.zip"
+      "changes": "Also on the Kids shelf and Kids Home.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/checkers-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.matchingpairs",
@@ -231,8 +234,8 @@
     {
       "id": "io.github.hakarune.crossdeck.colouring",
       "title": "Colouring",
-      "description": "Pick a shade and tap a space in a picture to fill it. Three levels choose pictures with big or small spaces.",
-      "version": "1.1.0",
+      "description": "Fill 20 outline pictures with 16 shades and patterns. Three levels choose pictures with big or small spaces.",
+      "version": "2.0.0",
       "tags": [
         "game",
         "kids"
@@ -240,13 +243,13 @@
       "requires": [
         "buttons"
       ],
-      "min_runtime": "1.0",
-      "size": 21951,
-      "sha256": "cad4a286d9c1084dfbe75e39a7ea0409dc364718768179dc7ebbce2f509b9143",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/colouring-1.1.0/colouring.zip",
+      "min_runtime": "1.1",
+      "size": 171778,
+      "sha256": "480f75f766e5400d767ae77e0fc1e806673a7702bd65066081c769e2654fe14b",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/colouring-2.0.0/colouring.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/colouring",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/colouring-1.1.0.zip"
+      "changes": "Twenty new pictures with thin lines and many more spaces, 16 shades and patterns, Undo, and no more waiting after a tap.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/colouring-2.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.dottodot",
@@ -292,7 +295,7 @@
       "id": "io.github.hakarune.crossdeck.jigsaw",
       "title": "Jigsaw",
       "description": "Pick a picture and put its jigsaw pieces back in place. Three levels cut the picture into 6, 12 or 24 pieces.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "tags": [
         "game",
         "kids"
@@ -301,12 +304,12 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 27828,
-      "sha256": "3590942a77c02c771a0b57336cafa045e45375687e7b800b94d6433dcc8e6591",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/jigsaw-1.1.1/jigsaw.zip",
+      "size": 28587,
+      "sha256": "a6d8cb6b5f74104e07d3dfbb70fb85805720166e78bd950b39599980d3308740",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/jigsaw-1.1.2/jigsaw.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/jigsaw",
-      "changes": "Opens on the X4 again: its code now stays on the card.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/jigsaw-1.1.1.zip"
+      "changes": "Much faster: cutting the picture and placing a piece take a fraction of the time.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/jigsaw-1.1.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.gofish",
@@ -392,101 +395,106 @@
       "id": "io.github.hakarune.crossdeck.fourinarow",
       "title": "Four in a Row",
       "description": "Drop discs into a seven by six grid and line up four. Play the device at three strengths, or pass the reader between two players.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
-        "board"
+        "board",
+        "kids"
       ],
       "requires": [
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 9328,
-      "sha256": "3bbb7783ab875f209d20bc272ce1eb5cd72529778f2c5ea986b3840f99fcd18c",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fourinarow-1.1.0/fourinarow.zip",
+      "size": 9334,
+      "sha256": "8624f0646b01c928e1116edb9937edb9493be59360568a91832dad8a0c80db23",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fourinarow-1.1.1/fourinarow.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fourinarow",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/fourinarow-1.1.0.zip"
+      "changes": "Also on the Kids shelf and Kids Home.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/fourinarow-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.mancala",
       "title": "Mancala",
       "description": "The seed-sowing game of Kalah against the device at three levels, or two players passing it between them.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
-        "board"
+        "board",
+        "kids"
       ],
       "requires": [
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 9801,
-      "sha256": "e38ca524589b012ad2c92f2b9f868588f3dd4c1ee80568cef47c1a2fa8ad96fd",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/mancala-1.1.0/mancala.zip",
+      "size": 9808,
+      "sha256": "a846dd5eddc2babb6d3cd66805faedbcadd21d46443673a6337ee8af475b5a1c",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/mancala-1.1.1/mancala.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mancala",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/mancala-1.1.0.zip"
+      "changes": "Also on the Kids shelf and Kids Home.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/mancala-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.flipdiscs",
       "title": "Flip Discs",
       "description": "Othello, also called Reversi, on the eight by eight board against the device at three strengths, or two players passing it between them.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
-        "board"
+        "board",
+        "kids"
       ],
       "requires": [
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 8497,
-      "sha256": "bd2151d6fa3710f35c7279e9227e0599dfe16b28aaa52b6b699fa6ac752eb568",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/flipdiscs-1.1.0/flipdiscs.zip",
+      "size": 8589,
+      "sha256": "e1ae0767697505fd50f97a6bf656bc340aa6667416e0623ab86eeed084ae7289",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/flipdiscs-1.1.1/flipdiscs.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/flipdiscs",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/flipdiscs-1.1.0.zip"
+      "changes": "Also on the Kids shelf and Kids Home.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/flipdiscs-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.knucklebones",
       "title": "Knucklebones",
       "description": "Roll a die and drop it into one of your three columns. Matching dice multiply and wreck the other side's facing column. Against the device or a friend.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
-        "board"
+        "board",
+        "kids"
       ],
       "requires": [
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 9922,
-      "sha256": "67607ed6066926f6024a261983e8782c558dc5e5ef78f561d937e3f7791e8000",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/knucklebones-1.1.0/knucklebones.zip",
+      "size": 10019,
+      "sha256": "e43a8f84c13393c1fd401b525ff2c9d48f291ee2e7433f2ffe0c1719f9af20e7",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/knucklebones-1.1.1/knucklebones.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/knucklebones",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/knucklebones-1.1.0.zip"
+      "changes": "Also on the Kids shelf and Kids Home.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/knucklebones-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.hangman",
       "title": "Hangman",
       "description": "Guess the hidden word one letter at a time. Each wrong letter adds a part to the figure. Twelve wrong guesses and the game is over.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
-        "word"
+        "word",
+        "kids"
       ],
       "requires": [
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 9627,
-      "sha256": "311ae51151706c680c6aca860161e370c089d4a9eb2054ce2d987a5497fd0fa7",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/hangman-1.1.0/hangman.zip",
+      "size": 9634,
+      "sha256": "596076b411baf1cba4ccbc693a9600ccae281fc87ead7890917cc1915b38321f",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/hangman-1.1.1/hangman.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hangman",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/hangman-1.1.0.zip"
+      "changes": "Also on the Kids shelf and Kids Home.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/hangman-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.nonograms",
@@ -592,41 +600,43 @@
       "id": "io.github.hakarune.crossdeck.fivedice",
       "title": "Five Dice",
       "description": "Roll five dice, keep what you want and fill thirteen scoring boxes. The device keeps its own card and plays the exact one-step opponent.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
-        "dice"
+        "dice",
+        "kids"
       ],
       "requires": [
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 15089,
-      "sha256": "899dbcb6224343748e0a41ae922169f8276547d12e97cb14fb7a282d050f12c6",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fivedice-1.1.0/fivedice.zip",
+      "size": 14131,
+      "sha256": "9624a30dc48f230ffbef74e441fbef533f0c6ddc5ff76cbf5431ee473332167d",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fivedice-1.1.1/fivedice.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fivedice",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/fivedice-1.1.0.zip"
+      "changes": "The computer rolls and scores faster. Also on the Kids shelf and Kids Home.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/fivedice-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.fleethunt",
       "title": "Fleet Hunt",
       "description": "Hunt and sink the other fleet on a ten by ten grid. Play the device at three strengths, or pass the reader between two players.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
-        "board"
+        "board",
+        "kids"
       ],
       "requires": [
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 13369,
-      "sha256": "b650457d2ff5499a1223baa752019476de0975b2557ca2572dc1ad170925403d",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fleethunt-1.1.0/fleethunt.zip",
+      "size": 13456,
+      "sha256": "75300a813038d40d66fcf3b31d24d7f87887b5163d4ad8d11c48935f63512b5c",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fleethunt-1.1.1/fleethunt.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fleethunt",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/fleethunt-1.1.0.zip"
+      "changes": "Also on the Kids shelf and Kids Home.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/fleethunt-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.hearts",
@@ -692,21 +702,22 @@
       "id": "io.github.hakarune.crossdeck.chess",
       "title": "Chess",
       "description": "Full chess against the device at three strengths, or two players passing the reader or facing each other across it.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "tags": [
         "game",
-        "board"
+        "board",
+        "kids"
       ],
       "requires": [
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 51216,
-      "sha256": "f852605d32b9e5dc333142c8f8f28e679c94e77ccf57cbd2b85664d06c4b76e5",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/chess-1.0.2/chess.zip",
+      "size": 51083,
+      "sha256": "9a0a9fd2877de87efe96c67850ab580b8818139b1175ef515f5e6eb1f1133636",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/chess-1.0.3/chess.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/chess",
-      "changes": "Opens on the X4 again: its code now stays on the card.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/chess-1.0.2.zip"
+      "changes": "Also on the Kids shelf and Kids Home.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/chess-1.0.3.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.go",
@@ -892,7 +903,7 @@
       "id": "io.github.hakarune.crossdeck.artillery",
       "title": "Artillery",
       "description": "Two castles, one hill and a gust of wind. Set the angle and the powder and fire, against the device or a friend.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "tags": [
         "game"
       ],
@@ -900,18 +911,18 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 52541,
-      "sha256": "b724d2cc395418e6fbcb618d1e90f4bd1844b68f0523ed49c878389ab8e34f09",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/artillery-1.1.1/artillery.zip",
+      "size": 51941,
+      "sha256": "1b505fadf68f1d55a0e90cc5fccba5672eb69b09b1a43861997b5507017b868c",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/artillery-1.1.2/artillery.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/artillery",
-      "changes": "Opens on the X4 again: its code now stays on the card.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/artillery-1.1.1.zip"
+      "changes": "The computer chooses its shot several times faster, and the screen draws sooner.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/artillery-1.1.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.ballerburg",
       "title": "Ballerburg",
       "description": "Castle against castle over a mountain. Hit the king or the powder store, or knock out both cannons.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "tags": [
         "game"
       ],
@@ -919,12 +930,12 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 54646,
-      "sha256": "fb394c0dba7e49dcd844823dae5c8bc14306704669451c160a4b3c62c8d0eeba",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/ballerburg-1.1.1/ballerburg.zip",
+      "size": 53998,
+      "sha256": "e4fa4e95a9f394feb57ad0bc563f2eeac583f54d7561745a37f08bffacc74a3f",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/ballerburg-1.1.2/ballerburg.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/ballerburg",
-      "changes": "Opens on the X4 again: its code now stays on the card.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/ballerburg-1.1.1.zip"
+      "changes": "A new field and the computer's shots take less than half the time.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/ballerburg-1.1.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.fourgroups",
@@ -1283,42 +1294,44 @@
       "id": "io.github.hakarune.crossdeck.drawing",
       "title": "Drawing",
       "description": "Draw with a finger: pen, eraser, undo, and up to 99 drawings kept as pictures on the card. Needs a touch screen.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "tags": [
         "tool",
-        "drawing"
+        "drawing",
+        "kids"
       ],
       "requires": [
         "touch",
         "psram"
       ],
       "min_runtime": "1.1",
-      "size": 11864,
-      "sha256": "a62f7b7d1a2858ad2bd7fc32986e98ada72a89b4f3e08010f729b8335188b2a3",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/drawing-1.1.1/drawing.zip",
+      "size": 11828,
+      "sha256": "3eb32108687198b445913fc8dae0e2383f24f62b0201ea771daa03f508dfd851",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/drawing-1.1.2/drawing.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/drawing",
-      "changes": "Drawings could not be saved on a card without a folder named sketches. Fixed: they are kept in the app's own folder there.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/drawing-1.1.1.zip"
+      "changes": "Also on the Kids shelf and Kids Home.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/drawing-1.1.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.pet",
       "title": "Pet",
       "description": "A companion that hatches and grows as you read. Feed it, play with it and furnish its room.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tags": [
         "game",
-        "reading"
+        "reading",
+        "kids"
       ],
       "requires": [
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 2108018,
-      "sha256": "2cea85e2cab67ab4463240f25336c1c72dba536e480b5d98e18695bb310f52a1",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/pet-1.0.1/pet.zip",
+      "size": 2107849,
+      "sha256": "669aa17cf827ac1732b8d589e02c780966f629733530f0eefa9bc135a8243aa8",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/pet-1.0.2/pet.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/pet",
-      "changes": "Opens on the X4 more surely: it asks for less memory at once.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/pet-1.0.1.zip"
+      "changes": "Also on the Kids shelf and Kids Home.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/pet-1.0.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.readingquest",

@@ -6,18 +6,29 @@
 #include <stddef.h>
 #include <stdint.h>
 
+typedef uint32_t __attribute__((may_alias)) Word;
+
 extern "C" {
 
 void* memcpy(void* dst, const void* src, size_t count) {
   uint8_t* out = static_cast<uint8_t*>(dst);
   const uint8_t* in = static_cast<const uint8_t*>(src);
-  for (size_t i = 0; i < count; ++i) out[i] = in[i];
+  size_t i = 0;
+  // Words at a time: every byte is some ten instructions of the reader's own.
+  if (((reinterpret_cast<uintptr_t>(out) | reinterpret_cast<uintptr_t>(in)) & 3) == 0) {
+    for (; i + 4 <= count; i += 4) *reinterpret_cast<Word*>(out + i) = *reinterpret_cast<const Word*>(in + i);
+  }
+  for (; i < count; ++i) out[i] = in[i];
   return dst;
 }
 
 void* memset(void* dst, int value, size_t count) {
   uint8_t* out = static_cast<uint8_t*>(dst);
-  for (size_t i = 0; i < count; ++i) out[i] = static_cast<uint8_t>(value);
+  size_t i = 0;
+  for (; i < count && (reinterpret_cast<uintptr_t>(out + i) & 3) != 0; ++i) out[i] = static_cast<uint8_t>(value);
+  const uint32_t word = static_cast<uint8_t>(value) * 0x01010101u;
+  for (; i + 4 <= count; i += 4) *reinterpret_cast<Word*>(out + i) = word;
+  for (; i < count; ++i) out[i] = static_cast<uint8_t>(value);
   return dst;
 }
 

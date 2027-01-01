@@ -21,7 +21,8 @@ version. An update keeps your saves and files; removing an app deletes its folde
 leaves a screen, and on the first screen it leaves the app. Holding Back for a second always leaves.</p>
 <h3>Folders on the SD card</h3>
 <p>Every app has a folder, <code>/plugins/</code> and its id, where it keeps its saves. The full path is on its page. Some
-also use folders at the top of the card. An app cannot make a folder, so make the ones you want on a computer:</p>
+also use folders at the top of the card. From CrossDeck 1.15.1 an app makes its folder when it saves something there.
+Make the folders you want to put files in on a computer:</p>
 <table>
 <tr><th>Folder</th><th>App</th><th>What goes in it</th></tr>
 <tr><td><code>Bible</code> or <code>sword</code></td><td>Bible</td><td>SWORD modules: <code>mods.d</code> and <code>modules</code></td></tr>
@@ -51,13 +52,13 @@ This needs CrossDeck 0.4.1 or later; before that it was one picture among the ot
 the reader cannot use, such as a JPEG renamed to <code>.bmp</code>, is passed over without a message.</p>
 <h2>The apps</h2>
 <p><b>Apps and tools</b>: <a href="#calculator">Calculator</a>, <a href="#sign">Sign</a>, <a href="#notes">Notes</a>, <a href="#tasks">Tasks</a>, <a href="#flashcards">Flashcards</a>, <a href="#bible">Bible</a>, <a href="#encyclopedia">Encyclopedia</a>, <a href="#timer">Timer</a>, <a href="#weather">Weather</a>, <a href="#rss">RSS</a>, <a href="#wallfind">Wallpaper Finder</a>, <a href="#readingstats">Reading Stats</a>, <a href="#bookfinder">Book Finder</a>, <a href="#calendar">Calendar</a>, <a href="#cards">Cards</a>, <a href="#study">Study</a>, <a href="#drawing">Drawing</a>, <a href="#readlater">Read Later</a>.</p>
-<p><b>Kids and family</b>: <a href="#tictactoe">Tic Tac Toe</a>, <a href="#nim">Nim</a>, <a href="#dotsandboxes">Dots and Boxes</a>, <a href="#doublingtiles">Doubling Tiles</a>, <a href="#matchingpairs">Matching Pairs</a>, <a href="#mazes">Mazes</a>, <a href="#colouring">Colouring</a>, <a href="#dottodot">Dot to Dot</a>, <a href="#lights">Night Lights</a>, <a href="#jigsaw">Jigsaw</a>, <a href="#gofish">Go Fish</a>, <a href="#oldmaid">Old Maid</a>, <a href="#war">War</a>, <a href="#snakes">Snakes and Ladders</a>.</p>
 <p><b>Board games</b>: <a href="#checkers">Checkers</a>, <a href="#fourinarow">Four in a Row</a>, <a href="#mancala">Mancala</a>, <a href="#flipdiscs">Flip Discs</a>, <a href="#knucklebones">Knucklebones</a>, <a href="#hex">Hex</a>, <a href="#fleethunt">Fleet Hunt</a>, <a href="#chess">Chess</a>, <a href="#go">Go</a>, <a href="#shogi">Shogi</a>.</p>
 <p><b>Card and dice games</b>: <a href="#solitaire">Solitaire</a>, <a href="#freecell">FreeCell</a>, <a href="#fivedice">Five Dice</a>, <a href="#hearts">Hearts</a>, <a href="#camelmarket">Camel Market</a>, <a href="#mahjong">Mahjong</a>, <a href="#seashore">Seashore</a>.</p>
 <p><b>Puzzles and word games</b>: <a href="#sudoku">Sudoku</a>, <a href="#hangman">Hangman</a>, <a href="#nonograms">Nonograms</a>, <a href="#fiveletters">Five Letters</a>, <a href="#mahjongsolitaire">Mahjong Solitaire</a>, <a href="#whodunit">Whodunit</a>, <a href="#dungeongrid">Dungeon Grid</a>, <a href="#traintracks">Train Tracks</a>, <a href="#fourgroups">Four Groups</a>, <a href="#trivia">Trivia</a>.</p>
 <p><b>Party games</b>: <a href="#forehead">Forehead</a>, <a href="#spectrumguess">Spectrum Guess</a>, <a href="#insider">Insider</a>.</p>
 <p><b>Games that grow as you read</b>: <a href="#pet">Pet</a>, <a href="#readingquest">Reading Quest</a>, <a href="#quillwild">Quillwild</a>.</p>
-<p><b>More games</b>: <a href="#minesweeper">Minesweeper</a>, <a href="#theintercept">The Intercept</a>, <a href="#artillery">Artillery</a>, <a href="#ballerburg">Ballerburg</a>.</p>
+<p><b>Kids and family</b>: <a href="#tictactoe">Tic Tac Toe</a>, <a href="#nim">Nim</a>, <a href="#dotsandboxes">Dots and Boxes</a>, <a href="#doublingtiles">Doubling Tiles</a>, <a href="#minesweeper">Minesweeper</a>, <a href="#matchingpairs">Matching Pairs</a>, <a href="#mazes">Mazes</a>, <a href="#colouring">Colouring</a>, <a href="#dottodot">Dot to Dot</a>, <a href="#lights">Night Lights</a>, <a href="#jigsaw">Jigsaw</a>, <a href="#gofish">Go Fish</a>, <a href="#oldmaid">Old Maid</a>, <a href="#war">War</a>, <a href="#snakes">Snakes and Ladders</a>.</p>
+<p><b>More games</b>: <a href="#theintercept">The Intercept</a>, <a href="#artillery">Artillery</a>, <a href="#ballerburg">Ballerburg</a>.</p>
 <h2>Apps and tools</h2>
 <h3 id="calculator"><a href="apps/calculator.html">Calculator</a></h3>
 <p>A plain calculator that counts in decimals, so 0.1 + 0.2 is exactly 0.3.</p>
@@ -332,119 +333,6 @@ newest = 25</pre>
 <p><code>newest</code> is how many articles are kept, up to 100.</p>
 <h4>Good to know</h4>
 <p>The settings, the password too, are kept readable on the card, and the reader does not check a server's certificate. Use a password of its own. The reader must already know your Wi-Fi network.</p>
-<h2>Kids and family</h2>
-<h3 id="tictactoe"><a href="apps/tictactoe.html">Tic Tac Toe</a></h3>
-<p>Three in a row on a 3 by 3 board, against the device or a friend on the same reader.</p>
-<h4>How to play</h4>
-<p>X goes first. Tap a square, or move with the arrows and press Select. The first to fill a row, column or diagonal wins; a full board with no line is a draw. The device plays perfectly, so the best you can do against it is a draw.</p>
-<h4>Files</h4>
-<p>None: a game lasts until you leave it.</p>
-<h3 id="nim"><a href="apps/nim.html">Nim</a></h3>
-<p>Who takes the last apple? Rows of apples; on your turn take as many as you like, but only from one row. Whoever takes the very last apple wins.</p>
-<h4>How to play</h4>
-<p>Tap an apple to take it and every apple to its right in that row. With the buttons, Prev and Next choose where to start taking and Select takes. Play the device, or pass the reader between two players.</p>
-<h4>Levels</h4>
-<p>The level sets how big the rows are and how often the device plays perfectly: never on Easy, half the time on Normal, always on Hard. The rows are always dealt so the first player can win, so a child who finds the trick can beat even Hard. (The trick: make the rows' sizes in binary cancel out.)</p>
-<h4>Files</h4>
-<p><code>level.bin</code>: the level you last chose.</p>
-<h3 id="dotsandboxes"><a href="apps/dotsandboxes.html">Dots and Boxes</a></h3>
-<p>Take turns drawing a line between two dots that are next to each other. Draw the fourth side of a box and it is yours, and you draw again. Most boxes at the end wins.</p>
-<h4>How to play</h4>
-<p>Tap between two dots to draw that line. With the buttons, Prev and Next step through the open lines and Select draws one. Your boxes are dark, the other player's light. Play the device, or pass the reader between two players.</p>
-<h4>Levels</h4>
-<p>The level is both the board (3 by 3 boxes, 4 by 4, 5 by 5) and the device. Easy draws almost anywhere and often misses a box it could take. Normal takes every box it can and mostly avoids drawing a box's third side. Hard never gives a box away while it has a choice, and when it must, gives the fewest.</p>
-<h4>Files</h4>
-<p><code>level.bin</code>: the level you last chose.</p>
-<h3 id="doublingtiles"><a href="apps/doublingtiles.html">Doubling Tiles</a></h3>
-<p>Doubling Tiles is the game 2048. Slide the tiles; two of the same number join into one. Reach 2048.</p>
-<h4>How to play</h4>
-<p>Swipe up, down, left or right, or use the arrow keys. Every move slides all the tiles that way and adds a new 2 or 4. The game ends when no move is left.</p>
-<h4>Files</h4>
-<p>None: a game lasts until you leave it.</p>
-<h3 id="matchingpairs"><a href="apps/matchingpairs.html">Matching Pairs</a></h3>
-<p>All the cards lie face down. Every picture is on two of them. Turn over two cards; if they match they are yours and you go again. If they do not match they stay face up until the next card is turned, so remember where they were. Whoever has the most pairs at the end wins.</p>
-<h4>How to play</h4>
-<p>Tap two cards to turn them over. With the buttons, Prev and Next move the cursor over the cards and Select turns one. Play the device, or pass the reader between two players.</p>
-<h4>Levels</h4>
-<p>The level sets the table: 6 pairs (3 by 4 cards), 8 pairs (4 by 4 cards) or 15 pairs (5 by 6 cards). Against the device it also sets how well the device remembers cards it has seen: Easy keeps 15 per cent, Normal 50 per cent and Hard 85 per cent. The device never peeks at a card nobody has turned over.</p>
-<h4>Files</h4>
-<p><code>level.bin</code>: one byte, the level you last chose: 0 for Easy, 1 for Normal, 2 for Hard.</p>
-<h3 id="mazes"><a href="apps/mazes.html">Mazes</a></h3>
-<p>Help a friendly animal find the way through a fresh maze to the star in the bottom corner. Every maze has exactly one way through.</p>
-<h4>How to play</h4>
-<p>Tap a square in a straight line from your friend, with no wall in the way, and they walk there. With the buttons, Prev and Next pick a square they can reach and Select walks there. The dots show where you have been, and the top line counts your steps.</p>
-<h4>Levels</h4>
-<p>Small is a 5 by 7 maze, Medium is 8 by 11 and Big is 11 by 15. Every game makes a new maze and picks a new friend to walk it.</p>
-<h4>Files</h4>
-<p><code>level.bin</code>: the level you last chose.</p>
-<h3 id="colouring"><a href="apps/colouring.html">Colouring</a></h3>
-<p>Pick an outline picture and fill its spaces with shades. Choose a colour, tap a space in the picture, and it fills in.</p>
-<h4>How to play</h4>
-<p>Tap a colour at the bottom, then tap a space in the picture to fill it. White rubs a space out again. Tap Done when your picture is finished. With the buttons, Prev and Next move a cursor over the colours, Done and the spaces, and Select chooses.</p>
-<h4>Shades</h4>
-<p>White, Light, Dark and Black. The selected shade has a thick frame, and tapping the same space again with another shade replaces its colour.</p>
-<h4>Levels</h4>
-<p>The level chooses the pictures: Easy has big spaces, Normal has medium spaces, and Hard has small spaces.</p>
-<h4>Files</h4>
-<p><code>level.bin</code>: the level you last chose.</p>
-<h3 id="dottodot"><a href="apps/dottodot.html">Dot to Dot</a></h3>
-<p>Join the numbered dots in order, starting at 1. Each dot you join draws a line to the one before it, and when every dot is joined the game names the hidden animal picture.</p>
-<h4>How to play</h4>
-<p>Tap the dot with the big ring round it. The next dot is always the one with the lowest number not yet joined. With the buttons, Prev and Next move a cursor between the dots and Select joins the next dot. If the cursor has been moved away, Select brings it back to the next dot first.</p>
-<h4>Levels</h4>
-<p>The level sets how many dots there are: 10 on Easy, 20 on Normal and 40 on Hard. Each game picks a different animal picture.</p>
-<h4>Files</h4>
-<p><code>level.bin</code>: the level you last chose.</p>
-<h3 id="lights"><a href="apps/lights.html">Night Lights</a></h3>
-<p>It is bedtime in town, but some windows still have their lights on. A sun means the light is on; a moon means it is off. Tap a window to switch it, and the windows above, below and beside it switch too. Turn every light off so the town can sleep.</p>
-<h4>How to play</h4>
-<p>Tap a window to switch it and its neighbours. With the buttons, Prev and Next move the cursor around the grid and Select switches the window.</p>
-<h4>Levels</h4>
-<p>The level sets the grid: 3 by 3 windows on Easy, 4 by 4 on Normal and 5 by 5 on Hard. Every puzzle is made by switching a solved grid a few times, so it can always be solved; Easy uses fewer switches so it is easier to find the way back.</p>
-<h4>Files</h4>
-<p><code>level.bin</code>: the level you last chose.</p>
-<h3 id="jigsaw"><a href="apps/jigsaw.html">Jigsaw</a></h3>
-<p class="note">Needs CrossDeck 0.2.0 or later.</p>
-<p>Pick one of twelve outline pictures, then put its jigsaw pieces back together. The pieces have real tabs and hollows, and each one only fits in its own place.</p>
-<h4>How to play</h4>
-<p>Pick a picture with Prev and Next, then Select to play with it. Tap a piece in the tray at the bottom, then tap where it goes in the picture. The empty places show a faint guide on Easy and Normal so you can see where each piece belongs.</p>
-<p>With the buttons, Prev and Next move a cursor over the tray pieces, the More Pieces button and the places on the board, and Select picks up a piece or puts it down. More Pieces cycles through the rest when a level has more pieces than fit in the tray.</p>
-<h4>Levels</h4>
-<p>Easy cuts the picture into 6 pieces, Normal into 12 pieces, and Hard into 24 pieces. The pieces are cut in whichever columns and rows keep them nearest square for the picture.</p>
-<h4>Files</h4>
-<p><code>level.bin</code>: the level you last chose.</p>
-<h3 id="gofish"><a href="apps/gofish.html">Go Fish</a></h3>
-<p>There are four of every picture. Any two the same are a pair, and go down by themselves. On your turn ask the other player for a picture you hold; if they have one, you get it and go again. If not, go fish from the pond, and go again only if you drew the picture you asked for. When all the pairs are down, whoever has the most wins.</p>
-<h4>How to play</h4>
-<p>Tap one of your cards to ask for its picture. With the buttons, Prev and Next move the cursor over your cards and Select asks. The other player's cards are face down at the top, and the pond count is at the bottom right. Play the device, or pass the reader between two players.</p>
-<h4>Levels</h4>
-<p>The level sets how much the device remembers. Easy asks at random and often forgets what you just told it. Normal remembers half of what you ask for and avoids repeating a miss. Hard remembers nearly every card you ask for and every miss until you draw again.</p>
-<h4>Files</h4>
-<p><code>level.bin</code>: the level you last chose.</p>
-<h3 id="oldmaid"><a href="apps/oldmaid.html">Old Maid</a></h3>
-<p>Two of every picture and one Old Maid. Pairs go down as soon as you hold them. On your turn take one card, unseen, from the other player's hand; if it pairs, put the pair down. Whoever is left holding the Old Maid loses.</p>
-<h4>How to play</h4>
-<p>Tap one of the other player's face-down cards to take it. If it matches a card you hold, the pair goes down, and the other player takes a card from you. Your cards are face up at the bottom of the screen; the other hand is face down at the top. With the buttons, Prev and Next move the cursor over the other hand and Select takes that card. Play the device, or pass the reader between two players.</p>
-<h4>Levels</h4>
-<p>The level sets the length of the game: 6, 9 or 12 pairs. The device never looks at your cards and takes one at random, as a person would.</p>
-<h4>Files</h4>
-<p><code>level.bin</code>: the level you last chose.</p>
-<h3 id="war"><a href="apps/war.html">War</a></h3>
-<p>War with cards numbered 1 to 10, each with that many spots to count. Both players turn over their top card; the bigger number takes both. On a tie it is a war: each lays one card face down and one face up, and the bigger face-up card takes them all.</p>
-<h4>How to play</h4>
-<p>Tap the table or press Select to turn your card. Against the device, its card follows yours at once. Pass and Play hands the reader between two players for each card.</p>
-<h4>Levels</h4>
-<p>The level sets how long a game is: Short uses 20 cards and 30 battles, Medium 30 cards and 60 battles, Long 40 cards and 100 battles. Whoever holds every card wins, or whoever has more cards when the battle limit is reached.</p>
-<h4>Files</h4>
-<p><code>level.bin</code>: the level you last chose.</p>
-<h3 id="snakes"><a href="apps/snakes.html">Snakes and Ladders</a></h3>
-<p>Snakes and Ladders is the old race game: roll the die, move that many squares, climb a ladder's foot to its top, and slide from a snake's head down to its tail. The first counter to the top square wins, and you do not need to land on it exactly.</p>
-<h4>How to play</h4>
-<p>Tap the board or press Select to roll the die on your turn. The solid counter is you, or Player 1 in a pass and play game; the ring is the device, or Player 2. Play against the device or pass the reader between two players.</p>
-<h4>Levels</h4>
-<p>The level sets the size of the board: 6 by 6 squares on Easy (small), 8 by 8 on Normal (medium) and the classic 10 by 10 on Hard (big).</p>
-<h4>Files</h4>
-<p><code>level.bin</code>: the level you last chose.</p>
 <h2>Board games</h2>
 <h3 id="checkers"><a href="apps/checkers.html">Checkers</a></h3>
 <p>Checkers on the eight by eight board, against the device or a friend passing the reader between you. You play white and move first.</p>
@@ -816,7 +704,35 @@ newest = 25</pre>
 <li><b>Spalding004 and treetrnk</b>: Conifrost</li>
 </ul>
 <p>The battle rules are adapted from Vu Truong's in <a href="https://github.com/thebitsworld/xteink-pokemon-game">xteink-pokemon-game</a> (MIT licence). The island, its people and its story are Quillwild's own.</p>
-<h2>More games</h2>
+<h2>Kids and family</h2>
+<h3 id="tictactoe"><a href="apps/tictactoe.html">Tic Tac Toe</a></h3>
+<p>Three in a row on a 3 by 3 board, against the device or a friend on the same reader.</p>
+<h4>How to play</h4>
+<p>X goes first. Tap a square, or move with the arrows and press Select. The first to fill a row, column or diagonal wins; a full board with no line is a draw. The device plays perfectly, so the best you can do against it is a draw.</p>
+<h4>Files</h4>
+<p>None: a game lasts until you leave it.</p>
+<h3 id="nim"><a href="apps/nim.html">Nim</a></h3>
+<p>Who takes the last apple? Rows of apples; on your turn take as many as you like, but only from one row. Whoever takes the very last apple wins.</p>
+<h4>How to play</h4>
+<p>Tap an apple to take it and every apple to its right in that row. With the buttons, Prev and Next choose where to start taking and Select takes. Play the device, or pass the reader between two players.</p>
+<h4>Levels</h4>
+<p>The level sets how big the rows are and how often the device plays perfectly: never on Easy, half the time on Normal, always on Hard. The rows are always dealt so the first player can win, so a child who finds the trick can beat even Hard. (The trick: make the rows' sizes in binary cancel out.)</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="dotsandboxes"><a href="apps/dotsandboxes.html">Dots and Boxes</a></h3>
+<p>Take turns drawing a line between two dots that are next to each other. Draw the fourth side of a box and it is yours, and you draw again. Most boxes at the end wins.</p>
+<h4>How to play</h4>
+<p>Tap between two dots to draw that line. With the buttons, Prev and Next step through the open lines and Select draws one. Your boxes are dark, the other player's light. Play the device, or pass the reader between two players.</p>
+<h4>Levels</h4>
+<p>The level is both the board (3 by 3 boxes, 4 by 4, 5 by 5) and the device. Easy draws almost anywhere and often misses a box it could take. Normal takes every box it can and mostly avoids drawing a box's third side. Hard never gives a box away while it has a choice, and when it must, gives the fewest.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="doublingtiles"><a href="apps/doublingtiles.html">Doubling Tiles</a></h3>
+<p>Doubling Tiles is the game 2048. Slide the tiles; two of the same number join into one. Reach 2048.</p>
+<h4>How to play</h4>
+<p>Swipe up, down, left or right, or use the arrow keys. Every move slides all the tiles that way and adds a new 2 or 4. The game ends when no move is left.</p>
+<h4>Files</h4>
+<p>None: a game lasts until you leave it.</p>
 <h3 id="minesweeper"><a href="apps/minesweeper.html">Minesweeper</a></h3>
 <p>Eight by ten with ten mines.</p>
 <h4>How to play</h4>
@@ -824,6 +740,95 @@ newest = 25</pre>
 <p>The first dig is always safe and always opens an area: the mines are laid after it, away from that cell and its neighbours.</p>
 <h4>Files</h4>
 <p>None: a game lasts until you leave it.</p>
+<h3 id="matchingpairs"><a href="apps/matchingpairs.html">Matching Pairs</a></h3>
+<p>All the cards lie face down. Every picture is on two of them. Turn over two cards; if they match they are yours and you go again. If they do not match they stay face up until the next card is turned, so remember where they were. Whoever has the most pairs at the end wins.</p>
+<h4>How to play</h4>
+<p>Tap two cards to turn them over. With the buttons, Prev and Next move the cursor over the cards and Select turns one. Play the device, or pass the reader between two players.</p>
+<h4>Levels</h4>
+<p>The level sets the table: 6 pairs (3 by 4 cards), 8 pairs (4 by 4 cards) or 15 pairs (5 by 6 cards). Against the device it also sets how well the device remembers cards it has seen: Easy keeps 15 per cent, Normal 50 per cent and Hard 85 per cent. The device never peeks at a card nobody has turned over.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: one byte, the level you last chose: 0 for Easy, 1 for Normal, 2 for Hard.</p>
+<h3 id="mazes"><a href="apps/mazes.html">Mazes</a></h3>
+<p>Help a friendly animal find the way through a fresh maze to the star in the bottom corner. Every maze has exactly one way through.</p>
+<h4>How to play</h4>
+<p>Tap a square in a straight line from your friend, with no wall in the way, and they walk there. With the buttons, Prev and Next pick a square they can reach and Select walks there. The dots show where you have been, and the top line counts your steps.</p>
+<h4>Levels</h4>
+<p>Small is a 5 by 7 maze, Medium is 8 by 11 and Big is 11 by 15. Every game makes a new maze and picks a new friend to walk it.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="colouring"><a href="apps/colouring.html">Colouring</a></h3>
+<p class="note">Needs CrossDeck 0.2.0 or later.</p>
+<p>Pick a shade or a pattern and fill the spaces of an outline picture. There are 20 pictures, from a fish with big spaces to a quilt with more than a hundred small ones.</p>
+<h4>How to play</h4>
+<p>Tap a shade at the bottom, then tap a space in the picture to fill it. Another shade replaces it, and white rubs it out. A tap on a line fills the space next to it.</p>
+<p>With the buttons, Left and Right change the shade, Up and Down go from space to space, and Select fills the one with the marker.</p>
+<h4>Shades</h4>
+<p>White, four greys and black, and ten patterns: spots, stripes, bars, slants, net, checks, bricks, zigzag, hearts and stars. The chosen one has a thick frame.</p>
+<h4>Buttons</h4>
+<p>Undo takes back what you did last, up to 32 times. Next brings another picture. Done shows your finished picture. If you go to the menu, your picture is still there when you choose Play, as long as the app stays open.</p>
+<h4>Levels</h4>
+<p>The level chooses the pictures: Easy has big spaces, Normal has medium spaces, and Hard has small spaces.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="dottodot"><a href="apps/dottodot.html">Dot to Dot</a></h3>
+<p>Join the numbered dots in order, starting at 1. Each dot you join draws a line to the one before it, and when every dot is joined the game names the hidden animal picture.</p>
+<h4>How to play</h4>
+<p>Tap the dot with the big ring round it. The next dot is always the one with the lowest number not yet joined. With the buttons, Prev and Next move a cursor between the dots and Select joins the next dot. If the cursor has been moved away, Select brings it back to the next dot first.</p>
+<h4>Levels</h4>
+<p>The level sets how many dots there are: 10 on Easy, 20 on Normal and 40 on Hard. Each game picks a different animal picture.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="lights"><a href="apps/lights.html">Night Lights</a></h3>
+<p>It is bedtime in town, but some windows still have their lights on. A sun means the light is on; a moon means it is off. Tap a window to switch it, and the windows above, below and beside it switch too. Turn every light off so the town can sleep.</p>
+<h4>How to play</h4>
+<p>Tap a window to switch it and its neighbours. With the buttons, Prev and Next move the cursor around the grid and Select switches the window.</p>
+<h4>Levels</h4>
+<p>The level sets the grid: 3 by 3 windows on Easy, 4 by 4 on Normal and 5 by 5 on Hard. Every puzzle is made by switching a solved grid a few times, so it can always be solved; Easy uses fewer switches so it is easier to find the way back.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="jigsaw"><a href="apps/jigsaw.html">Jigsaw</a></h3>
+<p class="note">Needs CrossDeck 0.2.0 or later.</p>
+<p>Pick one of twelve outline pictures, then put its jigsaw pieces back together. The pieces have real tabs and hollows, and each one only fits in its own place.</p>
+<h4>How to play</h4>
+<p>Pick a picture with Prev and Next, then Select to play with it. Tap a piece in the tray at the bottom, then tap where it goes in the picture. The empty places show a faint guide on Easy and Normal so you can see where each piece belongs.</p>
+<p>With the buttons, Prev and Next move a cursor over the tray pieces, the More Pieces button and the places on the board, and Select picks up a piece or puts it down. More Pieces cycles through the rest when a level has more pieces than fit in the tray.</p>
+<h4>Levels</h4>
+<p>Easy cuts the picture into 6 pieces, Normal into 12 pieces, and Hard into 24 pieces. The pieces are cut in whichever columns and rows keep them nearest square for the picture.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="gofish"><a href="apps/gofish.html">Go Fish</a></h3>
+<p>There are four of every picture. Any two the same are a pair, and go down by themselves. On your turn ask the other player for a picture you hold; if they have one, you get it and go again. If not, go fish from the pond, and go again only if you drew the picture you asked for. When all the pairs are down, whoever has the most wins.</p>
+<h4>How to play</h4>
+<p>Tap one of your cards to ask for its picture. With the buttons, Prev and Next move the cursor over your cards and Select asks. The other player's cards are face down at the top, and the pond count is at the bottom right. Play the device, or pass the reader between two players.</p>
+<h4>Levels</h4>
+<p>The level sets how much the device remembers. Easy asks at random and often forgets what you just told it. Normal remembers half of what you ask for and avoids repeating a miss. Hard remembers nearly every card you ask for and every miss until you draw again.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="oldmaid"><a href="apps/oldmaid.html">Old Maid</a></h3>
+<p>Two of every picture and one Old Maid. Pairs go down as soon as you hold them. On your turn take one card, unseen, from the other player's hand; if it pairs, put the pair down. Whoever is left holding the Old Maid loses.</p>
+<h4>How to play</h4>
+<p>Tap one of the other player's face-down cards to take it. If it matches a card you hold, the pair goes down, and the other player takes a card from you. Your cards are face up at the bottom of the screen; the other hand is face down at the top. With the buttons, Prev and Next move the cursor over the other hand and Select takes that card. Play the device, or pass the reader between two players.</p>
+<h4>Levels</h4>
+<p>The level sets the length of the game: 6, 9 or 12 pairs. The device never looks at your cards and takes one at random, as a person would.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="war"><a href="apps/war.html">War</a></h3>
+<p>War with cards numbered 1 to 10, each with that many spots to count. Both players turn over their top card; the bigger number takes both. On a tie it is a war: each lays one card face down and one face up, and the bigger face-up card takes them all.</p>
+<h4>How to play</h4>
+<p>Tap the table or press Select to turn your card. Against the device, its card follows yours at once. Pass and Play hands the reader between two players for each card.</p>
+<h4>Levels</h4>
+<p>The level sets how long a game is: Short uses 20 cards and 30 battles, Medium 30 cards and 60 battles, Long 40 cards and 100 battles. Whoever holds every card wins, or whoever has more cards when the battle limit is reached.</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h3 id="snakes"><a href="apps/snakes.html">Snakes and Ladders</a></h3>
+<p>Snakes and Ladders is the old race game: roll the die, move that many squares, climb a ladder's foot to its top, and slide from a snake's head down to its tail. The first counter to the top square wins, and you do not need to land on it exactly.</p>
+<h4>How to play</h4>
+<p>Tap the board or press Select to roll the die on your turn. The solid counter is you, or Player 1 in a pass and play game; the ring is the device, or Player 2. Play against the device or pass the reader between two players.</p>
+<h4>Levels</h4>
+<p>The level sets the size of the board: 6 by 6 squares on Easy (small), 8 by 8 on Normal (medium) and the classic 10 by 10 on Hard (big).</p>
+<h4>Files</h4>
+<p><code>level.bin</code>: the level you last chose.</p>
+<h2>More games</h2>
 <h3 id="theintercept"><a href="apps/theintercept.html">The Intercept</a></h3>
 <p class="note">Needs CrossDeck 0.2.0 or later.</p>
 <p>An interactive story set in wartime Bletchley Park. A part has gone missing from the Bombe, and you are being asked about it.</p>

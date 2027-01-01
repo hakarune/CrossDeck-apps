@@ -2,10 +2,10 @@
   "title": "Chess",
   "description": "Full chess against the device at three strengths, or two players passing the reader or facing each other across it.",
   "id": "io.github.hakarune.crossdeck.chess",
-  "version": "1.0.2",
-  "changes": "Opens on the X4 again: its code now stays on the card.",
+  "version": "1.0.3",
+  "changes": "Also on the Kids shelf and Kids Home.",
   "requires": ["buttons"],
-  "tags": ["game", "board"],
+  "tags": ["game", "board", "kids"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/chess",
   "deck": {"min_runtime": "1.1"}
 }

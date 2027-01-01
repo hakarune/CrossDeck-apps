@@ -154,8 +154,8 @@ Each has a host logic test and a desktop-runner screen trace.
 - **Matching Pairs** (`apps/matchingpairs`): 6, 8 or 15 pairs; the device remembers more at
   each level; against the device or pass and play.
 - **Mazes** (`apps/mazes`): walk the animal to the star, on three sizes.
-- **Colouring** (`apps/colouring`): choose a shade and fill spaces in big or
-  small pictures.
+- **Colouring** (`apps/colouring`): fill twenty outline pictures with sixteen
+  shades and patterns; `tools/make_colouring.py` draws the pictures.
 - **Dot to Dot** (`apps/dottodot`): join 10, 20 or 40 dots to reveal the
   picture's name.
 - **Night Lights** (`apps/lights`): switch windows and their neighbours off,

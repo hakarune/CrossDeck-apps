@@ -78,21 +78,34 @@ static inline int tt_play(TtGame* g, int cell) {
   return 1;
 }
 
-/* Negamax value of the position for `side`. Depth makes a win now beat the
- * same win later. */
-static inline int tt_negamax(const TtGame* g, uint8_t side, int depth) {
-  if (g->outcome != TT_RUNNING) {
-    if (g->outcome == TT_DRAW) return 0;
-    const int side_won = (g->outcome == TT_X_WINS) == (side == TT_X);
-    return side_won ? 1000 + depth : -(1000 + depth);
-  }
+/* The marks of one side as bits, a cell to a bit. */
+static inline int tt_bits(const TtGame* g, uint8_t side) {
+  int bits = 0;
+  for (int i = 0; i < TT_CELLS; ++i) bits |= (g->cell[i] == side) << i;
+  return bits;
+}
+
+static inline int tt_bits_win(int b) {
+  /* Three in a row, a column, and the two diagonals. */
+  return (b & (b >> 1) & (b >> 2) & 0x49) || (b & (b >> 3) & (b >> 6)) || (b & 0x111) == 0x111 || (b & 0x54) == 0x54;
+}
+
+/* Value of the position for the side to move, whose marks are `own`; the other
+ * side has just moved. Depth makes a win now beat the same win later. Exact
+ * between low and high; outside them only on which side it lies, and the
+ * moves that cannot matter are not looked at. */
+static inline int tt_value(int own, int other, int depth, int low, int high) {
+  if (tt_bits_win(other)) return -(1000 + depth);
+  const int taken = own | other;
+  if (taken == 0x1FF) return 0;
   int best = -2000;
-  for (int cell = 0; cell < TT_CELLS; ++cell) {
-    if (g->cell[cell] != TT_EMPTY) continue;
-    TtGame next = *g;
-    tt_play(&next, cell);
-    const int score = -tt_negamax(&next, tt_other(side), depth - 1);
-    if (score > best) best = score;
+  for (int bit = 1; bit < 0x200; bit <<= 1) {
+    if (taken & bit) continue;
+    const int score = -tt_value(other, own | bit, depth - 1, -high, -low);
+    if (score <= best) continue;
+    best = score;
+    if (best > low) low = best;
+    if (low >= high) break;
   }
   return best;
 }
@@ -101,14 +114,14 @@ static inline int tt_negamax(const TtGame* g, uint8_t side, int depth) {
 static inline int tt_best_move(const TtGame* g) {
   if (g->outcome != TT_RUNNING) return -1;
   static const int8_t PREFERRED[TT_CELLS] = {4, 0, 2, 6, 8, 1, 3, 5, 7};
+  const int own = tt_bits(g, g->turn);
+  const int other = tt_bits(g, tt_other(g->turn));
   int best_cell = -1;
   int best_score = -3000;
   for (int i = 0; i < TT_CELLS; ++i) {
     const int cell = PREFERRED[i];
     if (g->cell[cell] != TT_EMPTY) continue;
-    TtGame next = *g;
-    tt_play(&next, cell);
-    const int score = -tt_negamax(&next, tt_other(g->turn), 8);
+    const int score = -tt_value(other, own | (1 << cell), 8, -3000, -best_score);
     if (score > best_score) {
       best_score = score;
       best_cell = cell;

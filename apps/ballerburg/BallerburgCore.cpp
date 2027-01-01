@@ -137,6 +137,47 @@ void addPoint(Trail* trail, const int x, const int y) {
 constexpr int kOne = 1 << 16;
 constexpr int fixed(const float v) { return static_cast<int>(v * kOne + (v < 0 ? -0.5f : 0.5f)); }
 
+// The direction of an angle. A player looking for a shot tries every powder at
+// one angle before the next, so the last one is kept.
+struct Aim {
+  float across;
+  float up;
+};
+
+const Aim& aimAt(const int angle) {
+  static int known = -1;
+  static Aim aim;
+  if (known != angle) {
+    const float radians = static_cast<float>(angle) * 3.14159265358979323846f / 180.0f;
+    aim = Aim{std::cos(radians), std::sin(radians)};
+    known = angle;
+  }
+  return aim;
+}
+
+struct Flight {
+  int x;
+  int y;
+  int vx;
+  int vy;
+  int step;
+};
+
+// Flies on while there is nothing to hit: above clearY and between the sides.
+// On its own, so that the whole loop stays in registers.
+__attribute__((noinline)) Flight flyClear(Flight f, const int drift, const int clearY) {
+  constexpr int kPastLeft = -81 * kOne;
+  constexpr int kPastRight = (kWorldWidth + 81) * kOne;
+  while (f.y < clearY && f.step < kMaxShotSteps && f.x > kPastLeft && f.x < kPastRight) {
+    f.x += f.vx / kStepsPerTick;
+    f.y += f.vy / kStepsPerTick;
+    f.vy += fixed(kGravity / kStepsPerTick);
+    f.vx += drift;
+    ++f.step;
+  }
+  return f;
+}
+
 // Ground heights by column, worked out once for each field.
 int groundAt(const Field& field, const int x) {
   static int16_t known[kWorldWidth];
@@ -189,11 +230,10 @@ bool canHitEnemyCastle(Game& game, const Side shooter, const int wind) {
 }
 
 bool fieldPlayable(Game& game) {
-  const int winds[3] = {0, -kMaxWind, kMaxWind};
-  for (const int wind : winds) {
-    if (!canHitEnemyCastle(game, Side::Left, wind) || !canHitEnemyCastle(game, Side::Right, wind)) return false;
-  }
-  return true;
+  // Into the wind first: that is where a field that cannot be played fails.
+  return canHitEnemyCastle(game, Side::Left, -kMaxWind) && canHitEnemyCastle(game, Side::Right, kMaxWind) &&
+         canHitEnemyCastle(game, Side::Left, 0) && canHitEnemyCastle(game, Side::Right, 0) &&
+         canHitEnemyCastle(game, Side::Left, kMaxWind) && canHitEnemyCastle(game, Side::Right, -kMaxWind);
 }
 
 void chooseCpuShot(const Game& game, const Side shooter, int& outAngle, int& outPowder, uint32_t& rng) {
@@ -452,9 +492,9 @@ ShotInfo simulate(const Game& game, const Side shooter, const int cannonIndex, c
   const Point muzzle = muzzlePoint(game, shooter, cannon);
   const int direction = shooter == Side::Left ? 1 : -1;
   const float speed = kSpeedBase + kSpeedPerPowder * static_cast<float>(powder);
-  const float radians = static_cast<float>(angle) * 3.14159265358979323846f / 180.0f;
-  int vx = fixed(static_cast<float>(direction) * speed * std::cos(radians));
-  int vy = fixed(-speed * std::sin(radians));
+  const Aim& aim = aimAt(angle);
+  int vx = fixed(static_cast<float>(direction) * speed * aim.across);
+  int vy = fixed(-speed * aim.up);
   int x = muzzle.x * kOne;
   int y = muzzle.y * kOne;
   constexpr int kFall = fixed(kGravity / kStepsPerTick);
@@ -480,12 +520,24 @@ ShotInfo simulate(const Game& game, const Side shooter, const int cannonIndex, c
     addPoint(trail, px, py);
   };
 
+  // Higher than this there is nothing to hit, for a shot that is only tried out.
+  const int clearY = trail != nullptr ? INT32_MIN : (mountainTop < partsTop ? mountainTop : partsTop) * kOne;
   for (int step = 1; step <= kMaxShotSteps; ++step) {
     x += vx / kStepsPerTick;
     y += vy / kStepsPerTick;
     vy += kFall;
     vx += drift;
     info.steps = static_cast<uint16_t>(step);
+    if (y < clearY) {
+      const Flight f = flyClear(Flight{x, y, vx, vy, step}, drift, clearY);
+      x = f.x;
+      y = f.y;
+      vx = f.vx;
+      vy = f.vy;
+      step = f.step;
+      info.steps = static_cast<uint16_t>(step);
+      if (y < clearY) break;
+    }
     const int px = x / kOne;
     const int py = y / kOne;
 

@@ -141,6 +141,22 @@ static void testJigsawCut() {
       }
     }
     CHECK(cutsAgree);
+    // So do whole rows of it, and parts of rows.
+    bool rowsAgree = true;
+    static int8_t row[jigsaw::kMaxWidth + 8];
+    for (int y = -2; y < h + 2; ++y) {
+      const int from = y % 3 == 0 ? -2 : rng.below(w);
+      const int to = y % 3 == 0 ? w + 2 : from + rng.below(w - from + 3);
+      jigsaw::ownerRow(game, cuts, y, from, to, row);
+      for (int x = from; x < to; ++x) {
+        if (row[x - from] != jigsaw::owner(game, x, y)) rowsAgree = false;
+      }
+    }
+    for (int y = 1; y < h; ++y) {
+      if (jigsaw::rowKind(cuts, y) != jigsaw::rowKind(cuts, y - 1)) continue;
+      for (int x = 0; x < w; ++x) rowsAgree = rowsAgree && map[y * w + x] == map[(y - 1) * w + x];
+    }
+    CHECK(rowsAgree);
     // Each piece is about a cell big and all in one part.
     const int cell = (w / game.cols) * (h / game.rows);
     for (int p = 0; p < n; ++p) {

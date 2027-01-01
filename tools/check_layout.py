@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tests"))
 from run_screens import prepare  # noqa: E402
 W, H, HINTS = 480, 800, 40
-SLOW = 40  # million instructions between two inputs: several seconds on a reader
+SLOW = 8000  # thousand instructions between two inputs: a second or two on a reader
 SPARE = 512  # bytes of stack that have to stay unused
 LINE = {"small": 25, "body": 40, "title": 51}
 RECT = re.compile(r"^(\w+) (-?\d+),(-?\d+) (\d+)x(\d+)")
@@ -122,7 +122,7 @@ def play(runner, binary, screens, events, buttons, seed, table):
         if not work:
             found[line] += 1
         elif int(work.group(1)) >= SLOW:
-            found[f"slow: {int(work.group(1)) // SLOW * SLOW}+ million instructions for one move"] += 1
+            found[f"slow: {int(work.group(1)) // SLOW * SLOW}+ thousand instructions for one move"] += 1
     screen, count = [], 0
     for line in r.stdout.splitlines():
         if line.startswith(("fault", "panic")):

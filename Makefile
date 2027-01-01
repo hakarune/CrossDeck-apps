@@ -24,7 +24,9 @@ PLAIN_LDFLAGS = $(if $(wildcard apps/$*/app_cache),-DDECK_PAGED -T $(SDK)/paged.
 # toolchain has no plain rv32im build of it, and its default one uses compressed
 # instructions the runtime does not run, so take the uncompressed rv32i one.
 LIBGCC ?= $(shell $(RISCV_GCC) -march=rv32i_zicsr_zifencei -mabi=ilp32 -print-libgcc-file-name)
-LDLIBS = $(LIBGCC)
+# Multiplying, dividing and fractions with the reader's real instructions; before libgcc.
+ARITH = build/common/arith.o
+LDLIBS = $(ARITH) $(LIBGCC)
 HOST_CFLAGS = -std=c11 -O2 -Wall -Wextra
 HOST_CXXFLAGS = -std=c++17 -O2 -Wall -Wextra -Icommon -Icommon/retro/src/apps_local/link
 
@@ -44,7 +46,7 @@ RETRO_CXXFLAGS = -march=rv32im -mabi=ilp32 -Os -flto -ffunction-sections -fdata-
          -I$(RETRO)/src/apps_local/link -I$(RETRO)/lib/GfxRenderer -isystem $(FREEINK)/ui/FreeInkUI/include \
          -isystem $(FREEINK)/assets/Icons/include
 RETRO_LDFLAGS = -nostdlib -nostartfiles -Wl,--gc-sections -Wl,--build-id=none -Wl,--no-warn-rwx-segments
-RETRO_LIBS = -L$(RETRO_LIB) -Wl,--start-group -lstdc++ -lc -lm $(LIBGCC) -Wl,--end-group
+RETRO_LIBS = $(ARITH) -L$(RETRO_LIB) -Wl,--start-group -lstdc++ -lc -lm $(LIBGCC) -Wl,--end-group
 
 RETRO_SOURCES = $(wildcard $(FREEINK)/ui/FreeInkUI/src/*.cpp) $(filter-out apps/$*/test_logic.cpp,$(wildcard apps/$*/*.cpp)) \
          $(wildcard apps/$*/ui/*.cpp apps/$*/ui/*/*.cpp)
@@ -60,7 +62,11 @@ RETRO_DEPS := $(RETRO)/runtime.cpp $(RETRO)/retro.ld $(RETRO)/paged.ld $(shell f
 # An app is app.c (C) or app.cpp (C++), with its rules in logic.h and their
 # host test in test_logic.c or test_logic.cpp. A C++ app's other .cpp files are
 # built into both the app and its host test.
-build/%/app.bin: $$(wildcard apps/%/*.c apps/%/*.cpp apps/%/*.h apps/%/app_* apps/%/ui/* apps/%/ui/*/*) $(SDK_DEPS) $(COMMON) $$(if $$(wildcard apps/%/ui),$(RETRO_DEPS))
+$(ARITH): common/arith.c
+	@mkdir -p $(@D)
+	$(RISCV_GCC) $(CFLAGS) -O2 -c $< -o $@
+
+build/%/app.bin: $(ARITH) $$(wildcard apps/%/*.c apps/%/*.cpp apps/%/*.h apps/%/app_* apps/%/ui/* apps/%/ui/*/*) $(SDK_DEPS) $(COMMON) $$(if $$(wildcard apps/%/ui),$(RETRO_DEPS))
 	@mkdir -p build/$*
 	@if [ -d apps/$*/ui ]; then \
 	  echo "$(RISCV_GXX) apps/$*/ui"; \
@@ -89,11 +95,15 @@ build/tests/%: $$(wildcard apps/%/test_logic.c apps/%/test_logic.cpp apps/%/*.h)
 	  $(HOST_CC) $(HOST_CFLAGS) -Iapps/$* apps/$*/test_logic.c -o $@ || exit 1; \
 	fi
 
+build/tests/arith: tests/test_arith.c common/arith.c
+	@mkdir -p build/tests
+	$(HOST_CC) $(HOST_CFLAGS) $< -o $@
+
 # An app with a tests folder has several test programs (tools/run_host_tests.py).
 SUITES := $(patsubst apps/%/tests,%,$(wildcard apps/*/tests))
 SINGLE := $(filter-out $(SUITES),$(APPS))
 
-test-logic: $(foreach app,$(SINGLE),build/tests/$(app)) $(foreach app,$(SUITES),test-suite-$(app))
+test-logic: build/tests/arith $(foreach app,$(SINGLE),build/tests/$(app)) $(foreach app,$(SUITES),test-suite-$(app))
 	@for app in $(SINGLE); do echo "logic $$app"; ./build/tests/$$app || exit 1; done
 	@echo "logic tests: passed"
 
