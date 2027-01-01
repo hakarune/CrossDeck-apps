@@ -5,8 +5,8 @@
   "homepage": "https://github.com/hakarune/CrossDeck-apps",
   "icons": {
     "url": "https://raw.githubusercontent.com/hakarune/CrossDeck-apps/main/icons.bin",
-    "size": 79772,
-    "sha256": "60526b980e6a343ffcfeace56d498f7066f7181e6218c7a544c6ef5a32a853f9"
+    "size": 80928,
+    "sha256": "43851a63a3decf8f8a1232e24e7903c8797034ac08bab30b4676439208717208"
   },
   "apps": [
     {
@@ -1211,6 +1211,25 @@
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readingstats-1.0.0/readingstats.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readingstats",
       "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/readingstats-1.0.0.zip"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.endcards",
+      "title": "End Cards",
+      "description": "Four more cards for the end of a book: a certificate, a favorite highlight, a stamped library card and a newspaper front page. Pick one, or be surprised.",
+      "version": "1.0.0",
+      "tags": [
+        "app",
+        "reading"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 17514,
+      "sha256": "b07c4e3a54124120b11bf1b802314627d0bf7c1a37435bca968e55283d6f94e9",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/endcards-1.0.0/endcards.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/endcards",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/endcards-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.bookfinder",

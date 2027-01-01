@@ -4,7 +4,7 @@ Games and apps for CrossDeck, the e-reader firmware in
 [CrossDeck](https://github.com/hakarune/CrossDeck). Each app is a small C or C++
 program built with the CrossDeck runtime SDK and run in its sandbox on the
 X4 and X4 Pro. Most are ported from CrossRetro's own apps; a few, listed below,
-were made here. There are 69.
+were made here. There are 70.
 
 What each app does, how to use it and the files it keeps is on the
 [apps site](https://hakarune.github.io/CrossDeck-apps/), and all together, with
@@ -226,6 +226,10 @@ Each has a host logic test and a desktop-runner screen trace.
   inside a ring that empties.
 - **Reading Stats** (`apps/readingstats`): this week's reading, the streak, two
   weeks of minutes and the year's finished books, from the reader's own log.
+- **End Cards** (`apps/endcards`): four cards for the end of a book: a certificate,
+  a highlight, a stamped library card and a newspaper front page. Also the
+  example of an app that takes the place of the reader's end card
+  (`files/device.json`).
 - **Four Groups** (`apps/fourgroups`): sort sixteen words into four groups.
   Its forty puzzles are this repo's own.
 - **Trivia** (`apps/trivia`): questions from Open Trivia DB, alone or as

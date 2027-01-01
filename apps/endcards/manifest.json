@@ -1,0 +1,10 @@
+{
+  "title": "End Cards",
+  "description": "Four more cards for the end of a book: a certificate, a favorite highlight, a stamped library card and a newspaper front page. Pick one, or be surprised.",
+  "id": "io.github.hakarune.crossdeck.endcards",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["app", "reading"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/endcards",
+  "deck": {"min_runtime": "1.0"}
+}

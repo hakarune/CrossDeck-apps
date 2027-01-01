@@ -51,7 +51,7 @@ This needs CrossDeck 0.4.1 or later; before that it was one picture among the ot
 <p>Pictures must be uncompressed BMP files, best at 480 by 800 with 24-bit color, and no larger than 2,048 by 3,072. One that
 the reader cannot use, such as a JPEG renamed to <code>.bmp</code>, is passed over without a message.</p>
 <h2>The apps</h2>
-<p><b>Apps and tools</b>: <a href="#calculator">Calculator</a>, <a href="#sign">Sign</a>, <a href="#notes">Notes</a>, <a href="#tasks">Tasks</a>, <a href="#flashcards">Flashcards</a>, <a href="#bible">Bible</a>, <a href="#encyclopedia">Encyclopedia</a>, <a href="#timer">Timer</a>, <a href="#weather">Weather</a>, <a href="#rss">RSS</a>, <a href="#wallfind">Wallpaper Finder</a>, <a href="#readingstats">Reading Stats</a>, <a href="#bookfinder">Book Finder</a>, <a href="#calendar">Calendar</a>, <a href="#cards">Cards</a>, <a href="#study">Study</a>, <a href="#drawing">Drawing</a>, <a href="#readlater">Read Later</a>.</p>
+<p><b>Apps and tools</b>: <a href="#calculator">Calculator</a>, <a href="#sign">Sign</a>, <a href="#notes">Notes</a>, <a href="#tasks">Tasks</a>, <a href="#flashcards">Flashcards</a>, <a href="#bible">Bible</a>, <a href="#encyclopedia">Encyclopedia</a>, <a href="#timer">Timer</a>, <a href="#weather">Weather</a>, <a href="#rss">RSS</a>, <a href="#wallfind">Wallpaper Finder</a>, <a href="#readingstats">Reading Stats</a>, <a href="#endcards">End Cards</a>, <a href="#bookfinder">Book Finder</a>, <a href="#calendar">Calendar</a>, <a href="#cards">Cards</a>, <a href="#study">Study</a>, <a href="#drawing">Drawing</a>, <a href="#readlater">Read Later</a>.</p>
 <p><b>Board games</b>: <a href="#checkers">Checkers</a>, <a href="#fourinarow">Four in a Row</a>, <a href="#mancala">Mancala</a>, <a href="#flipdiscs">Flip Discs</a>, <a href="#knucklebones">Knucklebones</a>, <a href="#hex">Hex</a>, <a href="#fleethunt">Fleet Hunt</a>, <a href="#chess">Chess</a>, <a href="#go">Go</a>, <a href="#shogi">Shogi</a>.</p>
 <p><b>Card and dice games</b>: <a href="#solitaire">Solitaire</a>, <a href="#freecell">FreeCell</a>, <a href="#fivedice">Five Dice</a>, <a href="#hearts">Hearts</a>, <a href="#camelmarket">Camel Market</a>, <a href="#mahjong">Mahjong</a>, <a href="#seashore">Seashore</a>.</p>
 <p><b>Puzzles and word games</b>: <a href="#sudoku">Sudoku</a>, <a href="#hangman">Hangman</a>, <a href="#nonograms">Nonograms</a>, <a href="#fiveletters">Five Letters</a>, <a href="#mahjongsolitaire">Mahjong Solitaire</a>, <a href="#whodunit">Whodunit</a>, <a href="#dungeongrid">Dungeon Grid</a>, <a href="#traintracks">Train Tracks</a>, <a href="#fourgroups">Four Groups</a>, <a href="#trivia">Trivia</a>.</p>
@@ -187,6 +187,26 @@ the reader cannot use, such as a JPEG renamed to <code>.bmp</code>, is passed ov
 <p>When the year holds more books than fit, tap All Books or press Select for the whole list. Prev and Next, or a swipe up or down, turn its pages. Back returns, and leaves the app from the first screen.</p>
 <h4>Files</h4>
 <p>It reads <code>/.crosspoint/reading_sessions.jsonl</code> and writes nothing.</p>
+<h3 id="endcards"><a href="apps/endcards.html">End Cards</a></h3>
+<p>End Cards gives the end of a book four more cards:</p>
+<ul>
+<li><b>Certificate</b>: the title, the day you reached the last page, and how long it took.</li>
+<li><b>Highlight</b>: one of your highlights from the book, a different one each time.</li>
+<li><b>Library Card</b>: the books you finished this year, with a fresh stamp under the newest.</li>
+<li><b>Newspaper</b>: your book on the front page of The Daily Page, with its cover.</li>
+</ul>
+<p>Or <b>Surprise Me</b>, which draws one of them each time.</p>
+<h4>Setting it up</h4>
+<p>The reader needs a CrossDeck newer than 1.16.0; older ones do not see the card. The reader asks about a new end card once, when you next finish a book. You can also pick End Cards yourself in Settings, Reader, End Card. Open the app at any time to look through the cards, shown with the book you read last, and choose the one to use.</p>
+<h4>At the end of a book</h4>
+<p>Swipe left or right, or press Prev or Next, for the other cards. Tap or press Select to change which one is used. Back goes to the reader's own card, with its buttons for the next book and your notes.</p>
+<p>With Save as Picture on, the reader keeps the card as it first shows.</p>
+<h4>What it knows</h4>
+<p>The date needs the reader's clock, which is set when it joins Wi-Fi. The reading time shows for books read on CrossDeck from their beginning. A highlight longer than 420 letters does not fit and is left out. Highlights come from <code>/My Clippings.txt</code>, which also keeps the ones you deleted from a book.</p>
+<h4>Files</h4>
+<p>It reads <code>/.crosspoint/reading_sessions.jsonl</code> and <code>/My Clippings.txt</code>, and keeps your choice in its own folder.</p>
+<h4>License</h4>
+<p>The app is GPL-3.0-or-later. Its lettering is drawn from Noto Serif, under the SIL Open Font License 1.1.</p>
 <h3 id="bookfinder"><a href="apps/bookfinder.html">Book Finder</a></h3>
 <p class="note">Needs CrossDeck 0.2.0 or later.</p>
 <p>Finds free books, whose copyright has ended, and saves them to your library over Wi-Fi.</p>

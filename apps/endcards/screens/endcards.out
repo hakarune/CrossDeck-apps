@@ -1,0 +1,232 @@
+clear
+stroke 14,14 452x772 black width=2 radius=14 corners=15
+fill_round 228,28 24x24 black radius=12 corners=15
+bitmap 105,66 270x26 270x26 format=1 mode=0 color=black rotation=0
+text_box 32,108 416x62 "The Marvelous Land of Oz" font=body align=left lines=2 flags=1
+text_box 32,172 416x28 "L. Frank Baum" font=small align=left lines=1 flags=0
+fill 14,208 452x2 black
+text_box 32,212 94x28 "DATE" font=small align=left lines=1 flags=0
+text_box 146,212 302x28 "BOOK" font=small align=left lines=1 flags=0
+fill 14,242 452x2 black
+fill 136,208 1x538 black
+fill 15,283 450x1 black
+text_box 32,242 96x42 "JAN 04" font=body align=left lines=1 flags=0
+text_box 146,242 302x42 "Dracula" font=small align=left lines=1 flags=0
+fill 15,325 450x1 black
+text_box 32,284 96x42 "JAN 20" font=body align=left lines=1 flags=0
+text_box 146,284 302x42 "Pride and Prejudice" font=small align=left lines=1 flags=0
+fill 15,367 450x1 black
+text_box 32,326 96x42 "FEB 10" font=body align=left lines=1 flags=0
+text_box 146,326 302x42 "Frankenstein" font=small align=left lines=1 flags=0
+fill 15,409 450x1 black
+text_box 32,368 96x42 "FEB 12" font=body align=left lines=1 flags=1
+text_box 146,368 302x42 "The Marvelous Land of Oz" font=small align=left lines=1 flags=1
+fill 15,451 450x1 black
+fill 15,493 450x1 black
+fill 15,535 450x1 black
+fill 15,577 450x1 black
+fill 15,619 450x1 black
+fill 15,661 450x1 black
+fill 15,703 450x1 black
+fill 15,745 450x1 black
+bitmap 236,412 210x89 210x89 format=1 mode=0 color=black rotation=0
+button_hints "Done\nCards\nPrev\nNext"
+refresh_full
+clear
+bitmap 30,20 420x57 420x57 format=1 mode=0 color=black rotation=0
+fill 18,87 444x3 black
+text_box 18,91 444x26 "February 12, 2027" font=small align=left lines=1 flags=0
+text_box 18,91 444x26 "No. 4" font=small align=right lines=1 flags=0
+fill 18,119 444x1 black
+text_box 18,127 444x30 "READER REACHES THE END" font=small align=centre lines=1 flags=0
+text_box 18,159 444x118 "The Marvelous Land of Oz" font=title align=centre lines=3 flags=1
+fill 18,285 444x1 black
+bitmap 44,369 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 18,299 213x300 black width=2 radius=0 corners=0
+fill 240,299 1x407 black
+text_box 249,295 213x400 "After 6 hours and 20 minutes over 10 days, a reader closed this book by L. Frank Baum for the last time. The tea had long gone cold." font=body align=left lines=20 flags=0
+fill 18,716 444x3 black
+text_box 18,724 444x30 "4 books finished in 2027" font=small align=centre lines=1 flags=1
+text_box 18,754 444x28 "Tomorrow: good weather for reading" font=small align=centre lines=1 flags=0
+button_hints "Done\nCards\nPrev\nNext"
+refresh_full
+clear
+bitmap 30,20 420x57 420x57 format=1 mode=0 color=black rotation=0
+fill 18,87 444x3 black
+text_box 18,91 444x26 "February 12, 2027" font=small align=left lines=1 flags=0
+text_box 18,91 444x26 "No. 4" font=small align=right lines=1 flags=0
+fill 18,119 444x1 black
+text_box 18,127 444x30 "READER REACHES THE END" font=small align=centre lines=1 flags=0
+text_box 18,159 444x118 "The Marvelous Land of Oz" font=title align=centre lines=3 flags=1
+fill 18,285 444x1 black
+bitmap 44,369 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 18,299 213x300 black width=2 radius=0 corners=0
+fill 240,299 1x331 black
+text_box 249,295 213x175 "After 6 hours and 20 minutes over 10 days, a reader closed this book by L. Frank Baum for the last time. The tea had long gone cold." font=small align=left lines=20 flags=0
+fill 18,640 444x3 black
+text_box 18,648 444x30 "4 books finished in 2027" font=small align=centre lines=1 flags=1
+text_box 18,678 444x28 "Tomorrow: good weather for reading" font=small align=centre lines=1 flags=0
+fill 0,724 480x2 black
+triangle 25,762 41,750 41,774 black
+triangle 455,762 439,750 439,774 black
+text_box 90,729 300x40 "Newspaper" font=body align=centre lines=1 flags=1
+text_box 90,766 300x26 "Tap to use this one" font=small align=centre lines=1 flags=0
+button_hints "Exit\nUse\nPrev\nNext"
+refresh_full
+clear
+stroke 14,14 452x696 black width=2 radius=14 corners=15
+fill_round 228,28 24x24 black radius=12 corners=15
+bitmap 105,66 270x26 270x26 format=1 mode=0 color=black rotation=0
+text_box 32,108 416x62 "The Marvelous Land of Oz" font=body align=left lines=2 flags=1
+text_box 32,172 416x28 "L. Frank Baum" font=small align=left lines=1 flags=0
+fill 14,208 452x2 black
+text_box 32,212 94x28 "DATE" font=small align=left lines=1 flags=0
+text_box 146,212 302x28 "BOOK" font=small align=left lines=1 flags=0
+fill 14,242 452x2 black
+fill 136,208 1x454 black
+fill 15,283 450x1 black
+text_box 32,242 96x42 "JAN 04" font=body align=left lines=1 flags=0
+text_box 146,242 302x42 "Dracula" font=small align=left lines=1 flags=0
+fill 15,325 450x1 black
+text_box 32,284 96x42 "JAN 20" font=body align=left lines=1 flags=0
+text_box 146,284 302x42 "Pride and Prejudice" font=small align=left lines=1 flags=0
+fill 15,367 450x1 black
+text_box 32,326 96x42 "FEB 10" font=body align=left lines=1 flags=0
+text_box 146,326 302x42 "Frankenstein" font=small align=left lines=1 flags=0
+fill 15,409 450x1 black
+text_box 32,368 96x42 "FEB 12" font=body align=left lines=1 flags=1
+text_box 146,368 302x42 "The Marvelous Land of Oz" font=small align=left lines=1 flags=1
+fill 15,451 450x1 black
+fill 15,493 450x1 black
+fill 15,535 450x1 black
+fill 15,577 450x1 black
+fill 15,619 450x1 black
+fill 15,661 450x1 black
+bitmap 236,412 210x89 210x89 format=1 mode=0 color=black rotation=0
+fill 0,724 480x2 black
+triangle 25,762 41,750 41,774 black
+triangle 455,762 439,750 439,774 black
+text_box 90,729 300x40 "Surprise Me" font=body align=centre lines=1 flags=1
+text_box 90,766 300x26 "In use" font=small align=centre lines=1 flags=0
+button_hints "Exit\n\nPrev\nNext"
+refresh_full
+clear
+stroke 10,10 460x704 black width=4 radius=0 corners=0
+stroke 19,19 442x686 black width=1 radius=0 corners=0
+bitmap 24,24 64x64 64x64 format=1 mode=0 color=black rotation=0
+bitmap 392,24 64x64 64x64 format=1 mode=0 color=black rotation=1
+bitmap 392,636 64x64 64x64 format=1 mode=0 color=black rotation=2
+bitmap 24,636 64x64 64x64 format=1 mode=0 color=black rotation=3
+bitmap 75,88 330x62 330x62 format=1 mode=0 color=black rotation=0
+bitmap 171,160 138x28 138x28 format=1 mode=0 color=black rotation=0
+text_box 50,214 380x30 "This certifies that the last page of" font=small align=centre lines=1 flags=0
+text_box 50,246 380x118 "The Marvelous Land of Oz" font=title align=centre lines=3 flags=1
+text_box 50,363 380x40 "by L. Frank Baum" font=body align=centre lines=1 flags=0
+text_box 50,408 380x30 "was reached on February 12, 2027" font=small align=centre lines=1 flags=0
+text_box 50,438 380x30 "6 hours and 20 minutes of reading" font=small align=centre lines=1 flags=0
+bitmap 174,484 132x178 132x178 format=1 mode=0 color=black rotation=0
+text_box 50,666 380x28 "Book 4 of 2027" font=small align=centre lines=1 flags=1
+fill 0,724 480x2 black
+triangle 25,762 41,750 41,774 black
+triangle 455,762 439,750 439,774 black
+text_box 90,729 300x40 "Certificate" font=body align=centre lines=1 flags=1
+text_box 90,766 300x26 "Tap to use this one" font=small align=centre lines=1 flags=0
+button_hints "Exit\nUse\nPrev\nNext"
+refresh_full
+clear
+stroke 10,10 460x704 black width=4 radius=0 corners=0
+stroke 19,19 442x686 black width=1 radius=0 corners=0
+bitmap 24,24 64x64 64x64 format=1 mode=0 color=black rotation=0
+bitmap 392,24 64x64 64x64 format=1 mode=0 color=black rotation=1
+bitmap 392,636 64x64 64x64 format=1 mode=0 color=black rotation=2
+bitmap 24,636 64x64 64x64 format=1 mode=0 color=black rotation=3
+bitmap 75,88 330x62 330x62 format=1 mode=0 color=black rotation=0
+bitmap 171,160 138x28 138x28 format=1 mode=0 color=black rotation=0
+text_box 50,214 380x30 "This certifies that the last page of" font=small align=centre lines=1 flags=0
+text_box 50,246 380x118 "The Marvelous Land of Oz" font=title align=centre lines=3 flags=1
+text_box 50,363 380x40 "by L. Frank Baum" font=body align=centre lines=1 flags=0
+text_box 50,408 380x30 "was reached on February 12, 2027" font=small align=centre lines=1 flags=0
+text_box 50,438 380x30 "6 hours and 20 minutes of reading" font=small align=centre lines=1 flags=0
+bitmap 174,484 132x178 132x178 format=1 mode=0 color=black rotation=0
+text_box 50,666 380x28 "Book 4 of 2027" font=small align=centre lines=1 flags=1
+fill 0,724 480x2 black
+triangle 25,762 41,750 41,774 black
+triangle 455,762 439,750 439,774 black
+text_box 90,729 300x40 "Certificate" font=body align=centre lines=1 flags=1
+text_box 90,766 300x26 "In use" font=small align=centre lines=1 flags=0
+button_hints "Exit\n\nPrev\nNext"
+refresh_full
+clear
+bitmap 36,44 58x46 58x46 format=1 mode=0 color=black rotation=0
+text_box 36,110 408x450 "For the common folks are like the leaves of a tree, and live and die unnoticed." font=title align=left lines=14 flags=0
+fill 36,576 72x4 black
+text_box 36,590 408x64 "The Marvelous Land of Oz" font=body align=left lines=2 flags=1
+text_box 36,656 408x30 "L. Frank Baum" font=small align=left lines=1 flags=0
+fill 0,724 480x2 black
+triangle 25,762 41,750 41,774 black
+triangle 455,762 439,750 439,774 black
+text_box 90,729 300x40 "Highlight" font=body align=centre lines=1 flags=1
+text_box 90,766 300x26 "Tap to use this one" font=small align=centre lines=1 flags=0
+button_hints "Exit\nUse\nPrev\nNext"
+refresh_full
+clear
+stroke 14,14 452x696 black width=2 radius=14 corners=15
+fill_round 228,28 24x24 black radius=12 corners=15
+bitmap 105,66 270x26 270x26 format=1 mode=0 color=black rotation=0
+text_box 32,108 416x62 "The Marvelous Land of Oz" font=body align=left lines=2 flags=1
+text_box 32,172 416x28 "L. Frank Baum" font=small align=left lines=1 flags=0
+fill 14,208 452x2 black
+text_box 32,212 94x28 "DATE" font=small align=left lines=1 flags=0
+text_box 146,212 302x28 "BOOK" font=small align=left lines=1 flags=0
+fill 14,242 452x2 black
+fill 136,208 1x454 black
+fill 15,283 450x1 black
+text_box 32,242 96x42 "JAN 04" font=body align=left lines=1 flags=0
+text_box 146,242 302x42 "Dracula" font=small align=left lines=1 flags=0
+fill 15,325 450x1 black
+text_box 32,284 96x42 "JAN 20" font=body align=left lines=1 flags=0
+text_box 146,284 302x42 "Pride and Prejudice" font=small align=left lines=1 flags=0
+fill 15,367 450x1 black
+text_box 32,326 96x42 "FEB 10" font=body align=left lines=1 flags=0
+text_box 146,326 302x42 "Frankenstein" font=small align=left lines=1 flags=0
+fill 15,409 450x1 black
+text_box 32,368 96x42 "FEB 12" font=body align=left lines=1 flags=1
+text_box 146,368 302x42 "The Marvelous Land of Oz" font=small align=left lines=1 flags=1
+fill 15,451 450x1 black
+fill 15,493 450x1 black
+fill 15,535 450x1 black
+fill 15,577 450x1 black
+fill 15,619 450x1 black
+fill 15,661 450x1 black
+bitmap 236,412 210x89 210x89 format=1 mode=0 color=black rotation=0
+fill 0,724 480x2 black
+triangle 25,762 41,750 41,774 black
+triangle 455,762 439,750 439,774 black
+text_box 90,729 300x40 "Library Card" font=body align=centre lines=1 flags=1
+text_box 90,766 300x26 "Tap to use this one" font=small align=centre lines=1 flags=0
+button_hints "Exit\nUse\nPrev\nNext"
+refresh_full
+clear
+bitmap 30,20 420x57 420x57 format=1 mode=0 color=black rotation=0
+fill 18,87 444x3 black
+text_box 18,91 444x26 "February 12, 2027" font=small align=left lines=1 flags=0
+text_box 18,91 444x26 "No. 4" font=small align=right lines=1 flags=0
+fill 18,119 444x1 black
+text_box 18,127 444x30 "READER REACHES THE END" font=small align=centre lines=1 flags=0
+text_box 18,159 444x118 "The Marvelous Land of Oz" font=title align=centre lines=3 flags=1
+fill 18,285 444x1 black
+bitmap 44,369 160x160 160x160 format=1 mode=0 color=black rotation=0
+stroke 18,299 213x300 black width=2 radius=0 corners=0
+fill 240,299 1x331 black
+text_box 249,295 213x175 "After 6 hours and 20 minutes over 10 days, a reader closed this book by L. Frank Baum for the last time. The tea had long gone cold." font=small align=left lines=20 flags=0
+fill 18,640 444x3 black
+text_box 18,648 444x30 "4 books finished in 2027" font=small align=centre lines=1 flags=1
+text_box 18,678 444x28 "Tomorrow: good weather for reading" font=small align=centre lines=1 flags=0
+fill 0,724 480x2 black
+triangle 25,762 41,750 41,774 black
+triangle 455,762 439,750 439,774 black
+text_box 90,729 300x40 "Newspaper" font=body align=centre lines=1 flags=1
+text_box 90,766 300x26 "Tap to use this one" font=small align=centre lines=1 flags=0
+button_hints "Exit\nUse\nPrev\nNext"
+refresh_full
+exit 0

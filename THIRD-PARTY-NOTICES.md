@@ -78,6 +78,8 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 - **Noto Sans**, the letters in Cards' sleep pictures and large numbers
   (`apps/cards/files/cards.dat`): SIL Open Font License 1.1,
   `apps/cards/files/LICENSE-OFL.txt`.
+- **Noto Serif**, the lettering in End Cards (`apps/endcards/art.h`): SIL Open Font
+  License 1.1.
 - **Mahjong tile faces**, by FluffyStuff: public domain (CC0).
 
 ## The font page
