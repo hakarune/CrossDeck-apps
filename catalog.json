@@ -1283,7 +1283,7 @@
       "id": "io.github.hakarune.crossdeck.drawing",
       "title": "Drawing",
       "description": "Draw with a finger: pen, eraser, undo, and up to 99 drawings kept as pictures on the card. Needs a touch screen.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "tool",
         "drawing"
@@ -1293,12 +1293,12 @@
         "psram"
       ],
       "min_runtime": "1.1",
-      "size": 11586,
-      "sha256": "7e38a3e9ff4916be6b645adbc8d8f6ec05ed4588766c576fd4f5f728a1e0e328",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/drawing-1.1.0/drawing.zip",
+      "size": 11864,
+      "sha256": "a62f7b7d1a2858ad2bd7fc32986e98ada72a89b4f3e08010f729b8335188b2a3",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/drawing-1.1.1/drawing.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/drawing",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/drawing-1.1.0.zip"
+      "changes": "Drawings could not be saved on a card without a folder named sketches. Fixed: they are kept in the app's own folder there.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/drawing-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.pet",
@@ -1364,7 +1364,7 @@
       "id": "io.github.hakarune.crossdeck.readlater",
       "title": "Read Later",
       "description": "The articles you saved with wallabag, Readeck or Readwise Reader, on the card as books to read without Wi-Fi.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tags": [
         "reading",
         "wifi"
@@ -1373,12 +1373,12 @@
         "buttons"
       ],
       "min_runtime": "1.2",
-      "size": 23105,
-      "sha256": "5a7f7824de55b21e83edc5ff10c0bfe65958c5701edc3805b626fe4a17cd9d77",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readlater-1.0.1/readlater.zip",
+      "size": 23084,
+      "sha256": "d683cc0cb4351e7a2f18fefc94090f091dbf4a27dc4085bbcce76e4ceaf74351",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readlater-1.0.2/readlater.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readlater",
-      "changes": "When a server's own book does not come, the article's words are fetched and the book is made here. Says what went wrong, and where.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/readlater-1.0.1.zip"
+      "changes": "Articles came to nothing on a card without a folder named Read Later, with a message that the card may be full. Fixed: the folder is made, or the articles go to the top of the card.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/readlater-1.0.2.zip"
     }
   ]
 }

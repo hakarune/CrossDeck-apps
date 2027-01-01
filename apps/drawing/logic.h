@@ -597,11 +597,12 @@ inline int parseName(const char* name, const int len) {
   return id;
 }
 
-// "/sketches/sketch-001.bmp" into out, which holds at least 32 bytes.
-inline void pathOf(const int id, char* out) {
-  constexpr char kStart[] = "/sketches/sketch-";
+// "/sketches/sketch-001.bmp" into out, for the folder "/sketches/". It needs
+// room for 20 bytes more than the folder's name has.
+inline void pathOf(const char* folder, const int id, char* out) {
   int n = 0;
-  for (; kStart[n] != '\0'; ++n) out[n] = kStart[n];
+  for (const char* s = folder; *s != '\0'; ++s) out[n++] = *s;
+  for (const char* s = "sketch-"; *s != '\0'; ++s) out[n++] = *s;
   int unit = 100;
   while (id / unit >= 10) unit *= 10;
   for (; unit > 0; unit /= 10) out[n++] = static_cast<char>('0' + id / unit % 10);

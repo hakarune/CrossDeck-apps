@@ -113,10 +113,10 @@ int main() {
   // Names.
   char p[32];
   for (const int id : {1, 42, 999, 1000, 9999}) {
-    pathOf(id, p);
+    pathOf("/sketches/", id, p);
     check(parseName(p + 10, static_cast<int>(std::strlen(p + 10))) == id, "a name read back");
   }
-  pathOf(7, p);
+  pathOf("/sketches/", 7, p);
   check(std::strcmp(p, "/sketches/sketch-007.bmp") == 0, "a drawing's file");
   check(parseName("SKETCH-012.BMP", 14) == 12, "capitals");
   for (const char* bad : {"sketch-.bmp", "sketch-000.bmp", "sketch-12.png", "sketch-12.bmp.part", "sketch-12345.bmp", "cat.bmp", ""}) {

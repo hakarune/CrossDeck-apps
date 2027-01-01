@@ -7,7 +7,7 @@ namespace {
 
 enum : int { kPen, kEraser, kSize, kUndo, kRedo, kClear, kTools, kPages, kLeave, kNew = 100, kOpen = 200, kDelete = 300 };
 
-constexpr const char* kFolder = "/sketches";
+char folder[160];  // "/sketches/", or the app's own folder where that cannot be made
 constexpr int kToolH = 56;
 constexpr int kToolGap = 6;
 constexpr unsigned kSaveAfterMs = 4000;  // without drawing
@@ -73,7 +73,7 @@ drawing::BrushSize size() { return static_cast<drawing::BrushSize>(set.size); }
 
 void scan() {
   count = 0;
-  const int n = dsn_fs_list(kFolder, ui::len(kFolder), names, sizeof names);
+  const int n = dsn_fs_list(folder, ui::len(folder) - 1, names, sizeof names);
   const char* end = names + (n > 0 ? n : 0);
   for (const char* p = names; p < end;) {
     const char* e = p;
@@ -88,6 +88,23 @@ void scan() {
   }
 }
 
+// A reader before CrossDeck 1.15.1 makes no folder for an app. Drawings that
+// went to the app's own folder there are still found after an update.
+bool findFolder() {
+  constexpr char kPublic[] = "/sketches/";
+  constexpr char kTry[] = "/sketches/try.tmp";
+  deck_copy(folder, sizeof folder, kPublic);
+  const int n = dsn_fs_list(folder, ui::len(folder) - 1, names, sizeof names);
+  if (n >= 0 || n == DSN_ERR_TOO_BIG) return true;
+  if (!store::path(folder, sizeof folder, "")) return false;
+  scan();
+  if (count > 0) return true;
+  const bool made = dsn_fs_write(kTry, ui::len(kTry), "1", 1) == 1;
+  dsn_fs_delete(kTry, ui::len(kTry));
+  if (made) deck_copy(folder, sizeof folder, kPublic);
+  return true;
+}
+
 bool listed(const int id) {
   for (int i = 0; i < count; ++i) {
     if (ids[i] == id) return true;
@@ -97,8 +114,8 @@ bool listed(const int id) {
 
 // A drawing from the card into `file`; its length, or 0.
 size_t read(const int id) {
-  char path[32];
-  drawing::pathOf(id, path);
+  char path[200];
+  drawing::pathOf(folder, id, path);
   const int n = dsn_fs_read(path, ui::len(path), file, sizeof file);
   return n > 0 ? static_cast<size_t>(n) : 0;
 }
@@ -131,8 +148,8 @@ bool save() {
     deck_memset(row, 0xFF, stride);
     deck_memcpy(row, canvas.data() + static_cast<size_t>(h - 1 - y) * from, from);
   }
-  char path[32];
-  drawing::pathOf(set.current, path);
+  char path[200];
+  drawing::pathOf(folder, set.current, path);
   const size_t total = drawing::bmpFileSize(w, h);
   if (dsn_fs_write(path, ui::len(path), file, total) != static_cast<int32_t>(total)) return false;
   changed = false;
@@ -434,8 +451,8 @@ void drawPages() {
 }
 
 void erase(const int id) {
-  char path[32];
-  drawing::pathOf(id, path);
+  char path[200];
+  drawing::pathOf(folder, id, path);
   dsn_fs_delete(path, ui::len(path));
   scan();
   if (id == set.current) open(count > 0 ? ids[count - 1] : 1);
@@ -502,6 +519,7 @@ int main() {
       kept.current >= 1 && kept.current <= 9999 && kept.tool <= 1 && kept.size <= 2) {
     set = kept;
   }
+  if (!findFolder()) return 1;
   scan();
   open(set.current);
   for (;;) {

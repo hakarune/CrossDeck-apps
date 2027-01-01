@@ -15,7 +15,9 @@ enum : int {
   kRow = 100
 };
 
-constexpr char kFolder[] = "/Read Later/";
+// Where the books go. A reader before CrossDeck 1.15.1 makes no folders for an
+// app: without that folder they go to the top of the card.
+constexpr const char* kFolders[] = {"/Read Later/", "/"};
 constexpr int kMost = 200;
 constexpr uint32_t kMagic = 0x314C4452u;
 
@@ -64,7 +66,7 @@ struct Record {
   uint32_t created;
   uint16_t minutes;
   uint8_t state;
-  uint8_t spare;
+  uint8_t folder;  // of kFolders
   char id[40];
   char title[140];
   char site[44];
@@ -142,9 +144,22 @@ bool onCard(const char* path) {
   return dsn_fs_read_at(path, ui::len(path), 0, &c, 1) >= 0;
 }
 
-void bookPath(char* out, const unsigned cap, const char* file) {
-  const int n = deck_append(out, 0, cap, kFolder);
+void bookPath(char* out, const unsigned cap, const char* file, const int folder) {
+  const int n = deck_append(out, 0, cap, kFolders[folder == 1]);
   deck_append(out, n, cap, file);
+}
+
+int folder;  // for new books
+// Finds one that takes files.
+bool findFolder() {
+  for (folder = 0; folder < 2; ++folder) {
+    char path[160];
+    bookPath(path, sizeof path, "read-later.tmp", folder);
+    const bool wrote = dsn_fs_write(path, ui::len(path), "1", 1) == 1;
+    dsn_fs_delete(path, ui::len(path));
+    if (wrote) return true;
+  }
+  return false;
 }
 
 void makeOrder() {
@@ -444,7 +459,7 @@ void nameFile(const char* title) {
     o.add(name);
     if (k > 1) o.add(' ').number(k);
     o.add(".epub");
-    bookPath(bookFile.path, sizeof bookFile.path, record.file);
+    bookPath(bookFile.path, sizeof bookFile.path, record.file, folder);
     if (!onCard(bookFile.path)) return;
   }
 }
@@ -464,7 +479,7 @@ uint32_t oldest;
 void removeBook(const int i) {
   char path[160];
   if (!loadRecord(i)) return;
-  bookPath(path, sizeof path, record.file);
+  bookPath(path, sizeof path, record.file, record.folder);
   dsn_fs_delete(path, ui::len(path));
 }
 
@@ -491,7 +506,7 @@ Trouble take(const later::Article& a) {
     if (entries[was].state == kHere) {
       char path[160];
       if (!loadRecord(was)) return kCard;
-      bookPath(path, sizeof path, record.file);
+      bookPath(path, sizeof path, record.file, record.folder);
       if (onCard(path)) return kFine;
     } else {
       return kFine;
@@ -521,6 +536,7 @@ Trouble take(const later::Article& a) {
   record.created = a.created;
   record.minutes = a.minutes;
   record.state = kHere;
+  record.folder = static_cast<uint8_t>(folder);
   deck_copy(record.id, sizeof record.id, a.id);
   deck_copy(record.title, sizeof record.title, a.title);
   deck_copy(record.site, sizeof record.site, a.site);
@@ -676,12 +692,7 @@ void syncNow() {
   }
   if (!kit::online("READ LATER")) return;
   kit::busy("READ LATER", "Signing in...");
-  // The first file makes the folder.
-  char path[160];
-  bookPath(path, sizeof path, "sync.tmp");
-  dsn_fs_write(path, ui::len(path), "1", 1);
-  dsn_fs_delete(path, ui::len(path));
-  const Trouble t = work();
+  const Trouble t = findFolder() ? work() : kCard;
   const auto say = [](const int n, const char* a, const char* b) {
     if (n > 0) outcome.add(outcome.n > 0 ? " " : "").add(n).add(n == 1 ? a : b);
   };
@@ -792,7 +803,7 @@ void look(const int i) {
   kit::focusId = kRead;
   const int a = kit::ask(drawArticle);
   char path[160];
-  bookPath(path, sizeof path, record.file);
+  bookPath(path, sizeof path, record.file, record.folder);
   if (a == kRead) {
     if (dsn_open_book(path, ui::len(path)) < 0) kit::tell("READ LATER", "The article could not be opened. Sync brings it again.");
   } else if (a == kDone) {
