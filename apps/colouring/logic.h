@@ -1,6 +1,6 @@
 #pragma once
 
-// Colouring: an outline picture; choose a shade and tap a space to fill it.
+// Coloring: an outline picture; choose a shade and tap a space to fill it.
 // Freestanding.
 //
 // The pictures know their spaces (pictures.h): every row is a list of
@@ -25,7 +25,7 @@ constexpr uint8_t kTiny = 255;  // a space too small to fill
 constexpr int kShades = 16;
 constexpr int kUndo = 32;
 
-// Each shade is a tile of 8 by 8 pixels, a byte to a row. White rubs out.
+// Each shade is a tile of 8 by 8 pixels, a byte to a row. White erases.
 constexpr uint8_t kTiles[kShades][8] = {
     {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00},  // white
     {0x88, 0x00, 0x22, 0x00, 0x88, 0x00, 0x22, 0x00},  // pale grey

@@ -34,7 +34,7 @@ constexpr int kBackWidth = 64;
 constexpr int kBackHeight = 92;
 inline const uint8_t* backBits(Back back);
 
-// The big pictures, 200 pixels square, outline style: Colouring, Dot to Dot and
+// The big pictures, 200 pixels square, outline style: Coloring, Dot to Dot and
 // the jigsaw use these. Stored run-length coded; decode one into a
 // caller's buffer of kBigBytes.
 constexpr int kBigSide = 200;

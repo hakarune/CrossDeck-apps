@@ -1,0 +1,819 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "Maps" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+fill_round 24,722 432x68 black radius=12 corners=15
+text_box 34,730 412x52 "OK" font=body align=centre lines=2 flags=2
+text_box 24,88 432x618 "Drag the map to move it. Tap a spot to bring it to the middle. Hold a finger on a spot to save it.\n\nFind searches for streets and places, and shows what is near the middle." font=body align=centre lines=12 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh_full
+clear
+set_clip 0,0 480x716
+bitmap -16,-154 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 240,-154 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -16,102 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 240,102 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -16,358 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 240,358 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -16,614 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 240,614 256x256 256x256 format=1 mode=0 color=black rotation=0
+fill 231,356 18x4 white
+fill 238,349 4x18 white
+fill 232,357 16x2 black
+fill 239,350 2x16 black
+set_clip none
+fill 0,716 480x84 white
+fill 0,716 480x3 black
+line 40,745 -> 27,758 width=4 black
+line 27,758 -> 40,771 width=4 black
+stroke 68,727 68x62 black width=2 radius=12 corners=15
+fill 90,756 24x4 black
+stroke 144,727 68x62 black width=2 radius=12 corners=15
+fill 166,756 24x4 black
+fill 176,746 4x24 black
+stroke 220,727 96x62 black width=2 radius=12 corners=15
+text_box 220,727 96x62 "Find" font=body align=centre lines=1 flags=0
+text_box 384,736 86x26 "200 m" font=small align=centre lines=1 flags=0
+fill 394,768 66x3 black
+fill 394,762 3x9 black
+fill 457,762 3x9 black
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Inkton" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,82 416x54 "Search by name" font=body align=left lines=2 flags=0
+fill 24,141 432x1 black
+text_box 32,146 416x54 "Saved places" font=body align=left lines=2 flags=0
+fill 24,205 432x1 black
+text_box 32,210 416x54 "Save this place" font=body align=left lines=2 flags=0
+fill 24,269 432x1 black
+text_box 32,274 416x54 "Another map" font=body align=left lines=2 flags=0
+fill 24,333 432x1 black
+text_box 32,338 416x54 "Food and drink" font=body align=left lines=2 flags=0
+fill 24,397 432x1 black
+text_box 32,402 416x54 "Shops" font=body align=left lines=2 flags=0
+fill 24,461 432x1 black
+text_box 32,466 416x54 "Stations and stops" font=body align=left lines=2 flags=0
+fill 24,525 432x1 black
+text_box 32,530 416x54 "Hospitals and pharmacies" font=body align=left lines=2 flags=0
+fill 24,589 432x1 black
+text_box 32,594 416x54 "Banks and cash" font=body align=left lines=2 flags=0
+fill 24,653 432x1 black
+text_box 32,658 416x54 "Hotels" font=body align=left lines=2 flags=0
+fill 24,717 432x1 black
+text_box 24,766 432x26 "1 / 2" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Inkton" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,82 416x54 "Sights and culture" font=body align=left lines=2 flags=0
+fill 24,141 432x1 black
+text_box 32,146 416x54 "Toilets" font=body align=left lines=2 flags=0
+fill 24,205 432x1 black
+text_box 32,210 416x54 "Fuel, charging and parking" font=body align=left lines=2 flags=0
+fill 24,269 432x1 black
+text_box 32,274 416x54 "Parks and nature" font=body align=left lines=2 flags=0
+fill 24,333 432x1 black
+text_box 32,338 416x54 "Books and libraries" font=body align=left lines=2 flags=0
+fill 24,397 432x1 black
+text_box 32,402 416x54 "Schools and offices" font=body align=left lines=2 flags=0
+fill 24,461 432x1 black
+text_box 24,766 432x26 "2 / 2" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Inkton" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,82 416x54 "Search by name" font=body align=left lines=2 flags=0
+fill 24,141 432x1 black
+text_box 32,146 416x54 "Saved places" font=body align=left lines=2 flags=0
+fill 24,205 432x1 black
+text_box 32,210 416x54 "Save this place" font=body align=left lines=2 flags=0
+fill 24,269 432x1 black
+text_box 32,274 416x54 "Another map" font=body align=left lines=2 flags=0
+fill 24,333 432x1 black
+text_box 32,338 416x54 "Food and drink" font=body align=left lines=2 flags=0
+fill 24,397 432x1 black
+text_box 32,402 416x54 "Shops" font=body align=left lines=2 flags=0
+fill 24,461 432x1 black
+text_box 32,466 416x54 "Stations and stops" font=body align=left lines=2 flags=0
+fill 24,525 432x1 black
+text_box 32,530 416x54 "Hospitals and pharmacies" font=body align=left lines=2 flags=0
+fill 24,589 432x1 black
+text_box 32,594 416x54 "Banks and cash" font=body align=left lines=2 flags=0
+fill 24,653 432x1 black
+text_box 32,658 416x54 "Hotels" font=body align=left lines=2 flags=0
+fill 24,717 432x1 black
+text_box 24,766 432x26 "1 / 2" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Search" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 24,92 432x688 "Looking…" font=body align=centre lines=8 flags=0
+button_hints "Back\n\n\n"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "inkton" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 397,82 51x54 "0 m" font=small align=right lines=1 flags=0
+text_box 32,82 353x54 "Inkton" font=body align=left lines=2 flags=0
+fill 24,141 432x1 black
+text_box 333,146 115x54 "1.1 km SW" font=small align=right lines=1 flags=0
+text_box 32,146 289x54 "Inkton Station" font=body align=left lines=2 flags=0
+fill 24,205 432x1 black
+text_box 329,210 119x54 "1.5 km NW" font=small align=right lines=1 flags=0
+text_box 32,210 285x54 "Inkton Noodles" font=body align=left lines=2 flags=0
+fill 24,269 432x1 black
+button_hints "Back\nShow\nPrev\nNext"
+refresh
+clear
+set_clip 0,0 480x716
+bitmap -16,-154 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 240,-154 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -16,102 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 240,102 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -16,358 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 240,358 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -16,614 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 240,614 256x256 256x256 format=1 mode=0 color=black rotation=0
+fill 239,361 2x1 white
+fill 239,360 2x1 white
+fill 238,359 4x1 white
+fill 238,358 4x1 white
+fill 237,357 6x1 white
+fill 237,356 6x1 white
+fill 236,355 8x1 white
+fill 236,354 8x1 white
+fill 235,353 10x1 white
+fill 235,352 10x1 white
+fill 234,351 12x1 white
+fill 234,350 12x1 white
+fill 233,349 14x1 white
+fill 233,348 14x1 white
+fill 232,347 16x1 white
+fill 232,346 16x1 white
+fill 231,345 18x1 white
+fill 230,344 20x1 white
+fill 230,343 20x1 white
+fill 229,342 22x1 white
+fill 229,341 22x1 white
+fill 228,340 24x1 white
+fill 228,339 24x1 white
+fill 227,338 26x1 white
+fill 227,337 26x1 white
+fill 226,336 28x1 white
+fill 226,335 28x1 white
+fill 225,334 30x1 white
+fill 225,333 30x1 white
+fill 224,332 32x1 white
+fill 224,331 32x1 white
+fill 223,330 34x1 white
+fill 223,329 34x1 white
+fill 222,328 36x1 white
+fill 221,327 38x1 white
+fill_round 222,306 36x36 white radius=18 corners=15
+fill 240,358 1x1 black
+fill 240,357 1x1 black
+fill 240,356 1x1 black
+fill 239,355 3x1 black
+fill 239,354 3x1 black
+fill 238,353 5x1 black
+fill 238,352 5x1 black
+fill 238,351 5x1 black
+fill 237,350 7x1 black
+fill 237,349 7x1 black
+fill 236,348 9x1 black
+fill 236,347 9x1 black
+fill 236,346 9x1 black
+fill 235,345 11x1 black
+fill 235,344 11x1 black
+fill 234,343 13x1 black
+fill 234,342 13x1 black
+fill 233,341 15x1 black
+fill 233,340 15x1 black
+fill 233,339 15x1 black
+fill 232,338 17x1 black
+fill 232,337 17x1 black
+fill 231,336 19x1 black
+fill 231,335 19x1 black
+fill 231,334 19x1 black
+fill 230,333 21x1 black
+fill 230,332 21x1 black
+fill 229,331 23x1 black
+fill 229,330 23x1 black
+fill 229,329 23x1 black
+fill 228,328 25x1 black
+fill 228,327 25x1 black
+fill 227,326 27x1 black
+fill 227,325 27x1 black
+fill 226,324 29x1 black
+fill_round 225,309 30x30 black radius=15 corners=15
+fill_round 235,319 10x10 white radius=5 corners=15
+fill 194,268 93x33 white
+stroke 194,268 93x33 black width=2 radius=8 corners=15
+text_box 202,272 77x25 "Inkton" font=small align=centre lines=1 flags=0
+fill 231,356 18x4 white
+fill 238,349 4x18 white
+fill 232,357 16x2 black
+fill 239,350 2x16 black
+set_clip none
+fill 0,716 480x84 white
+fill 0,716 480x3 black
+line 40,745 -> 27,758 width=4 black
+line 27,758 -> 40,771 width=4 black
+stroke 68,727 68x62 black width=2 radius=12 corners=15
+fill 90,756 24x4 black
+stroke 144,727 68x62 black width=2 radius=12 corners=15
+fill 166,756 24x4 black
+fill 176,746 4x24 black
+stroke 220,727 96x62 black width=2 radius=12 corners=15
+text_box 220,727 96x62 "Find" font=body align=centre lines=1 flags=0
+text_box 384,736 86x26 "200 m" font=small align=centre lines=1 flags=0
+fill 394,768 66x3 black
+fill 394,762 3x9 black
+fill 457,762 3x9 black
+refresh_full
+clear
+set_clip 0,0 480x716
+bitmap -16,-154 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 240,-154 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -16,102 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 240,102 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -16,358 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 240,358 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -16,614 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 240,614 256x256 256x256 format=1 mode=0 color=black rotation=0
+fill 299,203 2x1 white
+fill 299,202 2x1 white
+fill 298,201 4x1 white
+fill 298,200 4x1 white
+fill 297,199 6x1 white
+fill 297,198 6x1 white
+fill 296,197 8x1 white
+fill 296,196 8x1 white
+fill 295,195 10x1 white
+fill 295,194 10x1 white
+fill 294,193 12x1 white
+fill 294,192 12x1 white
+fill 293,191 14x1 white
+fill 292,190 16x1 white
+fill 292,189 16x1 white
+fill 291,188 18x1 white
+fill 291,187 18x1 white
+fill 290,186 20x1 white
+fill 290,185 20x1 white
+fill 289,184 22x1 white
+fill 289,183 22x1 white
+fill 288,182 24x1 white
+fill 288,181 24x1 white
+fill 287,180 26x1 white
+fill 286,179 28x1 white
+fill_round 287,163 26x26 white radius=13 corners=15
+fill 300,200 1x1 black
+fill 300,199 1x1 black
+fill 300,198 1x1 black
+fill 299,197 3x1 black
+fill 299,196 3x1 black
+fill 299,195 3x1 black
+fill 298,194 5x1 black
+fill 298,193 5x1 black
+fill 297,192 7x1 black
+fill 297,191 7x1 black
+fill 297,190 7x1 black
+fill 296,189 9x1 black
+fill 296,188 9x1 black
+fill 296,187 9x1 black
+fill 295,186 11x1 black
+fill 295,185 11x1 black
+fill 294,184 13x1 black
+fill 294,183 13x1 black
+fill 294,182 13x1 black
+fill 293,181 15x1 black
+fill 293,180 15x1 black
+fill 293,179 15x1 black
+fill 292,178 17x1 black
+fill 292,177 17x1 black
+fill 291,176 19x1 black
+fill_round 290,166 20x20 black radius=10 corners=15
+fill_round 297,173 6x6 white radius=3 corners=15
+fill 254,125 93x33 white
+stroke 254,125 93x33 black width=2 radius=8 corners=15
+text_box 262,129 77x25 "inkton" font=small align=centre lines=1 flags=0
+fill 231,356 18x4 white
+fill 238,349 4x18 white
+fill 232,357 16x2 black
+fill 239,350 2x16 black
+set_clip none
+fill 0,716 480x84 white
+fill 0,716 480x3 black
+line 40,745 -> 27,758 width=4 black
+line 27,758 -> 40,771 width=4 black
+stroke 68,727 68x62 black width=2 radius=12 corners=15
+fill 90,756 24x4 black
+stroke 144,727 68x62 black width=2 radius=12 corners=15
+fill 166,756 24x4 black
+fill 176,746 4x24 black
+stroke 220,727 96x62 black width=2 radius=12 corners=15
+text_box 220,727 96x62 "Find" font=body align=centre lines=1 flags=0
+text_box 384,736 86x26 "200 m" font=small align=centre lines=1 flags=0
+fill 394,768 66x3 black
+fill 394,762 3x9 black
+fill 457,762 3x9 black
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Inkton" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,82 416x54 "Search by name" font=body align=left lines=2 flags=0
+fill 24,141 432x1 black
+text_box 420,146 28x54 "1" font=small align=right lines=1 flags=0
+text_box 32,146 376x54 "Saved places" font=body align=left lines=2 flags=0
+fill 24,205 432x1 black
+text_box 32,210 416x54 "Save this place" font=body align=left lines=2 flags=0
+fill 24,269 432x1 black
+text_box 32,274 416x54 "Another map" font=body align=left lines=2 flags=0
+fill 24,333 432x1 black
+text_box 32,338 416x54 "Food and drink" font=body align=left lines=2 flags=0
+fill 24,397 432x1 black
+text_box 32,402 416x54 "Shops" font=body align=left lines=2 flags=0
+fill 24,461 432x1 black
+text_box 32,466 416x54 "Stations and stops" font=body align=left lines=2 flags=0
+fill 24,525 432x1 black
+text_box 32,530 416x54 "Hospitals and pharmacies" font=body align=left lines=2 flags=0
+fill 24,589 432x1 black
+text_box 32,594 416x54 "Banks and cash" font=body align=left lines=2 flags=0
+fill 24,653 432x1 black
+text_box 32,658 416x54 "Hotels" font=body align=left lines=2 flags=0
+fill 24,717 432x1 black
+text_box 24,766 432x26 "1 / 2" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Food and drink" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 357,82 91x54 "200 m E" font=small align=right lines=1 flags=0
+text_box 32,82 313x54 "The Folio Café" font=body align=left lines=2 flags=0
+fill 24,141 432x1 black
+text_box 329,146 119x54 "1.5 km NW" font=small align=right lines=1 flags=0
+text_box 32,146 285x54 "Inkton Noodles" font=body align=left lines=2 flags=0
+fill 24,205 432x1 black
+button_hints "Back\nShow\nPrev\nNext"
+refresh
+clear
+set_clip 0,0 480x716
+bitmap -84,-157 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 172,-157 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 428,-157 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -84,99 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 172,99 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 428,99 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -84,355 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 172,355 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 428,355 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -84,611 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 172,611 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 428,611 256x256 256x256 format=1 mode=0 color=black rotation=0
+fill 231,200 2x1 white
+fill 231,199 2x1 white
+fill 230,198 4x1 white
+fill 230,197 4x1 white
+fill 229,196 6x1 white
+fill 229,195 6x1 white
+fill 228,194 8x1 white
+fill 228,193 8x1 white
+fill 227,192 10x1 white
+fill 227,191 10x1 white
+fill 226,190 12x1 white
+fill 226,189 12x1 white
+fill 225,188 14x1 white
+fill 224,187 16x1 white
+fill 224,186 16x1 white
+fill 223,185 18x1 white
+fill 223,184 18x1 white
+fill 222,183 20x1 white
+fill 222,182 20x1 white
+fill 221,181 22x1 white
+fill 221,180 22x1 white
+fill 220,179 24x1 white
+fill 220,178 24x1 white
+fill 219,177 26x1 white
+fill 218,176 28x1 white
+fill_round 219,160 26x26 white radius=13 corners=15
+fill 232,197 1x1 black
+fill 232,196 1x1 black
+fill 232,195 1x1 black
+fill 231,194 3x1 black
+fill 231,193 3x1 black
+fill 231,192 3x1 black
+fill 230,191 5x1 black
+fill 230,190 5x1 black
+fill 229,189 7x1 black
+fill 229,188 7x1 black
+fill 229,187 7x1 black
+fill 228,186 9x1 black
+fill 228,185 9x1 black
+fill 228,184 9x1 black
+fill 227,183 11x1 black
+fill 227,182 11x1 black
+fill 226,181 13x1 black
+fill 226,180 13x1 black
+fill 226,179 13x1 black
+fill 225,178 15x1 black
+fill 225,177 15x1 black
+fill 225,176 15x1 black
+fill 224,175 17x1 black
+fill 224,174 17x1 black
+fill 223,173 19x1 black
+fill_round 222,163 20x20 black radius=10 corners=15
+fill_round 229,170 6x6 white radius=3 corners=15
+fill 186,122 93x33 white
+stroke 186,122 93x33 black width=2 radius=8 corners=15
+text_box 194,126 77x25 "inkton" font=small align=centre lines=1 flags=0
+fill 239,361 2x1 white
+fill 239,360 2x1 white
+fill 238,359 4x1 white
+fill 238,358 4x1 white
+fill 237,357 6x1 white
+fill 237,356 6x1 white
+fill 236,355 8x1 white
+fill 236,354 8x1 white
+fill 235,353 10x1 white
+fill 235,352 10x1 white
+fill 234,351 12x1 white
+fill 234,350 12x1 white
+fill 233,349 14x1 white
+fill 233,348 14x1 white
+fill 232,347 16x1 white
+fill 232,346 16x1 white
+fill 231,345 18x1 white
+fill 230,344 20x1 white
+fill 230,343 20x1 white
+fill 229,342 22x1 white
+fill 229,341 22x1 white
+fill 228,340 24x1 white
+fill 228,339 24x1 white
+fill 227,338 26x1 white
+fill 227,337 26x1 white
+fill 226,336 28x1 white
+fill 226,335 28x1 white
+fill 225,334 30x1 white
+fill 225,333 30x1 white
+fill 224,332 32x1 white
+fill 224,331 32x1 white
+fill 223,330 34x1 white
+fill 223,329 34x1 white
+fill 222,328 36x1 white
+fill 221,327 38x1 white
+fill_round 222,306 36x36 white radius=18 corners=15
+fill 240,358 1x1 black
+fill 240,357 1x1 black
+fill 240,356 1x1 black
+fill 239,355 3x1 black
+fill 239,354 3x1 black
+fill 238,353 5x1 black
+fill 238,352 5x1 black
+fill 238,351 5x1 black
+fill 237,350 7x1 black
+fill 237,349 7x1 black
+fill 236,348 9x1 black
+fill 236,347 9x1 black
+fill 236,346 9x1 black
+fill 235,345 11x1 black
+fill 235,344 11x1 black
+fill 234,343 13x1 black
+fill 234,342 13x1 black
+fill 233,341 15x1 black
+fill 233,340 15x1 black
+fill 233,339 15x1 black
+fill 232,338 17x1 black
+fill 232,337 17x1 black
+fill 231,336 19x1 black
+fill 231,335 19x1 black
+fill 231,334 19x1 black
+fill 230,333 21x1 black
+fill 230,332 21x1 black
+fill 229,331 23x1 black
+fill 229,330 23x1 black
+fill 229,329 23x1 black
+fill 228,328 25x1 black
+fill 228,327 25x1 black
+fill 227,326 27x1 black
+fill 227,325 27x1 black
+fill 226,324 29x1 black
+fill_round 225,309 30x30 black radius=15 corners=15
+fill_round 235,319 10x10 white radius=5 corners=15
+fill 155,268 170x33 white
+stroke 155,268 170x33 black width=2 radius=8 corners=15
+text_box 163,272 154x25 "The Folio Café" font=small align=centre lines=1 flags=0
+fill 231,356 18x4 white
+fill 238,349 4x18 white
+fill 232,357 16x2 black
+fill 239,350 2x16 black
+set_clip none
+fill 0,716 480x84 white
+fill 0,716 480x3 black
+line 40,745 -> 27,758 width=4 black
+line 27,758 -> 40,771 width=4 black
+stroke 68,727 68x62 black width=2 radius=12 corners=15
+fill 90,756 24x4 black
+stroke 144,727 68x62 black width=2 radius=12 corners=15
+fill 166,756 24x4 black
+fill 176,746 4x24 black
+stroke 220,727 96x62 black width=2 radius=12 corners=15
+text_box 220,727 96x62 "Find" font=body align=centre lines=1 flags=0
+text_box 384,736 86x26 "200 m" font=small align=centre lines=1 flags=0
+fill 394,768 66x3 black
+fill 394,762 3x9 black
+fill 457,762 3x9 black
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Inkton" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,82 416x54 "Search by name" font=body align=left lines=2 flags=0
+fill 24,141 432x1 black
+text_box 420,146 28x54 "1" font=small align=right lines=1 flags=0
+text_box 32,146 376x54 "Saved places" font=body align=left lines=2 flags=0
+fill 24,205 432x1 black
+text_box 32,210 416x54 "Save this place" font=body align=left lines=2 flags=0
+fill 24,269 432x1 black
+text_box 32,274 416x54 "Another map" font=body align=left lines=2 flags=0
+fill 24,333 432x1 black
+text_box 32,338 416x54 "Food and drink" font=body align=left lines=2 flags=0
+fill 24,397 432x1 black
+text_box 32,402 416x54 "Shops" font=body align=left lines=2 flags=0
+fill 24,461 432x1 black
+text_box 32,466 416x54 "Stations and stops" font=body align=left lines=2 flags=0
+fill 24,525 432x1 black
+text_box 32,530 416x54 "Hospitals and pharmacies" font=body align=left lines=2 flags=0
+fill 24,589 432x1 black
+text_box 32,594 416x54 "Banks and cash" font=body align=left lines=2 flags=0
+fill 24,653 432x1 black
+text_box 32,658 416x54 "Hotels" font=body align=left lines=2 flags=0
+fill 24,717 432x1 black
+text_box 24,766 432x26 "1 / 2" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Saved places" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 353,82 95x54 "480 m N" font=small align=right lines=1 flags=0
+text_box 32,82 309x54 "inkton" font=body align=left lines=2 flags=0
+fill 24,141 432x1 black
+text_box 24,764 432x30 "Hold one to remove it" font=small align=centre lines=1 flags=0
+button_hints "Back\nShow\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+text_box 64,8 384x58 "Inkton" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,82 416x54 "Search by name" font=body align=left lines=2 flags=0
+fill 24,141 432x1 black
+text_box 420,146 28x54 "1" font=small align=right lines=1 flags=0
+text_box 32,146 376x54 "Saved places" font=body align=left lines=2 flags=0
+fill 24,205 432x1 black
+text_box 32,210 416x54 "Save this place" font=body align=left lines=2 flags=0
+fill 24,269 432x1 black
+text_box 32,274 416x54 "Another map" font=body align=left lines=2 flags=0
+fill 24,333 432x1 black
+text_box 32,338 416x54 "Food and drink" font=body align=left lines=2 flags=0
+fill 24,397 432x1 black
+text_box 32,402 416x54 "Shops" font=body align=left lines=2 flags=0
+fill 24,461 432x1 black
+text_box 32,466 416x54 "Stations and stops" font=body align=left lines=2 flags=0
+fill 24,525 432x1 black
+text_box 32,530 416x54 "Hospitals and pharmacies" font=body align=left lines=2 flags=0
+fill 24,589 432x1 black
+text_box 32,594 416x54 "Banks and cash" font=body align=left lines=2 flags=0
+fill 24,653 432x1 black
+text_box 32,658 416x54 "Hotels" font=body align=left lines=2 flags=0
+fill 24,717 432x1 black
+text_box 24,766 432x26 "1 / 2" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "Maps" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+text_box 32,82 416x54 "Inkton" font=body align=left lines=2 flags=0
+fill 24,141 432x1 black
+text_box 24,764 432x28 "Map data from OpenStreetMap" font=small align=centre lines=1 flags=0
+button_hints "Back\nOpen\nPrev\nNext"
+refresh_full
+clear
+set_clip 0,0 480x716
+bitmap -84,-157 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 172,-157 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 428,-157 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -84,99 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 172,99 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 428,99 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -84,355 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 172,355 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 428,355 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -84,611 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 172,611 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 428,611 256x256 256x256 format=1 mode=0 color=black rotation=0
+fill 231,200 2x1 white
+fill 231,199 2x1 white
+fill 230,198 4x1 white
+fill 230,197 4x1 white
+fill 229,196 6x1 white
+fill 229,195 6x1 white
+fill 228,194 8x1 white
+fill 228,193 8x1 white
+fill 227,192 10x1 white
+fill 227,191 10x1 white
+fill 226,190 12x1 white
+fill 226,189 12x1 white
+fill 225,188 14x1 white
+fill 224,187 16x1 white
+fill 224,186 16x1 white
+fill 223,185 18x1 white
+fill 223,184 18x1 white
+fill 222,183 20x1 white
+fill 222,182 20x1 white
+fill 221,181 22x1 white
+fill 221,180 22x1 white
+fill 220,179 24x1 white
+fill 220,178 24x1 white
+fill 219,177 26x1 white
+fill 218,176 28x1 white
+fill_round 219,160 26x26 white radius=13 corners=15
+fill 232,197 1x1 black
+fill 232,196 1x1 black
+fill 232,195 1x1 black
+fill 231,194 3x1 black
+fill 231,193 3x1 black
+fill 231,192 3x1 black
+fill 230,191 5x1 black
+fill 230,190 5x1 black
+fill 229,189 7x1 black
+fill 229,188 7x1 black
+fill 229,187 7x1 black
+fill 228,186 9x1 black
+fill 228,185 9x1 black
+fill 228,184 9x1 black
+fill 227,183 11x1 black
+fill 227,182 11x1 black
+fill 226,181 13x1 black
+fill 226,180 13x1 black
+fill 226,179 13x1 black
+fill 225,178 15x1 black
+fill 225,177 15x1 black
+fill 225,176 15x1 black
+fill 224,175 17x1 black
+fill 224,174 17x1 black
+fill 223,173 19x1 black
+fill_round 222,163 20x20 black radius=10 corners=15
+fill_round 229,170 6x6 white radius=3 corners=15
+fill 186,122 93x33 white
+stroke 186,122 93x33 black width=2 radius=8 corners=15
+text_box 194,126 77x25 "inkton" font=small align=centre lines=1 flags=0
+fill 231,356 18x4 white
+fill 238,349 4x18 white
+fill 232,357 16x2 black
+fill 239,350 2x16 black
+set_clip none
+fill 0,716 480x84 white
+fill 0,716 480x3 black
+line 40,745 -> 27,758 width=4 black
+line 27,758 -> 40,771 width=4 black
+stroke 68,727 68x62 black width=2 radius=12 corners=15
+fill 90,756 24x4 black
+stroke 144,727 68x62 black width=2 radius=12 corners=15
+fill 166,756 24x4 black
+fill 176,746 4x24 black
+stroke 220,727 96x62 black width=2 radius=12 corners=15
+text_box 220,727 96x62 "Find" font=body align=centre lines=1 flags=0
+text_box 384,736 86x26 "200 m" font=small align=centre lines=1 flags=0
+fill 394,768 66x3 black
+fill 394,762 3x9 black
+fill 457,762 3x9 black
+refresh_full
+clear
+set_clip 0,0 480x716
+bitmap -84,-3 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 172,-3 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 428,-3 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -84,253 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 172,253 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 428,253 256x256 256x256 format=1 mode=0 color=black rotation=0
+fill 0,509 480x3 black
+fill 231,356 18x4 white
+fill 238,349 4x18 white
+fill 232,357 16x2 black
+fill 239,350 2x16 black
+set_clip none
+fill 0,716 480x84 white
+fill 0,716 480x3 black
+line 40,745 -> 27,758 width=4 black
+line 27,758 -> 40,771 width=4 black
+stroke 68,727 68x62 black width=2 radius=12 corners=15
+fill 90,756 24x4 black
+stroke 144,727 68x62 black width=2 radius=12 corners=15
+fill 166,756 24x4 black
+fill 176,746 4x24 black
+stroke 220,727 96x62 black width=2 radius=12 corners=15
+text_box 220,727 96x62 "Find" font=body align=centre lines=1 flags=0
+text_box 384,736 86x26 "200 m" font=small align=centre lines=1 flags=0
+fill 394,768 66x3 black
+fill 394,762 3x9 black
+fill 457,762 3x9 black
+refresh
+clear
+set_clip 0,0 480x716
+bitmap -68,-3 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 188,-3 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -68,253 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 188,253 256x256 256x256 format=1 mode=0 color=black rotation=0
+fill 444,0 3x509 black
+fill 0,509 444x3 black
+fill 231,356 18x4 white
+fill 238,349 4x18 white
+fill 232,357 16x2 black
+fill 239,350 2x16 black
+set_clip none
+fill 0,716 480x84 white
+fill 0,716 480x3 black
+line 40,745 -> 27,758 width=4 black
+line 27,758 -> 40,771 width=4 black
+stroke 68,727 68x62 black width=2 radius=12 corners=15
+fill 90,756 24x4 black
+stroke 144,727 68x62 black width=2 radius=12 corners=15
+fill 166,756 24x4 black
+fill 176,746 4x24 black
+stroke 220,727 96x62 black width=2 radius=12 corners=15
+text_box 220,727 96x62 "Find" font=body align=centre lines=1 flags=0
+text_box 384,736 86x26 "200 m" font=small align=centre lines=1 flags=0
+fill 394,768 66x3 black
+fill 394,762 3x9 black
+fill 457,762 3x9 black
+refresh
+clear
+set_clip 0,0 480x716
+bitmap -120,-108 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 136,-108 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 392,-108 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -120,148 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 136,148 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 392,148 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap -120,404 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 136,404 256x256 256x256 format=1 mode=0 color=black rotation=0
+bitmap 392,404 256x256 256x256 format=1 mode=0 color=black rotation=0
+fill 0,660 480x3 black
+fill 231,356 18x4 white
+fill 238,349 4x18 white
+fill 232,357 16x2 black
+fill 239,350 2x16 black
+set_clip none
+fill 0,716 480x84 white
+fill 0,716 480x3 black
+line 40,745 -> 27,758 width=4 black
+line 27,758 -> 40,771 width=4 black
+stroke 68,727 68x62 black width=2 radius=12 corners=15
+fill 90,756 24x4 black
+stroke 144,727 68x62 light-grey width=2 radius=12 corners=15
+stroke 220,727 96x62 black width=2 radius=12 corners=15
+text_box 220,727 96x62 "Find" font=body align=centre lines=1 flags=0
+text_box 384,736 86x26 "100 m" font=small align=centre lines=1 flags=0
+fill 394,768 66x3 black
+fill 394,762 3x9 black
+fill 457,762 3x9 black
+refresh
+exit 0

@@ -1,4 +1,4 @@
-// Host test for Colouring's rules. GPL-3.0-or-later.
+// Host test for Coloring's rules. GPL-3.0-or-later.
 #include <cstdio>
 #include <cstring>
 

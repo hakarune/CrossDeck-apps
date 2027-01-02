@@ -194,7 +194,8 @@ the repository for anyone to audit.</p>
 it last read, and downloads in progress. Apps cannot read that folder.</p>
 <h2>The apps</h2>
 <p>How they all work, on one page: <a href="guide.html">Guide to the apps</a>.</p>
-<p>Also here: <a href="fonts/">use your own font</a> on the X4 and X3, and <a href="send/">send books by Bluetooth</a>.</p>
+<p>Also here: <a href="fonts/">use your own font</a> on the X4 and X3, <a href="send/">send books by Bluetooth</a>, and
+<a href="maps/">make a map</a>.</p>
 """
     index += "\n".join(rows) + "\n"
     index += FOOT.format(repo=REPO)

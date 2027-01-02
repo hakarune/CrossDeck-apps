@@ -1,0 +1,10 @@
+{
+  "title": "Companion",
+  "description": "A fox, a ghost, a robot, a moth or a sprout whose mood follows how much you read",
+  "id": "io.github.hakarune.crossdeck.companion",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["app", "reading"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/companion",
+  "deck": {"min_runtime": "1.0"}
+}

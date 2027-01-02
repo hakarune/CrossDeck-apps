@@ -1,5 +1,5 @@
-// Colouring for CrossDeck: choose a shade and tap a space in an outline picture.
-// After CrossRetro's kids Colouring. GPL-3.0-or-later.
+// Coloring for CrossDeck: choose a shade and tap a space in an outline picture.
+// After CrossRetro's kids Coloring. GPL-3.0-or-later.
 #include "deckpp.h"
 #include "kids/kidsdeck.h"
 #include "logic.h"
@@ -7,7 +7,7 @@
 namespace {
 
 const char* const kHowTo[] = {
-    "TAP A SHADE AT THE BOTTOM, THEN TAP A SPACE IN THE PICTURE TO FILL IT. WHITE RUBS IT OUT AGAIN.",
+    "TAP A SHADE AT THE BOTTOM, THEN TAP A SPACE IN THE PICTURE TO FILL IT. WHITE ERASES IT AGAIN.",
     "WITH THE BUTTONS: LEFT AND RIGHT CHANGE THE SHADE, UP AND DOWN GO FROM SPACE TO SPACE, AND SELECT FILLS IT.",
     "UNDO TAKES BACK WHAT YOU DID LAST. NEXT BRINGS ANOTHER PICTURE. TAP DONE WHEN YOURS IS FINISHED.",
     "THE LEVEL CHOOSES PICTURES WITH BIGGER OR SMALLER SPACES.",
@@ -182,7 +182,7 @@ void drawResult(const ui::Rect& area) {
 
 int main() {
   static const kidsdeck::Game g = {
-      "COLOURING", kHowTo, 4, false, false, {"BIG SPACES", "MEDIUM", "SMALL SPACES"},
+      "COLORING", kHowTo, 4, false, false, {"BIG SPACES", "MEDIUM", "SMALL SPACES"},
       "Menu\nFill\nShade -\nShade +",
       newGame, over, winner, toAct, deviceStep, drawPlay, onTap, onKey, statusLine, resultLine, true, drawResult,
   };

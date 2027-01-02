@@ -12,7 +12,10 @@ constexpr int kToolH = 56;
 constexpr int kToolGap = 6;
 constexpr unsigned kSaveAfterMs = 4000;  // without drawing
 constexpr unsigned kPollMs = 10;
-constexpr int kCleanEvery = 12;  // strokes between two clean refreshes
+constexpr unsigned kGatherMs = 90;       // of a line, before the panel starts on it: a short one then shows at once
+constexpr unsigned kToolsAfterMs = 600;  // without drawing, Undo and Redo show what they can do
+constexpr unsigned kCleanAfterMs = 3000;  // without drawing, a clean refresh
+constexpr int kCleanEvery = 40;           // but only after so many changes
 
 // The canvas, its undo steps, one more to read a file into, and the small
 // pictures. A reader with a touch screen has the memory for them.
@@ -177,7 +180,7 @@ void layout() {
 }
 
 void drawTool(const int i) {
-  static constexpr const char* kLabels[kTools] = {"Pen", "Rub", "", "Undo", "Redo", "Clear"};
+  static constexpr const char* kLabels[kTools] = {"Pen", "Erase", "", "Undo", "Redo", "Clear"};
   const ui::Rect& r = tools[i];
   const bool on = (i == kPen && tool() == drawing::Tool::Pen) || (i == kEraser && tool() == drawing::Tool::Eraser);
   const bool off = (i == kUndo && !history.canUndo()) || (i == kRedo && !history.canRedo());
@@ -275,20 +278,27 @@ bool useTool(const int i) {
   return true;
 }
 
+// What the tools look like: another number, another look.
+unsigned toolLook() {
+  return static_cast<unsigned>(set.tool) | static_cast<unsigned>(set.size) << 1 | (history.canUndo() ? 8u : 0u) |
+         (history.canRedo() ? 16u : 0u);
+}
+
 // Follows the finger until something else than drawing is picked: kPages or
 // kLeave. Points are put on the canvas at once and shown when the panel is
 // ready, so that none is missed while it updates.
 int follow() {
   drawCanvas();
   dsn_refresh_full();
+  unsigned look = toolLook();
   bool down = false;
   bool stroke = false;
   int startX = 0, startY = 0, lastX = 0, lastY = 0;
   int picked = kit::kNothing;
-  int strokes = 0;
+  int changes = 0;      // since the last clean refresh
   unsigned idle = 0;
-  bool all = false;    // the screen has to be drawn again
-  bool clean = false;  // with a clean refresh
+  unsigned unseen = 0;  // how long the panel has not shown the newest line
+  bool all = false;     // the screen has to be drawn again, with a clean refresh
   for (;;) {
     const unsigned t = dsn_touch();
     if ((t & DSN_TOUCH_DOWN) != 0) {
@@ -323,8 +333,7 @@ int follow() {
       idle = 0;
       if (stroke) {
         stroke = false;
-        all = true;  // Undo may have come on
-        if (++strokes >= kCleanEvery) clean = true;
+        ++changes;
       } else {
         const int at = targetAt(startX, startY);
         if (at != kit::kNothing && at == targetAt(lastX, lastY)) picked = at;
@@ -352,8 +361,9 @@ int follow() {
           const int radius = drawing::brushRadius(tool(), size());
           history.pushUndo(canvas);
           canvas.stampDisc(x - area.x, y - area.y, radius, tool() == drawing::Tool::Pen);
+          touchRows(y - area.y, y - area.y, radius);
           changed = true;
-          all = true;
+          ++changes;
         } else {
           picked = targetAt(x, y);
         }
@@ -365,32 +375,47 @@ int follow() {
     if (e != 0) idle = 0;
     if (picked == kPages || picked == kLeave) return picked;
     if (picked != kit::kNothing) {
-      if (useTool(picked)) all = true;
-      if (picked >= kUndo) clean = true;
+      if (useTool(picked)) {
+        if (picked == kClear) {
+          all = true;
+        } else if (picked >= kUndo) {
+          dirtyTop = 0;
+          dirtyBottom = canvas.height() - 1;
+          changes += 4;
+        }
+        idle = kToolsAfterMs;  // the tools at once
+      }
       picked = kit::kNothing;
     }
 
     if ((t & DSN_TOUCH_BUSY) != 0) continue;
+    const bool lines = dirtyBottom >= dirtyTop;
+    const bool tools = look != toolLook();
     if (all && !down) {
       all = false;
+      changes = 0;
       drawCanvas();
-      if (clean) {
-        clean = false;
-        strokes = 0;
-        dsn_refresh_full();
-      } else {
-        dsn_refresh();
-      }
-    } else if (dirtyBottom >= dirtyTop) {
-      drawRows(dirtyTop, dirtyBottom);
+      look = toolLook();
+      dsn_refresh_full();
+    } else if (lines && down && stroke && unseen < kGatherMs) {
+      unseen += kPollMs;
+    } else if (lines || (tools && !down && idle >= kToolsAfterMs)) {
+      if (lines) drawRows(dirtyTop, dirtyBottom);
       dirtyBottom = -1;
+      unseen = 0;
+      if (tools && !down) {
+        for (int i = 0; i < kTools; ++i) drawTool(i);
+        look = toolLook();
+      }
       dsn_refresh();
+    } else if (changes >= kCleanEvery && !down && idle >= kCleanAfterMs) {
+      changes = 0;
+      dsn_refresh_full();
     } else if (changed && !down && idle >= kSaveAfterMs) {
       idle = 0;
       if (!save()) {
         kit::tell("Drawing", "This drawing could not be saved. Is the card full?");
         all = true;
-        clean = true;
       }
     }
   }

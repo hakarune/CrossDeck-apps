@@ -52,6 +52,7 @@ came with them is listed in `THIRD-PARTY-NOTICES.md`.
   also run by `make packages`), and `guide.html`, every app on one page. Style and icon from CrossRetro's pages.
   `docs/send/` is written by hand: the page that sends books to a reader over
   Bluetooth (`docs/crossdeck/bluetooth-transfer.md` in CrossDeck). So is
+  `docs/maps/`: the page that draws a map for Maps from OpenFreeMap's tiles.
   `docs/fonts/`: the page that makes a font into `.cpfont` files for the X4 and
   X3, in the browser. It runs CrossDeck's own converter with Pyodide, and
   FreeType as `ft.wasm`.
@@ -154,14 +155,14 @@ Each has a host logic test and a desktop-runner screen trace.
 - **Matching Pairs** (`apps/matchingpairs`): 6, 8 or 15 pairs; the device remembers more at
   each level; against the device or pass and play.
 - **Mazes** (`apps/mazes`): walk the animal to the star, on three sizes.
-- **Colouring** (`apps/colouring`): fill twenty outline pictures with sixteen
+- **Coloring** (`apps/colouring`): fill twenty outline pictures with sixteen
   shades and patterns; `tools/make_colouring.py` draws the pictures.
 - **Dot to Dot** (`apps/dottodot`): join 10, 20 or 40 dots to reveal the
   picture's name.
 - **Night Lights** (`apps/lights`): switch windows and their neighbours off,
   on 3 by 3 to 5 by 5 grids.
-- **Jigsaw** (`apps/jigsaw`): real jigsaw pieces cut from twelve pictures,
-  6, 12 or 24 pieces.
+- **Jigsaw** (`apps/jigsaw`): real jigsaw pieces cut from sixteen scenes,
+  6, 12 or 24 pieces; `tools/make_jigsaw.py` draws the scenes.
 - **Go Fish** (`apps/gofish`): ask for a picture you hold; the device or pass
   and play.
 - **Old Maid** (`apps/oldmaid`): take a card from the other hand and pair it
@@ -230,6 +231,9 @@ Each has a host logic test and a desktop-runner screen trace.
   a highlight, a stamped library card and a newspaper front page. Also the
   example of an app that takes the place of the reader's end card
   (`files/device.json`).
+- **Companion** (`apps/companion`): a fox, a ghost, a robot, a moth or a sprout
+  whose mood follows how much you read, from CrossPoint Reader Companion (MIT).
+  `tools/make_companion.py` makes its pictures from `art/companion`.
 - **Four Groups** (`apps/fourgroups`): sort sixteen words into four groups.
   Its forty puzzles are this repo's own.
 - **Trivia** (`apps/trivia`): questions from Open Trivia DB, alone or as
@@ -253,6 +257,9 @@ Each has a host logic test and a desktop-runner screen trace.
 - **Encyclopedia** (`apps/encyclopedia`): Wikipedia with no internet, from a
   pack made with CrossRetro's converter. The packs are too large for the X4's
   memory, so they are unpacked and read in pieces from the card.
+- **Maps** (`apps/maps`): street maps with no internet, and the places on them.
+  The page in `docs/maps` makes the maps; `tests/make_map_card.mjs` makes the
+  invented one its tests use.
 - **Study** (`apps/study`): your Anki decks, on Anki's own schedule, with their
   typefaces and photos. Decks are made and reviews sent back with CrossRetro's
   converter on the computer; its sync over Wi-Fi is not here.

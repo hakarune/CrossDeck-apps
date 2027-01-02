@@ -5,8 +5,8 @@
   "homepage": "https://github.com/hakarune/CrossDeck-apps",
   "icons": {
     "url": "https://raw.githubusercontent.com/hakarune/CrossDeck-apps/main/icons.bin",
-    "size": 80928,
-    "sha256": "43851a63a3decf8f8a1232e24e7903c8797034ac08bab30b4676439208717208"
+    "size": 83240,
+    "sha256": "f61700aeca8b58e96c248ca1fb91cd8dd831342caa1987fa05aaf3165731671d"
   },
   "apps": [
     {
@@ -233,9 +233,9 @@
     },
     {
       "id": "io.github.hakarune.crossdeck.colouring",
-      "title": "Colouring",
+      "title": "Coloring",
       "description": "Fill 20 outline pictures with 16 shades and patterns. Three levels choose pictures with big or small spaces.",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "tags": [
         "game",
         "kids"
@@ -244,12 +244,12 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 171778,
-      "sha256": "480f75f766e5400d767ae77e0fc1e806673a7702bd65066081c769e2654fe14b",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/colouring-2.0.0/colouring.zip",
+      "size": 171754,
+      "sha256": "97236259e3eb78a2f61f91784817acc79ade65c7ef014093e9804960b8d359a7",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/colouring-2.0.1/colouring.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/colouring",
-      "changes": "Twenty new pictures with thin lines and many more spaces, 16 shades and patterns, Undo, and no more waiting after a tap.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/colouring-2.0.0.zip"
+      "changes": "The name is Coloring now, and the texts say erase.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/colouring-2.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.dottodot",
@@ -294,8 +294,8 @@
     {
       "id": "io.github.hakarune.crossdeck.jigsaw",
       "title": "Jigsaw",
-      "description": "Pick a picture and put its jigsaw pieces back in place. Three levels cut the picture into 6, 12 or 24 pieces.",
-      "version": "1.1.2",
+      "description": "Pick a scene, from dinosaurs to pirates, and put its jigsaw pieces back in place. Three levels cut the picture into 6, 12 or 24 pieces.",
+      "version": "2.0.0",
       "tags": [
         "game",
         "kids"
@@ -304,12 +304,12 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 28587,
-      "sha256": "a6d8cb6b5f74104e07d3dfbb70fb85805720166e78bd950b39599980d3308740",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/jigsaw-1.1.2/jigsaw.zip",
+      "size": 115554,
+      "sha256": "2f6de2011fb1a600ef789b04f4d30ee5226823acf6e858f07f26a8145b42290f",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/jigsaw-2.0.0/jigsaw.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/jigsaw",
-      "changes": "Much faster: cutting the picture and placing a piece take a fraction of the time.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/jigsaw-1.1.2.zip"
+      "changes": "Sixteen new pictures: whole scenes with rockets, dinosaurs, monsters, trucks, pirates and more.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/jigsaw-2.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.gofish",
@@ -1115,6 +1115,25 @@
       "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/encyclopedia-1.1.1.zip"
     },
     {
+      "id": "io.github.hakarune.crossdeck.maps",
+      "title": "Maps",
+      "description": "Street maps with no internet, from a map you make on your phone or computer. Find streets, food, stations and more.",
+      "version": "1.0.0",
+      "tags": [
+        "app",
+        "tool"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 16133,
+      "sha256": "7d49491821375eb6cce849e2d95938213bd58cc9769de1e995961dce3dd84045",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/maps-1.0.0/maps.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/maps",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/maps-1.0.0.zip"
+    },
+    {
       "id": "io.github.hakarune.crossdeck.timer",
       "title": "Timer",
       "description": "A focus timer: 15, 25 or 60 minutes or any length you type, counted down in large figures inside a ring that empties.",
@@ -1211,6 +1230,25 @@
       "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readingstats-1.0.0/readingstats.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readingstats",
       "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/readingstats-1.0.0.zip"
+    },
+    {
+      "id": "io.github.hakarune.crossdeck.companion",
+      "title": "Companion",
+      "description": "A fox, a ghost, a robot, a moth or a sprout whose mood follows how much you read",
+      "version": "1.0.0",
+      "tags": [
+        "app",
+        "reading"
+      ],
+      "requires": [
+        "buttons"
+      ],
+      "min_runtime": "1.0",
+      "size": 14493,
+      "sha256": "f80190f77ee0492deee9a14a4d86da4f8267753a86a517e61bc2d0c1fba100b2",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/companion-1.0.0/companion.zip",
+      "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/companion",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/companion-1.0.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.endcards",
@@ -1313,7 +1351,7 @@
       "id": "io.github.hakarune.crossdeck.drawing",
       "title": "Drawing",
       "description": "Draw with a finger: pen, eraser, undo, and up to 99 drawings kept as pictures on the card. Needs a touch screen.",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "tags": [
         "tool",
         "drawing",
@@ -1324,12 +1362,12 @@
         "psram"
       ],
       "min_runtime": "1.1",
-      "size": 11828,
-      "sha256": "3eb32108687198b445913fc8dae0e2383f24f62b0201ea771daa03f508dfd851",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/drawing-1.1.2/drawing.zip",
+      "size": 12123,
+      "sha256": "e9ecdbf1a0474742af984ea08d63f1eb14daa899998b30b9d274838f06b8f13f",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/drawing-1.2.0/drawing.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/drawing",
-      "changes": "Also on the Kids shelf and Kids Home.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/drawing-1.1.2.zip"
+      "changes": "Lines show sooner, and the screen no longer flashes while you draw. Rub is called Erase. Best with CrossDeck 1.16.2.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/drawing-1.2.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.pet",

@@ -24,6 +24,9 @@ and what the apps made here use.
 - **xteink-pokemon-game**, by Vu Truong, whose battle rules Quillwild's are
   adapted from (`apps/quillwild/logic.h`): Copyright (c) 2025 Dave Allie,
   Copyright (c) 2025 CrossPoint Reader organization.
+- **CrossPoint Reader Companion**, by Joshua Miller: Companion's characters,
+  their pictures, most of their lines and the steps of their moods
+  (`art/companion`, `apps/companion`): Copyright (c) 2025 Dave Allie.
 - **Feather**, some of the Lucide icons below: Copyright (c) 2013-present Cole
   Bemis.
 

@@ -1,0 +1,342 @@
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "Companion" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "Talk" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "Character" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "Goal" font=small align=centre lines=2 flags=0
+stroke 24,90 432x104 black width=3 radius=20 corners=15
+text_box 42,100 396x84 "A respectable amount of reading. Respectable." font=body align=centre lines=3 flags=0
+fill 172,191 26x3 white
+line 170,192 -> 194,216 width=3 black
+line 194,216 -> 199,192 width=3 black
+bitmap 87,234 306x270 306x270 format=1 mode=0 color=black rotation=0
+text_box 24,522 432x40 "Sophocles is content" font=body align=centre lines=1 flags=0
+stroke 24,568 432x18 black width=2 radius=0 corners=0
+fill 28,572 220x10 black
+text_box 24,590 432x30 "12 minutes to today's goal" font=small align=centre lines=1 flags=0
+text_box 24,629 144x51 "13" font=title align=centre lines=1 flags=0
+text_box 24,678 144x30 "min today" font=small align=centre lines=1 flags=0
+text_box 168,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 168,678 144x30 "days in a row" font=small align=centre lines=1 flags=0
+text_box 312,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 312,678 144x30 "longest" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh_full
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "Companion" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "Talk" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "Character" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "Goal" font=small align=centre lines=2 flags=0
+stroke 24,90 432x104 black width=3 radius=20 corners=15
+text_box 42,100 396x84 "I have chosen this spot. It is now mine." font=body align=centre lines=3 flags=0
+fill 172,191 26x3 white
+line 170,192 -> 194,216 width=3 black
+line 194,216 -> 199,192 width=3 black
+bitmap 87,234 306x270 306x270 format=1 mode=0 color=black rotation=0
+text_box 24,522 432x40 "Sophocles is content" font=body align=centre lines=1 flags=0
+stroke 24,568 432x18 black width=2 radius=0 corners=0
+fill 28,572 220x10 black
+text_box 24,590 432x30 "12 minutes to today's goal" font=small align=centre lines=1 flags=0
+text_box 24,629 144x51 "13" font=title align=centre lines=1 flags=0
+text_box 24,678 144x30 "min today" font=small align=centre lines=1 flags=0
+text_box 168,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 168,678 144x30 "days in a row" font=small align=centre lines=1 flags=0
+text_box 312,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 312,678 144x30 "longest" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "Companion" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "Talk" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "Character" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "Goal" font=small align=centre lines=2 flags=0
+stroke 24,90 432x104 black width=3 radius=20 corners=15
+text_box 42,100 396x84 "I have chosen this spot. It is now mine." font=body align=centre lines=3 flags=0
+fill 172,191 26x3 white
+line 170,192 -> 194,216 width=3 black
+line 194,216 -> 199,192 width=3 black
+bitmap 87,234 306x270 306x270 format=1 mode=0 color=black rotation=0
+text_box 24,522 432x40 "Sophocles is content" font=body align=centre lines=1 flags=0
+stroke 24,568 432x18 black width=2 radius=0 corners=0
+fill 28,572 220x10 black
+text_box 24,590 432x30 "12 minutes to today's goal" font=small align=centre lines=1 flags=0
+text_box 24,629 144x51 "13" font=title align=centre lines=1 flags=0
+text_box 24,678 144x30 "min today" font=small align=centre lines=1 flags=0
+text_box 168,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 168,678 144x30 "days in a row" font=small align=centre lines=1 flags=0
+text_box 312,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 312,678 144x30 "longest" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "Companion" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "Talk" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "Character" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "Goal" font=small align=centre lines=2 flags=0
+stroke 24,90 432x104 black width=3 radius=20 corners=15
+text_box 42,100 396x84 "Keep going. I am not begging. Foxes do not beg." font=body align=centre lines=3 flags=0
+fill 172,191 26x3 white
+line 170,192 -> 194,216 width=3 black
+line 194,216 -> 199,192 width=3 black
+bitmap 87,234 306x270 306x270 format=1 mode=0 color=black rotation=0
+text_box 24,522 432x40 "Sophocles is content" font=body align=centre lines=1 flags=0
+stroke 24,568 432x18 black width=2 radius=0 corners=0
+fill 28,572 220x10 black
+text_box 24,590 432x30 "12 minutes to today's goal" font=small align=centre lines=1 flags=0
+text_box 24,629 144x51 "13" font=title align=centre lines=1 flags=0
+text_box 24,678 144x30 "min today" font=small align=centre lines=1 flags=0
+text_box 168,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 168,678 144x30 "days in a row" font=small align=centre lines=1 flags=0
+text_box 312,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 312,678 144x30 "longest" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "Companion" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "Talk" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "Character" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "Goal" font=small align=centre lines=2 flags=0
+stroke 24,90 432x104 black width=3 radius=20 corners=15
+text_box 42,100 396x84 "Keep going. I am not begging. Foxes do not beg." font=body align=centre lines=3 flags=0
+fill 172,191 26x3 white
+line 170,192 -> 194,216 width=3 black
+line 194,216 -> 199,192 width=3 black
+bitmap 87,234 306x270 306x270 format=1 mode=0 color=black rotation=0
+text_box 24,522 432x40 "Sophocles is content" font=body align=centre lines=1 flags=0
+stroke 24,568 432x18 black width=2 radius=0 corners=0
+fill 28,572 220x10 black
+text_box 24,590 432x30 "12 minutes to today's goal" font=small align=centre lines=1 flags=0
+text_box 24,629 144x51 "13" font=title align=centre lines=1 flags=0
+text_box 24,678 144x30 "min today" font=small align=centre lines=1 flags=0
+text_box 168,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 168,678 144x30 "days in a row" font=small align=centre lines=1 flags=0
+text_box 312,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 312,678 144x30 "longest" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "Companion" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "Talk" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "Character" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "Goal" font=small align=centre lines=2 flags=0
+stroke 24,90 432x104 black width=3 radius=20 corners=15
+text_box 42,100 396x84 "Keep going. I am not begging. Foxes do not beg." font=body align=centre lines=3 flags=0
+fill 172,191 26x3 white
+line 170,192 -> 194,216 width=3 black
+line 194,216 -> 199,192 width=3 black
+bitmap 87,234 306x270 306x270 format=1 mode=0 color=black rotation=0
+text_box 24,522 432x40 "Sophocles is content" font=body align=centre lines=1 flags=0
+stroke 24,568 432x18 black width=2 radius=0 corners=0
+fill 28,572 220x10 black
+text_box 24,590 432x30 "12 minutes to today's goal" font=small align=centre lines=1 flags=0
+text_box 24,629 144x51 "13" font=title align=centre lines=1 flags=0
+text_box 24,678 144x30 "min today" font=small align=centre lines=1 flags=0
+text_box 168,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 168,678 144x30 "days in a row" font=small align=centre lines=1 flags=0
+text_box 312,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 312,678 144x30 "longest" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "Companion" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "Talk" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "Character" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "Goal" font=small align=centre lines=2 flags=0
+stroke 24,90 432x104 black width=3 radius=20 corners=15
+text_box 42,100 396x84 "Adequate. You have done worse." font=body align=centre lines=3 flags=0
+fill 172,191 26x3 white
+line 170,192 -> 194,216 width=3 black
+line 194,216 -> 199,192 width=3 black
+bitmap 87,234 306x270 306x270 format=1 mode=0 color=black rotation=0
+text_box 24,522 432x40 "Sophocles is content" font=body align=centre lines=1 flags=0
+stroke 24,568 432x18 black width=2 radius=0 corners=0
+fill 28,572 220x10 black
+text_box 24,590 432x30 "12 minutes to today's goal" font=small align=centre lines=1 flags=0
+text_box 24,629 144x51 "13" font=title align=centre lines=1 flags=0
+text_box 24,678 144x30 "min today" font=small align=centre lines=1 flags=0
+text_box 168,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 168,678 144x30 "days in a row" font=small align=centre lines=1 flags=0
+text_box 312,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 312,678 144x30 "longest" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "Companion" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "Talk" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "Character" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "Goal" font=small align=centre lines=2 flags=0
+stroke 24,90 432x104 black width=3 radius=20 corners=15
+text_box 42,100 396x84 "Adequate. You have done worse." font=body align=centre lines=3 flags=0
+fill 172,191 26x3 white
+line 170,192 -> 194,216 width=3 black
+line 194,216 -> 199,192 width=3 black
+bitmap 87,234 306x270 306x270 format=1 mode=0 color=black rotation=0
+text_box 24,522 432x40 "Sophocles is content" font=body align=centre lines=1 flags=0
+stroke 24,568 432x18 black width=2 radius=0 corners=0
+fill 28,572 220x10 black
+text_box 24,590 432x30 "12 minutes to today's goal" font=small align=centre lines=1 flags=0
+text_box 24,629 144x51 "13" font=title align=centre lines=1 flags=0
+text_box 24,678 144x30 "min today" font=small align=centre lines=1 flags=0
+text_box 168,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 168,678 144x30 "days in a row" font=small align=centre lines=1 flags=0
+text_box 312,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 312,678 144x30 "longest" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "Companion" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "Talk" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "Character" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "Goal" font=small align=centre lines=2 flags=0
+stroke 24,90 432x104 black width=3 radius=20 corners=15
+text_box 42,100 396x84 "Fine. This is fine. I am a fine boy." font=body align=centre lines=3 flags=0
+fill 172,191 26x3 white
+line 170,192 -> 194,216 width=3 black
+line 194,216 -> 199,192 width=3 black
+bitmap 87,234 306x270 306x270 format=1 mode=0 color=black rotation=0
+text_box 24,522 432x40 "Sophocles is content" font=body align=centre lines=1 flags=0
+stroke 24,568 432x18 black width=2 radius=0 corners=0
+fill 28,572 220x10 black
+text_box 24,590 432x30 "12 minutes to today's goal" font=small align=centre lines=1 flags=0
+text_box 24,629 144x51 "13" font=title align=centre lines=1 flags=0
+text_box 24,678 144x30 "min today" font=small align=centre lines=1 flags=0
+text_box 168,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 168,678 144x30 "days in a row" font=small align=centre lines=1 flags=0
+text_box 312,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 312,678 144x30 "longest" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "Companion" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "Talk" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "Character" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "Goal" font=small align=centre lines=2 flags=0
+stroke 24,90 432x104 black width=3 radius=20 corners=15
+text_box 42,100 396x84 "Fine. This is fine. I am a fine boy." font=body align=centre lines=3 flags=0
+fill 172,191 26x3 white
+line 170,192 -> 194,216 width=3 black
+line 194,216 -> 199,192 width=3 black
+bitmap 87,234 306x270 306x270 format=1 mode=0 color=black rotation=0
+text_box 24,522 432x40 "Sophocles is content" font=body align=centre lines=1 flags=0
+stroke 24,568 432x18 black width=2 radius=0 corners=0
+fill 28,572 220x10 black
+text_box 24,590 432x30 "12 minutes to today's goal" font=small align=centre lines=1 flags=0
+text_box 24,629 144x51 "13" font=title align=centre lines=1 flags=0
+text_box 24,678 144x30 "min today" font=small align=centre lines=1 flags=0
+text_box 168,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 168,678 144x30 "days in a row" font=small align=centre lines=1 flags=0
+text_box 312,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 312,678 144x30 "longest" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+clear
+line 36,23 -> 23,36 width=4 black
+line 23,36 -> 36,49 width=4 black
+back_button 0,0 64x72
+bitmap 64,11 48x48 48x48 format=1 mode=0 color=black rotation=0
+text_box 124,8 324x58 "Companion" font=title align=left lines=1 flags=0
+fill 0,69 480x3 black
+stroke 24,722 136x68 black width=2 radius=12 corners=15
+text_box 34,730 116x52 "Talk" font=small align=centre lines=2 flags=0
+stroke 172,722 136x68 black width=2 radius=12 corners=15
+text_box 182,730 116x52 "Character" font=small align=centre lines=2 flags=0
+stroke 320,722 136x68 black width=2 radius=12 corners=15
+text_box 330,730 116x52 "Goal" font=small align=centre lines=2 flags=0
+stroke 24,90 432x104 black width=3 radius=20 corners=15
+text_box 42,100 396x84 "Pet me or read. Preferably the latter." font=body align=centre lines=3 flags=0
+fill 172,191 26x3 white
+line 170,192 -> 194,216 width=3 black
+line 194,216 -> 199,192 width=3 black
+bitmap 87,234 306x270 306x270 format=1 mode=0 color=black rotation=0
+text_box 24,522 432x40 "Sophocles is content" font=body align=centre lines=1 flags=0
+stroke 24,568 432x18 black width=2 radius=0 corners=0
+fill 28,572 220x10 black
+text_box 24,590 432x30 "12 minutes to today's goal" font=small align=centre lines=1 flags=0
+text_box 24,629 144x51 "13" font=title align=centre lines=1 flags=0
+text_box 24,678 144x30 "min today" font=small align=centre lines=1 flags=0
+text_box 168,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 168,678 144x30 "days in a row" font=small align=centre lines=1 flags=0
+text_box 312,629 144x51 "4" font=title align=centre lines=1 flags=0
+text_box 312,678 144x30 "longest" font=small align=centre lines=1 flags=0
+button_hints "Back\nSelect\nPrev\nNext"
+refresh
+exit 0

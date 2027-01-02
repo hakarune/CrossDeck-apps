@@ -11,6 +11,28 @@
 
 namespace drawing {
 
+// Words, eight at a time: a whole picture is copied when a line starts, and the
+// finger is not followed meanwhile.
+inline void copyPicture(uint8_t* to, const uint8_t* from, const size_t bytes) {
+  using Word = uint32_t __attribute__((may_alias));
+  size_t i = 0;
+  if (((reinterpret_cast<uintptr_t>(to) | reinterpret_cast<uintptr_t>(from)) & 3) == 0) {
+    for (; i + 32 <= bytes; i += 32) {
+      Word* const o = reinterpret_cast<Word*>(to + i);
+      const Word* const n = reinterpret_cast<const Word*>(from + i);
+      o[0] = n[0];
+      o[1] = n[1];
+      o[2] = n[2];
+      o[3] = n[3];
+      o[4] = n[4];
+      o[5] = n[5];
+      o[6] = n[6];
+      o[7] = n[7];
+    }
+  }
+  for (; i < bytes; ++i) to[i] = from[i];
+}
+
 inline int absolute(const int v) { return v < 0 ? -v : v; }
 
 enum class Tool : uint8_t { Pen = 0, Eraser = 1 };
@@ -306,7 +328,7 @@ class History {
         --undoCount_;
       }
     }
-    std::memcpy(slot, canvas.data(), snapshotBytes_);
+    copyPicture(slot, canvas.data(), snapshotBytes_);
     undoBufs_[undoCount_++] = slot;
     return true;
   }
@@ -326,10 +348,10 @@ class History {
         for (int i = 1; i < kMaxUndo; ++i) redoBufs_[i - 1] = redoBufs_[i];
         --redoCount_;
       }
-      std::memcpy(redoSlot, canvas.data(), snapshotBytes_);
+      copyPicture(redoSlot, canvas.data(), snapshotBytes_);
       redoBufs_[redoCount_++] = redoSlot;
     }
-    std::memcpy(canvas.data(), prev, snapshotBytes_);
+    copyPicture(canvas.data(), prev, snapshotBytes_);
     returnToPool(prev);
     return true;
   }
@@ -349,10 +371,10 @@ class History {
         for (int i = 1; i < kMaxUndo; ++i) undoBufs_[i - 1] = undoBufs_[i];
         --undoCount_;
       }
-      std::memcpy(undoSlot, canvas.data(), snapshotBytes_);
+      copyPicture(undoSlot, canvas.data(), snapshotBytes_);
       undoBufs_[undoCount_++] = undoSlot;
     }
-    std::memcpy(canvas.data(), next, snapshotBytes_);
+    copyPicture(canvas.data(), next, snapshotBytes_);
     returnToPool(next);
     return true;
   }

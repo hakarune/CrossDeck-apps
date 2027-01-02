@@ -8,10 +8,8 @@
 // The level is the number of pieces: 6, 12 or 24, cut in whichever columns
 // and rows keep them nearest square for the picture's shape.
 //
-// The picture can be any size. fit() crops it to no taller than 3 by 4 and no
-// wider than the board's room, and Shrinker scales it to the board and dithers
-// it to black and white, one source row at a time, so a wallpaper never has to
-// be in memory whole.
+// The pictures are scenes in nine tones. fit() gives one its size on the board,
+// and drawScene() draws it there in dots of black and white.
 //
 // How a piece is cut. Every inside edge has one round tab, on the middle of
 // the edge, poking into one of the two pieces it divides; the edge's sign says
@@ -24,8 +22,8 @@
 #include <cstdint>
 #include <cstring>
 
-#include "kids/KidsArt.h"
 #include "kids/KidsCommon.h"
+#include "pictures.h"
 
 namespace jigsaw {
 
@@ -87,59 +85,84 @@ inline bool inkAt(const uint8_t* bits, const int stride, const int x, const int 
   return (bits[y * stride + (x >> 3)] >> (7 - (x & 7))) & 1;
 }
 
-// Scales a source to Fit's size, averaging every source pixel a board pixel
-// covers (or repeating one, for a small source), and dithers the grey to black
-// and white with Floyd and Steinberg's weights. Large: make one on the heap.
-struct Shrinker {
-  uint32_t sum[kMaxWidth] = {};
-  int16_t err[2][kMaxWidth + 2] = {};
-
-  // `read(sy, gray)` fills gray[0, sourceW) with source row sy, 0 black to 255
-  // white, and answers false if it could not. `bits` takes strideFor(f.w) *
-  // f.h bytes.
-  template <typename Read>
-  bool run(const Fit& f, Read&& read, uint8_t* gray, uint8_t* bits) {
-    if (f.w < 1 || f.h < 1 || f.w > kMaxWidth || f.h > kMaxHeight) return false;
-    const int stride = strideFor(f.w);
-    for (int i = 0; i < stride * f.h; ++i) bits[i] = 0;
-    for (int x = 0; x < f.w + 2; ++x) err[0][x] = err[1][x] = 0;
-    int held = -1;  // the source row in gray, so an enlarged row is read once
-    for (int y = 0; y < f.h; ++y) {
-      int sy0 = f.cropY + y * f.cropH / f.h;
-      int sy1 = f.cropY + (y + 1) * f.cropH / f.h;
-      if (sy1 <= sy0) sy1 = sy0 + 1;
-      for (int x = 0; x < f.w; ++x) sum[x] = 0;
-      for (int sy = sy0; sy < sy1; ++sy) {
-        if (sy != held) {
-          if (!read(sy, gray)) return false;
-          held = sy;
-        }
-        for (int x = 0; x < f.w; ++x) {
-          int sx0 = f.cropX + x * f.cropW / f.w;
-          int sx1 = f.cropX + (x + 1) * f.cropW / f.w;
-          if (sx1 <= sx0) sx1 = sx0 + 1;
-          uint32_t run = 0;
-          for (int sx = sx0; sx < sx1; ++sx) run += gray[sx];
-          sum[x] += run / static_cast<uint32_t>(sx1 - sx0);
-        }
-      }
-      int16_t* here = err[y & 1];
-      int16_t* next = err[(y + 1) & 1];
-      for (int x = 0; x < f.w + 2; ++x) next[x] = 0;
-      for (int x = 0; x < f.w; ++x) {
-        const int value = static_cast<int>(sum[x] / static_cast<uint32_t>(sy1 - sy0)) + here[x + 1];
-        const bool ink = value < 128;
-        const int e = value - (ink ? 0 : 255);
-        if (ink) bits[y * stride + (x >> 3)] |= static_cast<uint8_t>(0x80 >> (x & 7));
-        here[x + 2] = static_cast<int16_t>(here[x + 2] + e * 7 / 16);
-        next[x] = static_cast<int16_t>(next[x] + e * 3 / 16);
-        next[x + 1] = static_cast<int16_t>(next[x + 1] + e * 5 / 16);
-        next[x + 2] = static_cast<int16_t>(next[x + 2] + e / 16);
+// Draws a scene at Fit's size. Its rows are stretches of one tone, 0 white to
+// 8 black (see tools/make_jigsaw.py); each becomes a stretch of dots, so a
+// picture takes a few thousand steps and not one for every pixel. `bits` takes
+// strideFor(f.w) * f.h bytes.
+inline bool drawScene(const Fit& f, const uint8_t* data, const uint32_t bytes, uint8_t* bits) {
+  if (f.w < 1 || f.h < 1 || f.w > kMaxWidth || f.h > kMaxHeight || f.cropW < 1 || f.cropH < 1) return false;
+  // Ink where twice the tone is above these, by rows of four.
+  constexpr uint8_t kOrder[4][4] = {{0, 8, 2, 10}, {12, 4, 14, 6}, {3, 11, 1, 9}, {15, 7, 13, 5}};
+  uint8_t dots[9][4] = {};
+  for (int tone = 0; tone <= 8; ++tone) {
+    for (int y = 0; y < 4; ++y) {
+      for (int x = 0; x < 8; ++x) {
+        if (tone * 2 > kOrder[y][x & 3]) dots[tone][y] |= static_cast<uint8_t>(0x80 >> x);
       }
     }
-    return true;
   }
-};
+  const int stride = strideFor(f.w);
+  std::memset(bits, 0, static_cast<size_t>(stride) * static_cast<size_t>(f.h));
+  const uint8_t* const end = data + bytes;
+  const uint8_t* next = data;       // the row after the one at hand
+  const uint8_t* stretches = data;  // the last row with stretches of its own
+  int at = -1;
+  for (int y = 0; y < f.h; ++y) {
+    const int want = f.cropY + y * f.cropH / f.h;
+    for (; at < want; ++at) {
+      if (next >= end) return false;
+      if (*next == 0xFF) {
+        ++next;
+        continue;
+      }
+      stretches = next;
+      for (int x = 0; x < scenes::kWide;) {
+        if (next >= end) return false;
+        const int n = *next++ & 15;
+        if (n != 0 && n != 15) {
+          x += n;
+        } else {
+          if (next >= end) return false;
+          x += *next++ + (n == 15 ? 255 : 0);
+        }
+      }
+    }
+    uint8_t* const row = bits + y * stride;
+    const uint8_t* from = stretches;
+    int x = 0;
+    for (int sx = 0; sx < scenes::kWide && x < f.w;) {
+      const int tone = *from >> 4;
+      int n = *from++ & 15;
+      if (n == 0) {
+        n = *from++;
+      } else if (n == 15) {
+        n = 255 + *from++;
+      }
+      if (tone > 8) return false;
+      sx += n;
+      // The first pixel that shows a column at or past sx.
+      int to = sx <= f.cropX ? 0 : ((sx - f.cropX) * f.w + f.cropW - 1) / f.cropW;
+      if (to > f.w) to = f.w;
+      if (to <= x) continue;
+      if (tone != 0) {
+        const uint8_t dot = dots[tone][y & 3];
+        const int first = x >> 3;
+        const int last = (to - 1) >> 3;
+        const uint8_t head = static_cast<uint8_t>(0xFF >> (x & 7));
+        const uint8_t tail = static_cast<uint8_t>(0xFF << (7 - ((to - 1) & 7)));
+        if (first == last) {
+          row[first] |= static_cast<uint8_t>(dot & head & tail);
+        } else {
+          row[first] |= static_cast<uint8_t>(dot & head);
+          for (int b = first + 1; b < last; ++b) row[b] = dot;
+          row[last] |= static_cast<uint8_t>(dot & tail);
+        }
+      }
+      x = to;
+    }
+  }
+  return true;
+}
 
 // --- the pieces ------------------------------------------------------------------
 

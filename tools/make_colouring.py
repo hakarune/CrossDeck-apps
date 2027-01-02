@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draws the pictures of the Colouring app and writes apps/colouring/pictures.h.
+"""Draws the pictures of the Coloring app and writes apps/colouring/pictures.h.
 
     python tools/make_colouring.py [--preview folder]
 

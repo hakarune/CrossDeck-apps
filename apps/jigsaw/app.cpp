@@ -1,7 +1,6 @@
 // Jigsaw for CrossDeck: pick a picture, then put the pieces back in place.
 // Ported from CrossRetro's kids Jigsaw. GPL-3.0-or-later.
 #include "deckpp.h"
-#include "kids/KidsArt.h"
 #include "kids/kidsdeck.h"
 #include "logic.h"
 
@@ -25,7 +24,6 @@ constexpr int kMaxBoardBytes = jigsaw::strideFor(kMaxBoxH) * kMaxBoxH;
 
 jigsaw::Game game;
 uint8_t bits[kMaxBoardBytes];
-uint8_t gray[kidsart::kBigSide];
 jigsaw::Cuts cuts;
 int16_t trayColumn[jigsaw::kMaxWidth];
 
@@ -33,13 +31,6 @@ int16_t trayColumn[jigsaw::kMaxWidth];
 // the tray pieces are kept as drawn. A placed piece redraws only its own part
 // of the board.
 alignas(8) uint8_t composed[kMaxBoardBytes];
-// While a picture is shrunk into bits nothing is drawn yet: the same room then
-// holds the decoded picture and what the shrinker needs.
-struct Shrinking {
-  uint8_t art[kidsart::kBigBytes];
-  jigsaw::Shrinker shrinker;
-};
-static_assert(sizeof(Shrinking) <= sizeof composed, "room for shrinking");
 bool composedPlaced[jigsaw::kMaxPieces];
 bool composedValid = false;
 constexpr int kMaxSlots = 10;
@@ -67,6 +58,7 @@ void forgetDrawn() {
 }
 
 int picture = 0;
+jigsaw::Fit sceneFit;
 int pictureW = 0;
 int pictureH = 0;
 bool choosing = true;
@@ -165,59 +157,21 @@ void fixCellCursor() {
   for (int i = 0; i < n && game.placed[cellCursor]; ++i) cellCursor = (cellCursor + 1) % n;
 }
 
-// What the shrinker gives for a black and white picture that grows: each pixel
-// again and again. It asks less of the reader.
-bool enlarge(const jigsaw::Fit& f, const uint8_t* art) {
-  if (f.w < 1 || f.h < 1 || f.w > kMaxBoxW || f.h > kMaxBoxH) return false;
-  const int stride = jigsaw::strideFor(f.w);
-  std::memset(bits, 0, static_cast<size_t>(stride * f.h));
-  int drawn = -1;
-  for (int y = 0; y < f.h; ++y) {
-    const int sy = f.cropY + y * f.cropH / f.h;
-    uint8_t* row = bits + y * stride;
-    if (sy == drawn) {
-      std::memcpy(row, row - stride, static_cast<size_t>(stride));
-      continue;
-    }
-    drawn = sy;
-    const uint8_t* from = art + sy * (kidsart::kBigSide / 8);
-    int part = 0;
-    int sx = f.cropX;
-    for (int x = 0; x < f.w; ++x) {
-      if ((from[sx >> 3] >> (7 - (sx & 7))) & 1) row[x >> 3] |= static_cast<uint8_t>(0x80 >> (x & 7));
-      for (part += f.cropW; part >= f.w; part -= f.w) ++sx;
-    }
-  }
-  return true;
-}
+constexpr int kScenes = static_cast<int>(sizeof scenes::kScenes / sizeof scenes::kScenes[0]);
 
 void choose(const int index) {
-  const int count = kidsart::bigCount();
-  if (count < 1) {
-    loaded = false;
-    return;
-  }
-  picture = ((index % count) + count) % count;
-  loaded = false;
+  picture = ((index % kScenes) + kScenes) % kScenes;
   forgetDrawn();
-  auto& work = *reinterpret_cast<Shrinking*>(composed);
-  if (!kidsart::decodeBig(picture, work.art)) return;
   int boxW = 0;
   int boxH = 0;
   layoutFor(computedArea(), boxW, boxH);
-  const jigsaw::Fit f = jigsaw::fit(kidsart::kBigSide, kidsart::kBigSide, boxW, boxH);
-  const bool grows = f.w >= f.cropW && f.h >= f.cropH;
-  const bool ok = grows ? enlarge(f, work.art) : work.shrinker.run(
-      f,
-      [&work](const int sy, uint8_t* out) {
-        for (int x = 0; x < kidsart::kBigSide; ++x) out[x] = kidsart::inkAt(work.art, x, sy) ? 0 : 255;
-        return true;
-      },
-      gray, bits);
-  if (!ok) return;
+  const jigsaw::Fit f = jigsaw::fit(scenes::kWide, scenes::kHigh, boxW, boxH);
+  const scenes::Scene& scene = scenes::kScenes[picture];
+  loaded = jigsaw::drawScene(f, scene.data, scene.bytes, bits);
+  if (!loaded) return;
+  sceneFit = f;
   pictureW = f.w;
   pictureH = f.h;
-  loaded = true;
 }
 
 bool startPuzzle() {
@@ -288,9 +242,7 @@ void drawChooser() {
 
   drawButton(chooserPrev, "<", DSN_FONT_TITLE, false);
   drawButton(chooserNext, ">", DSN_FONT_TITLE, false);
-  ui::Str<48> name;
-  name.add("THE ").add(kidsart::bigLabel(picture));
-  ui::text(nameRect, name.c_str(), DSN_FONT_BODY, DSN_ALIGN_CENTER, 1, DSN_TEXT_BOLD);
+  ui::text(nameRect, scenes::kScenes[picture].name, DSN_FONT_BODY, DSN_ALIGN_CENTER, 1, DSN_TEXT_BOLD);
   drawButton(chooserPlay, loaded ? "PLAY WITH THIS ONE" : "CANNOT READ THIS ONE", DSN_FONT_BODY, false);
 }
 
@@ -329,7 +281,8 @@ const int8_t* ownersOf(const int y) {
 // It starts and ends on whole bytes.
 void composeBoard(int x0, const int y0, int x1, const int y1) {
   const int stride = jigsaw::strideFor(pictureW);
-  const uint8_t faint = st().level != kids::Level::Hard ? 0xAA : 0;
+  // Every other dot: of the darkest tones and the lines, not of the light ones.
+  const uint8_t faint = st().level != kids::Level::Hard ? 0xFF : 0;
   x0 &= ~7;
   x1 = (x1 + 7) & ~7;
   if (x1 > pictureW) x1 = pictureW;
@@ -342,7 +295,7 @@ void composeBoard(int x0, const int y0, int x1, const int y1) {
     const bool alike = above == here && below == here;
     uint8_t* row = composed + y * stride + (x0 >> 3);
     const uint8_t* ink = bits + y * stride + (x0 >> 3);
-    const uint8_t keep = (y & 1) == 0 ? faint : 0;
+    const uint8_t keep = faint & ((y & 1) == 0 ? 0x55 : 0xAA);
     for (int x = 0; x < n; x += 8, ++row, ++ink) {
       const int8_t* at = here + 1 + x;
       const int count = n - x < 8 ? n - x : 8;
@@ -440,13 +393,22 @@ void drawPiece(const int piece, const ui::Rect& r) {
       if (!shown) image = &kept;
     }
     if (image == nullptr) return;
-    image->piece = static_cast<int8_t>(piece);
+    image->piece = -1;
     image->w = static_cast<int16_t>(dw);
     image->h = static_cast<int16_t>(dh);
-    std::memset(image->bits, 0, sizeof image->bits);
     const int cut = (bw + dw - 1) / dw;
     if (bw + 2 * cut > static_cast<int>(sizeof owners.rows[0])) return;
-    const int picStride = jigsaw::strideFor(pictureW);
+    // The scene once more at the piece's size in the tray: shrunk dots turn into blotches.
+    jigsaw::Fit part;
+    part.cropX = sceneFit.cropX + box.x0 * sceneFit.cropW / sceneFit.w;
+    part.cropY = sceneFit.cropY + box.y0 * sceneFit.cropH / sceneFit.h;
+    part.cropW = bw * sceneFit.cropW / sceneFit.w;
+    part.cropH = bh * sceneFit.cropH / sceneFit.h;
+    part.w = dw;
+    part.h = dh;
+    const scenes::Scene& scene = scenes::kScenes[picture];
+    if (!jigsaw::drawScene(part, scene.data, scene.bytes, image->bits)) return;
+    image->piece = static_cast<int8_t>(piece);
     // Column 0 of the owners is `cut` to the left of the piece's box.
     for (int dx = 0; dx < dw; ++dx) trayColumn[dx] = static_cast<int16_t>(cut + dx * bw / dw);
     const int from = box.x0 - cut;
@@ -457,13 +419,13 @@ void drawPiece(const int piece, const ui::Rect& r) {
       const int8_t* const above = ownersOf(py - cut);
       const int8_t* const here = ownersOf(py);
       const int8_t* const below = ownersOf(py + cut);
-      const uint8_t* const ink = bits + py * picStride;
       for (int dx = 0; dx < dw; ++dx) {
         const int at = trayColumn[dx];
-        if (here[at] != piece) continue;
-        if (here[at - cut] != piece || here[at + cut] != piece || above[at] != piece || below[at] != piece ||
-            jigsaw::inkAt(ink, picStride, from + at, 0)) {
-          out[dx >> 3] |= static_cast<uint8_t>(0x80 >> (dx & 7));
+        const uint8_t bit = static_cast<uint8_t>(0x80 >> (dx & 7));
+        if (here[at] != piece) {
+          out[dx >> 3] &= static_cast<uint8_t>(~bit);
+        } else if (here[at - cut] != piece || here[at + cut] != piece || above[at] != piece || below[at] != piece) {
+          out[dx >> 3] |= bit;
         }
       }
     }
@@ -645,7 +607,7 @@ bool onKey(const uint32_t type) {
 
 void statusLine(ui::Str<96>& out) {
   if (choosing) {
-    out.add("PICTURE ").add(picture + 1).add(" OF ").add(kidsart::bigCount());
+    out.add("PICTURE ").add(picture + 1).add(" OF ").add(kScenes);
     return;
   }
   const int total = jigsaw::pieceCount(game);

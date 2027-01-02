@@ -1,0 +1,10 @@
+{
+  "title": "Maps",
+  "description": "Street maps with no internet, from a map you make on your phone or computer. Find streets, food, stations and more.",
+  "id": "io.github.hakarune.crossdeck.maps",
+  "version": "1.0.0",
+  "requires": ["buttons"],
+  "tags": ["app", "tool"],
+  "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/maps",
+  "deck": {"min_runtime": "1.0"}
+}

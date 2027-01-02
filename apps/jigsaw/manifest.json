@@ -1,9 +1,9 @@
 {
   "title": "Jigsaw",
-  "description": "Pick a picture and put its jigsaw pieces back in place. Three levels cut the picture into 6, 12 or 24 pieces.",
+  "description": "Pick a scene, from dinosaurs to pirates, and put its jigsaw pieces back in place. Three levels cut the picture into 6, 12 or 24 pieces.",
   "id": "io.github.hakarune.crossdeck.jigsaw",
-  "version": "1.1.2",
-  "changes": "Much faster: cutting the picture and placing a piece take a fraction of the time.",
+  "version": "2.0.0",
+  "changes": "Sixteen new pictures: whole scenes with rockets, dinosaurs, monsters, trucks, pirates and more.",
   "requires": ["buttons"],
   "tags": ["game", "kids"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/jigsaw",

@@ -28,50 +28,47 @@ static void testJigsawPicture() {
   CHECK(f.h == 381 && f.w <= 448 && f.w >= 446 && f.cropX > 0 && f.cropY == 0);
   CHECK(f.cropX + f.cropW <= 1600);
 
-  // Black on the left, white on the right, a mid grey band at the bottom.
-  const int sw = 600;
-  const int sh = 800;
-  static uint8_t gray[600];
+  // Every scene is whole, and draws the same dots at its own size as a plain
+  // reading of its rows, also when it is smaller or loses its sides.
+  static uint8_t tones[scenes::kHigh][scenes::kWide];
   static uint8_t bits[jigsaw::strideFor(jigsaw::kMaxWidth) * jigsaw::kMaxHeight];
-  static jigsaw::Shrinker shrinker;
-  f = jigsaw::fit(sw, sh, 448, 381);
-  int reads = 0;
-  CHECK(shrinker.run(
-      f,
-      [&](const int sy, uint8_t* out) {
-        ++reads;
-        for (int x = 0; x < sw; ++x) out[x] = sy >= 600 ? 128 : (x < sw / 2 ? 0 : 255);
-        return sy >= 0 && sy < sh;
-      },
-      gray, bits));
-  CHECK(reads == f.cropH);
-  const int stride = jigsaw::strideFor(f.w);
-  int leftInk = 0;
-  int rightInk = 0;
-  int greyInk = 0;
-  int greyAll = 0;
-  for (int y = 0; y < f.h; ++y) {
-    const int sy = f.cropY + y * f.cropH / f.h;
-    for (int x = 0; x < f.w; ++x) {
-      const bool ink = jigsaw::inkAt(bits, stride, x, y);
-      if (sy >= 600) {
-        ++greyAll;
-        greyInk += ink ? 1 : 0;
-      } else if (x < f.w / 2 - 1) {
-        leftInk += ink ? 0 : 1;
-      } else if (x > f.w / 2 + 1) {
-        rightInk += ink ? 1 : 0;
+  constexpr int kOrder[4][4] = {{0, 8, 2, 10}, {12, 4, 14, 6}, {3, 11, 1, 9}, {15, 7, 13, 5}};
+  constexpr int kRooms[4][2] = {{432, 380}, {432, 331}, {300, 380}, {500, 440}};
+  for (const scenes::Scene& scene : scenes::kScenes) {
+    uint32_t at = 0;
+    for (int y = 0; y < scenes::kHigh; ++y) {
+      if (scene.data[at] == 0xFF) {
+        ++at;
+        CHECK(y > 0);
+        std::memcpy(tones[y], tones[y - 1], sizeof tones[y]);
+        continue;
       }
+      int x = 0;
+      while (x < scenes::kWide && at < scene.bytes) {
+        const int tone = scene.data[at] >> 4;
+        int n = scene.data[at++] & 15;
+        if (n == 0) n = scene.data[at++];
+        else if (n == 15) n = 255 + scene.data[at++];
+        CHECK(tone <= 8 && n > 0);
+        for (int i = 0; i < n && x < scenes::kWide; ++i) tones[y][x++] = static_cast<uint8_t>(tone);
+      }
+      CHECK(x == scenes::kWide);
     }
+    CHECK(at == scene.bytes);
+    for (const auto& room : kRooms) {
+      f = jigsaw::fit(scenes::kWide, scenes::kHigh, room[0], room[1]);
+      CHECK(jigsaw::drawScene(f, scene.data, scene.bytes, bits));
+      int wrong = 0;
+      for (int y = 0; y < f.h; ++y) {
+        for (int x = 0; x < f.w; ++x) {
+          const int tone = tones[f.cropY + y * f.cropH / f.h][f.cropX + x * f.cropW / f.w];
+          if (jigsaw::inkAt(bits, jigsaw::strideFor(f.w), x, y) != (tone * 2 > kOrder[y & 3][x & 3])) ++wrong;
+        }
+      }
+      CHECK(wrong == 0);
+    }
+    CHECK(!jigsaw::drawScene(f, scene.data, scene.bytes / 2, bits));
   }
-  CHECK(leftInk == 0 && rightInk == 0);
-  CHECK(greyAll > 0 && greyInk * 10 > greyAll * 4 && greyInk * 10 < greyAll * 6);
-  // A failed read stops it.
-  CHECK(!shrinker.run(f, [](int, uint8_t*) { return false; }, gray, bits));
-
-  // Every built-in picture decodes to one whole picture.
-  static uint8_t art[kidsart::kBigBytes];
-  for (int p = 0; p < kidsart::bigCount(); ++p) CHECK(kidsart::decodeBig(p, art));
 }
 
 static void testJigsawCut() {

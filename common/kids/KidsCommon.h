@@ -6,7 +6,7 @@
 //
 // The kids games are twelve small games for a young player: Memory, Go Fish,
 // Old Maid, War, Snakes & Ladders, Dots & Boxes, Nim, Mazes, Dot to Dot,
-// Colouring, the jigsaw and Night Lights. Each one's rules live in
+// Coloring, the jigsaw and Night Lights. Each one's rules live in
 // <Name>Core.h, and KidsActivity gives all of them the same menu, level row,
 // how-to pages, pass-the-device screen, link play and result screen, so a child
 // who has learnt one has learnt the rest.

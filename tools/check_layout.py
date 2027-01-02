@@ -62,13 +62,21 @@ def look(screen, buttons, table):
     bare = any(line.startswith('button_hints "\\n\\n\\n"') for line in screen)
     limit = H - HINTS if buttons and not bare else H
     texts = []
+    clip = None
     for line in screen:
+        if line.startswith("set_clip none"):
+            clip = None
         m = RECT.match(line)
         if not m:
             continue
         word, x, y, w, h = m.group(1), *map(int, m.groups()[1:])
         if word == "set_clip":
+            clip = (x, y, w, h)
             continue
+        if clip and word == "bitmap":  # cut there on purpose, as a map's tiles are
+            right, bottom = min(x + w, clip[0] + clip[2]), min(y + h, clip[1] + clip[3])
+            x, y = max(x, clip[0]), max(y, clip[1])
+            w, h = max(right - x, 0), max(bottom - y, 0)
         if word in ("fill", "fill_round"):
             texts = [t for t in texts if not (x <= t[0][0] and y <= t[0][1] and x + w >= t[0][2] and y + h >= t[0][3])]
         if (x < -4 or x + w > W + 4 or y < -4) and w < 2 * W:

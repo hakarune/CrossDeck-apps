@@ -1,9 +1,9 @@
 {
-  "title": "Colouring",
+  "title": "Coloring",
   "description": "Fill 20 outline pictures with 16 shades and patterns. Three levels choose pictures with big or small spaces.",
   "id": "io.github.hakarune.crossdeck.colouring",
-  "version": "2.0.0",
-  "changes": "Twenty new pictures with thin lines and many more spaces, 16 shades and patterns, Undo, and no more waiting after a tap.",
+  "version": "2.0.1",
+  "changes": "The name is Coloring now, and the texts say erase.",
   "requires": ["buttons"],
   "tags": ["game", "kids"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/colouring",
