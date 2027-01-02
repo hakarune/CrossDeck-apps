@@ -1,6 +1,7 @@
 // Makes a map: fetches the vector tiles of an area, draws every zoom and
 // gathers the places. GPL-3.0-or-later.
 import { TILE, decodeTile, metresPerPixel, project } from "./tiles.js";
+import { Overlay } from "./overlay.js";
 import { LAYERS, Placer, candidates, drawGround, drawNames, inkOf, nameOf, sourceZoom } from "./draw.js";
 import { Pack } from "./pack.js";
 
@@ -48,17 +49,17 @@ export class Source {
     await Promise.all(Array.from({ length: AT_ONCE }, work));
   }
 
-  layers(z, x, y) {
+  async layers(z, x, y) {
     const data = this.tiles.get(`${z}/${x}/${y}`);
     return data && data.length ? decodeTile(data, LAYERS) : {};
   }
 }
 
 // The levels of a map of `km` around a point, coarse to fine, and their tiles.
-export function plan(lat, lon, km) {
-  const top = km <= 3 ? 17 : km <= 12 ? 16 : 15;
+export function plan(lat, lon, km, online = true) {
+  const top = km <= 3 ? 17 : km <= 12 ? 16 : km <= 50 ? 15 : km <= 100 ? 14 : 13;
   const levels = [];
-  for (let z = top; z >= 8; --z) {
+  for (let z = top; z >= 6; --z) {
     const half = km * 1000 / metresPerPixel(lat, z);
     const c = project(lat, lon, z);
     const from = (v) => Math.max(0, Math.floor((v - half) / TILE));
@@ -68,7 +69,7 @@ export function plan(lat, lon, km) {
     if (half <= 260) break;
   }
   const tiles = [], have = new Set();
-  for (const l of levels) {
+  for (const l of online ? levels : []) {
     const s = sourceZoom(l.z), d = 2 ** (l.z - s);
     for (let y = Math.floor(l.y0 / d); y <= Math.floor(l.y1 / d); ++y) {
       for (let x = Math.floor(l.x0 / d); x <= Math.floor(l.x1 / d); ++x) {
@@ -82,18 +83,27 @@ export function plan(lat, lon, km) {
   return { levels, tiles, pictures, tooMany: tiles.length > MOST_TILES };
 }
 
-const breathe = () => new Promise((go) => setTimeout(go));
+// Lets the page draw and hear the buttons. A timer would stand still while the page is not in front.
+const channel = new MessageChannel();
+const waiting = [];
+channel.port1.onmessage = () => waiting.shift()();
+const breathe = () => new Promise((go) => {
+  waiting.push(go);
+  channel.port2.postMessage(0);
+});
 
 // Draws the tiles of one level, and hands each vector tile's picture to `take`.
-async function drawLevel(source, l, latin, signal, take) {
+async function drawLevel(source, l, latin, over, signal, take) {
   const s = sourceZoom(l.z), d = 2 ** (l.z - s), side = d * TILE;
   const sx0 = Math.floor(l.x0 / d), sx1 = Math.floor(l.x1 / d), sy0 = Math.floor(l.y0 / d), sy1 = Math.floor(l.y1 / d);
   const all = [];
   for (let y = sy0; y <= sy1; ++y) {
-    for (let x = sx0; x <= sx1; ++x) all.push(...candidates(source.layers(s, x, y), x, y, side, l.z, latin));
+    for (let x = sx0; x <= sx1; ++x) all.push(...candidates(await source.layers(s, x, y, l.z), x, y, side, l.z, latin));
     if (signal?.aborted) throw new DOMException("", "AbortError");
     await breathe();
   }
+  over.at(l.z);
+  all.push(...over.names());
   const placer = new Placer(sx0 * side, sy0 * side, (sx1 - sx0 + 1) * side, (sy1 - sy0 + 1) * side);
   const near = new Map();
   for (const n of placer.place(all)) {
@@ -110,7 +120,9 @@ async function drawLevel(source, l, latin, signal, take) {
   const ctx = canvas.getContext("2d", { willReadFrequently: true });
   for (let y = sy0; y <= sy1; ++y) {
     for (let x = sx0; x <= sx1; ++x) {
-      drawGround(ctx, source.layers(s, x, y), side, l.z);
+      drawGround(ctx, await source.layers(s, x, y, l.z), side, l.z);
+      over.drawPictures(ctx, x * side, y * side, side);
+      over.drawLines(ctx, x * side, y * side, side);
       drawNames(ctx, near.get(`${x}/${y}`) || [], x * side, y * side, side);
       take(x, y, d, side, ctx);
       if (signal?.aborted) throw new DOMException("", "AbortError");
@@ -120,9 +132,9 @@ async function drawLevel(source, l, latin, signal, take) {
 }
 
 // A picture of the middle of an area, black and white, as the reader has it.
-export async function preview(source, lat, lon, km, width, height, latin, signal) {
+export async function preview(source, lat, lon, km, width, height, latin, files, signal) {
   let z = 16;
-  while (z > 8 && km * 1000 / metresPerPixel(lat, z) > Math.min(width, height) * 0.47) --z;
+  while (z > 5 && km * 1000 / metresPerPixel(lat, z) > Math.min(width, height) * 0.47) --z;
   const c = project(lat, lon, z);
   const left = Math.round(c.x - width / 2), top = Math.round(c.y - height / 2);
   const l = { z, x0: Math.floor(left / TILE), y0: Math.floor(top / TILE), x1: Math.floor((left + width - 1) / TILE), y1: Math.floor((top + height - 1) / TILE) };
@@ -138,7 +150,7 @@ export async function preview(source, lat, lon, km, width, height, latin, signal
   const out = canvas.getContext("2d", { willReadFrequently: true });
   out.fillStyle = "#fff";
   out.fillRect(0, 0, width, height);
-  await drawLevel(source, l, latin, signal, (x, y, _, side, ctx) => out.drawImage(ctx.canvas, x * side - left, y * side - top));
+  await drawLevel(source, l, latin, new Overlay(files), signal, (x, y, _, side, ctx) => out.drawImage(ctx.canvas, x * side - left, y * side - top));
   const image = out.getImageData(0, 0, width, height);
   for (let i = 0; i < image.data.length; i += 4) {
     const v = image.data[i] + image.data[i + 1] + image.data[i + 2] < 440 ? 0 : 255;
@@ -164,14 +176,18 @@ const UNNAMED = { toilets: "Toilets", atm: "Cash machine", parking: "Parking", f
 const SKIP = new Set(["bollard", "gate", "lift_gate", "cycle_barrier", "stile", "kissing_gate", "entrance", "recycling", "waste_basket", "bicycle_parking", "motorcycle_parking",
   "post", "sally_port", "toll_booth", "border_control", "picnic_site", "shelter", "bench", "telephone"]);
 
-export function gather(source, tiles, latin, at, inside) {
+// On a map this large only what a traveller looks for from far away.
+const FAR = new Set([0, 4, 5, 8, 11]);
+
+// `signal` and `progress` as in makeMap. `far` leaves out streets, shops and the like.
+export async function gather(source, tiles, latin, at, inside, far, signal, progress) {
   const out = [];
   const seen = new Map();  // the same name of the same kind close by is one place
-  const add = (kind, name, x, y) => {
-    if (!name || !inside(x, y)) return;
+  const add = (kind, name, x, y, spread) => {
+    if (!name || !inside(x, y) || (far && !FAR.has(kind))) return;
     const key = `${kind}/${name}`;
     const before = seen.get(key) || [];
-    const apart = kind === 1 ? 1500 : kind === 0 ? 3000 : 60;
+    const apart = kind === 1 ? 1500 : kind === 0 ? 3000 : spread || 60;
     if (before.some((p) => Math.hypot(p.x - x, p.y - y) < apart / at.metres)) return;
     const place = { kind, name, x, y };
     before.push(place);
@@ -179,9 +195,14 @@ export function gather(source, tiles, latin, at, inside) {
     out.push(place);
   };
   const side = TILE * 2 ** (at.z - 14);
+  let done = 0;
   for (const t of tiles) {
-    if (t.z !== 14) continue;
-    const layers = source.layers(14, t.x, t.y);
+    if (++done % 50 === 0) {
+      progress(done / tiles.length);
+      if (signal?.aborted) throw new DOMException("", "AbortError");
+      await breathe();
+    }
+    const layers = await source.layers(14, t.x, t.y, 17, far);
     const each = (name, f) => {
       for (const feature of layers[name] || []) {
         const p = feature.parts[0];
@@ -193,23 +214,27 @@ export function gather(source, tiles, latin, at, inside) {
     };
     each("place", (_, name, x, y) => add(0, name, x, y));
     each("transportation_name", (tags, name, x, y) => add(1, name, x, y));
-    each("water_name", (_, name, x, y) => add(11, name, x, y));
+    each("water_name", (tags, name, x, y) => add(11, name, x, y, tags.apart && 3000));
     each("mountain_peak", (_, name, x, y) => add(11, name, x, y));
     each("aerodrome_label", (_, name, x, y) => add(4, name, x, y));
     each("poi", (tags, name, x, y) => {
       if (SKIP.has(tags.subclass) || SKIP.has(tags.class)) return;
+      if (far && tags.class === "bus") return;
       const kind = tags.subclass === "books" ? 12 : KIND_OF[tags.subclass] ?? KIND_OF[tags.class] ?? 13;
-      add(kind, name || UNNAMED[tags.subclass] || UNNAMED[tags.class], x, y);
+      add(kind, name || UNNAMED[tags.subclass] || UNNAMED[tags.class], x, y, tags.apart);
     });
   }
   return out;
 }
 
-export async function makeMap({ title, lat, lon, km, latin, miles }, signal, progress) {
-  const { levels, tiles, tooMany } = plan(lat, lon, km);
+// `mapFile` is an opened .map file, or null for the map server; `files` are opened .kmz and .kml files.
+export async function makeMap({ title, lat, lon, km, latin, miles, mapFile, files }, signal, progress) {
+  const { levels, tiles, tooMany } = plan(lat, lon, km, !mapFile);
   if (tooMany) throw new Error("This area is too large for one map. Choose a smaller one.");
-  const source = new Source();
-  await source.fetchAll(tiles, signal, (n, of) => progress("Getting the map", n / of * 0.35));
+  const source = mapFile || new Source();
+  const got = mapFile ? 0 : 0.35;
+  const over = new Overlay(files);
+  await source.fetchAll(tiles, signal, (n, of) => progress("Getting the map", n / of * got));
   const last = levels[levels.length - 1];
   const at = { z: last.z, metres: metresPerPixel(lat, last.z) };
   const pack = new Pack({ title, center: project(lat, lon, last.z), metres: at.metres, miles, made: Math.floor(Date.now() / 1000) });
@@ -218,7 +243,7 @@ export async function makeMap({ title, lat, lon, km, latin, miles }, signal, pro
   let done = 0;
   for (const l of levels) {
     pack.addLevel(l.z, l.x0, l.y0, l.x1 - l.x0 + 1, l.y1 - l.y0 + 1);
-    await drawLevel(source, l, latin, signal, (x, y, d, side, ctx) => {
+    await drawLevel(source, l, latin, over, signal, (x, y, d, side, ctx) => {
       const image = ctx.getImageData(0, 0, side, side);
       for (let row = 0; row < d; ++row) {
         for (let col = 0; col < d; ++col) {
@@ -228,13 +253,25 @@ export async function makeMap({ title, lat, lon, km, latin, miles }, signal, pro
           ++done;
         }
       }
-      progress("Drawing it for the reader", 0.35 + 0.6 * done / total);
+      progress("Drawing it for the reader", got + (0.9 - got) * done / total);
     });
   }
-  progress("Gathering the places", 0.96);
-  await breathe();
   const x0 = last.x0 * TILE, y0 = last.y0 * TILE, x1 = (last.x1 + 1) * TILE, y1 = (last.y1 + 1) * TILE;
-  const places = gather(source, tiles, latin, at, (x, y) => x >= x0 && y >= y0 && x < x1 && y < y1);
+  const inside = (x, y) => x >= x0 && y >= y0 && x < x1 && y < y1;
+  const fine = [];
+  const d = 2 ** (last.z - 14);
+  for (let y = Math.floor(last.y0 / d); y < (last.y1 + 1) / d; ++y) {
+    for (let x = Math.floor(last.x0 / d); x < (last.x1 + 1) / d; ++x) {
+      if (mapFile || source.tiles.has(`14/${x}/${y}`)) fine.push({ x, y });
+    }
+  }
+  const places = await gather(source, fine, latin, at, inside, km > 50, signal, (part) => progress("Gathering the places", 0.9 + 0.1 * part));
+  let outside = 0;
+  for (const p of over.places()) {
+    const { x, y } = project(p.lat, p.lon, last.z);
+    if (inside(x, y)) places.push({ kind: 14, name: p.name, x, y });
+    else ++outside;
+  }
   const blob = pack.finish(places);
-  return { blob, places: places.length, bytes: source.bytes };
+  return { blob, places: places.length, outside };
 }

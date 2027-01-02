@@ -1,9 +1,9 @@
 {
   "title": "Checkers",
-  "description": "Draughts on the eight by eight board against the device at three strengths, or two players passing it between them.",
+  "description": "Checkers on the eight by eight board against the device at three strengths, or two players passing it between them.",
   "id": "io.github.hakarune.crossdeck.checkers",
-  "version": "1.1.1",
-  "changes": "Also on the Kids shelf and Kids Home.",
+  "version": "1.1.2",
+  "changes": "American wording.",
   "requires": ["buttons"],
   "tags": ["game", "board", "kids"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/checkers",

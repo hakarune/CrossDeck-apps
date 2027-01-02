@@ -13,13 +13,14 @@ constexpr int kRowBytes = 32;
 constexpr int kHeaderBytes = 168;
 constexpr int kLevelBytes = 24;
 constexpr int kMaxLevels = 10;
-constexpr int kKinds = 14;
+constexpr int kKinds = 15;
+constexpr int kPins = 14;  // from .kmz and .kml files
 constexpr int kNameBytes = 90;
 
 inline const char* const kKindNames[kKinds] = {
     "Towns and areas", "Streets", "Food and drink", "Shops", "Stations and stops", "Hospitals and pharmacies", "Banks and cash",
     "Hotels", "Sights and culture", "Toilets", "Fuel, charging and parking", "Parks and nature", "Books and libraries",
-    "Schools and offices"};
+    "Schools and offices", "Pins from your files"};
 
 inline uint32_t u32(const uint8_t* p) {
   return p[0] | static_cast<uint32_t>(p[1]) << 8 | static_cast<uint32_t>(p[2]) << 16 | static_cast<uint32_t>(p[3]) << 24;

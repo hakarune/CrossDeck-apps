@@ -46,8 +46,9 @@ const ROADS = {
   13: { tertiary: [1.5, 0], secondary: [2.4, 0], primary: [3.4, 0], trunk: [6, 1.8], motorway: [6.5, 2.2] },
   12: { secondary: [1.6, 0], primary: [2.2, 0], trunk: [3.4, 0], motorway: [5.5, 1.8] },
   11: { primary: [1.6, 0], trunk: [2.4, 0], motorway: [3.4, 0] },
+  9: { trunk: [1.6, 0], motorway: [2.4, 0] },
 };
-const roads = (z) => ROADS[Math.max(11, Math.min(17, z))];
+const roads = (z) => ROADS[z < 10 ? 9 : Math.max(11, Math.min(17, z))];
 
 function roadClass(tags) {
   let c = tags.class;
@@ -76,16 +77,20 @@ export function drawGround(ctx, layers, side, z) {
   ctx.lineJoin = "round";
   ctx.lineCap = "butt";
   const area = (list, fill, edge) => {
-    for (const f of list) {
-      if (f.type !== 3) continue;
-      trace(ctx, f.parts, k, true);
-      ctx.fillStyle = fill;
-      ctx.fill();
-      if (edge) {
-        ctx.strokeStyle = "#000";
-        ctx.lineWidth = edge;
+    list = list.filter((f) => f.type === 3);
+    // The edges first: where an area is cut in pieces, the next piece covers the cut.
+    if (edge) {
+      ctx.strokeStyle = "#000";
+      ctx.lineWidth = 2 * edge;
+      for (const f of list) {
+        trace(ctx, f.parts, k, true);
         ctx.stroke();
       }
+    }
+    ctx.fillStyle = fill;
+    for (const f of list) {
+      trace(ctx, f.parts, k, true);
+      ctx.fill("evenodd");
     }
   };
   const line = (list, width, dash) => {
@@ -101,13 +106,23 @@ export function drawGround(ctx, layers, side, z) {
   };
   const of = (name, test) => (layers[name] || []).filter((f) => test(f.tags));
 
+  // In a .map file the land lies on the sea.
+  area(of("sea", () => true), dots.water);
+  area(of("land", () => true), "#fff", z >= 14 ? 2 : 1.5);
   area(of("landcover", (t) => t.class === "grass"), dots.park);
   area(of("landuse", (t) => ["cemetery", "pitch", "stadium", "zoo", "playground"].includes(t.class)), dots.park);
   area(of("landcover", (t) => t.class === "sand"), dots.sand);
   area(of("landcover", (t) => t.class === "wood"), dots.wood);
-  area(of("water", (t) => t.brunnel !== "tunnel"), dots.water, z >= 14 ? 2 : 1.5);
+  // Where a river is wide it is an area too, which covers its line. Out at sea it has none.
+  ctx.save();
+  if (layers.sea) {
+    trace(ctx, (layers.land || []).flatMap((f) => f.parts), k, true);
+    ctx.clip();
+  }
   line(of("waterway", (t) => t.brunnel !== "tunnel" && (t.class === "river" || t.class === "canal")), z >= 15 ? 3 : 2);
   if (z >= 15) line(of("waterway", (t) => t.brunnel !== "tunnel" && t.class !== "river" && t.class !== "canal"), 1.5);
+  ctx.restore();
+  area(of("water", (t) => t.brunnel !== "tunnel"), dots.water, z >= 14 ? 2 : 1.5);
   if (z >= 16) area(of("building", (t) => !t.hide_3d), z >= 17 ? dots.building : dots.block, z >= 17 ? 1.5 : 0);
   line(of("aeroway", (t) => t.class === "runway"), z >= 15 ? 14 : z >= 13 ? 6 : 3);
   if (z >= 14) line(of("aeroway", (t) => t.class === "taxiway"), 2);
@@ -226,10 +241,10 @@ export function candidates(layers, tx, ty, side, z, latin) {
     const large = ["lake", "bay", "sea", "ocean", "river", "strait"].includes(f.tags.class);
     if (z < (large ? 13 : 16)) continue;
     if (f.type === 1) {
-      point(f, nameOf(f.tags, latin), large ? 18 : 15, large ? 3.5 : 5.5);
+      point(f, nameOf(f.tags, latin), large ? 18 : 15, large ? 3.5 : 5.5, { apart: f.tags.apart });
     } else if (f.type === 2) {
       const s = nameOf(f.tags, latin), p = f.parts[0], m = (p.length >> 2) * 2;
-      if (s && inside([p[m], p[m + 1]])) out.push({ s, size: 18, rank: 3.5, x: ox + p[m] * k, y: oy + p[m + 1] * k, a: 0 });
+      if (s && inside([p[m], p[m + 1]])) out.push({ s, size: 18, rank: 3.5, x: ox + p[m] * k, y: oy + p[m + 1] * k, a: 0, apart: f.tags.apart });
     }
   }
   if (z >= 14) {
@@ -245,7 +260,7 @@ export function candidates(layers, tx, ty, side, z, latin) {
     if (f.type !== 2) continue;
     const rank = MAJOR[f.tags.class] || 9;
     const ref = (f.tags.ref || "").split(";")[0];
-    if (ref && rank <= 2 && z >= 11 && z <= 16 && ref.length <= 8) {
+    if (ref && rank <= (z >= 13 ? 2 : 1) && z >= 11 && z <= 16 && ref.length <= 8) {
       const p = f.parts[0], m = (p.length >> 2) * 2;
       if (inside([p[m], p[m + 1]])) {
         out.push({ s: ref, size: 15, rank: 4 + rank / 10, x: ox + p[m] * k, y: oy + p[m + 1] * k, a: 0, box: true, apart: 420 });
@@ -278,7 +293,7 @@ export function candidates(layers, tx, ty, side, z, latin) {
       if (!s && sign === undefined) continue;
       if (t.class === "parking" && z < 17) continue;
       point(f, s || " ", 15, (station ? 3.8 : t.class === "hospital" ? 4 : 5.6) + Math.min(rank, 200) / 400,
-        { mark: sign ? "badge" : "dot", sign, apart: 90 });
+        { mark: sign ? "badge" : "dot", sign, apart: Math.max(90, f.tags.apart || 0) });
     }
   }
   return out;
@@ -326,10 +341,12 @@ export class Placer {
       const w = Math.max(...l.lines.map((s) => widthOf(l.font, s)));
       const h = l.lines.length * l.size * 1.1;
       const signed = l.mark === "badge" ? 11 : 5;
-      l.below = l.mark ? signed + 2 + h / 2 : 0;
+      l.below = l.mark ? signed + 2 + h / 2 : l.under ? 3 + h / 2 : 0;
       const boxes = [[l.x, l.y + l.below, w / 2 + 3, h / 2 + 1, l.a]];
-      if (l.mark) boxes.push([l.x, l.y, signed + 1, signed + 1, 0]);
-      if (!this.cells(boxes, (i) => this.used[i] === 0)) continue;
+      if (l.mark) boxes.push(l.mark === "pin" ? [l.x, l.y - 12, 11, 13, 0] : [l.x, l.y, signed + 1, signed + 1, 0]);
+      if (!this.cells(boxes, (i) => this.used[i] === 0)) {
+        if (!l.always) continue;
+      }
       this.cells(boxes, (i) => { this.used[i] = 1; });
       if (near) near.push([l.x, l.y]);
       else this.seen.set(key, [[l.x, l.y]]);
@@ -386,6 +403,20 @@ function mark(ctx, l) {
     ctx.moveTo(0, -6);
     ctx.lineTo(7, 5);
     ctx.lineTo(-7, 5);
+    ctx.fill();
+  } else if (l.mark === "pin") {
+    const drop = (r, color) => {
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.arc(0, -15, r, Math.PI * 0.85, Math.PI * 2.15);
+      ctx.lineTo(0, r - 9);
+      ctx.fill();
+    };
+    drop(11, "#fff");
+    drop(9, "#000");
+    ctx.fillStyle = "#fff";
+    ctx.beginPath();
+    ctx.arc(0, -15, 3.5, 0, 7);
     ctx.fill();
   } else if (l.mark === "badge") {
     disc(12, "#fff");

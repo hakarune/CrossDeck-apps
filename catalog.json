@@ -133,7 +133,7 @@
       "id": "io.github.hakarune.crossdeck.solitaire",
       "title": "Solitaire",
       "description": "Klondike, draw one or draw three. Undo, finish when every card is face up, and a record of your last games.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "tags": [
         "game",
         "cards",
@@ -143,18 +143,18 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 11357,
-      "sha256": "b1e933af84439352749ae8e2b9c82a3c667524741fddf784b66612b081868be3",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/solitaire-1.1.1/solitaire.zip",
+      "size": 11364,
+      "sha256": "34f69c9f9b9a91e2210b62a7b0fc582e247ba84e2e7fdbbf1f7d9098f9c1f75d",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/solitaire-1.1.2/solitaire.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/solitaire",
-      "changes": "Also on the Kids shelf and Kids Home.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/solitaire-1.1.1.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/solitaire-1.1.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.freecell",
       "title": "FreeCell",
       "description": "Every card dealt face up; four free cells to work with. A million deals numbered as in Windows FreeCell, with undo.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
         "cards"
@@ -163,18 +163,18 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 10919,
-      "sha256": "1901db943069fc650e0139bce45cef4e3f696bd21bdc0ac18d3002a20309fa3d",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/freecell-1.1.0/freecell.zip",
+      "size": 11021,
+      "sha256": "c938c7ab097fda888eb58280bad7cd0b2701788bef01a08e49a1deff5e3be5b5",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/freecell-1.1.1/freecell.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/freecell",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/freecell-1.1.0.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/freecell-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.checkers",
       "title": "Checkers",
-      "description": "Draughts on the eight by eight board against the device at three strengths, or two players passing it between them.",
-      "version": "1.1.1",
+      "description": "Checkers on the eight by eight board against the device at three strengths, or two players passing it between them.",
+      "version": "1.1.2",
       "tags": [
         "game",
         "board",
@@ -184,12 +184,12 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 7940,
-      "sha256": "f45e71ed3ff190b1f2f59b8544a64ee3aa16a2bbe7d076fd120b2d640edbc91f",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/checkers-1.1.1/checkers.zip",
+      "size": 7925,
+      "sha256": "85f52968c907489beffa91eb517cf3efc2b9524dd52d0d08db1a843a70984c09",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/checkers-1.1.2/checkers.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/checkers",
-      "changes": "Also on the Kids shelf and Kids Home.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/checkers-1.1.1.zip"
+      "changes": "American wording.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/checkers-1.1.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.matchingpairs",
@@ -235,7 +235,7 @@
       "id": "io.github.hakarune.crossdeck.colouring",
       "title": "Coloring",
       "description": "Fill 20 outline pictures with 16 shades and patterns. Three levels choose pictures with big or small spaces.",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "tags": [
         "game",
         "kids"
@@ -245,11 +245,11 @@
       ],
       "min_runtime": "1.1",
       "size": 171754,
-      "sha256": "97236259e3eb78a2f61f91784817acc79ade65c7ef014093e9804960b8d359a7",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/colouring-2.0.1/colouring.zip",
+      "sha256": "d0eb35a9d91b090ae3d3062603a92c06c55152cbdf1959869a88bad62e1e5a0b",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/colouring-2.0.2/colouring.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/colouring",
-      "changes": "The name is Coloring now, and the texts say erase.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/colouring-2.0.1.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/colouring-2.0.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.dottodot",
@@ -274,8 +274,8 @@
     {
       "id": "io.github.hakarune.crossdeck.lights",
       "title": "Night Lights",
-      "description": "A bedtime puzzle: some town windows still have their lights on. Tap a window to switch it and its neighbours; turn every light off so the town can sleep.",
-      "version": "1.1.0",
+      "description": "A bedtime puzzle: some town windows still have their lights on. Tap a window to switch it and its neighbors; turn every light off so the town can sleep.",
+      "version": "1.1.1",
       "tags": [
         "game",
         "kids"
@@ -284,12 +284,12 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 8066,
-      "sha256": "f6d9c4058cd129b2c4a635f9b7a0e1cb68574b4f84efb37955d618b5e2fca11d",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/lights-1.1.0/lights.zip",
+      "size": 8167,
+      "sha256": "e2f1fe0061511a21c347af333eb4f44b1856cc6f9468781f9246e450c725e4ad",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/lights-1.1.1/lights.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/lights",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/lights-1.1.0.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/lights-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.jigsaw",
@@ -437,7 +437,7 @@
       "id": "io.github.hakarune.crossdeck.flipdiscs",
       "title": "Flip Discs",
       "description": "Othello, also called Reversi, on the eight by eight board against the device at three strengths, or two players passing it between them.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "tags": [
         "game",
         "board",
@@ -447,12 +447,12 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 8589,
-      "sha256": "e1ae0767697505fd50f97a6bf656bc340aa6667416e0623ab86eeed084ae7289",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/flipdiscs-1.1.1/flipdiscs.zip",
+      "size": 8597,
+      "sha256": "14c1f10097b9279c1453ab7e0e300039aa37e77410c8148119d02323e1081548",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/flipdiscs-1.1.2/flipdiscs.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/flipdiscs",
-      "changes": "Also on the Kids shelf and Kids Home.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/flipdiscs-1.1.1.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/flipdiscs-1.1.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.knucklebones",
@@ -479,7 +479,7 @@
       "id": "io.github.hakarune.crossdeck.hangman",
       "title": "Hangman",
       "description": "Guess the hidden word one letter at a time. Each wrong letter adds a part to the figure. Twelve wrong guesses and the game is over.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "tags": [
         "game",
         "word",
@@ -489,12 +489,12 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 9634,
-      "sha256": "596076b411baf1cba4ccbc693a9600ccae281fc87ead7890917cc1915b38321f",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/hangman-1.1.1/hangman.zip",
+      "size": 9638,
+      "sha256": "54f9b7cc7dbdb18ab51ff381d889125a6f72d72f89a5d3832f3faa0760cfa505",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/hangman-1.1.2/hangman.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hangman",
-      "changes": "Also on the Kids shelf and Kids Home.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/hangman-1.1.1.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/hangman-1.1.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.nonograms",
@@ -520,7 +520,7 @@
       "id": "io.github.hakarune.crossdeck.hex",
       "title": "Hex",
       "description": "Join your two edges of an 11 by 11 hexagon board before the device does. Play at three strengths, or two players passing the reader between them.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "tags": [
         "game",
         "board"
@@ -529,12 +529,12 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 22343,
-      "sha256": "0b2f2a0a56b8ad502e2705361406cecdfd0853e88da4e37d176cf7389c87fb2a",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/hex-1.1.1/hex.zip",
+      "size": 21568,
+      "sha256": "c5068b13874e7e9148864f98a75e089205755a76c078c8ed4f502d0bd3f7bfcd",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/hex-1.1.2/hex.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/hex",
-      "changes": "The game no longer stops in the middle of a match.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/hex-1.1.1.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/hex-1.1.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.forehead",
@@ -580,7 +580,7 @@
       "id": "io.github.hakarune.crossdeck.fiveletters",
       "title": "Five Letters",
       "description": "Six guesses for one five-letter word. Each guess marks the letters right place, wrong place or absent, with a keyboard, archive and daily word.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
         "word"
@@ -589,12 +589,12 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 19915,
-      "sha256": "d8d183560f3545df1315119b49125a371812700c878d5091459f3726a9d67bfe",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fiveletters-1.1.0/fiveletters.zip",
+      "size": 20015,
+      "sha256": "f20ca5e172dade905d381487664885acc281fd67eed1e477776ce33ca68e8f08",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fiveletters-1.1.1/fiveletters.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fiveletters",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/fiveletters-1.1.0.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/fiveletters-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.fivedice",
@@ -743,7 +743,7 @@
       "id": "io.github.hakarune.crossdeck.shogi",
       "title": "Shogi",
       "description": "Japanese chess on the full nine by nine board. Captured pieces change sides. The device at three levels, or two players.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tags": [
         "game",
         "board"
@@ -752,18 +752,18 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 49414,
-      "sha256": "f80c32edefdda360aefa47f156f0724b92b2e63d8b868eb0ec3b602883d4ebae",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/shogi-1.0.1/shogi.zip",
+      "size": 49279,
+      "sha256": "e853daa212d88d4bc707d6a2cf771754c55039eb10ea9aeedc3f44241391240c",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/shogi-1.0.2/shogi.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/shogi",
-      "changes": "Opens on the X4 again: its code now stays on the card.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/shogi-1.0.1.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/shogi-1.0.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.mahjong",
       "title": "Mahjong",
       "description": "Four-player mahjong with casual Hong Kong rules, against three device players.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "tags": [
         "game",
         "cards"
@@ -772,12 +772,12 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 60222,
-      "sha256": "5e2a126451f4373e5a9b6c08d907fd0161038f433d0dab31cde273ad9b4bec6a",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/mahjong-1.1.1/mahjong.zip",
+      "size": 60093,
+      "sha256": "410acf675df8b146846d6be39c1c1ded4bbf67dfcde331eb220953aec1044e73",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/mahjong-1.1.2/mahjong.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/mahjong",
-      "changes": "Opens on the X4 again: its code now stays on the card.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/mahjong-1.1.1.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/mahjong-1.1.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.mahjongsolitaire",
@@ -803,7 +803,7 @@
       "id": "io.github.hakarune.crossdeck.seashore",
       "title": "Seashore",
       "description": "A quick card game of pairs, collections and nerve against the device. First to forty points.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "tags": [
         "game",
         "cards"
@@ -812,18 +812,18 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 60190,
-      "sha256": "1aae3b604d5857e15cfbe80b2f233a9244be9cf6cd7174199703b6ffc861d45d",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/seashore-1.1.1/seashore.zip",
+      "size": 60049,
+      "sha256": "406c33e8cb4eca4b3281ed18d8e0c1f18a091045bc1bd0f261e011b46132d6a4",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/seashore-1.1.2/seashore.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/seashore",
-      "changes": "Opens on the X4 again: its code now stays on the card.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/seashore-1.1.1.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/seashore-1.1.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.whodunit",
       "title": "Whodunit",
       "description": "A new murder to solve every time. Rule out suspects, weapons and places on the grid, then accuse.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "tags": [
         "game",
         "puzzle"
@@ -832,18 +832,18 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 52160,
-      "sha256": "458a75de1312ca9d033ed4c16db35e5b5bd921d2a1c717348a1b8aafc7501d2f",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/whodunit-1.1.1/whodunit.zip",
+      "size": 52004,
+      "sha256": "920dbbefcc8a855865680bdf3e812d4dfce5e82d7a32dd759289c752b42771fb",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/whodunit-1.1.2/whodunit.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/whodunit",
-      "changes": "Opens on the X4 again: its code now stays on the card.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/whodunit-1.1.1.zip"
+      "changes": "American wording.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/whodunit-1.1.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.dungeongrid",
       "title": "Dungeon Grid",
       "description": "Find the walls of 64 small dungeons from the numbers round the edge, the monsters and the treasure.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tags": [
         "game",
         "puzzle"
@@ -852,12 +852,12 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 38681,
-      "sha256": "d19da762c99c07c3ca19d82c9084ffc27de335dfacb590b85d8c23e9e78946f4",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/dungeongrid-1.0.1/dungeongrid.zip",
+      "size": 38556,
+      "sha256": "29f96a20dcb0a2c694764d782e1b85d2c299c9b47d866a964fa104af8ecec471",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/dungeongrid-1.0.2/dungeongrid.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/dungeongrid",
-      "changes": "Opens on the X4 again: its code now stays on the card.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/dungeongrid-1.0.1.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/dungeongrid-1.0.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.traintracks",
@@ -883,7 +883,7 @@
       "id": "io.github.hakarune.crossdeck.theintercept",
       "title": "The Intercept",
       "description": "A short interactive story: Bletchley Park, a missing component, and an interview you may not walk out of.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "tags": [
         "game",
         "story"
@@ -892,12 +892,12 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 38862,
-      "sha256": "83ed24ecfa3304beae5b1bd81d1a1526202a0ea1f9e87ac0c2baf28795ad1b21",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/theintercept-1.1.1/theintercept.zip",
+      "size": 38853,
+      "sha256": "0684ba0978fe14f97dd9dae84fe14bc59fe5eeacbb06b61c19aba7a82a767848",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/theintercept-1.1.2/theintercept.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/theintercept",
-      "changes": "Opens on the X4 again: its code now stays on the card.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/theintercept-1.1.1.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/theintercept-1.1.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.artillery",
@@ -941,7 +941,7 @@
       "id": "io.github.hakarune.crossdeck.fourgroups",
       "title": "Four Groups",
       "description": "Sixteen words, four hidden groups of four. Forty puzzles written for this app.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "game",
         "word"
@@ -950,12 +950,12 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 14095,
-      "sha256": "5f490f99e8b6842bd89857c6dca53b30d933a0cc7783516b4269fd3ccaaa7f3d",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fourgroups-1.1.0/fourgroups.zip",
+      "size": 14193,
+      "sha256": "cba2f37b36f9cd21a5a705fc729175a756e88e72414569216e8c5e83bbc4bd56",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/fourgroups-1.1.1/fourgroups.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/fourgroups",
-      "changes": "Its picture on the opening screen.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/fourgroups-1.1.0.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/fourgroups-1.1.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.trivia",
@@ -1118,7 +1118,7 @@
       "id": "io.github.hakarune.crossdeck.maps",
       "title": "Maps",
       "description": "Street maps with no internet, from a map you make on your phone or computer. Find streets, food, stations and more.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "tags": [
         "app",
         "tool"
@@ -1127,11 +1127,12 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 16133,
-      "sha256": "7d49491821375eb6cce849e2d95938213bd58cc9769de1e995961dce3dd84045",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/maps-1.0.0/maps.zip",
+      "size": 16300,
+      "sha256": "67761f7184ee466650196e483eb9558b7847a7a8d33df2b093943ae96a950955",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/maps-1.1.0/maps.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/maps",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/maps-1.0.0.zip"
+      "changes": "Pins, routes and areas from a .kmz or .kml file have a place of their own in Find. The map page opens those, and .map files of whole states.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/maps-1.1.0.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.timer",
@@ -1216,7 +1217,7 @@
       "id": "io.github.hakarune.crossdeck.readingstats",
       "title": "Reading Stats",
       "description": "How much you have read: this week, your streak in days, two weeks of minutes as a chart, and the books you finished this year.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tags": [
         "app",
         "reading"
@@ -1225,17 +1226,18 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 6867,
-      "sha256": "f5fe9d91c566f488967b59c45f0fe1ecc1a35dff6f73edfe8872a19a3da93414",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readingstats-1.0.0/readingstats.zip",
+      "size": 7148,
+      "sha256": "cc01f2134e1cf36c657b96a15b5b9f0282cf0429c2a8f243c32ba0385e038998",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readingstats-1.0.1/readingstats.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readingstats",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/readingstats-1.0.0.zip"
+      "changes": "Articles from Read Later no longer count as finished books.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/readingstats-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.companion",
       "title": "Companion",
       "description": "A fox, a ghost, a robot, a moth or a sprout whose mood follows how much you read",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tags": [
         "app",
         "reading"
@@ -1244,17 +1246,18 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 14493,
-      "sha256": "f80190f77ee0492deee9a14a4d86da4f8267753a86a517e61bc2d0c1fba100b2",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/companion-1.0.0/companion.zip",
+      "size": 14587,
+      "sha256": "57502306ff65ab23c86b4a0f0eba4dd1e89de219f90b69c7f6702679bb06118a",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/companion-1.0.1/companion.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/companion",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/companion-1.0.0.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/companion-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.endcards",
       "title": "End Cards",
       "description": "Four more cards for the end of a book: a certificate, a favorite highlight, a stamped library card and a newspaper front page. Pick one, or be surprised.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tags": [
         "app",
         "reading"
@@ -1263,17 +1266,18 @@
         "buttons"
       ],
       "min_runtime": "1.0",
-      "size": 17514,
-      "sha256": "b07c4e3a54124120b11bf1b802314627d0bf7c1a37435bca968e55283d6f94e9",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/endcards-1.0.0/endcards.zip",
+      "size": 17602,
+      "sha256": "b7c5aab7f8222e80f46fc6e726f535c4eef5f5cb48e51bccd41e4903177f1e96",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/endcards-1.0.1/endcards.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/endcards",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/endcards-1.0.0.zip"
+      "changes": "Articles from Read Later no longer count as finished books.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/endcards-1.0.1.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.bookfinder",
       "title": "Book Finder",
       "description": "Free books from Project Gutenberg, Standard Ebooks, Faded Page and more, into your library.",
-      "version": "1.4.1",
+      "version": "1.4.2",
       "tags": [
         "reading",
         "wifi"
@@ -1282,12 +1286,12 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 402047,
-      "sha256": "c17aaec5500e5ead097f7cc5b77ced26c9f12c72895651bcd8a7a1bbe5f45d75",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/bookfinder-1.4.1/bookfinder.zip",
+      "size": 402038,
+      "sha256": "4c97f39973902eb1d0581523630b76274cf96316a4db97eb4126c78b3a9b6ead",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/bookfinder-1.4.2/bookfinder.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/bookfinder",
-      "changes": "Opens on the X4 again, and works there with less memory.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/bookfinder-1.4.1.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/bookfinder-1.4.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.calendar",
@@ -1373,7 +1377,7 @@
       "id": "io.github.hakarune.crossdeck.pet",
       "title": "Pet",
       "description": "A companion that hatches and grows as you read. Feed it, play with it and furnish its room.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "tags": [
         "game",
         "reading",
@@ -1383,18 +1387,18 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 2107849,
-      "sha256": "669aa17cf827ac1732b8d589e02c780966f629733530f0eefa9bc135a8243aa8",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/pet-1.0.2/pet.zip",
+      "size": 2107847,
+      "sha256": "e2a039fd84a0d49ee1a272616a1d88ed1cc3bca9cc541a16d16acbcc812669aa",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/pet-1.0.3/pet.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/pet",
-      "changes": "Also on the Kids shelf and Kids Home.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/pet-1.0.2.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/pet-1.0.3.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.readingquest",
       "title": "Reading Quest",
       "description": "A story of twelve books of monsters. The minutes you read are the blows you strike.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tags": [
         "game",
         "reading"
@@ -1403,18 +1407,18 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 6619269,
-      "sha256": "e9ff68871dd942ab0682d7c27f41f1ee6f56f0e662ad64e53a3563110f4a0629",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readingquest-1.0.1/readingquest.zip",
+      "size": 6619260,
+      "sha256": "c38ccfeafb237a16d2814540a1ea0b69a4393a69325a9abf62e311566b2a8b8b",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/readingquest-1.0.2/readingquest.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/readingquest",
-      "changes": "Opens on the X4 more surely: it asks for less memory at once.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/readingquest-1.0.1.zip"
+      "changes": "Articles from Read Later no longer count as finished books. American spelling.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/readingquest-1.0.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.quillwild",
       "title": "Quillwild",
       "description": "Every minute you read is a step across an island of wild creatures. Meet 59 of them, ask them to join you, watch them grow and win over nine wardens.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "tags": [
         "game",
         "reading"
@@ -1423,12 +1427,12 @@
         "buttons"
       ],
       "min_runtime": "1.1",
-      "size": 172042,
-      "sha256": "bda0a4cd7bd6420db5fec1cd3cdee49043f1c1f2c40ae9e82ce8aff933dfd2a5",
-      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/quillwild-1.1.1/quillwild.zip",
+      "size": 172040,
+      "sha256": "f89eba768805b15e3868505def62c30539781c2d7a7a50e09439209ded4ef902",
+      "url": "https://github.com/hakarune/CrossDeck-apps/releases/download/quillwild-1.1.2/quillwild.zip",
       "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/quillwild",
-      "changes": "Opens on the X4 again: its code now stays on the card.",
-      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/quillwild-1.1.1.zip"
+      "changes": "American spelling: color, gray and neighbor.",
+      "mirror": "https://hakarune.github.io/CrossDeck-apps/packages/quillwild-1.1.2.zip"
     },
     {
       "id": "io.github.hakarune.crossdeck.readlater",

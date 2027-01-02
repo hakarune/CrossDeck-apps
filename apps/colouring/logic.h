@@ -44,7 +44,7 @@ constexpr uint8_t kTiles[kShades][8] = {
     {0x00, 0x6C, 0xFE, 0xFE, 0x7C, 0x38, 0x10, 0x00},  // hearts
     {0x10, 0x10, 0x7C, 0x38, 0x6C, 0x44, 0x00, 0x00},  // stars
 };
-constexpr const char* kShadeNames[kShades] = {"WHITE",  "PALE GREY", "LIGHT GREY", "GREY", "DARK GREY", "BLACK",
+constexpr const char* kShadeNames[kShades] = {"WHITE",  "PALE GRAY", "LIGHT GRAY", "GRAY", "DARK GRAY", "BLACK",
                                               "SPOTS",  "STRIPES",   "BARS",       "SLANTS", "NET",     "CHECKS",
                                               "BRICKS", "ZIGZAG",    "HEARTS",     "STARS"};
 

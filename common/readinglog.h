@@ -231,7 +231,11 @@ inline bool parseLine(const char* p, const size_t length, Session& out) {
   out.day = static_cast<int32_t>((start + static_cast<uint32_t>(zone * 60)) / kSecondsPerDay);
   out.seconds = seconds;
   out.book = detail::hash(path.n > 0 ? path : doc);
-  out.finished = to >= kFinishedBp && from < to;
+  // An article of Read Later is no book.
+  static constexpr char kArticles[] = "/Read Later/";
+  detail::Text folder = path;
+  if (folder.n > sizeof kArticles - 1) folder.n = sizeof kArticles - 1;
+  out.finished = to >= kFinishedBp && from < to && !detail::is(folder, kArticles);
   detail::copyTitle(out.title, title);
   if (out.title[0] == '\0') detail::copyTitle(out.title, detail::fileName(path));
   return true;

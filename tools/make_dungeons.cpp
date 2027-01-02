@@ -224,7 +224,7 @@ bool build(Level& l, const int rooms) {
 const char* const kPlaces[] = {"CELLAR", "WARREN", "VAULT", "CISTERN", "CRYPT", "MINE", "GALLERY", "KEEP",
                                "BURROW", "SHRINE", "ARCHIVE", "FOUNDRY", "GRANARY", "LARDER", "TUNNELS", "OSSUARY"};
 const char* const kOwners[] = {"THE SLEEPY OGRE", "TWO CANDLES",   "THE WET BOOT",  "NINE KEYS",
-                               "THE LOST COOK",   "GREY MOSS",     "THE THIN KING", "COLD SOUP",
+                               "THE LOST COOK",   "GRAY MOSS",     "THE THIN KING", "COLD SOUP",
                                "THE OLD BELL",    "BENT SPOONS",   "THE DEAF BAT",  "RED CLAY",
                                "THE LAST MASON",  "EMPTY BARRELS", "THE TALL RAT",  "QUIET WATER"};
 

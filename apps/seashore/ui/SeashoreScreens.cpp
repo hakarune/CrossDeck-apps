@@ -242,7 +242,7 @@ constexpr const char* kKindHints[14] = {
     "WORTH 0-3-6-9-12 AS YOU COLLECT 1 TO 5.",
     "WORTH 1-3-5 AS YOU COLLECT 1 TO 3.",
     "TWO SAILORS ARE 5. THE CAPTAIN PAYS 3 EACH.",
-    "SCORES YOUR BIGGEST COLOUR. HOLD ALL FOUR AND YOU WIN.",
+    "SCORES YOUR BIGGEST COLOR. HOLD ALL FOUR AND YOU WIN.",
     "1 POINT PER BOAT YOU HOLD.",
     "1 POINT PER FISH YOU HOLD.",
     "2 POINTS PER GULL YOU HOLD.",
@@ -544,7 +544,7 @@ fui::Rect buildCallChoice(toybox::Screen& screen, const CallModel& model) {
                          styled(toybox::kSmallFont, fui::TextAlign::Center));
     screen.frame().hit(box, action, 0);
   };
-  choice(stop, "STOP", "EVERYBODY BANKS THEIR CARDS.", "SAFE, AND IT PAYS NO COLOUR BONUS.", ActionStop);
+  choice(stop, "STOP", "EVERYBODY BANKS THEIR CARDS.", "SAFE, AND IT PAYS NO COLOR BONUS.", ActionStop);
   choice(bet, "LAST CHANCE", "BET YOU HAVE THE MOST. WIN: CARDS PLUS BONUS.", "LOSE: YOU BANK ONLY YOUR BONUS.",
          ActionLastChance);
   return body;
@@ -689,10 +689,10 @@ void buildTutorial(toybox::Screen& screen, const TutorialModel& model) {
       small(448, "NEST 2 PER GULL. CAPTAIN 3 PER SAILOR.");
       break;
     case 4:
-      caption(16, "MERMAIDS COUNT COLOURS.");
+      caption(16, "MERMAIDS COUNT COLORS.");
       tileRow(74, {{9, 5, 4, 0}});
       small(254, "EACH MERMAID SCORES YOUR BIGGEST");
-      small(280, "COLOUR GROUP, EACH A DIFFERENT ONE.");
+      small(280, "COLOR GROUP, EACH A DIFFERENT ONE.");
       small(370, "HOLD ALL FOUR AND YOU WIN AT ONCE.");
       break;
     case 5:
@@ -701,7 +701,7 @@ void buildTutorial(toybox::Screen& screen, const TutorialModel& model) {
       small(164, "STOP: EVERYBODY BANKS THEIR CARDS.");
       small(244, "LAST CHANCE: BET YOU HAVE THE MOST.");
       small(270, "THEY GET ONE TURN. IF YOU STILL LEAD");
-      small(296, "YOU BANK CARDS PLUS COLOUR BONUS");
+      small(296, "YOU BANK CARDS PLUS COLOR BONUS");
       small(322, "AND THEY BANK ONLY THEIR BONUS.");
       small(348, "IF THEY PASS YOU, IT IS REVERSED.");
       small(430, "IF THE DECK RUNS OUT, NOBODY SCORES.");

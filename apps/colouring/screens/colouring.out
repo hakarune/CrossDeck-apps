@@ -12,7 +12,7 @@ button_hints "Exit\nSelect\nUp\nDown"
 refresh
 clear
 text_box 0,12 480x51 "COLORING" font=title align=centre lines=1 flags=0
-text_box 24,75 432x44 "FISH - LIGHT GREY" font=body align=centre lines=1 flags=0
+text_box 24,75 432x44 "FISH - LIGHT GRAY" font=body align=centre lines=1 flags=0
 bitmap 16,123 448x448 448x448 format=1 mode=0 color=black rotation=0
 bitmap 27,609 48x48 48x48 format=1 mode=0 color=black rotation=0
 stroke 27,609 48x48 black width=2 radius=0 corners=0
@@ -58,7 +58,7 @@ button_hints "Menu\nFill\nShade -\nShade +"
 refresh
 clear
 text_box 0,12 480x51 "COLORING" font=title align=centre lines=1 flags=0
-text_box 24,75 432x44 "FISH - PALE GREY" font=body align=centre lines=1 flags=0
+text_box 24,75 432x44 "FISH - PALE GRAY" font=body align=centre lines=1 flags=0
 bitmap 16,123 448x448 448x448 format=1 mode=0 color=black rotation=0
 bitmap 27,609 48x48 48x48 format=1 mode=0 color=black rotation=0
 stroke 27,609 48x48 black width=2 radius=0 corners=0
@@ -104,7 +104,7 @@ button_hints "Menu\nFill\nShade -\nShade +"
 refresh
 clear
 text_box 0,12 480x51 "COLORING" font=title align=centre lines=1 flags=0
-text_box 24,75 432x44 "FISH - PALE GREY" font=body align=centre lines=1 flags=0
+text_box 24,75 432x44 "FISH - PALE GRAY" font=body align=centre lines=1 flags=0
 bitmap 16,123 448x448 448x448 format=1 mode=0 color=black rotation=0
 bitmap 27,609 48x48 48x48 format=1 mode=0 color=black rotation=0
 stroke 27,609 48x48 black width=2 radius=0 corners=0

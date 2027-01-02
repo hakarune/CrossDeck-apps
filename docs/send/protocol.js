@@ -163,7 +163,7 @@ export class Sender {
     if (this.cancelled) {
       this.cancelled = false;
       this.link.control(new Uint8Array([CANCEL])).catch(() => {});
-      const stop = new Error("Cancelled.");
+      const stop = new Error("Canceled.");
       stop.cancelled = true;
       throw stop;
     }

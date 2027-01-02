@@ -138,7 +138,7 @@ void resultLines(const m::Game& game, char* first, const size_t firstSize, char*
   std::snprintf(first, firstSize, "%s %s %s", r.winner == 0 ? "YOU" : nameOf(r.winner), r.winner == 0 ? "WIN" : "WINS",
                 how);
   char names[96] = "";
-  if (r.hands & m::AllHonours) appendName(names, sizeof(names), "ALL HONOURS");
+  if (r.hands & m::AllHonours) appendName(names, sizeof(names), "ALL HONORS");
   if (r.hands & m::FullFlush) appendName(names, sizeof(names), "FULL FLUSH");
   if (r.hands & m::HalfFlush) appendName(names, sizeof(names), "HALF FLUSH");
   if (r.hands & m::AllPungs) appendName(names, sizeof(names), "ALL PUNGS");
@@ -367,7 +367,7 @@ void buildHowTo(toybox::Screen& screen) {
                        "AGAIN. ANYONE MAY TAKE A DISCARD TO WIN, PUNG OR KONG; ONLY THE NEXT PLAYER MAY "
                        "CHOW. TO CHOOSE WHICH CHOW, PICK ONE OF ITS TILES FIRST.\n\nSCORING (FAAN): "
                        "SELF-DRAWN 1, CONCEALED 1, ALL CHOWS 1, EACH DRAGON PUNG 1, SEAT OR EAST WIND PUNG 1, "
-                       "ALL PUNGS 3, HALF FLUSH 3, FULL FLUSH 7, ALL HONOURS 10. POINTS ARE 2 TO THE FAAN.",
+                       "ALL PUNGS 3, HALF FLUSH 3, FULL FLUSH 7, ALL HONORS 10. POINTS ARE 2 TO THE FAAN.",
                        body);
 }
 

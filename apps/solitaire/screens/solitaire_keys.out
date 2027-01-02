@@ -1538,7 +1538,7 @@ button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
 text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,91 432x641 "ON THE TABLE, PUT A CARD ON ONE A RANK HIGHER OF THE OTHER COLOUR. ONLY A KING GOES IN AN EMPTY COLUMN." font=body align=centre lines=12 flags=0
+text_box 24,91 432x641 "ON THE TABLE, PUT A CARD ON ONE A RANK HIGHER OF THE OTHER COLOR. ONLY A KING GOES IN AN EMPTY COLUMN." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "2 / 5" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh

@@ -95,7 +95,7 @@ void builtInWords(WordList& out) {
   // 3..18 letters of A-Z, so it goes through the same gate a card's words do.
   static const char* const kWords[] = {
       "ANCHOR",  "BICYCLE", "BLANKET", "BOTTLE",  "BRIDGE",  "BUTTON",   "CANDLE",  "CARPET", "CASTLE",   "COMPASS",
-      "CRAYON",  "DIAMOND", "ENGINE",  "FEATHER", "GARDEN",  "GUITAR",   "HARBOUR", "ISLAND", "JACKET",   "KETTLE",
+      "CRAYON",  "DIAMOND", "ENGINE",  "FEATHER", "GARDEN",  "GUITAR",   "HARBOR", "ISLAND", "JACKET",   "KETTLE",
       "LADDER",  "LANTERN", "MARBLE",  "MEADOW",  "MIRROR",  "ORCHARD",  "PADDLE",  "PEBBLE", "PENCIL",   "PILLOW",
       "PLANET",  "POCKET",  "PUDDLE",  "RIBBON",  "SADDLE",  "SANDWICH", "SHADOW",  "SIGNAL", "SILVER",   "SPIRAL",
       "STATION", "SUMMIT",  "TEAPOT",  "THIMBLE", "THUNDER", "TICKET",   "TRAVEL",  "TUNNEL", "UMBRELLA", "VALLEY",

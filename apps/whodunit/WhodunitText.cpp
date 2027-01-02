@@ -182,7 +182,7 @@ const char* eyeWord(const uint8_t v) {
 }
 
 const char* hairWord(const uint8_t v) {
-  static const char* const words[5] = {"black", "brown", "blond", "red", "grey"};
+  static const char* const words[5] = {"black", "brown", "blond", "red", "gray"};
   return words[v < 5 ? v : 0];
 }
 

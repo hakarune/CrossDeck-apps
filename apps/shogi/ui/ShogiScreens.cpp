@@ -233,7 +233,7 @@ void buildMenu(toybox::Screen& screen, const Model& model) {
   rows[1].subtitle = nextSide;
   rows[2].label = "2 PLAYERS";
   rows[2].subtitle = "PASS AND PLAY";
-  rows[3].label = "YOUR COLOUR";
+  rows[3].label = "YOUR COLOR";
   rows[3].value = colourLabel(state.nextHuman);
   rows[4].label = "LEVEL";
   rows[4].value = levelLabel(state.level);

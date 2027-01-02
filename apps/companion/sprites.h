@@ -226,13 +226,13 @@ inline constexpr const char* kVellumSaysPeckish[] = {
     "Can you still see me? Be honest.",
     "I appear to be going translucent. Rude.",
     "One more page would firm me right up.",
-    "Do not let me become a rumour.",
+    "Do not let me become a rumor.",
     "I am fading and you are not reading. Cool.",
     "This is how ghosts die. Twice.",
 };
 inline constexpr const char* kVellumSaysNeglected[] = {
     "I walked through a shelf and nobody gasped.",
-    "Barely here. Mostly vapour and regret.",
+    "Barely here. Mostly vapor and regret.",
     "I have sunk to the floor. This is my life now.",
     "Boo. That is all I have left in me.",
     "Fading. Tell the books I said hello.",

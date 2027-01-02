@@ -14,7 +14,10 @@ select { font: 16px/1.3 system-ui, sans-serif; padding: .5rem; border: 2px solid
 .choices { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: .35rem 0; font: 15px/1.6 system-ui, sans-serif; }
 fieldset { border: 0; padding: 0; margin: 1rem 0; }
 legend { font: 600 15px/1.4 system-ui, sans-serif; padding: 0; }
-#found { list-style: none; padding: 0; margin: .5rem 0; }
+#found, #files { list-style: none; padding: 0; margin: .5rem 0; }
+#files li { margin: .4rem 0; overflow-wrap: anywhere; }
+#files button { padding: .25rem .6rem; font-size: 14px; }
+[hidden] { display: none !important; }
 #found button { display: block; width: 100%; text-align: left; margin: .35rem 0; font-size: 15px; }
 #map { display: block; width: 480px; max-width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 6px; background: #fff; cursor: crosshair; }
 progress { width: 100%; }
@@ -36,6 +39,15 @@ progress { width: 100%; }
 </form>
 <p class="status" id="say" role="status"></p>
 <ul id="found"></ul>
+<h3>Or open files you have</h3>
+<p>A <b>.map</b> file of a state or a country is used in place of the map server, and allows larger areas. A <b>.kmz</b> or <b>.kml</b> file adds its pins, routes and areas to the map. You can open both.</p>
+<div class="row"><input type="file" id="open" multiple aria-label="Open .map, .kmz or .kml files"></div>
+<p class="status" id="filesay" role="status"></p>
+<ul id="files"></ul>
+<details>
+<summary>Where to get .map files</summary>
+<p>The <a href="https://download.mapsforge.org/">Mapsforge</a> project has one for every country and every state of the USA, made from OpenStreetMap. They are large, from 30 MB to 900 MB for a state, but this page reads only the part it needs. Files from OpenAndroMaps and BBBike work too. Other programs also use the name .map for files of their own; those do not work.</p>
+</details>
 
 <div id="chosen" hidden>
 <h2>2. How much around it</h2>
@@ -47,6 +59,9 @@ progress { width: 100%; }
 <label><input type="radio" name="km" value="10"> <span>10 km</span></label>
 <label><input type="radio" name="km" value="20"> <span>20 km</span></label>
 <label><input type="radio" name="km" value="30"> <span>30 km</span></label>
+<label class="wide" hidden><input type="radio" name="km" value="50"> <span>50 km</span></label>
+<label class="wide" hidden><input type="radio" name="km" value="100"> <span>100 km</span></label>
+<label class="wide" hidden><input type="radio" name="km" value="200"> <span>200 km</span></label>
 </div>
 </fieldset>
 <p class="status" id="about"></p>
@@ -72,8 +87,8 @@ progress { width: 100%; }
 </div>
 
 <h2>What is sent where</h2>
-<p>The words you search for go to OpenStreetMap's search, <a href="https://nominatim.openstreetmap.org/">Nominatim</a>. The map's tiles come from <a href="https://openfreemap.org">OpenFreeMap</a>, so it sees which area you ask for. The map is drawn in your browser, and nothing else is sent. <b>Where I am</b> asks your browser for your position, only to choose the area.</p>
-<p class="note">A map holds at most 3,000 tiles and 50 MB of map data, as OpenFreeMap asks. A large city fits up to about 10 km (6 miles) each way.</p>
+<p>The words you search for go to OpenStreetMap's search, <a href="https://nominatim.openstreetmap.org/">Nominatim</a>. The map's tiles come from <a href="https://openfreemap.org">OpenFreeMap</a>, so it sees which area you ask for. With a .map file of your own, OpenFreeMap is not asked for anything. The map is drawn in your browser: the files you open stay on your device, and nothing else is sent. <b>Where I am</b> asks your browser for your position, only to choose the area.</p>
+<p class="note">A map from OpenFreeMap holds at most 3,000 tiles and 50 MB of map data, as they ask. A large city fits up to about 10 km (6 miles) each way.</p>
 <footer><a href="https://openfreemap.org">OpenFreeMap</a> <a href="https://www.openmaptiles.org/">© OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></footer>
 </main>
 <script type="module" src="page.js"></script>

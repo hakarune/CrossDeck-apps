@@ -459,12 +459,17 @@ void savePlace(const int32_t x, const int32_t y) {
 
 // ---- The menu ----
 
+// The pins of a map that has some come first.
+bool hasPins() { return map.ends[maps::kPins] > map.ends[maps::kPins - 1]; }
+int menuKind(const int i) { return hasPins() ? (i == 4 ? maps::kPins : i - 5 + 2) : i - 4 + 2; }
+int menuRows() { return 4 + maps::kKinds - 2 - (hasPins() ? 0 : 1); }
+
 const char* menuName(const int i) {
   if (i == 0) return "Search by name";
   if (i == 1) return "Saved places";
   if (i == 2) return "Save this place";
   if (i == 3) return "Another map";
-  return maps::kKindNames[i - 4 + 2];
+  return maps::kKindNames[menuKind(i)];
 }
 const char* menuValue(const int i) {
   static ui::Str<12> s;
@@ -472,11 +477,10 @@ const char* menuValue(const int i) {
   if (i == 1 && state.count > 0) s.add(state.count);
   return s.c_str();
 }
-constexpr int kMenuRows = 4 + maps::kKinds - 2;
 
 void drawMenu() {
   kit::begin(map.title);
-  list.count = kMenuRows;
+  list.count = menuRows();
   list.draw(kit::kBarH + 6, kit::bottom() - 6, menuName, menuValue, kFirstMap);
 }
 
@@ -495,7 +499,7 @@ Next menu() {
     }
     kept = list;
     const int i = id - kFirstMap;
-    if (i < 0 || i >= kMenuRows) continue;
+    if (i < 0 || i >= menuRows()) continue;
     const int focus = kit::focus;
     bool done = false;
     if (i == 0) {
@@ -514,7 +518,7 @@ Next menu() {
     } else if (i == 3) {
       return Next::Maps;
     } else {
-      const int kind = i - 4 + 2;
+      const int kind = menuKind(i);
       nearest(kind);
       listTitle.clear().add(maps::kKindNames[kind]);
       kit::focus = 0;

@@ -20,7 +20,7 @@ text_box 28,508 424x25 "PASS AND PLAY" font=small align=left lines=1 flags=0
 fill 16,537 448x62 white
 stroke 16,537 448x62 black width=1 radius=0 corners=15
 text_box 385,537 67x62 "BLACK" font=small align=right lines=1 flags=0
-text_box 28,537 347x62 "YOUR COLOUR" font=body align=left lines=1 flags=0
+text_box 28,537 347x62 "YOUR COLOR" font=body align=left lines=1 flags=0
 fill 16,603 448x62 white
 stroke 16,603 448x62 black width=1 radius=0 corners=15
 text_box 400,603 52x62 "EASY" font=small align=right lines=1 flags=0
@@ -2651,7 +2651,7 @@ text_box 28,508 424x25 "PASS AND PLAY" font=small align=left lines=1 flags=0
 fill 16,537 448x62 white
 stroke 16,537 448x62 black width=1 radius=0 corners=15
 text_box 385,537 67x62 "BLACK" font=small align=right lines=1 flags=0
-text_box 28,537 347x62 "YOUR COLOUR" font=body align=left lines=1 flags=0
+text_box 28,537 347x62 "YOUR COLOR" font=body align=left lines=1 flags=0
 fill 16,603 448x62 white
 stroke 16,603 448x62 black width=1 radius=0 corners=15
 text_box 400,603 52x62 "EASY" font=small align=right lines=1 flags=0

@@ -21,7 +21,7 @@
 
 export const KINDS = ["Towns and areas", "Streets", "Food and drink", "Shops", "Stations and stops", "Hospitals and pharmacies",
   "Banks and cash", "Hotels", "Sights and culture", "Toilets", "Fuel, charging and parking", "Parks and nature",
-  "Books and libraries", "Schools and offices"];
+  "Books and libraries", "Schools and offices", "Pins from your files"];
 
 const HEADER = 168;
 const LEVEL = 24;

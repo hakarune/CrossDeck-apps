@@ -9,7 +9,7 @@ text_box 24,367 432x68 "NEW GAME - YOU PLAY BLACK" font=body align=centre lines=
 stroke 24,449 432x68 black width=2 radius=12 corners=15
 text_box 24,449 432x68 "2 PLAYERS - PASS AND PLAY" font=body align=centre lines=1 flags=1
 stroke 24,531 432x68 black width=2 radius=12 corners=15
-text_box 24,531 432x68 "YOUR COLOUR: BLACK" font=body align=centre lines=1 flags=1
+text_box 24,531 432x68 "YOUR COLOR: BLACK" font=body align=centre lines=1 flags=1
 stroke 24,613 432x68 black width=2 radius=12 corners=15
 text_box 24,613 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
 stroke 24,695 432x68 black width=2 radius=12 corners=15
@@ -98,7 +98,7 @@ text_box 24,367 432x68 "NEW GAME - YOU PLAY BLACK" font=body align=centre lines=
 stroke 24,449 432x68 black width=2 radius=12 corners=15
 text_box 24,449 432x68 "2 PLAYERS - PASS AND PLAY" font=body align=centre lines=1 flags=1
 stroke 24,531 432x68 black width=2 radius=12 corners=15
-text_box 24,531 432x68 "YOUR COLOUR: BLACK" font=body align=centre lines=1 flags=1
+text_box 24,531 432x68 "YOUR COLOR: BLACK" font=body align=centre lines=1 flags=1
 stroke 24,613 432x68 black width=2 radius=12 corners=15
 text_box 24,613 432x68 "LEVEL: NORMAL" font=body align=centre lines=1 flags=1
 stroke 24,695 432x68 black width=2 radius=12 corners=15

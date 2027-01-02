@@ -49,6 +49,7 @@ static void lines() {
   CHECK(s.seconds == 2400 && !s.finished && !strcmp(s.title, "Dune"));
   CHECK(parse(line(day, 0, 5, 120, 60, 100, 200, "Dune", "/d"), s) && s.day == day);
   CHECK(parse(line(day, 9, 0, 0, 60, 9000, 9950, "x", "/x"), s) && s.finished);
+  CHECK(parse(line(day, 9, 0, 0, 60, 9000, 9950, "x", "/Read Later/x.epub"), s) && !s.finished);
   CHECK(parse(line(day, 9, 0, 0, 60, 10000, 10000, "x", "/x"), s) && !s.finished);  // opened at the end, no reading
   // Titles: escapes, control characters, other alphabets, no title.
   CHECK(parse(line(day, 9, 0, 0, 60, 0, 1, "Say \\\"hi\\\" \\\\ \\u00e9\\n  now", "/x"), s));

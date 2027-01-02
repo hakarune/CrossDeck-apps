@@ -12,7 +12,7 @@ their folders on the SD card and how wallpapers are chosen, in the
 [guide to the apps](https://hakarune.github.io/CrossDeck-apps/guide.html). To install one, open the
 **Store** on the reader: this catalog is in it from the start.
 
-## Licence
+## License
 
 GPL-3.0-or-later. See `LICENSE`. Portions are ported from CrossRetro,
 Copyright the CrossRetro authors, also GPL-3.0-or-later. Work by others that
@@ -52,11 +52,15 @@ came with them is listed in `THIRD-PARTY-NOTICES.md`.
   also run by `make packages`), and `guide.html`, every app on one page. Style and icon from CrossRetro's pages.
   `docs/send/` is written by hand: the page that sends books to a reader over
   Bluetooth (`docs/crossdeck/bluetooth-transfer.md` in CrossDeck). So is
-  `docs/maps/`: the page that draws a map for Maps from OpenFreeMap's tiles.
+  `docs/maps/`: the page that draws a map for Maps from OpenFreeMap's tiles or
+  a Mapsforge `.map` file (`mapfile.js`), with pins and routes from `.kmz` and
+  `.kml` files (`kml.js`, `overlay.js`).
   `docs/fonts/`: the page that makes a font into `.cpfont` files for the X4 and
   X3, in the browser. It runs CrossDeck's own converter with Pyodide, and
   FreeType as `ft.wasm`.
-- `tests/send.mjs`: that page's transfer code against the reader's own, over a
+- `tests/map_files.mjs`: that page's reader of `.map` files, on one it makes itself
+  (needs Node).
+- `tests/send.mjs`: the sending page's transfer code against the reader's own, over a
   connection that loses packets (needs Node and CrossDeck's `receive-run`).
 - `tools/render_trace.py`: draws a screen of desktop-runner output as a PNG,
   to check a layout by eye (needs Pillow).
@@ -119,7 +123,7 @@ Each has a host logic test and a desktop-runner screen trace.
 - **Cards** (`apps/cards`): loyalty cards, memberships, IDs and badges, typed
   in, imported from a Catima export, or made from pictures and a CSV file, by
   category, group and letter. Logos and pictures come along from Catima, and
-  licences, permits and insurance sort themselves with the IDs. Badges make
+  licenses, permits and insurance sort themselves with the IDs. Badges make
   the most of the parts they have, on a choice of backgrounds. Thirteen kinds
   of barcode; the encoders are this repo's own. Any card can be the reader's
   sleep screen until it is taken back. `tools/cards/make_data.py` makes its
@@ -159,7 +163,7 @@ Each has a host logic test and a desktop-runner screen trace.
   shades and patterns; `tools/make_colouring.py` draws the pictures.
 - **Dot to Dot** (`apps/dottodot`): join 10, 20 or 40 dots to reveal the
   picture's name.
-- **Night Lights** (`apps/lights`): switch windows and their neighbours off,
+- **Night Lights** (`apps/lights`): switch windows and their neighbors off,
   on 3 by 3 to 5 by 5 grids.
 - **Jigsaw** (`apps/jigsaw`): real jigsaw pieces cut from sixteen scenes,
   6, 12 or 24 pieces; `tools/make_jigsaw.py` draws the scenes.
@@ -298,6 +302,6 @@ of versions already published: a rebuild rarely gives the same bytes.
 C++ apps are built without exceptions, RTTI or global constructors (the
 start-up code runs none), so globals take only constant initial values.
 
-Behaviour kept from CrossRetro: every action has a key path and a touch path,
+Behavior kept from CrossRetro: every action has a key path and a touch path,
 Back leaves the current screen and exits from the first screen, and the rules
 stay in `logic.h` so they can be tested on the computer without the SDK.

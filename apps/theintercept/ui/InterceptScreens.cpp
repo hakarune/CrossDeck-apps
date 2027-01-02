@@ -138,7 +138,7 @@ void buildAbout(toybox::Screen& screen) {
   choiceButton(screen, screen.takeBottom(toybox::kPillHeight, toybox::kGutter), "BACK TO THE MENU", ActionMenu, 0);
   prose(screen, screen.body(),
         "The Intercept is a short interactive story by inkle, written in their ink language and released in "
-        "2016 under the MIT licence.\n\nYou are a cryptographer at Bletchley Park, held for questioning after a "
+        "2016 under the MIT license.\n\nYou are a cryptographer at Bletchley Park, held for questioning after a "
         "component goes missing from the code-breaking machine. Every choice changes what you know and what "
         "they believe. There are five endings.\n\nThis 46-scene adaptation comes from CrossNext. Your place is "
         "saved after every choice.",

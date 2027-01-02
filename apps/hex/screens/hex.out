@@ -199,7 +199,7 @@ button_hints "Menu\nNext\nBack\nNext"
 refresh
 clear
 text_box 0,12 480x51 "HOW TO PLAY" font=title align=centre lines=1 flags=0
-text_box 24,91 432x641 "WITH THE BUTTONS: PREV AND NEXT MOVE THE CURSOR ALONG THE BOARD AND SELECT PLACES A STONE. ON THE MENU, OPPONENT CHOOSES THE DEVICE OR TWO PLAYERS, LEVEL SETS THE DEVICE'S STRENGTH, AND YOU PLAY PICKS YOUR COLOUR." font=body align=centre lines=12 flags=0
+text_box 24,91 432x641 "WITH THE BUTTONS: PREV AND NEXT MOVE THE CURSOR ALONG THE BOARD AND SELECT PLACES A STONE. ON THE MENU, OPPONENT CHOOSES THE DEVICE OR TWO PLAYERS, LEVEL SETS THE DEVICE'S STRENGTH, AND YOU PLAY PICKS YOUR COLOR." font=body align=centre lines=12 flags=0
 text_box 0,742 480x40 "3 / 3" font=small align=centre lines=1 flags=0
 button_hints "Menu\nNext\nBack\nNext"
 refresh

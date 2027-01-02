@@ -887,7 +887,7 @@ void warden() {
   s.add("\"").add(p.words).add("\"\n\n").add(p.warden).add(" has ").add(p.foes).add(" creatures, the strongest at level ");
   int top = 0;
   for (int i = 0; i < p.foes; ++i) top = p.foe[i].n > top ? p.foe[i].n : top;
-  s.add(top).add(". Their favourite type is ").add(pack.type[p.type].name).add(".");
+  s.add(top).add(". Their favorite type is ").add(pack.type[p.type].name).add(".");
   if (kit::tell(p.warden, s.c_str(), "Battle", "Later") != 0) return;
   startWarden(pack, game, battle);
   fight();
@@ -967,7 +967,7 @@ void help() {
             "Every type is strong against some others: the buttons in a battle tell you.");
   kit::tell("THANKS TO",
             "The creatures, their moves and pictures come from Tuxemon, tuxemon.org, made by many artists under free "
-            "licences. Each is named in CREDITS.txt in the app's pack folder and on Quillwild's page.\n\n"
+            "licenses. Each is named in CREDITS.txt in the app's pack folder and on Quillwild's page.\n\n"
             "The battles are adapted from Vu Truong's Xteink game.");
 }
 

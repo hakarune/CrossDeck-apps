@@ -915,7 +915,7 @@ constexpr Subject kSubjects[] = {
     {638, "Science fiction and fantasy"},
     {640, "Crime and mystery"},
     {646, "Myths and folklore"},
-    {641, "Humour"},
+    {641, "Humor"},
     {636, "Children and young adults"},
     {656, "History, American"},
     {657, "History, British"},

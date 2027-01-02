@@ -44,7 +44,8 @@ ScanResult Repository::next(Record& record) {
       if (start < 86400 || start > UINT32_MAX || seconds <= 0 || seconds > UINT32_MAX || zone < -43200 || zone > 50400)
         return ScanResult::More;
       // The session that reached the end of a book counts as finishing it.
-      const bool finished = number(buffer, "\"to\":", 0) == 10000 && number(buffer, "\"from\":", 10000) < 10000;
+      const bool finished = number(buffer, "\"to\":", 0) == 10000 && number(buffer, "\"from\":", 10000) < 10000 &&
+                            !std::strstr(buffer, "\"path\":\"/Read Later/");  // an article is no book
       record = fromSession(int32_t((start + zone) / 86400), uint32_t(start), uint32_t(seconds), 0, finished,
                            int32_t(zone));
       return ScanResult::Record;

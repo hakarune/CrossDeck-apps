@@ -1,9 +1,9 @@
 {
   "title": "Night Lights",
-  "description": "A bedtime puzzle: some town windows still have their lights on. Tap a window to switch it and its neighbours; turn every light off so the town can sleep.",
+  "description": "A bedtime puzzle: some town windows still have their lights on. Tap a window to switch it and its neighbors; turn every light off so the town can sleep.",
   "id": "io.github.hakarune.crossdeck.lights",
-  "version": "1.1.0",
-  "changes": "Its picture on the opening screen.",
+  "version": "1.1.1",
+  "changes": "American spelling: color, gray and neighbor.",
   "requires": ["buttons"],
   "tags": ["game", "kids"],
   "website": "https://github.com/hakarune/CrossDeck-apps/tree/main/apps/lights",

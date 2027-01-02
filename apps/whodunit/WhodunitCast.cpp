@@ -85,7 +85,7 @@ const WeaponEntry kWeapons[kWeaponCount] = {
     {"LAMP", "the lamp", "a frayed cord", true},     {"MUG", "the mug", "lipstick on the rim", false},
     {"NAIL", "the nail", "rust on it", false},       {"OAR", "the oar", "sand on it", true},
     {"PAN", "the pan", "grease on it", true},        {"ROPE", "the rope", "thirteen knots", false},
-    {"SPADE", "the spade", "dried mud on it", true}, {"TORCH", "the torch", "a dead battery", false},
+    {"SPADE", "the spade", "dried mud on it", true}, {"FLASHLIGHT", "the flashlight", "a dead battery", false},
     {"VASE", "the vase", "gold leaf on it", true},   {"WIRE", "the wire", "red paint on it", false},
 };
 

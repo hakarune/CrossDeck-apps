@@ -4,7 +4,7 @@ CrossDeck Apps is GPL-3.0-or-later (see `LICENSE`). Most of its apps come from
 CrossRetro, which carries work by others. This lists the part of that used here,
 and what the apps made here use.
 
-## MIT licence
+## MIT license
 
 - **CrossPoint Reader and CrossPlay**, which CrossRetro is built on:
   Copyright (c) 2025 CrossPoint Reader organization,
@@ -48,7 +48,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## ISC licence
+## ISC license
 
 **Lucide** icons (`common/retro/src/apps_local/ui/ToyboxIcons.h`,
 `apps/weather/icons.h`, `apps/study/ui/StudyIcons.h`, some of the app icons in
@@ -67,11 +67,11 @@ WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
 ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
 OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
-## Apache licence 2.0
+## Apache license 2.0
 
 - **ZXing**, the table of PDF417 bar patterns in Cards
   (`apps/cards/pdf417_patterns.h`, changed into a C++ array, and `cards.dat`): Copyright 2006
-  Jeremias Maerki in part, and ZXing Authors in part. The licence is in
+  Jeremias Maerki in part, and ZXing Authors in part. The license is in
   `apps/cards/files/LICENSE-APACHE.txt`.
 
 ## Other
@@ -91,13 +91,13 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
   FreeInk SDK): Portions of this software are copyright (c) 1996-2024 The
   FreeType Project (www.freetype.org). All rights reserved. Used under the
   FreeType License. Its gzip module is not built in; its HarfBuzz glue is under
-  the Old MIT licence. The C library in the file is **wasi-libc** with **musl**
+  the Old MIT license. The C library in the file is **wasi-libc** with **musl**
   (MIT), as shipped with **Zig**.
 - Put on the site when it is published, unchanged, by
   `tools/fetch_font_tools.py`: **Pyodide** (Mozilla Public License 2.0, source at
   github.com/pyodide/pyodide) with **CPython** (Python Software Foundation
   License) in it; **fontTools** (MIT, Copyright (c) 2017 Just van Rossum), whose
-  licence is inside `fonttools.whl`; and the font converter of **CrossDeck** and
+  license is inside `fonttools.whl`; and the font converter of **CrossDeck** and
   **CrossPoint Reader** (MIT, named above).
 
 ## The dictionaries
@@ -107,7 +107,7 @@ for CrossDeck to download:
 
 - **Open English WordNet** 2026 (github.com/globalwordnet/english-wordnet),
   Copyright (c) 2019-present, The Open English WordNet Team, CC BY 4.0. It is
-  derived from **Princeton WordNet**, under the WordNet License. Both licences are
+  derived from **Princeton WordNet**, under the WordNet License. Both licenses are
   next to the files and are saved to the card with them.
 
 ## Quillwild's creatures
@@ -117,12 +117,12 @@ The creatures, moves and pictures in `apps/quillwild/files/pack` are from
 `tools/quillwild/make_pack.py`. The text is under the GNU GPL version 3, like
 this repo. The pictures belong to their artists: 57 are under CC BY-SA 4.0,
 Aardorn under CC BY-SA 3.0 and Tux under CC BY 3.0. Each artist is named, with
-a link to the licence, in `apps/quillwild/files/pack/CREDITS.txt`.
+a link to the license, in `apps/quillwild/files/pack/CREDITS.txt`.
 
 ## Bible's verse tables
 
 `apps/bible/BibleCanon.cpp` is generated from **PySword**'s `canons.py`
-(gitlab.com/tgc-dk/pysword), under the MIT licence:
+(gitlab.com/tgc-dk/pysword), under the MIT license:
 
 Copyright (c) 2008-2019 Various PySword developers
 
